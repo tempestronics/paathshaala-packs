@@ -702,7 +702,8 @@
                 "feedback": "ch8.u1.quiz.q0.f2",
                 "misconception": "unbalanced-holds-things-still"
               }
-            ]
+            ],
+            "group": "ch8.part.choose"
           },
           {
             "prompt": "ch8.u1.quiz.q1.prompt",
@@ -724,7 +725,10 @@
                 "feedback": "ch8.u1.quiz.q1.f2",
                 "misconception": "no-motion-no-friction"
               }
-            ]
+            ],
+            "askWhy": true,
+            "why": "ch8.u1.quiz.q1.why",
+            "group": "ch8.part.choose"
           },
           {
             "prompt": "ch8.u1.quiz.q2.prompt",
@@ -746,7 +750,14 @@
                 "feedback": "ch8.u1.quiz.q2.f2",
                 "misconception": "friction-points-down"
               }
-            ]
+            ],
+            "group": "ch8.part.choose"
+          },
+          {
+            "prompt": "ch8.u1.more.q0.prompt",
+            "answer": "ch8.u1.more.q0.answer",
+            "why": "ch8.u1.more.q0.why",
+            "group": "ch8.part.recall"
           }
         ]
       },
@@ -900,7 +911,8 @@
                 "feedback": "ch8.u2.quiz.q0.f2",
                 "misconception": "no-force-means-slowing"
               }
-            ]
+            ],
+            "group": "ch8.part.choose"
           },
           {
             "prompt": "ch8.u2.quiz.q1.prompt",
@@ -922,7 +934,8 @@
                 "feedback": "ch8.u2.quiz.q1.f2",
                 "misconception": "mass-changes-with-speed"
               }
-            ]
+            ],
+            "group": "ch8.part.choose"
           },
           {
             "prompt": "ch8.u2.quiz.q2.prompt",
@@ -944,7 +957,14 @@
                 "feedback": "ch8.u2.quiz.q2.f2",
                 "misconception": "beating-heats-the-carpet"
               }
-            ]
+            ],
+            "group": "ch8.part.choose"
+          },
+          {
+            "prompt": "ch8.u2.more.q0.prompt",
+            "answer": "ch8.u2.more.q0.answer",
+            "why": "ch8.u2.more.q0.why",
+            "group": "ch8.part.recall"
           }
         ]
       },
@@ -1098,7 +1118,8 @@
                 "feedback": "ch8.u3.quiz.q0.f2",
                 "misconception": "mass-is-size"
               }
-            ]
+            ],
+            "group": "ch8.part.choose"
           },
           {
             "prompt": "ch8.u3.quiz.q1.prompt",
@@ -1120,7 +1141,8 @@
                 "feedback": "ch8.u3.quiz.q1.f2",
                 "misconception": "mass-is-size"
               }
-            ]
+            ],
+            "group": "ch8.part.choose"
           },
           {
             "prompt": "ch8.u3.quiz.q2.prompt",
@@ -1142,7 +1164,14 @@
                 "feedback": "ch8.u3.quiz.q2.f2",
                 "misconception": "inertia-is-a-force"
               }
-            ]
+            ],
+            "group": "ch8.part.choose"
+          },
+          {
+            "prompt": "ch8.u3.more.q0.prompt",
+            "answer": "ch8.u3.more.q0.answer",
+            "why": "ch8.u3.more.q0.why",
+            "group": "ch8.part.recall"
           }
         ]
       },
@@ -1152,6 +1181,76 @@
         "mass-is-stored-force",
         "rubber-has-more-inertia"
       ]
+    },
+    {
+      "id": "ch8-riddles",
+      "type": "riddle",
+      "section": "s.u3",
+      "title": "a.ch8-riddles.title",
+      "minutes": 6,
+      "sourceRef": {
+        "page": 68,
+        "section": "8.3"
+      },
+      "config": {
+        "riddles": [
+          {
+            "clues": [
+              "ch8.riddle.r0.c0",
+              "ch8.riddle.r0.c1",
+              "ch8.riddle.r0.c2"
+            ],
+            "answer": "ch8.riddle.r0.answer",
+            "why": "ch8.riddle.r0.why"
+          },
+          {
+            "clues": [
+              "ch8.riddle.r1.c0",
+              "ch8.riddle.r1.c1",
+              "ch8.riddle.r1.c2"
+            ],
+            "answer": "ch8.riddle.r1.answer",
+            "why": "ch8.riddle.r1.why"
+          },
+          {
+            "clues": [
+              "ch8.riddle.r2.c0",
+              "ch8.riddle.r2.c1",
+              "ch8.riddle.r2.c2"
+            ],
+            "answer": "ch8.riddle.r2.answer",
+            "why": "ch8.riddle.r2.why"
+          },
+          {
+            "clues": [
+              "ch8.riddle.r3.c0",
+              "ch8.riddle.r3.c1",
+              "ch8.riddle.r3.c2"
+            ],
+            "answer": "ch8.riddle.r3.answer",
+            "why": "ch8.riddle.r3.why"
+          },
+          {
+            "clues": [
+              "ch8.riddle.r4.c0",
+              "ch8.riddle.r4.c1",
+              "ch8.riddle.r4.c2"
+            ],
+            "answer": "ch8.riddle.r4.answer",
+            "why": "ch8.riddle.r4.why"
+          },
+          {
+            "clues": [
+              "ch8.riddle.r5.c0",
+              "ch8.riddle.r5.c1",
+              "ch8.riddle.r5.c2"
+            ],
+            "answer": "ch8.riddle.r5.answer",
+            "why": "ch8.riddle.r5.why"
+          }
+        ],
+        "pick": 3
+      }
     },
     {
       "id": "ch8-u4-read-1",
@@ -1264,7 +1363,8 @@
                 "feedback": "ch8.u4.quiz.q0.f2",
                 "misconception": "momentum-squares-the-velocity"
               }
-            ]
+            ],
+            "group": "ch8.part.choose"
           },
           {
             "prompt": "ch8.u4.quiz.q1.prompt",
@@ -1286,7 +1386,8 @@
                 "feedback": "ch8.u4.quiz.q1.f2",
                 "misconception": "parked-object-has-momentum"
               }
-            ]
+            ],
+            "group": "ch8.part.choose"
           },
           {
             "prompt": "ch8.u4.quiz.q2.prompt",
@@ -1308,7 +1409,14 @@
                 "feedback": "ch8.u4.quiz.q2.f2",
                 "misconception": "momentum-follows-the-force"
               }
-            ]
+            ],
+            "group": "ch8.part.choose"
+          },
+          {
+            "prompt": "ch8.u4.more.q0.prompt",
+            "answer": "ch8.u4.more.q0.answer",
+            "why": "ch8.u4.more.q0.why",
+            "group": "ch8.part.recall"
           }
         ]
       },
@@ -1525,7 +1633,8 @@
                 "feedback": "ch8.u5.quiz.q0.f2",
                 "misconception": "newton-uses-grams"
               }
-            ]
+            ],
+            "group": "ch8.part.choose"
           },
           {
             "prompt": "ch8.u5.quiz.q1.prompt",
@@ -1547,7 +1656,8 @@
                 "feedback": "ch8.u5.quiz.q1.f2",
                 "misconception": "same-force-same-acceleration"
               }
-            ]
+            ],
+            "group": "ch8.part.choose"
           },
           {
             "prompt": "ch8.u5.quiz.q2.prompt",
@@ -1569,7 +1679,16 @@
                 "feedback": "ch8.u5.quiz.q2.f2",
                 "misconception": "catching-slows-the-ball-early"
               }
-            ]
+            ],
+            "askWhy": true,
+            "why": "ch8.u5.quiz.q2.why",
+            "group": "ch8.part.choose"
+          },
+          {
+            "prompt": "ch8.u5.more.q0.prompt",
+            "answer": "ch8.u5.more.q0.answer",
+            "why": "ch8.u5.more.q0.why",
+            "group": "ch8.part.recall"
           }
         ]
       },
@@ -1799,7 +1918,10 @@
                 "feedback": "ch8.u6.quiz.q0.f2",
                 "misconception": "heavier-object-wins-the-pair"
               }
-            ]
+            ],
+            "askWhy": true,
+            "why": "ch8.u6.quiz.q0.why",
+            "group": "ch8.part.choose"
           },
           {
             "prompt": "ch8.u6.quiz.q1.prompt",
@@ -1821,7 +1943,8 @@
                 "feedback": "ch8.u6.quiz.q1.f2",
                 "misconception": "heavier-object-wins-the-pair"
               }
-            ]
+            ],
+            "group": "ch8.part.choose"
           },
           {
             "prompt": "ch8.u6.quiz.q2.prompt",
@@ -1843,7 +1966,14 @@
                 "feedback": "ch8.u6.quiz.q2.f2",
                 "misconception": "you-push-yourself"
               }
-            ]
+            ],
+            "group": "ch8.part.choose"
+          },
+          {
+            "prompt": "ch8.u6.more.q0.prompt",
+            "answer": "ch8.u6.more.q0.answer",
+            "why": "ch8.u6.more.q0.why",
+            "group": "ch8.part.recall"
           }
         ]
       },
@@ -1854,6 +1984,49 @@
         "muscles-push-you-forward",
         "you-push-yourself"
       ]
+    },
+    {
+      "id": "ch8-make",
+      "type": "makeYourOwn",
+      "section": "s.u6",
+      "title": "a.ch8-make.title",
+      "minutes": 10,
+      "sourceRef": {
+        "page": 75
+      },
+      "config": {
+        "tasks": [
+          {
+            "kind": "riddle",
+            "prompt": "ch8.make.t0.prompt",
+            "example": "ch8.make.t0.example",
+            "checklist": [
+              "ch8.make.t0.c0",
+              "ch8.make.t0.c1",
+              "ch8.make.t0.c2"
+            ]
+          },
+          {
+            "kind": "question",
+            "prompt": "ch8.make.t1.prompt",
+            "example": "ch8.make.t1.example",
+            "checklist": [
+              "ch8.make.t1.c0",
+              "ch8.make.t1.c1",
+              "ch8.make.t1.c2"
+            ]
+          },
+          {
+            "kind": "explain",
+            "prompt": "ch8.make.t2.prompt",
+            "checklist": [
+              "ch8.make.t2.c0",
+              "ch8.make.t2.c1",
+              "ch8.make.t2.c2"
+            ]
+          }
+        ]
+      }
     }
   ],
   "paths": [
@@ -1875,6 +2048,7 @@
         "ch8-u3-do-2",
         "ch8-u3-sort-3",
         "ch8-u3-quiz-4",
+        "ch8-riddles",
         "ch8-u4-read-1",
         "ch8-u4-calc-2",
         "ch8-u4-quiz-3",
@@ -1886,7 +2060,8 @@
         "ch8-u6-read-2",
         "ch8-u6-do-3",
         "ch8-u6-sort-4",
-        "ch8-u6-quiz-5"
+        "ch8-u6-quiz-5",
+        "ch8-make"
       ]
     }
   ],

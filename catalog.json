@@ -412,7 +412,7 @@
     {
       "id": "ktbs.class9.science.ch8",
       "dir": "ktbs-class9-science-ch8",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "format": "paath/1",
       "title": "Force and Laws of Motion",
       "blurb": "Nothing needs a push to keep going. Working out what that leaves took two thousand years.",
@@ -427,25 +427,27 @@
       "defaultLanguage": "en",
       "estimatedMinutes": 197,
       "requires": {
-        "minPlayer": 1,
+        "minPlayer": 2,
         "artifactTypes": [
           "calculate",
           "drawAlong",
           "experiment",
           "explainer",
+          "makeYourOwn",
           "motionLab",
           "quiz",
           "recoilLab",
+          "riddle",
           "sortBins"
         ]
       },
       "audio": null,
-      "sizeBytes": 383071,
-      "textSizeBytes": 383071,
+      "sizeBytes": 418219,
+      "textSizeBytes": 418219,
       "stringsBytes": {
-        "en": 62973,
-        "kn": 141645,
-        "hi": 123523
+        "en": 68863,
+        "kn": 154310,
+        "hi": 135074
       }
     },
     {
