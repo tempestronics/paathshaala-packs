@@ -745,7 +745,10 @@
                 "feedback": "ch7.u1.quiz.q0.f3",
                 "misconception": "displacement-cannot-be-zero"
               }
-            ]
+            ],
+            "askWhy": true,
+            "why": "ch7.u1.quiz.q0.why",
+            "group": "ch7.part.choose"
           },
           {
             "prompt": "ch7.u1.quiz.q1.prompt",
@@ -773,7 +776,8 @@
                 "feedback": "ch7.u1.quiz.q1.f3",
                 "misconception": "displacement-bigger-than-distance"
               }
-            ]
+            ],
+            "group": "ch7.part.choose"
           },
           {
             "prompt": "ch7.u1.quiz.q2.prompt",
@@ -795,7 +799,14 @@
                 "feedback": "ch7.u1.quiz.q2.f2",
                 "misconception": "displacement-needs-distance"
               }
-            ]
+            ],
+            "group": "ch7.part.choose"
+          },
+          {
+            "prompt": "ch7.u1.more.q0.prompt",
+            "answer": "ch7.u1.more.q0.answer",
+            "why": "ch7.u1.more.q0.why",
+            "group": "ch7.part.recall"
           }
         ]
       }
@@ -1041,7 +1052,8 @@
                 "feedback": "ch7.u2.quiz.q0.f2",
                 "misconception": "uniform-means-circular"
               }
-            ]
+            ],
+            "group": "ch7.part.choose"
           },
           {
             "prompt": "ch7.u2.quiz.q1.prompt",
@@ -1069,7 +1081,8 @@
                 "feedback": "ch7.u2.quiz.q1.f3",
                 "misconception": "average-is-one-stretch"
               }
-            ]
+            ],
+            "group": "ch7.part.choose"
           },
           {
             "prompt": "ch7.u2.quiz.q2.prompt",
@@ -1097,7 +1110,14 @@
                 "feedback": "ch7.u2.quiz.q2.f3",
                 "misconception": "odometer-confused-with-other-dials"
               }
-            ]
+            ],
+            "group": "ch7.part.choose"
+          },
+          {
+            "prompt": "ch7.u2.more.q0.prompt",
+            "answer": "ch7.u2.more.q0.answer",
+            "why": "ch7.u2.more.q0.why",
+            "group": "ch7.part.recall"
           }
         ]
       }
@@ -1228,7 +1248,8 @@
                 "feedback": "ch7.u3.quiz.q0.f3",
                 "misconception": "speed-is-velocity"
               }
-            ]
+            ],
+            "group": "ch7.part.choose"
           },
           {
             "prompt": "ch7.u3.quiz.q1.prompt",
@@ -1256,7 +1277,8 @@
                 "feedback": "ch7.u3.quiz.q1.f3",
                 "misconception": "lap-velocity-unknowable"
               }
-            ]
+            ],
+            "group": "ch7.part.choose"
           },
           {
             "prompt": "ch7.u3.quiz.q2.prompt",
@@ -1278,9 +1300,86 @@
                 "feedback": "ch7.u3.quiz.q2.f2",
                 "misconception": "velocity-needs-speed-change"
               }
-            ]
+            ],
+            "group": "ch7.part.choose"
+          },
+          {
+            "prompt": "ch7.u3.more.q0.prompt",
+            "answer": "ch7.u3.more.q0.answer",
+            "why": "ch7.u3.more.q0.why",
+            "group": "ch7.part.recall"
           }
         ]
+      }
+    },
+    {
+      "id": "ch7-riddles",
+      "type": "riddle",
+      "section": "s.u3",
+      "title": "a.ch7-riddles.title",
+      "minutes": 6,
+      "sourceRef": {
+        "page": 53,
+        "section": "7.3"
+      },
+      "config": {
+        "riddles": [
+          {
+            "clues": [
+              "ch7.riddle.r0.c0",
+              "ch7.riddle.r0.c1",
+              "ch7.riddle.r0.c2"
+            ],
+            "answer": "ch7.riddle.r0.answer",
+            "why": "ch7.riddle.r0.why"
+          },
+          {
+            "clues": [
+              "ch7.riddle.r1.c0",
+              "ch7.riddle.r1.c1",
+              "ch7.riddle.r1.c2"
+            ],
+            "answer": "ch7.riddle.r1.answer",
+            "why": "ch7.riddle.r1.why"
+          },
+          {
+            "clues": [
+              "ch7.riddle.r2.c0",
+              "ch7.riddle.r2.c1",
+              "ch7.riddle.r2.c2"
+            ],
+            "answer": "ch7.riddle.r2.answer",
+            "why": "ch7.riddle.r2.why"
+          },
+          {
+            "clues": [
+              "ch7.riddle.r3.c0",
+              "ch7.riddle.r3.c1",
+              "ch7.riddle.r3.c2"
+            ],
+            "answer": "ch7.riddle.r3.answer",
+            "why": "ch7.riddle.r3.why"
+          },
+          {
+            "clues": [
+              "ch7.riddle.r4.c0",
+              "ch7.riddle.r4.c1",
+              "ch7.riddle.r4.c2"
+            ],
+            "answer": "ch7.riddle.r4.answer",
+            "why": "ch7.riddle.r4.why"
+          },
+          {
+            "clues": [
+              "ch7.riddle.r5.c0",
+              "ch7.riddle.r5.c1",
+              "ch7.riddle.r5.c2"
+            ],
+            "answer": "ch7.riddle.r5.answer",
+            "why": "ch7.riddle.r5.why"
+          }
+        ],
+        "pick": 3
       }
     },
     {
@@ -1470,7 +1569,8 @@
                 "feedback": "ch7.u4.quiz.q0.f3",
                 "misconception": "acceleration-means-speeding-up"
               }
-            ]
+            ],
+            "group": "ch7.part.choose"
           },
           {
             "prompt": "ch7.u4.quiz.q1.prompt",
@@ -1492,7 +1592,10 @@
                 "feedback": "ch7.u4.quiz.q1.f2",
                 "misconception": "thrown-ball-keeps-an-upward-push"
               }
-            ]
+            ],
+            "askWhy": true,
+            "why": "ch7.u4.quiz.q1.why",
+            "group": "ch7.part.choose"
           },
           {
             "prompt": "ch7.u4.quiz.q2.prompt",
@@ -1520,7 +1623,14 @@
                 "feedback": "ch7.u4.quiz.q2.f3",
                 "misconception": "acceleration-means-speeding-up"
               }
-            ]
+            ],
+            "group": "ch7.part.choose"
+          },
+          {
+            "prompt": "ch7.u4.more.q0.prompt",
+            "answer": "ch7.u4.more.q0.answer",
+            "why": "ch7.u4.more.q0.why",
+            "group": "ch7.part.recall"
           }
         ]
       }
@@ -1959,7 +2069,8 @@
                 "feedback": "ch7.u5.quiz.q0.f3",
                 "misconception": "area-confused-with-the-axes"
               }
-            ]
+            ],
+            "group": "ch7.part.choose"
           },
           {
             "prompt": "ch7.u5.quiz.q1.prompt",
@@ -1987,7 +2098,8 @@
                 "feedback": "ch7.u5.quiz.q1.f3",
                 "misconception": "any-slope-means-accelerating"
               }
-            ]
+            ],
+            "group": "ch7.part.choose"
           },
           {
             "prompt": "ch7.u5.quiz.q2.prompt",
@@ -2015,7 +2127,14 @@
                 "feedback": "ch7.u5.quiz.q2.f3",
                 "misconception": "graph-is-the-route"
               }
-            ]
+            ],
+            "group": "ch7.part.choose"
+          },
+          {
+            "prompt": "ch7.u5.more.q0.prompt",
+            "answer": "ch7.u5.more.q0.answer",
+            "why": "ch7.u5.more.q0.why",
+            "group": "ch7.part.recall"
           }
         ]
       }
@@ -2263,7 +2382,8 @@
                 "feedback": "ch7.u6.quiz.q0.f2",
                 "misconception": "any-equation-with-s-will-do"
               }
-            ]
+            ],
+            "group": "ch7.part.choose"
           },
           {
             "prompt": "ch7.u6.quiz.q1.prompt",
@@ -2291,7 +2411,8 @@
                 "feedback": "ch7.u6.quiz.q1.f3",
                 "misconception": "equations-need-constant-speed"
               }
-            ]
+            ],
+            "group": "ch7.part.choose"
           },
           {
             "prompt": "ch7.u6.quiz.q2.prompt",
@@ -2319,7 +2440,14 @@
                 "feedback": "ch7.u6.quiz.q2.f3",
                 "misconception": "half-left-out"
               }
-            ]
+            ],
+            "group": "ch7.part.choose"
+          },
+          {
+            "prompt": "ch7.u6.more.q0.prompt",
+            "answer": "ch7.u6.more.q0.answer",
+            "why": "ch7.u6.more.q0.why",
+            "group": "ch7.part.recall"
           }
         ]
       }
@@ -2488,7 +2616,10 @@
                 "feedback": "ch7.u7.quiz.q0.f3",
                 "misconception": "acceleration-needs-speed-change"
               }
-            ]
+            ],
+            "askWhy": true,
+            "why": "ch7.u7.quiz.q0.why",
+            "group": "ch7.part.choose"
           },
           {
             "prompt": "ch7.u7.quiz.q1.prompt",
@@ -2510,7 +2641,8 @@
                 "feedback": "ch7.u7.quiz.q1.f2",
                 "misconception": "released-stone-flies-inward"
               }
-            ]
+            ],
+            "group": "ch7.part.choose"
           },
           {
             "prompt": "ch7.u7.quiz.q2.prompt",
@@ -2538,6 +2670,56 @@
                 "feedback": "ch7.u7.quiz.q2.f3",
                 "misconception": "lap-is-a-straight-measure"
               }
+            ],
+            "group": "ch7.part.choose"
+          },
+          {
+            "prompt": "ch7.u7.more.q0.prompt",
+            "answer": "ch7.u7.more.q0.answer",
+            "why": "ch7.u7.more.q0.why",
+            "group": "ch7.part.recall"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ch7-make",
+      "type": "makeYourOwn",
+      "section": "s.u7",
+      "title": "a.ch7-make.title",
+      "minutes": 10,
+      "sourceRef": {
+        "page": 61
+      },
+      "config": {
+        "tasks": [
+          {
+            "kind": "riddle",
+            "prompt": "ch7.make.t0.prompt",
+            "example": "ch7.make.t0.example",
+            "checklist": [
+              "ch7.make.t0.c0",
+              "ch7.make.t0.c1",
+              "ch7.make.t0.c2"
+            ]
+          },
+          {
+            "kind": "question",
+            "prompt": "ch7.make.t1.prompt",
+            "example": "ch7.make.t1.example",
+            "checklist": [
+              "ch7.make.t1.c0",
+              "ch7.make.t1.c1",
+              "ch7.make.t1.c2"
+            ]
+          },
+          {
+            "kind": "explain",
+            "prompt": "ch7.make.t2.prompt",
+            "checklist": [
+              "ch7.make.t2.c0",
+              "ch7.make.t2.c1",
+              "ch7.make.t2.c2"
             ]
           }
         ]
@@ -2563,6 +2745,7 @@
         "ch7-u3-read-1",
         "ch7-u3-calc-2",
         "ch7-u3-quiz-3",
+        "ch7-riddles",
         "ch7-u4-lab-1",
         "ch7-u4-calc-2",
         "ch7-u4-quiz-3",
@@ -2578,7 +2761,8 @@
         "ch7-u7-read-1",
         "ch7-u7-do-2",
         "ch7-u7-calc-3",
-        "ch7-u7-quiz-4"
+        "ch7-u7-quiz-4",
+        "ch7-make"
       ]
     }
   ],

@@ -1,7 +1,7 @@
 {
   "format": "paath/1",
   "id": "ktbs.class9.science.ch7",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "title": "Motion",
   "blurb": "Two graphs, three equations, and the difference between how far you went and how far you got.",
   "subject": "Science",
@@ -28,7 +28,7 @@
   "defaultLanguage": "en",
   "estimatedMinutes": 235,
   "requires": {
-    "minPlayer": 1,
+    "minPlayer": 2,
     "artifactTypes": [
       "calculate",
       "challenge",
@@ -36,8 +36,10 @@
       "drawAlong",
       "experiment",
       "explainer",
+      "makeYourOwn",
       "motionLab",
       "quiz",
+      "riddle",
       "sortBins"
     ]
   }

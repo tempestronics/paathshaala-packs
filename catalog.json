@@ -370,7 +370,7 @@
     {
       "id": "ktbs.class9.science.ch7",
       "dir": "ktbs-class9-science-ch7",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "format": "paath/1",
       "title": "Motion",
       "blurb": "Two graphs, three equations, and the difference between how far you went and how far you got.",
@@ -385,7 +385,7 @@
       "defaultLanguage": "en",
       "estimatedMinutes": 235,
       "requires": {
-        "minPlayer": 1,
+        "minPlayer": 2,
         "artifactTypes": [
           "calculate",
           "challenge",
@@ -393,18 +393,20 @@
           "drawAlong",
           "experiment",
           "explainer",
+          "makeYourOwn",
           "motionLab",
           "quiz",
+          "riddle",
           "sortBins"
         ]
       },
       "audio": null,
-      "sizeBytes": 485442,
-      "textSizeBytes": 485442,
+      "sizeBytes": 521541,
+      "textSizeBytes": 521541,
       "stringsBytes": {
-        "en": 82844,
-        "kn": 170869,
-        "hi": 153686
+        "en": 89171,
+        "kn": 183698,
+        "hi": 165268
       }
     },
     {
