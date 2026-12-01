@@ -1,7 +1,7 @@
 {
   "format": "paath/1",
   "id": "ktbs.class9.science.ch9",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "title": "Gravitation",
   "blurb": "The same pull holds you to the floor and the moon in the sky, and a stone and a feather fall at the same rate.",
   "subject": "Science",
@@ -28,14 +28,16 @@
   "defaultLanguage": "en",
   "estimatedMinutes": 203,
   "requires": {
-    "minPlayer": 1,
+    "minPlayer": 2,
     "artifactTypes": [
       "calculate",
       "drawAlong",
       "experiment",
       "explainer",
+      "makeYourOwn",
       "motionLab",
       "quiz",
+      "riddle",
       "sortBins"
     ]
   }

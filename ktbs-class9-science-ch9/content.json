@@ -560,7 +560,10 @@
                 "feedback": "ch9.u1.quiz.q0.f2",
                 "misconception": "force-follows-distance"
               }
-            ]
+            ],
+            "askWhy": true,
+            "why": "ch9.u1.quiz.q0.why",
+            "group": "ch9.part.choose"
           },
           {
             "prompt": "ch9.u1.quiz.q1.prompt",
@@ -582,7 +585,8 @@
                 "feedback": "ch9.u1.quiz.q1.f2",
                 "misconception": "bigger-mass-bigger-force"
               }
-            ]
+            ],
+            "group": "ch9.part.choose"
           },
           {
             "prompt": "ch9.u1.quiz.q2.prompt",
@@ -604,7 +608,14 @@
                 "feedback": "ch9.u1.quiz.q2.f2",
                 "misconception": "earth-is-fixed"
               }
-            ]
+            ],
+            "group": "ch9.part.choose"
+          },
+          {
+            "prompt": "ch9.u1.more.q0.prompt",
+            "answer": "ch9.u1.more.q0.answer",
+            "why": "ch9.u1.more.q0.why",
+            "group": "ch9.part.recall"
           }
         ]
       },
@@ -850,7 +861,10 @@
                 "feedback": "ch9.u2.quiz.q0.f2",
                 "misconception": "light-falls-faster"
               }
-            ]
+            ],
+            "askWhy": true,
+            "why": "ch9.u2.quiz.q0.why",
+            "group": "ch9.part.choose"
           },
           {
             "prompt": "ch9.u2.quiz.q1.prompt",
@@ -872,7 +886,8 @@
                 "feedback": "ch9.u2.quiz.q1.f2",
                 "misconception": "paper-has-no-gravity"
               }
-            ]
+            ],
+            "group": "ch9.part.choose"
           },
           {
             "prompt": "ch9.u2.quiz.q2.prompt",
@@ -894,7 +909,14 @@
                 "feedback": "ch9.u2.quiz.q2.f2",
                 "misconception": "g-is-a-force"
               }
-            ]
+            ],
+            "group": "ch9.part.choose"
+          },
+          {
+            "prompt": "ch9.u2.more.q0.prompt",
+            "answer": "ch9.u2.more.q0.answer",
+            "why": "ch9.u2.more.q0.why",
+            "group": "ch9.part.recall"
           }
         ]
       },
@@ -1084,7 +1106,8 @@
                 "feedback": "ch9.u3.quiz.q0.f2",
                 "misconception": "weight-in-pascals"
               }
-            ]
+            ],
+            "group": "ch9.part.choose"
           },
           {
             "prompt": "ch9.u3.quiz.q1.prompt",
@@ -1106,7 +1129,8 @@
                 "feedback": "ch9.u3.quiz.q1.f2",
                 "misconception": "mass-and-weight-swapped"
               }
-            ]
+            ],
+            "group": "ch9.part.choose"
           },
           {
             "prompt": "ch9.u3.quiz.q2.prompt",
@@ -1128,7 +1152,16 @@
                 "feedback": "ch9.u3.quiz.q2.f2",
                 "misconception": "balances-fail-off-earth"
               }
-            ]
+            ],
+            "askWhy": true,
+            "why": "ch9.u3.quiz.q2.why",
+            "group": "ch9.part.choose"
+          },
+          {
+            "prompt": "ch9.u3.more.q0.prompt",
+            "answer": "ch9.u3.more.q0.answer",
+            "why": "ch9.u3.more.q0.why",
+            "group": "ch9.part.recall"
           }
         ]
       },
@@ -1140,6 +1173,76 @@
         "weight-in-kilograms",
         "weight-in-pascals"
       ]
+    },
+    {
+      "id": "ch9-riddles",
+      "type": "riddle",
+      "section": "s.u3",
+      "title": "a.ch9-riddles.title",
+      "minutes": 6,
+      "sourceRef": {
+        "page": 30,
+        "section": "9.3"
+      },
+      "config": {
+        "riddles": [
+          {
+            "clues": [
+              "ch9.riddle.r0.c0",
+              "ch9.riddle.r0.c1",
+              "ch9.riddle.r0.c2"
+            ],
+            "answer": "ch9.riddle.r0.answer",
+            "why": "ch9.riddle.r0.why"
+          },
+          {
+            "clues": [
+              "ch9.riddle.r1.c0",
+              "ch9.riddle.r1.c1",
+              "ch9.riddle.r1.c2"
+            ],
+            "answer": "ch9.riddle.r1.answer",
+            "why": "ch9.riddle.r1.why"
+          },
+          {
+            "clues": [
+              "ch9.riddle.r2.c0",
+              "ch9.riddle.r2.c1",
+              "ch9.riddle.r2.c2"
+            ],
+            "answer": "ch9.riddle.r2.answer",
+            "why": "ch9.riddle.r2.why"
+          },
+          {
+            "clues": [
+              "ch9.riddle.r3.c0",
+              "ch9.riddle.r3.c1",
+              "ch9.riddle.r3.c2"
+            ],
+            "answer": "ch9.riddle.r3.answer",
+            "why": "ch9.riddle.r3.why"
+          },
+          {
+            "clues": [
+              "ch9.riddle.r4.c0",
+              "ch9.riddle.r4.c1",
+              "ch9.riddle.r4.c2"
+            ],
+            "answer": "ch9.riddle.r4.answer",
+            "why": "ch9.riddle.r4.why"
+          },
+          {
+            "clues": [
+              "ch9.riddle.r5.c0",
+              "ch9.riddle.r5.c1",
+              "ch9.riddle.r5.c2"
+            ],
+            "answer": "ch9.riddle.r5.answer",
+            "why": "ch9.riddle.r5.why"
+          }
+        ],
+        "pick": 3
+      }
     },
     {
       "id": "ch9-u4-read-1",
@@ -1300,7 +1403,8 @@
                 "feedback": "ch9.u4.quiz.q0.f2",
                 "misconception": "pressure-is-weight"
               }
-            ]
+            ],
+            "group": "ch9.part.choose"
           },
           {
             "prompt": "ch9.u4.quiz.q1.prompt",
@@ -1322,7 +1426,8 @@
                 "feedback": "ch9.u4.quiz.q1.f2",
                 "misconception": "thin-strap-pulls-harder"
               }
-            ]
+            ],
+            "group": "ch9.part.choose"
           },
           {
             "prompt": "ch9.u4.quiz.q2.prompt",
@@ -1344,7 +1449,14 @@
                 "feedback": "ch9.u4.quiz.q2.f2",
                 "misconception": "thrust-changes-with-face"
               }
-            ]
+            ],
+            "group": "ch9.part.choose"
+          },
+          {
+            "prompt": "ch9.u4.more.q0.prompt",
+            "answer": "ch9.u4.more.q0.answer",
+            "why": "ch9.u4.more.q0.why",
+            "group": "ch9.part.recall"
           }
         ]
       },
@@ -1667,7 +1779,8 @@
                 "feedback": "ch9.u5.quiz.q0.f2",
                 "misconception": "smaller-things-float"
               }
-            ]
+            ],
+            "group": "ch9.part.choose"
           },
           {
             "prompt": "ch9.u5.quiz.q1.prompt",
@@ -1689,7 +1802,8 @@
                 "feedback": "ch9.u5.quiz.q1.f2",
                 "misconception": "upthrust-follows-motion"
               }
-            ]
+            ],
+            "group": "ch9.part.choose"
           },
           {
             "prompt": "ch9.u5.quiz.q2.prompt",
@@ -1711,7 +1825,14 @@
                 "feedback": "ch9.u5.quiz.q2.f2",
                 "misconception": "no-gravity-under-water"
               }
-            ]
+            ],
+            "group": "ch9.part.choose"
+          },
+          {
+            "prompt": "ch9.u5.more.q0.prompt",
+            "answer": "ch9.u5.more.q0.answer",
+            "why": "ch9.u5.more.q0.why",
+            "group": "ch9.part.recall"
           }
         ]
       },
@@ -1815,7 +1936,8 @@
                 "feedback": "ch9.u6.quiz.q0.f2",
                 "misconception": "upthrust-is-a-volume"
               }
-            ]
+            ],
+            "group": "ch9.part.choose"
           },
           {
             "prompt": "ch9.u6.quiz.q1.prompt",
@@ -1837,7 +1959,8 @@
                 "feedback": "ch9.u6.quiz.q1.f2",
                 "misconception": "upthrust-falls-with-depth"
               }
-            ]
+            ],
+            "group": "ch9.part.choose"
           },
           {
             "prompt": "ch9.u6.quiz.q2.prompt",
@@ -1859,7 +1982,14 @@
                 "feedback": "ch9.u6.quiz.q2.f2",
                 "misconception": "air-has-no-upthrust"
               }
-            ]
+            ],
+            "group": "ch9.part.choose"
+          },
+          {
+            "prompt": "ch9.u6.more.q0.prompt",
+            "answer": "ch9.u6.more.q0.answer",
+            "why": "ch9.u6.more.q0.why",
+            "group": "ch9.part.recall"
           }
         ]
       },
@@ -1871,6 +2001,49 @@
         "upthrust-grows-with-depth",
         "upthrust-is-a-volume"
       ]
+    },
+    {
+      "id": "ch9-make",
+      "type": "makeYourOwn",
+      "section": "s.u6",
+      "title": "a.ch9-make.title",
+      "minutes": 10,
+      "sourceRef": {
+        "page": 34
+      },
+      "config": {
+        "tasks": [
+          {
+            "kind": "riddle",
+            "prompt": "ch9.make.t0.prompt",
+            "example": "ch9.make.t0.example",
+            "checklist": [
+              "ch9.make.t0.c0",
+              "ch9.make.t0.c1",
+              "ch9.make.t0.c2"
+            ]
+          },
+          {
+            "kind": "question",
+            "prompt": "ch9.make.t1.prompt",
+            "example": "ch9.make.t1.example",
+            "checklist": [
+              "ch9.make.t1.c0",
+              "ch9.make.t1.c1",
+              "ch9.make.t1.c2"
+            ]
+          },
+          {
+            "kind": "explain",
+            "prompt": "ch9.make.t2.prompt",
+            "checklist": [
+              "ch9.make.t2.c0",
+              "ch9.make.t2.c1",
+              "ch9.make.t2.c2"
+            ]
+          }
+        ]
+      }
     }
   ],
   "paths": [
@@ -1893,6 +2066,7 @@
         "ch9-u3-sort-2",
         "ch9-u3-calc-3",
         "ch9-u3-quiz-4",
+        "ch9-riddles",
         "ch9-u4-read-1",
         "ch9-u4-calc-2",
         "ch9-u4-sort-3",
@@ -1904,7 +2078,8 @@
         "ch9-u5-quiz-5",
         "ch9-u6-do-1",
         "ch9-u6-read-2",
-        "ch9-u6-quiz-3"
+        "ch9-u6-quiz-3",
+        "ch9-make"
       ]
     }
   ],
