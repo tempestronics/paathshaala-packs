@@ -1,7 +1,7 @@
 {
   "format": "paath/1",
   "id": "ktbs.class9.science.ch11",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "title": "Sound",
   "blurb": "The air carries it and does not travel with it, and the curve in the book is a graph rather than a picture.",
   "subject": "Science",
@@ -28,12 +28,14 @@
   "defaultLanguage": "en",
   "estimatedMinutes": 177,
   "requires": {
-    "minPlayer": 1,
+    "minPlayer": 2,
     "artifactTypes": [
       "calculate",
       "experiment",
       "explainer",
+      "makeYourOwn",
       "quiz",
+      "riddle",
       "sortBins",
       "waveLab"
     ]

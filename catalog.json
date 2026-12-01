@@ -94,7 +94,7 @@
     {
       "id": "ktbs.class9.science.ch11",
       "dir": "ktbs-class9-science-ch11",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "format": "paath/1",
       "title": "Sound",
       "blurb": "The air carries it and does not travel with it, and the curve in the book is a graph rather than a picture.",
@@ -109,23 +109,25 @@
       "defaultLanguage": "en",
       "estimatedMinutes": 177,
       "requires": {
-        "minPlayer": 1,
+        "minPlayer": 2,
         "artifactTypes": [
           "calculate",
           "experiment",
           "explainer",
+          "makeYourOwn",
           "quiz",
+          "riddle",
           "sortBins",
           "waveLab"
         ]
       },
       "audio": null,
-      "sizeBytes": 375110,
-      "textSizeBytes": 375110,
+      "sizeBytes": 410647,
+      "textSizeBytes": 410647,
       "stringsBytes": {
-        "en": 62457,
-        "kn": 138505,
-        "hi": 123780
+        "en": 68480,
+        "kn": 151029,
+        "hi": 135632
       }
     },
     {

@@ -522,7 +522,8 @@
                 "feedback": "ch11.u1.quiz.q0.f2",
                 "misconception": "motion-makes-sound"
               }
-            ]
+            ],
+            "group": "ch11.part.choose"
           },
           {
             "prompt": "ch11.u1.quiz.q1.prompt",
@@ -544,7 +545,8 @@
                 "feedback": "ch11.u1.quiz.q1.f2",
                 "misconception": "touching-adds-energy"
               }
-            ]
+            ],
+            "group": "ch11.part.choose"
           },
           {
             "prompt": "ch11.u1.quiz.q2.prompt",
@@ -566,7 +568,14 @@
                 "feedback": "ch11.u1.quiz.q2.f2",
                 "misconception": "fingers-make-the-sound"
               }
-            ]
+            ],
+            "group": "ch11.part.choose"
+          },
+          {
+            "prompt": "ch11.u1.more.q0.prompt",
+            "answer": "ch11.u1.more.q0.answer",
+            "why": "ch11.u1.more.q0.why",
+            "group": "ch11.part.recall"
           }
         ]
       },
@@ -719,7 +728,8 @@
                 "feedback": "ch11.u2.quiz.q0.f2",
                 "misconception": "source-particles-travel"
               }
-            ]
+            ],
+            "group": "ch11.part.choose"
           },
           {
             "prompt": "ch11.u2.quiz.q1.prompt",
@@ -741,7 +751,8 @@
                 "feedback": "ch11.u2.quiz.q1.f2",
                 "misconception": "longitudinal-means-long"
               }
-            ]
+            ],
+            "group": "ch11.part.choose"
           },
           {
             "prompt": "ch11.u2.quiz.q2.prompt",
@@ -763,7 +774,16 @@
                 "feedback": "ch11.u2.quiz.q2.f2",
                 "misconception": "vacuum-makes-sound-louder"
               }
-            ]
+            ],
+            "askWhy": true,
+            "why": "ch11.u2.quiz.q2.why",
+            "group": "ch11.part.choose"
+          },
+          {
+            "prompt": "ch11.u2.more.q0.prompt",
+            "answer": "ch11.u2.more.q0.answer",
+            "why": "ch11.u2.more.q0.why",
+            "group": "ch11.part.recall"
           }
         ]
       },
@@ -1021,7 +1041,8 @@
                 "feedback": "ch11.u3.quiz.q0.f2",
                 "misconception": "speed-sets-pitch"
               }
-            ]
+            ],
+            "group": "ch11.part.choose"
           },
           {
             "prompt": "ch11.u3.quiz.q1.prompt",
@@ -1043,7 +1064,8 @@
                 "feedback": "ch11.u3.quiz.q1.f2",
                 "misconception": "wavelength-sets-loudness"
               }
-            ]
+            ],
+            "group": "ch11.part.choose"
           },
           {
             "prompt": "ch11.u3.quiz.q2.prompt",
@@ -1065,7 +1087,16 @@
                 "feedback": "ch11.u3.quiz.q2.f2",
                 "misconception": "wavelength-is-fixed"
               }
-            ]
+            ],
+            "askWhy": true,
+            "why": "ch11.u3.quiz.q2.why",
+            "group": "ch11.part.choose"
+          },
+          {
+            "prompt": "ch11.u3.more.q0.prompt",
+            "answer": "ch11.u3.more.q0.answer",
+            "why": "ch11.u3.more.q0.why",
+            "group": "ch11.part.recall"
           }
         ]
       },
@@ -1077,6 +1108,76 @@
         "wavelength-is-fixed",
         "wavelength-sets-loudness"
       ]
+    },
+    {
+      "id": "ch11-riddles",
+      "type": "riddle",
+      "section": "s.u3",
+      "title": "a.ch11-riddles.title",
+      "minutes": 6,
+      "sourceRef": {
+        "page": 56,
+        "section": "11.3"
+      },
+      "config": {
+        "riddles": [
+          {
+            "clues": [
+              "ch11.riddle.r0.c0",
+              "ch11.riddle.r0.c1",
+              "ch11.riddle.r0.c2"
+            ],
+            "answer": "ch11.riddle.r0.answer",
+            "why": "ch11.riddle.r0.why"
+          },
+          {
+            "clues": [
+              "ch11.riddle.r1.c0",
+              "ch11.riddle.r1.c1",
+              "ch11.riddle.r1.c2"
+            ],
+            "answer": "ch11.riddle.r1.answer",
+            "why": "ch11.riddle.r1.why"
+          },
+          {
+            "clues": [
+              "ch11.riddle.r2.c0",
+              "ch11.riddle.r2.c1",
+              "ch11.riddle.r2.c2"
+            ],
+            "answer": "ch11.riddle.r2.answer",
+            "why": "ch11.riddle.r2.why"
+          },
+          {
+            "clues": [
+              "ch11.riddle.r3.c0",
+              "ch11.riddle.r3.c1",
+              "ch11.riddle.r3.c2"
+            ],
+            "answer": "ch11.riddle.r3.answer",
+            "why": "ch11.riddle.r3.why"
+          },
+          {
+            "clues": [
+              "ch11.riddle.r4.c0",
+              "ch11.riddle.r4.c1",
+              "ch11.riddle.r4.c2"
+            ],
+            "answer": "ch11.riddle.r4.answer",
+            "why": "ch11.riddle.r4.why"
+          },
+          {
+            "clues": [
+              "ch11.riddle.r5.c0",
+              "ch11.riddle.r5.c1",
+              "ch11.riddle.r5.c2"
+            ],
+            "answer": "ch11.riddle.r5.answer",
+            "why": "ch11.riddle.r5.why"
+          }
+        ],
+        "pick": 3
+      }
     },
     {
       "id": "ch11-u4-read-1",
@@ -1189,7 +1290,8 @@
                 "feedback": "ch11.u4.quiz.q0.f2",
                 "misconception": "sound-fastest-in-water"
               }
-            ]
+            ],
+            "group": "ch11.part.choose"
           },
           {
             "prompt": "ch11.u4.quiz.q1.prompt",
@@ -1211,7 +1313,8 @@
                 "feedback": "ch11.u4.quiz.q1.f2",
                 "misconception": "clouds-delay-thunder"
               }
-            ]
+            ],
+            "group": "ch11.part.choose"
           },
           {
             "prompt": "ch11.u4.quiz.q2.prompt",
@@ -1233,7 +1336,14 @@
                 "feedback": "ch11.u4.quiz.q2.f2",
                 "misconception": "temperature-does-not-matter"
               }
-            ]
+            ],
+            "group": "ch11.part.choose"
+          },
+          {
+            "prompt": "ch11.u4.more.q0.prompt",
+            "answer": "ch11.u4.more.q0.answer",
+            "why": "ch11.u4.more.q0.why",
+            "group": "ch11.part.recall"
           }
         ]
       },
@@ -1406,7 +1516,10 @@
                 "feedback": "ch11.u5.quiz.q0.f2",
                 "misconception": "close-surfaces-do-not-reflect"
               }
-            ]
+            ],
+            "askWhy": true,
+            "why": "ch11.u5.quiz.q0.why",
+            "group": "ch11.part.choose"
           },
           {
             "prompt": "ch11.u5.quiz.q1.prompt",
@@ -1428,7 +1541,8 @@
                 "feedback": "ch11.u5.quiz.q1.f2",
                 "misconception": "reverberation-is-fading"
               }
-            ]
+            ],
+            "group": "ch11.part.choose"
           },
           {
             "prompt": "ch11.u5.quiz.q2.prompt",
@@ -1450,7 +1564,14 @@
                 "feedback": "ch11.u5.quiz.q2.f2",
                 "misconception": "bigger-hall-reduces-echo"
               }
-            ]
+            ],
+            "group": "ch11.part.choose"
+          },
+          {
+            "prompt": "ch11.u5.more.q0.prompt",
+            "answer": "ch11.u5.more.q0.answer",
+            "why": "ch11.u5.more.q0.why",
+            "group": "ch11.part.recall"
           }
         ]
       },
@@ -1581,7 +1702,8 @@
                 "feedback": "ch11.u6.quiz.q0.f2",
                 "misconception": "audible-range-too-high"
               }
-            ]
+            ],
+            "group": "ch11.part.choose"
           },
           {
             "prompt": "ch11.u6.quiz.q1.prompt",
@@ -1603,7 +1725,8 @@
                 "feedback": "ch11.u6.quiz.q1.f2",
                 "misconception": "infrasound-is-audible"
               }
-            ]
+            ],
+            "group": "ch11.part.choose"
           },
           {
             "prompt": "ch11.u6.quiz.q2.prompt",
@@ -1625,7 +1748,14 @@
                 "feedback": "ch11.u6.quiz.q2.f2",
                 "misconception": "sound-cannot-cross-metal"
               }
-            ]
+            ],
+            "group": "ch11.part.choose"
+          },
+          {
+            "prompt": "ch11.u6.more.q0.prompt",
+            "answer": "ch11.u6.more.q0.answer",
+            "why": "ch11.u6.more.q0.why",
+            "group": "ch11.part.recall"
           }
         ]
       },
@@ -1637,6 +1767,49 @@
         "sound-cannot-cross-metal",
         "ultrasound-is-louder"
       ]
+    },
+    {
+      "id": "ch11-make",
+      "type": "makeYourOwn",
+      "section": "s.u6",
+      "title": "a.ch11-make.title",
+      "minutes": 10,
+      "sourceRef": {
+        "page": 63
+      },
+      "config": {
+        "tasks": [
+          {
+            "kind": "riddle",
+            "prompt": "ch11.make.t0.prompt",
+            "example": "ch11.make.t0.example",
+            "checklist": [
+              "ch11.make.t0.c0",
+              "ch11.make.t0.c1",
+              "ch11.make.t0.c2"
+            ]
+          },
+          {
+            "kind": "question",
+            "prompt": "ch11.make.t1.prompt",
+            "example": "ch11.make.t1.example",
+            "checklist": [
+              "ch11.make.t1.c0",
+              "ch11.make.t1.c1",
+              "ch11.make.t1.c2"
+            ]
+          },
+          {
+            "kind": "explain",
+            "prompt": "ch11.make.t2.prompt",
+            "checklist": [
+              "ch11.make.t2.c0",
+              "ch11.make.t2.c1",
+              "ch11.make.t2.c2"
+            ]
+          }
+        ]
+      }
     }
   ],
   "paths": [
@@ -1658,6 +1831,7 @@
         "ch11-u3-calc-3",
         "ch11-u3-sort-4",
         "ch11-u3-quiz-5",
+        "ch11-riddles",
         "ch11-u4-read-1",
         "ch11-u4-calc-2",
         "ch11-u4-quiz-3",
@@ -1668,7 +1842,8 @@
         "ch11-u6-read-1",
         "ch11-u6-sort-2",
         "ch11-u6-read-3",
-        "ch11-u6-quiz-4"
+        "ch11-u6-quiz-4",
+        "ch11-make"
       ]
     }
   ],
