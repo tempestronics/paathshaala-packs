@@ -170,6 +170,14 @@
         "page": 26,
         "section": "5.1"
       },
+      "breaks": [
+        "cells-are-empty-boxes",
+        "contents-survive-not-walls",
+        "empty-means-instrument-failed",
+        "cell-theory-is-just-description",
+        "one-unit-means-simple",
+        "cells-small-so-organisms-small"
+      ],
       "config": {
         "questions": [
           {
@@ -198,7 +206,10 @@
                 "feedback": "ch5.u1.quiz.q0.f3",
                 "misconception": "empty-means-instrument-failed"
               }
-            ]
+            ],
+            "askWhy": true,
+            "why": "ch5.u1.quiz.q0.why",
+            "group": "ch5.part.choose"
           },
           {
             "prompt": "ch5.u1.quiz.q1.prompt",
@@ -226,7 +237,37 @@
                 "feedback": "ch5.u1.quiz.q1.f3",
                 "misconception": "cells-small-so-organisms-small"
               }
-            ]
+            ],
+            "group": "ch5.part.choose"
+          },
+          {
+            "prompt": "ch5.u1.more.q0.prompt",
+            "answer": "ch5.u1.more.q0.answer",
+            "why": "ch5.u1.more.q0.why",
+            "group": "ch5.part.recall"
+          },
+          {
+            "prompt": "ch5.u1.more.q1.prompt",
+            "options": [
+              {
+                "text": "ch5.u1.more.q1.o0",
+                "correct": true,
+                "feedback": "ch5.u1.more.q1.f0"
+              },
+              {
+                "text": "ch5.u1.more.q1.o1",
+                "correct": false,
+                "feedback": "ch5.u1.more.q1.f1",
+                "misconception": "cell-theory-is-just-description"
+              },
+              {
+                "text": "ch5.u1.more.q1.o2",
+                "correct": false,
+                "feedback": "ch5.u1.more.q1.f2",
+                "misconception": "one-unit-means-simple"
+              }
+            ],
+            "group": "ch5.part.choose"
           }
         ]
       },
@@ -1758,6 +1799,61 @@
       }
     },
     {
+      "id": "ch5-u2-quiz-3",
+      "type": "quiz",
+      "section": "s.u2",
+      "title": "a.ch5-u2-quiz-3.title",
+      "minutes": 4,
+      "sourceRef": {
+        "page": 30,
+        "section": "5.2.1"
+      },
+      "breaks": [
+        "wall-replaces-membrane"
+      ],
+      "config": {
+        "questions": [
+          {
+            "prompt": "ch5.u2.check.q0.prompt",
+            "options": [
+              {
+                "text": "ch5.u2.check.q0.o0",
+                "correct": true,
+                "feedback": "ch5.u2.check.q0.f0"
+              },
+              {
+                "text": "ch5.u2.check.q0.o1",
+                "correct": false,
+                "feedback": "ch5.u2.check.q0.f1",
+                "misconception": "wall-replaces-membrane"
+              },
+              {
+                "text": "ch5.u2.check.q0.o2",
+                "correct": false,
+                "feedback": "ch5.u2.check.q0.f2",
+                "misconception": "wall-replaces-membrane"
+              }
+            ],
+            "askWhy": true,
+            "why": "ch5.u2.check.q0.why",
+            "group": "ch5.part.choose"
+          },
+          {
+            "prompt": "ch5.u2.check.q1.prompt",
+            "answer": "ch5.u2.check.q1.answer",
+            "why": "ch5.u2.check.q1.why",
+            "group": "ch5.part.recall"
+          },
+          {
+            "prompt": "ch5.u2.check.q2.prompt",
+            "answer": "ch5.u2.check.q2.answer",
+            "why": "ch5.u2.check.q2.why",
+            "group": "ch5.part.recall"
+          }
+        ]
+      }
+    },
+    {
       "id": "ch5-u3-draw-1",
       "type": "drawAlong",
       "section": "s.u3",
@@ -2638,6 +2734,79 @@
       }
     },
     {
+      "id": "ch5-u3-quiz-3",
+      "type": "quiz",
+      "section": "s.u3",
+      "title": "a.ch5-u3-quiz-3.title",
+      "minutes": 4,
+      "sourceRef": {
+        "page": 32,
+        "section": "5.2.5"
+      },
+      "breaks": [
+        "plant-cells-lack-mitochondria",
+        "every-plant-cell-has-chloroplasts"
+      ],
+      "config": {
+        "questions": [
+          {
+            "prompt": "ch5.u3.check.q0.prompt",
+            "options": [
+              {
+                "text": "ch5.u3.check.q0.o0",
+                "correct": true,
+                "feedback": "ch5.u3.check.q0.f0"
+              },
+              {
+                "text": "ch5.u3.check.q0.o1",
+                "correct": false,
+                "feedback": "ch5.u3.check.q0.f1",
+                "misconception": "plant-cells-lack-mitochondria"
+              },
+              {
+                "text": "ch5.u3.check.q0.o2",
+                "correct": false,
+                "feedback": "ch5.u3.check.q0.f2",
+                "misconception": "plant-cells-lack-mitochondria"
+              }
+            ],
+            "askWhy": true,
+            "why": "ch5.u3.check.q0.why",
+            "group": "ch5.part.choose"
+          },
+          {
+            "prompt": "ch5.u3.check.q1.prompt",
+            "options": [
+              {
+                "text": "ch5.u3.check.q1.o0",
+                "correct": true,
+                "feedback": "ch5.u3.check.q1.f0"
+              },
+              {
+                "text": "ch5.u3.check.q1.o1",
+                "correct": false,
+                "feedback": "ch5.u3.check.q1.f1",
+                "misconception": "every-plant-cell-has-chloroplasts"
+              },
+              {
+                "text": "ch5.u3.check.q1.o2",
+                "correct": false,
+                "feedback": "ch5.u3.check.q1.f2",
+                "misconception": "every-plant-cell-has-chloroplasts"
+              }
+            ],
+            "group": "ch5.part.choose"
+          },
+          {
+            "prompt": "ch5.u3.check.q2.prompt",
+            "answer": "ch5.u3.check.q2.answer",
+            "why": "ch5.u3.check.q2.why",
+            "group": "ch5.part.recall"
+          }
+        ]
+      }
+    },
+    {
       "id": "ch5-u4-read-1",
       "type": "explainer",
       "section": "s.u4",
@@ -2709,6 +2878,129 @@
           "answer": "ask.ch5-u4-sort-2.ownDna.a"
         }
       ]
+    },
+    {
+      "id": "ch5-u4-quiz-3",
+      "type": "quiz",
+      "section": "s.u4",
+      "title": "a.ch5-u4-quiz-3.title",
+      "minutes": 4,
+      "sourceRef": {
+        "page": 32,
+        "section": "5.2.5"
+      },
+      "breaks": [
+        "nucleus-does-everything"
+      ],
+      "config": {
+        "questions": [
+          {
+            "prompt": "ch5.u4.check.q0.prompt",
+            "options": [
+              {
+                "text": "ch5.u4.check.q0.o0",
+                "correct": true,
+                "feedback": "ch5.u4.check.q0.f0"
+              },
+              {
+                "text": "ch5.u4.check.q0.o1",
+                "correct": false,
+                "feedback": "ch5.u4.check.q0.f1",
+                "misconception": "nucleus-does-everything"
+              },
+              {
+                "text": "ch5.u4.check.q0.o2",
+                "correct": false,
+                "feedback": "ch5.u4.check.q0.f2",
+                "misconception": "nucleus-does-everything"
+              }
+            ],
+            "group": "ch5.part.choose"
+          },
+          {
+            "prompt": "ch5.u4.check.q1.prompt",
+            "answer": "ch5.u4.check.q1.answer",
+            "why": "ch5.u4.check.q1.why",
+            "group": "ch5.part.recall"
+          },
+          {
+            "prompt": "ch5.u4.check.q2.prompt",
+            "answer": "ch5.u4.check.q2.answer",
+            "why": "ch5.u4.check.q2.why",
+            "group": "ch5.part.recall"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ch5-riddles",
+      "type": "riddle",
+      "section": "s.u4",
+      "title": "a.ch5-riddles.title",
+      "minutes": 6,
+      "sourceRef": {
+        "page": 32,
+        "section": "5.2.5"
+      },
+      "config": {
+        "riddles": [
+          {
+            "clues": [
+              "ch5.riddle.r0.c0",
+              "ch5.riddle.r0.c1",
+              "ch5.riddle.r0.c2"
+            ],
+            "answer": "ch5.riddle.r0.answer",
+            "why": "ch5.riddle.r0.why"
+          },
+          {
+            "clues": [
+              "ch5.riddle.r1.c0",
+              "ch5.riddle.r1.c1",
+              "ch5.riddle.r1.c2"
+            ],
+            "answer": "ch5.riddle.r1.answer",
+            "why": "ch5.riddle.r1.why"
+          },
+          {
+            "clues": [
+              "ch5.riddle.r2.c0",
+              "ch5.riddle.r2.c1",
+              "ch5.riddle.r2.c2"
+            ],
+            "answer": "ch5.riddle.r2.answer",
+            "why": "ch5.riddle.r2.why"
+          },
+          {
+            "clues": [
+              "ch5.riddle.r3.c0",
+              "ch5.riddle.r3.c1",
+              "ch5.riddle.r3.c2"
+            ],
+            "answer": "ch5.riddle.r3.answer",
+            "why": "ch5.riddle.r3.why"
+          },
+          {
+            "clues": [
+              "ch5.riddle.r4.c0",
+              "ch5.riddle.r4.c1",
+              "ch5.riddle.r4.c2"
+            ],
+            "answer": "ch5.riddle.r4.answer",
+            "why": "ch5.riddle.r4.why"
+          },
+          {
+            "clues": [
+              "ch5.riddle.r5.c0",
+              "ch5.riddle.r5.c1",
+              "ch5.riddle.r5.c2"
+            ],
+            "answer": "ch5.riddle.r5.answer",
+            "why": "ch5.riddle.r5.why"
+          }
+        ],
+        "pick": 3
+      }
     },
     {
       "id": "ch5-u5-read-1",
@@ -2791,6 +3083,12 @@
         "page": 36,
         "label": "Exercises"
       },
+      "breaks": [
+        "size-is-about-repair",
+        "size-is-about-division-speed",
+        "a-cell-is-always-microscopic",
+        "surface-and-volume-grow-together"
+      ],
       "config": {
         "questions": [
           {
@@ -2819,6 +3117,83 @@
                 "feedback": "ch5.u5.quiz.q0.f3",
                 "misconception": "a-cell-is-always-microscopic"
               }
+            ],
+            "askWhy": true,
+            "why": "ch5.u5.quiz.q0.why",
+            "group": "ch5.part.choose"
+          },
+          {
+            "prompt": "ch5.u5.more.q0.prompt",
+            "options": [
+              {
+                "text": "ch5.u5.more.q0.o0",
+                "correct": true,
+                "feedback": "ch5.u5.more.q0.f0"
+              },
+              {
+                "text": "ch5.u5.more.q0.o1",
+                "correct": false,
+                "feedback": "ch5.u5.more.q0.f1",
+                "misconception": "surface-and-volume-grow-together"
+              },
+              {
+                "text": "ch5.u5.more.q0.o2",
+                "correct": false,
+                "feedback": "ch5.u5.more.q0.f2",
+                "misconception": "surface-and-volume-grow-together"
+              }
+            ],
+            "askWhy": true,
+            "why": "ch5.u5.more.q0.why",
+            "group": "ch5.part.choose"
+          },
+          {
+            "prompt": "ch5.u5.more.q1.prompt",
+            "answer": "ch5.u5.more.q1.answer",
+            "why": "ch5.u5.more.q1.why",
+            "group": "ch5.part.recall"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ch5-make",
+      "type": "makeYourOwn",
+      "section": "s.u5",
+      "title": "a.ch5-make.title",
+      "minutes": 10,
+      "sourceRef": {
+        "page": 36
+      },
+      "config": {
+        "tasks": [
+          {
+            "kind": "riddle",
+            "prompt": "ch5.make.t0.prompt",
+            "example": "ch5.make.t0.example",
+            "checklist": [
+              "ch5.make.t0.c0",
+              "ch5.make.t0.c1",
+              "ch5.make.t0.c2"
+            ]
+          },
+          {
+            "kind": "question",
+            "prompt": "ch5.make.t1.prompt",
+            "example": "ch5.make.t1.example",
+            "checklist": [
+              "ch5.make.t1.c0",
+              "ch5.make.t1.c1",
+              "ch5.make.t1.c2"
+            ]
+          },
+          {
+            "kind": "explain",
+            "prompt": "ch5.make.t2.prompt",
+            "checklist": [
+              "ch5.make.t2.c0",
+              "ch5.make.t2.c1",
+              "ch5.make.t2.c2"
             ]
           }
         ]
@@ -2870,6 +3245,31 @@
       "id": "a-cell-is-always-microscopic",
       "statement": "mis.aCellIsAlwaysMicroscopic.statement",
       "correction": "mis.aCellIsAlwaysMicroscopic.correction"
+    },
+    {
+      "id": "plant-cells-lack-mitochondria",
+      "statement": "mis.plant-cells-lack-mitochondria.statement",
+      "correction": "mis.plant-cells-lack-mitochondria.correction"
+    },
+    {
+      "id": "wall-replaces-membrane",
+      "statement": "mis.wall-replaces-membrane.statement",
+      "correction": "mis.wall-replaces-membrane.correction"
+    },
+    {
+      "id": "every-plant-cell-has-chloroplasts",
+      "statement": "mis.every-plant-cell-has-chloroplasts.statement",
+      "correction": "mis.every-plant-cell-has-chloroplasts.correction"
+    },
+    {
+      "id": "nucleus-does-everything",
+      "statement": "mis.nucleus-does-everything.statement",
+      "correction": "mis.nucleus-does-everything.correction"
+    },
+    {
+      "id": "surface-and-volume-grow-together",
+      "statement": "mis.surface-and-volume-grow-together.statement",
+      "correction": "mis.surface-and-volume-grow-together.correction"
     }
   ]
 }

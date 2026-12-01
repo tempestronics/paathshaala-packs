@@ -1,7 +1,7 @@
 {
   "format": "paath/1",
   "id": "ktbs.class9.science.ch5",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "title": "The Fundamental Unit of Life",
   "blurb": "Everything alive is built from the same kind of box. Draw one, part by part.",
   "subject": "Science",
@@ -28,12 +28,14 @@
   "defaultLanguage": "en",
   "estimatedMinutes": 87,
   "requires": {
-    "minPlayer": 1,
+    "minPlayer": 2,
     "artifactTypes": [
       "calculate",
       "drawAlong",
       "explainer",
+      "makeYourOwn",
       "quiz",
+      "riddle",
       "sortBins"
     ]
   }

@@ -285,7 +285,7 @@
     {
       "id": "ktbs.class9.science.ch5",
       "dir": "ktbs-class9-science-ch5",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "format": "paath/1",
       "title": "The Fundamental Unit of Life",
       "blurb": "Everything alive is built from the same kind of box. Draw one, part by part.",
@@ -300,22 +300,24 @@
       "defaultLanguage": "en",
       "estimatedMinutes": 87,
       "requires": {
-        "minPlayer": 1,
+        "minPlayer": 2,
         "artifactTypes": [
           "calculate",
           "drawAlong",
           "explainer",
+          "makeYourOwn",
           "quiz",
+          "riddle",
           "sortBins"
         ]
       },
       "audio": null,
-      "sizeBytes": 263810,
-      "textSizeBytes": 263810,
+      "sizeBytes": 347899,
+      "textSizeBytes": 347899,
       "stringsBytes": {
-        "en": 31605,
-        "kn": 72031,
-        "hi": 66381
+        "en": 44896,
+        "kn": 102708,
+        "hi": 94711
       }
     },
     {
