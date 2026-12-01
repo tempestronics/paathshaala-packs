@@ -592,6 +592,13 @@
         "page": 21,
         "label": "Exercise 1"
       },
+      "breaks": [
+        "electron-is-heavy",
+        "neutron-is-the-light-one",
+        "atom-has-no-charges",
+        "neutrons-cancel-charge",
+        "charge-leaks-away"
+      ],
       "config": {
         "questions": [
           {
@@ -620,7 +627,8 @@
                 "feedback": "ch4.u1.quiz.q0.f3",
                 "misconception": "electron-is-heavy"
               }
-            ]
+            ],
+            "group": "ch4.part.choose"
           },
           {
             "prompt": "ch4.u1.quiz.q1.prompt",
@@ -648,9 +656,86 @@
                 "feedback": "ch4.u1.quiz.q1.f3",
                 "misconception": "charge-leaks-away"
               }
-            ]
+            ],
+            "group": "ch4.part.choose"
+          },
+          {
+            "prompt": "ch4.u1.more.q0.prompt",
+            "answer": "ch4.u1.more.q0.answer",
+            "why": "ch4.u1.more.q0.why",
+            "group": "ch4.part.recall"
           }
         ]
+      }
+    },
+    {
+      "id": "ch4-riddles",
+      "type": "riddle",
+      "section": "s.u1",
+      "title": "a.ch4-riddles.title",
+      "minutes": 6,
+      "sourceRef": {
+        "page": 13,
+        "section": "4.1"
+      },
+      "config": {
+        "riddles": [
+          {
+            "clues": [
+              "ch4.riddle.r0.c0",
+              "ch4.riddle.r0.c1",
+              "ch4.riddle.r0.c2"
+            ],
+            "answer": "ch4.riddle.r0.answer",
+            "why": "ch4.riddle.r0.why"
+          },
+          {
+            "clues": [
+              "ch4.riddle.r1.c0",
+              "ch4.riddle.r1.c1",
+              "ch4.riddle.r1.c2"
+            ],
+            "answer": "ch4.riddle.r1.answer",
+            "why": "ch4.riddle.r1.why"
+          },
+          {
+            "clues": [
+              "ch4.riddle.r2.c0",
+              "ch4.riddle.r2.c1",
+              "ch4.riddle.r2.c2"
+            ],
+            "answer": "ch4.riddle.r2.answer",
+            "why": "ch4.riddle.r2.why"
+          },
+          {
+            "clues": [
+              "ch4.riddle.r3.c0",
+              "ch4.riddle.r3.c1",
+              "ch4.riddle.r3.c2"
+            ],
+            "answer": "ch4.riddle.r3.answer",
+            "why": "ch4.riddle.r3.why"
+          },
+          {
+            "clues": [
+              "ch4.riddle.r4.c0",
+              "ch4.riddle.r4.c1",
+              "ch4.riddle.r4.c2"
+            ],
+            "answer": "ch4.riddle.r4.answer",
+            "why": "ch4.riddle.r4.why"
+          },
+          {
+            "clues": [
+              "ch4.riddle.r5.c0",
+              "ch4.riddle.r5.c1",
+              "ch4.riddle.r5.c2"
+            ],
+            "answer": "ch4.riddle.r5.answer",
+            "why": "ch4.riddle.r5.why"
+          }
+        ],
+        "pick": 3
       }
     },
     {
@@ -775,6 +860,14 @@
         "page": 22,
         "label": "Exercise 15"
       },
+      "breaks": [
+        "scattering-found-electron",
+        "scattering-found-proton",
+        "scattering-found-neutron",
+        "foil-has-holes",
+        "alpha-is-small",
+        "gold-is-soft"
+      ],
       "config": {
         "questions": [
           {
@@ -803,7 +896,8 @@
                 "feedback": "ch4.u2.quiz.q0.f3",
                 "misconception": "scattering-found-neutron"
               }
-            ]
+            ],
+            "group": "ch4.part.choose"
           },
           {
             "prompt": "ch4.u2.quiz.q1.prompt",
@@ -831,7 +925,16 @@
                 "feedback": "ch4.u2.quiz.q1.f3",
                 "misconception": "gold-is-soft"
               }
-            ]
+            ],
+            "askWhy": true,
+            "why": "ch4.u2.quiz.q1.why",
+            "group": "ch4.part.choose"
+          },
+          {
+            "prompt": "ch4.u2.more.q0.prompt",
+            "answer": "ch4.u2.more.q0.answer",
+            "why": "ch4.u2.more.q0.why",
+            "group": "ch4.part.recall"
           }
         ]
       }
@@ -1138,6 +1241,13 @@
         "page": 23,
         "label": "Exercise 18"
       },
+      "breaks": [
+        "shells-fill-outside-in",
+        "shells-fill-out-of-order",
+        "forgets-inner-shell",
+        "counts-unfilled-shell",
+        "forgets-outer-shell"
+      ],
       "config": {
         "questions": [
           {
@@ -1166,7 +1276,8 @@
                 "feedback": "ch4.u3.quiz.q0.f3",
                 "misconception": "shells-fill-outside-in"
               }
-            ]
+            ],
+            "group": "ch4.part.choose"
           },
           {
             "prompt": "ch4.u3.quiz.q1.prompt",
@@ -1194,7 +1305,14 @@
                 "feedback": "ch4.u3.quiz.q1.f3",
                 "misconception": "forgets-outer-shell"
               }
-            ]
+            ],
+            "group": "ch4.part.choose"
+          },
+          {
+            "prompt": "ch4.u3.more.q0.prompt",
+            "answer": "ch4.u3.more.q0.answer",
+            "why": "ch4.u3.more.q0.why",
+            "group": "ch4.part.recall"
           }
         ]
       }
@@ -1416,6 +1534,14 @@
         "page": 22,
         "label": "Exercise 17"
       },
+      "breaks": [
+        "miscounts-valence",
+        "confuses-z-with-valence",
+        "counts-all-electrons",
+        "heavy-means-unreactive",
+        "noble-gas-has-no-electrons",
+        "gases-do-not-react"
+      ],
       "config": {
         "questions": [
           {
@@ -1444,7 +1570,8 @@
                 "feedback": "ch4.u4.quiz.q0.f3",
                 "misconception": "counts-all-electrons"
               }
-            ]
+            ],
+            "group": "ch4.part.choose"
           },
           {
             "prompt": "ch4.u4.quiz.q1.prompt",
@@ -1472,7 +1599,16 @@
                 "feedback": "ch4.u4.quiz.q1.f3",
                 "misconception": "gases-do-not-react"
               }
-            ]
+            ],
+            "askWhy": true,
+            "why": "ch4.u4.quiz.q1.why",
+            "group": "ch4.part.choose"
+          },
+          {
+            "prompt": "ch4.u4.more.q0.prompt",
+            "answer": "ch4.u4.more.q0.answer",
+            "why": "ch4.u4.more.q0.why",
+            "group": "ch4.part.recall"
           }
         ]
       }
@@ -1579,6 +1715,14 @@
         "page": 19,
         "section": "4.5.2"
       },
+      "breaks": [
+        "neutrons-define-element",
+        "electrons-define-element",
+        "mass-number-defines-element",
+        "electrons-excluded-by-position",
+        "electron-has-no-mass",
+        "mass-cancels"
+      ],
       "config": {
         "questions": [
           {
@@ -1607,7 +1751,8 @@
                 "feedback": "ch4.u5.quiz.q0.f3",
                 "misconception": "mass-number-defines-element"
               }
-            ]
+            ],
+            "group": "ch4.part.choose"
           },
           {
             "prompt": "ch4.u5.quiz.q1.prompt",
@@ -1635,7 +1780,14 @@
                 "feedback": "ch4.u5.quiz.q1.f3",
                 "misconception": "mass-cancels"
               }
-            ]
+            ],
+            "group": "ch4.part.choose"
+          },
+          {
+            "prompt": "ch4.u5.more.q0.prompt",
+            "answer": "ch4.u5.more.q0.answer",
+            "why": "ch4.u5.more.q0.why",
+            "group": "ch4.part.recall"
           }
         ]
       }
@@ -1763,6 +1915,13 @@
         "page": 22,
         "label": "Exercise 16"
       },
+      "breaks": [
+        "isotope-differs-in-protons",
+        "isotope-confused-with-isobar",
+        "isotopes-differ-chemically",
+        "same-mass-same-element",
+        "isobars-impossible"
+      ],
       "config": {
         "questions": [
           {
@@ -1791,7 +1950,8 @@
                 "feedback": "ch4.u6.quiz.q0.f3",
                 "misconception": "isotopes-differ-chemically"
               }
-            ]
+            ],
+            "group": "ch4.part.choose"
           },
           {
             "prompt": "ch4.u6.quiz.q1.prompt",
@@ -1819,6 +1979,56 @@
                 "feedback": "ch4.u6.quiz.q1.f3",
                 "misconception": "isobars-impossible"
               }
+            ],
+            "group": "ch4.part.choose"
+          },
+          {
+            "prompt": "ch4.u6.more.q0.prompt",
+            "answer": "ch4.u6.more.q0.answer",
+            "why": "ch4.u6.more.q0.why",
+            "group": "ch4.part.recall"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ch4-make",
+      "type": "makeYourOwn",
+      "section": "s.u6",
+      "title": "a.ch4-make.title",
+      "minutes": 10,
+      "sourceRef": {
+        "page": 22
+      },
+      "config": {
+        "tasks": [
+          {
+            "kind": "riddle",
+            "prompt": "ch4.make.t0.prompt",
+            "example": "ch4.make.t0.example",
+            "checklist": [
+              "ch4.make.t0.c0",
+              "ch4.make.t0.c1",
+              "ch4.make.t0.c2"
+            ]
+          },
+          {
+            "kind": "question",
+            "prompt": "ch4.make.t1.prompt",
+            "example": "ch4.make.t1.example",
+            "checklist": [
+              "ch4.make.t1.c0",
+              "ch4.make.t1.c1",
+              "ch4.make.t1.c2"
+            ]
+          },
+          {
+            "kind": "explain",
+            "prompt": "ch4.make.t2.prompt",
+            "checklist": [
+              "ch4.make.t2.c0",
+              "ch4.make.t2.c1",
+              "ch4.make.t2.c2"
             ]
           }
         ]
@@ -1835,6 +2045,7 @@
         "ch4-u1-read-2",
         "ch4-u1-sort-3",
         "ch4-u1-quiz-4",
+        "ch4-riddles",
         "ch4-u2-read-1",
         "ch4-u2-read-2",
         "ch4-u2-sort-3",
@@ -1854,7 +2065,8 @@
         "ch4-u6-read-1",
         "ch4-u6-tree-2",
         "ch4-u6-calc-3",
-        "ch4-u6-quiz-4"
+        "ch4-u6-quiz-4",
+        "ch4-make"
       ]
     }
   ],
