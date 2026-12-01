@@ -515,6 +515,11 @@
         "page": 11,
         "label": "Exercise 2"
       },
+      "breaks": [
+        "extra-reactant-joins-in",
+        "any-ratio-makes-the-compound",
+        "mass-vanishes-with-the-gas"
+      ],
       "config": {
         "questions": [
           {
@@ -543,7 +548,10 @@
                 "feedback": "ch3.u1.quiz.q0.f3",
                 "misconception": "any-ratio-makes-the-compound"
               }
-            ]
+            ],
+            "askWhy": true,
+            "why": "ch3.u1.quiz.q0.why",
+            "group": "ch3.part.choose"
           },
           {
             "prompt": "ch3.u1.quiz.q1.prompt",
@@ -571,7 +579,14 @@
                 "feedback": "ch3.u1.quiz.q1.f3",
                 "misconception": "any-ratio-makes-the-compound"
               }
-            ]
+            ],
+            "group": "ch3.part.choose"
+          },
+          {
+            "prompt": "ch3.u1.more.q0.prompt",
+            "answer": "ch3.u1.more.q0.answer",
+            "why": "ch3.u1.more.q0.why",
+            "group": "ch3.part.recall"
           }
         ]
       }
@@ -730,6 +745,10 @@
         "page": 4,
         "section": "3.2.2"
       },
+      "breaks": [
+        "symbol-is-the-english-initial",
+        "u-is-a-weight"
+      ],
       "config": {
         "questions": [
           {
@@ -758,7 +777,8 @@
                 "feedback": "ch3.u2.quiz.q0.f3",
                 "misconception": "symbol-is-the-english-initial"
               }
-            ]
+            ],
+            "group": "ch3.part.choose"
           },
           {
             "prompt": "ch3.u2.quiz.q1.prompt",
@@ -786,7 +806,37 @@
                 "feedback": "ch3.u2.quiz.q1.f3",
                 "misconception": "u-is-a-weight"
               }
-            ]
+            ],
+            "group": "ch3.part.choose"
+          },
+          {
+            "prompt": "ch3.u2.more.q0.prompt",
+            "options": [
+              {
+                "text": "ch3.u2.more.q0.o0",
+                "correct": true,
+                "feedback": "ch3.u2.more.q0.f0"
+              },
+              {
+                "text": "ch3.u2.more.q0.o1",
+                "correct": false,
+                "feedback": "ch3.u2.more.q0.f1",
+                "misconception": "symbol-is-the-english-initial"
+              },
+              {
+                "text": "ch3.u2.more.q0.o2",
+                "correct": false,
+                "feedback": "ch3.u2.more.q0.f2",
+                "misconception": "symbol-is-the-english-initial"
+              }
+            ],
+            "group": "ch3.part.choose"
+          },
+          {
+            "prompt": "ch3.u2.more.q1.prompt",
+            "answer": "ch3.u2.more.q1.answer",
+            "why": "ch3.u2.more.q1.why",
+            "group": "ch3.part.recall"
           }
         ]
       }
@@ -937,6 +987,9 @@
         "page": 11,
         "label": "Exercise 3"
       },
+      "breaks": [
+        "polyatomic-means-big-charge"
+      ],
       "config": {
         "questions": [
           {
@@ -965,7 +1018,8 @@
                 "feedback": "ch3.u3.quiz.q0.f3",
                 "misconception": "polyatomic-means-big-charge"
               }
-            ]
+            ],
+            "group": "ch3.part.choose"
           },
           {
             "prompt": "ch3.u3.quiz.q1.prompt",
@@ -993,9 +1047,86 @@
                 "feedback": "ch3.u3.quiz.q1.f3",
                 "misconception": "polyatomic-means-big-charge"
               }
-            ]
+            ],
+            "group": "ch3.part.choose"
+          },
+          {
+            "prompt": "ch3.u3.more.q0.prompt",
+            "answer": "ch3.u3.more.q0.answer",
+            "why": "ch3.u3.more.q0.why",
+            "group": "ch3.part.recall"
           }
         ]
+      }
+    },
+    {
+      "id": "ch3-riddles",
+      "type": "riddle",
+      "section": "s.u3",
+      "title": "a.ch3-riddles.title",
+      "minutes": 6,
+      "sourceRef": {
+        "page": 6,
+        "section": "3.3"
+      },
+      "config": {
+        "riddles": [
+          {
+            "clues": [
+              "ch3.riddle.r0.c0",
+              "ch3.riddle.r0.c1",
+              "ch3.riddle.r0.c2"
+            ],
+            "answer": "ch3.riddle.r0.answer",
+            "why": "ch3.riddle.r0.why"
+          },
+          {
+            "clues": [
+              "ch3.riddle.r1.c0",
+              "ch3.riddle.r1.c1",
+              "ch3.riddle.r1.c2"
+            ],
+            "answer": "ch3.riddle.r1.answer",
+            "why": "ch3.riddle.r1.why"
+          },
+          {
+            "clues": [
+              "ch3.riddle.r2.c0",
+              "ch3.riddle.r2.c1",
+              "ch3.riddle.r2.c2"
+            ],
+            "answer": "ch3.riddle.r2.answer",
+            "why": "ch3.riddle.r2.why"
+          },
+          {
+            "clues": [
+              "ch3.riddle.r3.c0",
+              "ch3.riddle.r3.c1",
+              "ch3.riddle.r3.c2"
+            ],
+            "answer": "ch3.riddle.r3.answer",
+            "why": "ch3.riddle.r3.why"
+          },
+          {
+            "clues": [
+              "ch3.riddle.r4.c0",
+              "ch3.riddle.r4.c1",
+              "ch3.riddle.r4.c2"
+            ],
+            "answer": "ch3.riddle.r4.answer",
+            "why": "ch3.riddle.r4.why"
+          },
+          {
+            "clues": [
+              "ch3.riddle.r5.c0",
+              "ch3.riddle.r5.c1",
+              "ch3.riddle.r5.c2"
+            ],
+            "answer": "ch3.riddle.r5.answer",
+            "why": "ch3.riddle.r5.why"
+          }
+        ],
+        "pick": 3
       }
     },
     {
@@ -1209,6 +1340,10 @@
         "page": 11,
         "label": "Exercise 5"
       },
+      "breaks": [
+        "symbol-is-the-english-initial",
+        "crossing-over-needs-no-tidying"
+      ],
       "config": {
         "questions": [
           {
@@ -1237,7 +1372,8 @@
                 "feedback": "ch3.u4.quiz.q0.f3",
                 "misconception": "symbol-is-the-english-initial"
               }
-            ]
+            ],
+            "group": "ch3.part.choose"
           },
           {
             "prompt": "ch3.u4.quiz.q1.prompt",
@@ -1265,7 +1401,37 @@
                 "feedback": "ch3.u4.quiz.q1.f3",
                 "misconception": "symbol-is-the-english-initial"
               }
-            ]
+            ],
+            "group": "ch3.part.choose"
+          },
+          {
+            "prompt": "ch3.u4.more.q0.prompt",
+            "options": [
+              {
+                "text": "ch3.u4.more.q0.o0",
+                "correct": true,
+                "feedback": "ch3.u4.more.q0.f0"
+              },
+              {
+                "text": "ch3.u4.more.q0.o1",
+                "correct": false,
+                "feedback": "ch3.u4.more.q0.f1",
+                "misconception": "crossing-over-needs-no-tidying"
+              },
+              {
+                "text": "ch3.u4.more.q0.o2",
+                "correct": false,
+                "feedback": "ch3.u4.more.q0.f2",
+                "misconception": "crossing-over-needs-no-tidying"
+              }
+            ],
+            "group": "ch3.part.choose"
+          },
+          {
+            "prompt": "ch3.u4.more.q1.prompt",
+            "answer": "ch3.u4.more.q1.answer",
+            "why": "ch3.u4.more.q1.why",
+            "group": "ch3.part.recall"
           }
         ]
       }
@@ -1356,6 +1522,9 @@
         "page": 9,
         "section": "3.5.2"
       },
+      "breaks": [
+        "every-compound-has-molecules"
+      ],
       "config": {
         "questions": [
           {
@@ -1384,7 +1553,10 @@
                 "feedback": "ch3.u5.quiz.q0.f3",
                 "misconception": "every-compound-has-molecules"
               }
-            ]
+            ],
+            "askWhy": true,
+            "why": "ch3.u5.quiz.q0.why",
+            "group": "ch3.part.choose"
           },
           {
             "prompt": "ch3.u5.quiz.q1.prompt",
@@ -1412,6 +1584,56 @@
                 "feedback": "ch3.u5.quiz.q1.f3",
                 "misconception": "every-compound-has-molecules"
               }
+            ],
+            "group": "ch3.part.choose"
+          },
+          {
+            "prompt": "ch3.u5.more.q0.prompt",
+            "answer": "ch3.u5.more.q0.answer",
+            "why": "ch3.u5.more.q0.why",
+            "group": "ch3.part.recall"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ch3-make",
+      "type": "makeYourOwn",
+      "section": "s.u5",
+      "title": "a.ch3-make.title",
+      "minutes": 10,
+      "sourceRef": {
+        "page": 9
+      },
+      "config": {
+        "tasks": [
+          {
+            "kind": "riddle",
+            "prompt": "ch3.make.t0.prompt",
+            "example": "ch3.make.t0.example",
+            "checklist": [
+              "ch3.make.t0.c0",
+              "ch3.make.t0.c1",
+              "ch3.make.t0.c2"
+            ]
+          },
+          {
+            "kind": "question",
+            "prompt": "ch3.make.t1.prompt",
+            "example": "ch3.make.t1.example",
+            "checklist": [
+              "ch3.make.t1.c0",
+              "ch3.make.t1.c1",
+              "ch3.make.t1.c2"
+            ]
+          },
+          {
+            "kind": "explain",
+            "prompt": "ch3.make.t2.prompt",
+            "checklist": [
+              "ch3.make.t2.c0",
+              "ch3.make.t2.c1",
+              "ch3.make.t2.c2"
             ]
           }
         ]
@@ -1438,13 +1660,15 @@
         "ch3-u3-sort-2",
         "ch3-u3-classifytree-3",
         "ch3-u3-quiz-4",
+        "ch3-riddles",
         "ch3-u4-read-1",
         "ch3-u4-valencyhands-2",
         "ch3-u4-sort-3",
         "ch3-u4-quiz-4",
         "ch3-u5-read-1",
         "ch3-u5-calc-2",
-        "ch3-u5-quiz-3"
+        "ch3-u5-quiz-3",
+        "ch3-make"
       ]
     }
   ],

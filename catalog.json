@@ -209,7 +209,7 @@
     {
       "id": "ktbs.class9.science.ch3",
       "dir": "ktbs-class9-science-ch3",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "format": "paath/1",
       "title": "Atoms and Molecules",
       "blurb": "What is one of those particles, exactly?",
@@ -224,26 +224,28 @@
       "defaultLanguage": "en",
       "estimatedMinutes": 149,
       "requires": {
-        "minPlayer": 1,
+        "minPlayer": 2,
         "artifactTypes": [
           "calculate",
           "classifyTree",
           "explainer",
           "lab",
+          "makeYourOwn",
           "quiz",
           "ratioMixer",
+          "riddle",
           "sortBins",
           "valencyHands",
           "zoomScale"
         ]
       },
       "audio": null,
-      "sizeBytes": 231636,
-      "textSizeBytes": 231636,
+      "sizeBytes": 273194,
+      "textSizeBytes": 273194,
       "stringsBytes": {
-        "en": 37299,
-        "kn": 80527,
-        "hi": 72365
+        "en": 44149,
+        "kn": 95186,
+        "hi": 85967
       }
     },
     {
