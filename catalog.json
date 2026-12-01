@@ -874,7 +874,7 @@
     {
       "id": "ktbs.class9.maths.ch7",
       "dir": "ktbs-class9-maths-ch7",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "format": "paath/1",
       "title": "Triangles",
       "blurb": "Two triangles can be proved identical without laying one on the other. Which three facts are enough to be sure?",
@@ -902,18 +902,18 @@
         ]
       },
       "audio": null,
-      "sizeBytes": 447714,
-      "textSizeBytes": 447714,
+      "sizeBytes": 450706,
+      "textSizeBytes": 450706,
       "stringsBytes": {
         "en": 80151,
-        "kn": 152399,
+        "kn": 155391,
         "hi": 146320
       }
     },
     {
       "id": "ktbs.class9.maths.ch8",
       "dir": "ktbs-class9-maths-ch8",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "format": "paath/1",
       "title": "Quadrilaterals",
       "blurb": "Cut a parallelogram along a diagonal and you get two identical triangles. Everything else about it follows from that one cut.",
@@ -941,18 +941,18 @@
         ]
       },
       "audio": null,
-      "sizeBytes": 464031,
-      "textSizeBytes": 464031,
+      "sizeBytes": 464246,
+      "textSizeBytes": 464246,
       "stringsBytes": {
         "en": 81633,
-        "kn": 157159,
+        "kn": 157374,
         "hi": 155762
       }
     },
     {
       "id": "ktbs.class9.maths.ch9",
       "dir": "ktbs-class9-maths-ch9",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "format": "paath/1",
       "title": "Circles",
       "blurb": "A chord, its distance from the centre and the angles it makes are tied together. Pull one and the others follow.",
@@ -980,11 +980,11 @@
         ]
       },
       "audio": null,
-      "sizeBytes": 484809,
-      "textSizeBytes": 484809,
+      "sizeBytes": 485097,
+      "textSizeBytes": 485097,
       "stringsBytes": {
         "en": 89141,
-        "kn": 161812,
+        "kn": 162100,
         "hi": 157572
       }
     },
