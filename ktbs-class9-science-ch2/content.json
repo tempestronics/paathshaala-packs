@@ -543,7 +543,37 @@
                 "feedback": "ch2.u1.check.c.fb"
               }
             ],
-            "sourceRef": "In-text Q1 (page 25)"
+            "sourceRef": "In-text Q1 (page 25)",
+            "group": "ch2.part.choose"
+          },
+          {
+            "prompt": "ch2.u1.more.q0.prompt",
+            "options": [
+              {
+                "text": "ch2.u1.more.q0.o0",
+                "correct": true,
+                "feedback": "ch2.u1.more.q0.f0"
+              },
+              {
+                "text": "ch2.u1.more.q0.o1",
+                "correct": false,
+                "feedback": "ch2.u1.more.q0.f1",
+                "misconception": "pure-means-clean"
+              },
+              {
+                "text": "ch2.u1.more.q0.o2",
+                "correct": false,
+                "feedback": "ch2.u1.more.q0.f2",
+                "misconception": "pure-means-clean"
+              }
+            ],
+            "group": "ch2.part.choose"
+          },
+          {
+            "prompt": "ch2.u1.more.q1.prompt",
+            "answer": "ch2.u1.more.q1.answer",
+            "why": "ch2.u1.more.q1.why",
+            "group": "ch2.part.recall"
           }
         ]
       }
@@ -948,7 +978,8 @@
       },
       "breaks": [
         "colloids-settle",
-        "filtering-separates-anything"
+        "filtering-separates-anything",
+        "solution-must-be-liquid"
       ],
       "config": {
         "questions": [
@@ -973,7 +1004,39 @@
                 "feedback": "ch2.u2.check.c.fb"
               }
             ],
-            "sourceRef": "In-text Q2 (page 28), Exercise 7"
+            "sourceRef": "In-text Q2 (page 28), Exercise 7",
+            "askWhy": true,
+            "why": "ch2.u2.check.why",
+            "group": "ch2.part.choose"
+          },
+          {
+            "prompt": "ch2.u2.more.q0.prompt",
+            "options": [
+              {
+                "text": "ch2.u2.more.q0.o0",
+                "correct": true,
+                "feedback": "ch2.u2.more.q0.f0"
+              },
+              {
+                "text": "ch2.u2.more.q0.o1",
+                "correct": false,
+                "feedback": "ch2.u2.more.q0.f1",
+                "misconception": "solution-must-be-liquid"
+              },
+              {
+                "text": "ch2.u2.more.q0.o2",
+                "correct": false,
+                "feedback": "ch2.u2.more.q0.f2",
+                "misconception": "solution-must-be-liquid"
+              }
+            ],
+            "group": "ch2.part.choose"
+          },
+          {
+            "prompt": "ch2.u2.more.q1.prompt",
+            "answer": "ch2.u2.more.q1.answer",
+            "why": "ch2.u2.more.q1.why",
+            "group": "ch2.part.recall"
           }
         ]
       }
@@ -1168,7 +1231,39 @@
                 "feedback": "ch2.u3.check.c.fb"
               }
             ],
-            "sourceRef": "Exercise 2(b)"
+            "sourceRef": "Exercise 2(b)",
+            "askWhy": true,
+            "why": "ch2.u3.check.why",
+            "group": "ch2.part.choose"
+          },
+          {
+            "prompt": "ch2.u3.more.q0.prompt",
+            "options": [
+              {
+                "text": "ch2.u3.more.q0.o0",
+                "correct": true,
+                "feedback": "ch2.u3.more.q0.f0"
+              },
+              {
+                "text": "ch2.u3.more.q0.o1",
+                "correct": false,
+                "feedback": "ch2.u3.more.q0.f1",
+                "misconception": "dissolving-is-melting"
+              },
+              {
+                "text": "ch2.u3.more.q0.o2",
+                "correct": false,
+                "feedback": "ch2.u3.more.q0.f2",
+                "misconception": "dissolving-destroys"
+              }
+            ],
+            "group": "ch2.part.choose"
+          },
+          {
+            "prompt": "ch2.u3.more.q1.prompt",
+            "answer": "ch2.u3.more.q1.answer",
+            "why": "ch2.u3.more.q1.why",
+            "group": "ch2.part.recall"
           }
         ]
       }
@@ -1438,7 +1533,37 @@
                 "misconception": "dissolving-is-melting",
                 "feedback": "ch2.u4.check.c.fb"
               }
-            ]
+            ],
+            "group": "ch2.part.choose"
+          },
+          {
+            "prompt": "ch2.u4.more.q0.prompt",
+            "options": [
+              {
+                "text": "ch2.u4.more.q0.o0",
+                "correct": true,
+                "feedback": "ch2.u4.more.q0.f0"
+              },
+              {
+                "text": "ch2.u4.more.q0.o1",
+                "correct": false,
+                "feedback": "ch2.u4.more.q0.f1",
+                "misconception": "dramatic-means-chemical"
+              },
+              {
+                "text": "ch2.u4.more.q0.o2",
+                "correct": false,
+                "feedback": "ch2.u4.more.q0.f2",
+                "misconception": "dramatic-means-chemical"
+              }
+            ],
+            "group": "ch2.part.choose"
+          },
+          {
+            "prompt": "ch2.u4.more.q1.prompt",
+            "answer": "ch2.u4.more.q1.answer",
+            "why": "ch2.u4.more.q1.why",
+            "group": "ch2.part.recall"
           }
         ]
       },
@@ -2168,9 +2293,111 @@
                 "feedback": "ch2.u5.check.c.fb"
               }
             ],
-            "sourceRef": "Exercise 6 and 8"
+            "sourceRef": "Exercise 6 and 8",
+            "askWhy": true,
+            "why": "ch2.u5.check.why",
+            "group": "ch2.part.choose"
+          },
+          {
+            "prompt": "ch2.u5.more.q0.prompt",
+            "options": [
+              {
+                "text": "ch2.u5.more.q0.o0",
+                "correct": true,
+                "feedback": "ch2.u5.more.q0.f0"
+              },
+              {
+                "text": "ch2.u5.more.q0.o1",
+                "correct": false,
+                "feedback": "ch2.u5.more.q0.f1",
+                "misconception": "compound-is-well-mixed-mixture"
+              },
+              {
+                "text": "ch2.u5.more.q0.o2",
+                "correct": false,
+                "feedback": "ch2.u5.more.q0.f2",
+                "misconception": "compound-is-well-mixed-mixture"
+              }
+            ],
+            "group": "ch2.part.choose"
+          },
+          {
+            "prompt": "ch2.u5.more.q1.prompt",
+            "answer": "ch2.u5.more.q1.answer",
+            "why": "ch2.u5.more.q1.why",
+            "group": "ch2.part.recall"
           }
         ]
+      }
+    },
+    {
+      "id": "ch2-riddles",
+      "type": "riddle",
+      "section": "s.u5",
+      "title": "a.ch2-riddles.title",
+      "minutes": 6,
+      "sourceRef": {
+        "page": 20,
+        "section": "2.5"
+      },
+      "config": {
+        "riddles": [
+          {
+            "clues": [
+              "ch2.riddle.r0.c0",
+              "ch2.riddle.r0.c1",
+              "ch2.riddle.r0.c2"
+            ],
+            "answer": "ch2.riddle.r0.answer",
+            "why": "ch2.riddle.r0.why"
+          },
+          {
+            "clues": [
+              "ch2.riddle.r1.c0",
+              "ch2.riddle.r1.c1",
+              "ch2.riddle.r1.c2"
+            ],
+            "answer": "ch2.riddle.r1.answer",
+            "why": "ch2.riddle.r1.why"
+          },
+          {
+            "clues": [
+              "ch2.riddle.r2.c0",
+              "ch2.riddle.r2.c1",
+              "ch2.riddle.r2.c2"
+            ],
+            "answer": "ch2.riddle.r2.answer",
+            "why": "ch2.riddle.r2.why"
+          },
+          {
+            "clues": [
+              "ch2.riddle.r3.c0",
+              "ch2.riddle.r3.c1",
+              "ch2.riddle.r3.c2"
+            ],
+            "answer": "ch2.riddle.r3.answer",
+            "why": "ch2.riddle.r3.why"
+          },
+          {
+            "clues": [
+              "ch2.riddle.r4.c0",
+              "ch2.riddle.r4.c1",
+              "ch2.riddle.r4.c2"
+            ],
+            "answer": "ch2.riddle.r4.answer",
+            "why": "ch2.riddle.r4.why"
+          },
+          {
+            "clues": [
+              "ch2.riddle.r5.c0",
+              "ch2.riddle.r5.c1",
+              "ch2.riddle.r5.c2"
+            ],
+            "answer": "ch2.riddle.r5.answer",
+            "why": "ch2.riddle.r5.why"
+          }
+        ],
+        "pick": 3
       }
     },
     {
@@ -2351,7 +2578,80 @@
                 "feedback": "ch2.u6.check.c.fb"
               }
             ],
-            "sourceRef": "Exercise 5"
+            "sourceRef": "Exercise 5",
+            "group": "ch2.part.choose"
+          },
+          {
+            "prompt": "ch2.u6.more.q0.prompt",
+            "options": [
+              {
+                "text": "ch2.u6.more.q0.o0",
+                "correct": true,
+                "feedback": "ch2.u6.more.q0.f0"
+              },
+              {
+                "text": "ch2.u6.more.q0.o1",
+                "correct": false,
+                "feedback": "ch2.u6.more.q0.f1",
+                "misconception": "filtering-separates-anything"
+              },
+              {
+                "text": "ch2.u6.more.q0.o2",
+                "correct": false,
+                "feedback": "ch2.u6.more.q0.f2",
+                "misconception": "pure-means-clean"
+              }
+            ],
+            "group": "ch2.part.choose"
+          },
+          {
+            "prompt": "ch2.u6.more.q1.prompt",
+            "answer": "ch2.u6.more.q1.answer",
+            "why": "ch2.u6.more.q1.why",
+            "group": "ch2.part.recall"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ch2-make",
+      "type": "makeYourOwn",
+      "section": "s.u6",
+      "title": "a.ch2-make.title",
+      "minutes": 10,
+      "sourceRef": {
+        "page": 25
+      },
+      "config": {
+        "tasks": [
+          {
+            "kind": "riddle",
+            "prompt": "ch2.make.t0.prompt",
+            "example": "ch2.make.t0.example",
+            "checklist": [
+              "ch2.make.t0.c0",
+              "ch2.make.t0.c1",
+              "ch2.make.t0.c2"
+            ]
+          },
+          {
+            "kind": "question",
+            "prompt": "ch2.make.t1.prompt",
+            "example": "ch2.make.t1.example",
+            "checklist": [
+              "ch2.make.t1.c0",
+              "ch2.make.t1.c1",
+              "ch2.make.t1.c2"
+            ]
+          },
+          {
+            "kind": "explain",
+            "prompt": "ch2.make.t2.prompt",
+            "checklist": [
+              "ch2.make.t2.c0",
+              "ch2.make.t2.c1",
+              "ch2.make.t2.c2"
+            ]
           }
         ]
       }
@@ -2452,10 +2752,12 @@
         "ch2-u5-classifytree-5",
         "ch2-u5-classifytree-6",
         "ch2-u5-quiz-7",
+        "ch2-riddles",
         "ch2-u6-challenge-1",
         "ch2-u6-do-2",
         "ch2-u6-threebeakers-3",
         "ch2-u6-quiz-4",
+        "ch2-make",
         "ch2-u7-read-1",
         "ch2-u7-sort-2"
       ]
