@@ -133,7 +133,7 @@
     {
       "id": "ktbs.class9.science.ch12",
       "dir": "ktbs-class9-science-ch12",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "format": "paath/1",
       "title": "Improvement in Food Resources",
       "blurb": "A billion people, no new land, and every decision a farmer makes about seed, soil, water and livestock.",
@@ -148,23 +148,25 @@
       "defaultLanguage": "en",
       "estimatedMinutes": 202,
       "requires": {
-        "minPlayer": 1,
+        "minPlayer": 2,
         "artifactTypes": [
           "challenge",
           "classifyTree",
           "experiment",
           "explainer",
+          "makeYourOwn",
           "quiz",
+          "riddle",
           "sortBins"
         ]
       },
       "audio": null,
-      "sizeBytes": 447770,
-      "textSizeBytes": 447770,
+      "sizeBytes": 485584,
+      "textSizeBytes": 485584,
       "stringsBytes": {
-        "en": 73175,
-        "kn": 169190,
-        "hi": 150884
+        "en": 79459,
+        "kn": 183071,
+        "hi": 163395
       }
     },
     {

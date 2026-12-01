@@ -533,7 +533,8 @@
                 "feedback": "ch12.u1.quiz.q0.f2",
                 "misconception": "land-is-available"
               }
-            ]
+            ],
+            "group": "ch12.part.choose"
           },
           {
             "prompt": "ch12.u1.quiz.q1.prompt",
@@ -555,7 +556,8 @@
                 "feedback": "ch12.u1.quiz.q1.f2",
                 "misconception": "sustainable-means-no-machines"
               }
-            ]
+            ],
+            "group": "ch12.part.choose"
           },
           {
             "prompt": "ch12.u1.quiz.q2.prompt",
@@ -577,7 +579,14 @@
                 "feedback": "ch12.u1.quiz.q2.f2",
                 "misconception": "stored-grain-is-useless"
               }
-            ]
+            ],
+            "group": "ch12.part.choose"
+          },
+          {
+            "prompt": "ch12.u1.more.q0.prompt",
+            "answer": "ch12.u1.more.q0.answer",
+            "why": "ch12.u1.more.q0.why",
+            "group": "ch12.part.recall"
           }
         ]
       },
@@ -735,7 +744,8 @@
                 "feedback": "ch12.u2.quiz.q0.f2",
                 "misconception": "hybridisation-is-fertilising"
               }
-            ]
+            ],
+            "group": "ch12.part.choose"
           },
           {
             "prompt": "ch12.u2.quiz.q1.prompt",
@@ -757,7 +767,10 @@
                 "feedback": "ch12.u2.quiz.q1.f2",
                 "misconception": "dwarf-is-for-visibility"
               }
-            ]
+            ],
+            "askWhy": true,
+            "why": "ch12.u2.quiz.q1.why",
+            "group": "ch12.part.choose"
           },
           {
             "prompt": "ch12.u2.quiz.q2.prompt",
@@ -779,7 +792,14 @@
                 "feedback": "ch12.u2.quiz.q2.f2",
                 "misconception": "disease-is-abiotic"
               }
-            ]
+            ],
+            "group": "ch12.part.choose"
+          },
+          {
+            "prompt": "ch12.u2.more.q0.prompt",
+            "answer": "ch12.u2.more.q0.answer",
+            "why": "ch12.u2.more.q0.why",
+            "group": "ch12.part.recall"
           }
         ]
       },
@@ -982,7 +1002,8 @@
                 "feedback": "ch12.u3.quiz.q0.f2",
                 "misconception": "macro-means-large-plants"
               }
-            ]
+            ],
+            "group": "ch12.part.choose"
           },
           {
             "prompt": "ch12.u3.quiz.q1.prompt",
@@ -1004,7 +1025,8 @@
                 "feedback": "ch12.u3.quiz.q1.f2",
                 "misconception": "manure-acts-faster"
               }
-            ]
+            ],
+            "group": "ch12.part.choose"
           },
           {
             "prompt": "ch12.u3.quiz.q2.prompt",
@@ -1026,7 +1048,14 @@
                 "feedback": "ch12.u3.quiz.q2.f2",
                 "misconception": "check-dam-replaces-irrigation"
               }
-            ]
+            ],
+            "group": "ch12.part.choose"
+          },
+          {
+            "prompt": "ch12.u3.more.q0.prompt",
+            "answer": "ch12.u3.more.q0.answer",
+            "why": "ch12.u3.more.q0.why",
+            "group": "ch12.part.recall"
           }
         ]
       },
@@ -1208,7 +1237,8 @@
                 "feedback": "ch12.u4.quiz.q0.f2",
                 "misconception": "intercropping-is-one-crop"
               }
-            ]
+            ],
+            "group": "ch12.part.choose"
           },
           {
             "prompt": "ch12.u4.quiz.q1.prompt",
@@ -1230,7 +1260,8 @@
                 "feedback": "ch12.u4.quiz.q1.f2",
                 "misconception": "pests-spread-pathogens"
               }
-            ]
+            ],
+            "group": "ch12.part.choose"
           },
           {
             "prompt": "ch12.u4.quiz.q2.prompt",
@@ -1252,7 +1283,16 @@
                 "feedback": "ch12.u4.quiz.q2.f2",
                 "misconception": "prevention-is-quicker"
               }
-            ]
+            ],
+            "askWhy": true,
+            "why": "ch12.u4.quiz.q2.why",
+            "group": "ch12.part.choose"
+          },
+          {
+            "prompt": "ch12.u4.more.q0.prompt",
+            "answer": "ch12.u4.more.q0.answer",
+            "why": "ch12.u4.more.q0.why",
+            "group": "ch12.part.recall"
           }
         ]
       },
@@ -1264,6 +1304,76 @@
         "pests-spread-pathogens",
         "prevention-is-quicker"
       ]
+    },
+    {
+      "id": "ch12-riddles",
+      "type": "riddle",
+      "section": "s.u4",
+      "title": "a.ch12-riddles.title",
+      "minutes": 6,
+      "sourceRef": {
+        "page": 69,
+        "section": "12.4"
+      },
+      "config": {
+        "riddles": [
+          {
+            "clues": [
+              "ch12.riddle.r0.c0",
+              "ch12.riddle.r0.c1",
+              "ch12.riddle.r0.c2"
+            ],
+            "answer": "ch12.riddle.r0.answer",
+            "why": "ch12.riddle.r0.why"
+          },
+          {
+            "clues": [
+              "ch12.riddle.r1.c0",
+              "ch12.riddle.r1.c1",
+              "ch12.riddle.r1.c2"
+            ],
+            "answer": "ch12.riddle.r1.answer",
+            "why": "ch12.riddle.r1.why"
+          },
+          {
+            "clues": [
+              "ch12.riddle.r2.c0",
+              "ch12.riddle.r2.c1",
+              "ch12.riddle.r2.c2"
+            ],
+            "answer": "ch12.riddle.r2.answer",
+            "why": "ch12.riddle.r2.why"
+          },
+          {
+            "clues": [
+              "ch12.riddle.r3.c0",
+              "ch12.riddle.r3.c1",
+              "ch12.riddle.r3.c2"
+            ],
+            "answer": "ch12.riddle.r3.answer",
+            "why": "ch12.riddle.r3.why"
+          },
+          {
+            "clues": [
+              "ch12.riddle.r4.c0",
+              "ch12.riddle.r4.c1",
+              "ch12.riddle.r4.c2"
+            ],
+            "answer": "ch12.riddle.r4.answer",
+            "why": "ch12.riddle.r4.why"
+          },
+          {
+            "clues": [
+              "ch12.riddle.r5.c0",
+              "ch12.riddle.r5.c1",
+              "ch12.riddle.r5.c2"
+            ],
+            "answer": "ch12.riddle.r5.answer",
+            "why": "ch12.riddle.r5.why"
+          }
+        ],
+        "pick": 3
+      }
     },
     {
       "id": "ch12-u5-read-1",
@@ -1382,7 +1492,8 @@
                 "feedback": "ch12.u5.quiz.q0.f2",
                 "misconception": "milch-means-exotic"
               }
-            ]
+            ],
+            "group": "ch12.part.choose"
           },
           {
             "prompt": "ch12.u5.quiz.q1.prompt",
@@ -1404,7 +1515,8 @@
                 "feedback": "ch12.u5.quiz.q1.f2",
                 "misconception": "local-breeds-give-no-milk"
               }
-            ]
+            ],
+            "group": "ch12.part.choose"
           },
           {
             "prompt": "ch12.u5.quiz.q2.prompt",
@@ -1426,7 +1538,14 @@
                 "feedback": "ch12.u5.quiz.q2.f2",
                 "misconception": "layers-and-broilers-by-origin"
               }
-            ]
+            ],
+            "group": "ch12.part.choose"
+          },
+          {
+            "prompt": "ch12.u5.more.q0.prompt",
+            "answer": "ch12.u5.more.q0.answer",
+            "why": "ch12.u5.more.q0.why",
+            "group": "ch12.part.recall"
           }
         ]
       },
@@ -1558,7 +1677,8 @@
                 "feedback": "ch12.u6.quiz.q0.f2",
                 "misconception": "capture-is-about-equipment"
               }
-            ]
+            ],
+            "group": "ch12.part.choose"
           },
           {
             "prompt": "ch12.u6.quiz.q1.prompt",
@@ -1580,7 +1700,10 @@
                 "feedback": "ch12.u6.quiz.q1.f2",
                 "misconception": "composite-is-for-market"
               }
-            ]
+            ],
+            "askWhy": true,
+            "why": "ch12.u6.quiz.q1.why",
+            "group": "ch12.part.choose"
           },
           {
             "prompt": "ch12.u6.quiz.q2.prompt",
@@ -1602,7 +1725,14 @@
                 "feedback": "ch12.u6.quiz.q2.f2",
                 "misconception": "pasturage-is-supplied-feed"
               }
-            ]
+            ],
+            "group": "ch12.part.choose"
+          },
+          {
+            "prompt": "ch12.u6.more.q0.prompt",
+            "answer": "ch12.u6.more.q0.answer",
+            "why": "ch12.u6.more.q0.why",
+            "group": "ch12.part.recall"
           }
         ]
       },
@@ -1614,6 +1744,49 @@
         "pasturage-is-supplied-feed",
         "pasturage-is-the-apiary"
       ]
+    },
+    {
+      "id": "ch12-make",
+      "type": "makeYourOwn",
+      "section": "s.u6",
+      "title": "a.ch12-make.title",
+      "minutes": 10,
+      "sourceRef": {
+        "page": 75
+      },
+      "config": {
+        "tasks": [
+          {
+            "kind": "riddle",
+            "prompt": "ch12.make.t0.prompt",
+            "example": "ch12.make.t0.example",
+            "checklist": [
+              "ch12.make.t0.c0",
+              "ch12.make.t0.c1",
+              "ch12.make.t0.c2"
+            ]
+          },
+          {
+            "kind": "question",
+            "prompt": "ch12.make.t1.prompt",
+            "example": "ch12.make.t1.example",
+            "checklist": [
+              "ch12.make.t1.c0",
+              "ch12.make.t1.c1",
+              "ch12.make.t1.c2"
+            ]
+          },
+          {
+            "kind": "explain",
+            "prompt": "ch12.make.t2.prompt",
+            "checklist": [
+              "ch12.make.t2.c0",
+              "ch12.make.t2.c1",
+              "ch12.make.t2.c2"
+            ]
+          }
+        ]
+      }
     },
     {
       "id": "ch12-u1-challenge-4",
@@ -1755,6 +1928,7 @@
         "ch12-u4-read-3",
         "ch12-u4-sort-4",
         "ch12-u4-quiz-5",
+        "ch12-riddles",
         "ch12-u5-read-1",
         "ch12-u5-sort-2",
         "ch12-u5-read-3",
@@ -1763,6 +1937,7 @@
         "ch12-u6-sort-2",
         "ch12-u6-read-3",
         "ch12-u6-quiz-4",
+        "ch12-make",
         "ch12-u1-challenge-4",
         "ch12-u4-do-6",
         "ch12-u6-do-4"
