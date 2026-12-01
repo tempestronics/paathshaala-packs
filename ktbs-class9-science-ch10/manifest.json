@@ -1,7 +1,7 @@
 {
   "format": "paath/1",
   "id": "ktbs.class9.science.ch10",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "title": "Work and Energy",
   "blurb": "Holding a heavy load still is not work, and a bar that never changes length is the whole of conservation.",
   "subject": "Science",
@@ -28,14 +28,16 @@
   "defaultLanguage": "en",
   "estimatedMinutes": 176,
   "requires": {
-    "minPlayer": 1,
+    "minPlayer": 2,
     "artifactTypes": [
       "calculate",
       "challenge",
       "experiment",
       "explainer",
+      "makeYourOwn",
       "motionLab",
       "quiz",
+      "riddle",
       "sortBins"
     ]
   }

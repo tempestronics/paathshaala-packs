@@ -441,7 +441,8 @@
                 "feedback": "ch10.u1.quiz.q0.f2",
                 "misconception": "heavy-means-work"
               }
-            ]
+            ],
+            "group": "ch10.part.choose"
           },
           {
             "prompt": "ch10.u1.quiz.q1.prompt",
@@ -463,7 +464,8 @@
                 "feedback": "ch10.u1.quiz.q1.f2",
                 "misconception": "time-makes-work"
               }
-            ]
+            ],
+            "group": "ch10.part.choose"
           },
           {
             "prompt": "ch10.u1.quiz.q2.prompt",
@@ -485,7 +487,16 @@
                 "feedback": "ch10.u1.quiz.q2.f2",
                 "misconception": "heavy-means-work"
               }
-            ]
+            ],
+            "askWhy": true,
+            "why": "ch10.u1.quiz.q2.why",
+            "group": "ch10.part.choose"
+          },
+          {
+            "prompt": "ch10.u1.more.q0.prompt",
+            "answer": "ch10.u1.more.q0.answer",
+            "why": "ch10.u1.more.q0.why",
+            "group": "ch10.part.recall"
           }
         ]
       },
@@ -673,7 +684,8 @@
                 "feedback": "ch10.u2.quiz.q0.f2",
                 "misconception": "joule-is-a-height"
               }
-            ]
+            ],
+            "group": "ch10.part.choose"
           },
           {
             "prompt": "ch10.u2.quiz.q1.prompt",
@@ -695,7 +707,8 @@
                 "feedback": "ch10.u2.quiz.q1.f2",
                 "misconception": "gravity-never-works"
               }
-            ]
+            ],
+            "group": "ch10.part.choose"
           },
           {
             "prompt": "ch10.u2.quiz.q2.prompt",
@@ -717,7 +730,14 @@
                 "feedback": "ch10.u2.quiz.q2.f2",
                 "misconception": "right-angle-gives-half"
               }
-            ]
+            ],
+            "group": "ch10.part.choose"
+          },
+          {
+            "prompt": "ch10.u2.more.q0.prompt",
+            "answer": "ch10.u2.more.q0.answer",
+            "why": "ch10.u2.more.q0.why",
+            "group": "ch10.part.recall"
           }
         ]
       },
@@ -897,7 +917,8 @@
                 "feedback": "ch10.u3.quiz.q0.f2",
                 "misconception": "kinetic-is-potential"
               }
-            ]
+            ],
+            "group": "ch10.part.choose"
           },
           {
             "prompt": "ch10.u3.quiz.q1.prompt",
@@ -919,7 +940,10 @@
                 "feedback": "ch10.u3.quiz.q1.f2",
                 "misconception": "energy-ignores-speed"
               }
-            ]
+            ],
+            "askWhy": true,
+            "why": "ch10.u3.quiz.q1.why",
+            "group": "ch10.part.choose"
           },
           {
             "prompt": "ch10.u3.quiz.q2.prompt",
@@ -941,7 +965,14 @@
                 "feedback": "ch10.u3.quiz.q2.f2",
                 "misconception": "parked-thing-has-energy"
               }
-            ]
+            ],
+            "group": "ch10.part.choose"
+          },
+          {
+            "prompt": "ch10.u3.more.q0.prompt",
+            "answer": "ch10.u3.more.q0.answer",
+            "why": "ch10.u3.more.q0.why",
+            "group": "ch10.part.recall"
           }
         ]
       },
@@ -1081,7 +1112,8 @@
                 "feedback": "ch10.u4.quiz.q0.f2",
                 "misconception": "potential-leaves-out-g"
               }
-            ]
+            ],
+            "group": "ch10.part.choose"
           },
           {
             "prompt": "ch10.u4.quiz.q1.prompt",
@@ -1103,7 +1135,10 @@
                 "feedback": "ch10.u4.quiz.q1.f2",
                 "misconception": "faster-means-more-work"
               }
-            ]
+            ],
+            "askWhy": true,
+            "why": "ch10.u4.quiz.q1.why",
+            "group": "ch10.part.choose"
           },
           {
             "prompt": "ch10.u4.quiz.q2.prompt",
@@ -1125,7 +1160,14 @@
                 "feedback": "ch10.u4.quiz.q2.f2",
                 "misconception": "resting-means-no-energy"
               }
-            ]
+            ],
+            "group": "ch10.part.choose"
+          },
+          {
+            "prompt": "ch10.u4.more.q0.prompt",
+            "answer": "ch10.u4.more.q0.answer",
+            "why": "ch10.u4.more.q0.why",
+            "group": "ch10.part.recall"
           }
         ]
       },
@@ -1137,6 +1179,76 @@
         "resting-means-no-energy",
         "still-means-no-energy"
       ]
+    },
+    {
+      "id": "ch10-riddles",
+      "type": "riddle",
+      "section": "s.u4",
+      "title": "a.ch10-riddles.title",
+      "minutes": 6,
+      "sourceRef": {
+        "page": 44,
+        "section": "10.4"
+      },
+      "config": {
+        "riddles": [
+          {
+            "clues": [
+              "ch10.riddle.r0.c0",
+              "ch10.riddle.r0.c1",
+              "ch10.riddle.r0.c2"
+            ],
+            "answer": "ch10.riddle.r0.answer",
+            "why": "ch10.riddle.r0.why"
+          },
+          {
+            "clues": [
+              "ch10.riddle.r1.c0",
+              "ch10.riddle.r1.c1",
+              "ch10.riddle.r1.c2"
+            ],
+            "answer": "ch10.riddle.r1.answer",
+            "why": "ch10.riddle.r1.why"
+          },
+          {
+            "clues": [
+              "ch10.riddle.r2.c0",
+              "ch10.riddle.r2.c1",
+              "ch10.riddle.r2.c2"
+            ],
+            "answer": "ch10.riddle.r2.answer",
+            "why": "ch10.riddle.r2.why"
+          },
+          {
+            "clues": [
+              "ch10.riddle.r3.c0",
+              "ch10.riddle.r3.c1",
+              "ch10.riddle.r3.c2"
+            ],
+            "answer": "ch10.riddle.r3.answer",
+            "why": "ch10.riddle.r3.why"
+          },
+          {
+            "clues": [
+              "ch10.riddle.r4.c0",
+              "ch10.riddle.r4.c1",
+              "ch10.riddle.r4.c2"
+            ],
+            "answer": "ch10.riddle.r4.answer",
+            "why": "ch10.riddle.r4.why"
+          },
+          {
+            "clues": [
+              "ch10.riddle.r5.c0",
+              "ch10.riddle.r5.c1",
+              "ch10.riddle.r5.c2"
+            ],
+            "answer": "ch10.riddle.r5.answer",
+            "why": "ch10.riddle.r5.why"
+          }
+        ],
+        "pick": 3
+      }
     },
     {
       "id": "ch10-u5-lab-1",
@@ -1352,7 +1464,8 @@
                 "feedback": "ch10.u5.quiz.q0.f2",
                 "misconception": "law-only-for-rest"
               }
-            ]
+            ],
+            "group": "ch10.part.choose"
           },
           {
             "prompt": "ch10.u5.quiz.q1.prompt",
@@ -1374,7 +1487,8 @@
                 "feedback": "ch10.u5.quiz.q1.f2",
                 "misconception": "energy-was-never-there"
               }
-            ]
+            ],
+            "group": "ch10.part.choose"
           },
           {
             "prompt": "ch10.u5.quiz.q2.prompt",
@@ -1396,7 +1510,14 @@
                 "feedback": "ch10.u5.quiz.q2.f2",
                 "misconception": "energy-largest-halfway"
               }
-            ]
+            ],
+            "group": "ch10.part.choose"
+          },
+          {
+            "prompt": "ch10.u5.more.q0.prompt",
+            "answer": "ch10.u5.more.q0.answer",
+            "why": "ch10.u5.more.q0.why",
+            "group": "ch10.part.recall"
           }
         ]
       },
@@ -1603,7 +1724,8 @@
                 "feedback": "ch10.u6.quiz.q0.f2",
                 "misconception": "power-is-force"
               }
-            ]
+            ],
+            "group": "ch10.part.choose"
           },
           {
             "prompt": "ch10.u6.quiz.q1.prompt",
@@ -1625,7 +1747,8 @@
                 "feedback": "ch10.u6.quiz.q1.f2",
                 "misconception": "time-does-not-affect-power"
               }
-            ]
+            ],
+            "group": "ch10.part.choose"
           },
           {
             "prompt": "ch10.u6.quiz.q2.prompt",
@@ -1647,7 +1770,14 @@
                 "feedback": "ch10.u6.quiz.q2.f2",
                 "misconception": "power-is-the-time"
               }
-            ]
+            ],
+            "group": "ch10.part.choose"
+          },
+          {
+            "prompt": "ch10.u6.more.q0.prompt",
+            "answer": "ch10.u6.more.q0.answer",
+            "why": "ch10.u6.more.q0.why",
+            "group": "ch10.part.recall"
           }
         ]
       },
@@ -1658,6 +1788,49 @@
         "power-is-work",
         "time-does-not-affect-power"
       ]
+    },
+    {
+      "id": "ch10-make",
+      "type": "makeYourOwn",
+      "section": "s.u6",
+      "title": "a.ch10-make.title",
+      "minutes": 10,
+      "sourceRef": {
+        "page": 47
+      },
+      "config": {
+        "tasks": [
+          {
+            "kind": "riddle",
+            "prompt": "ch10.make.t0.prompt",
+            "example": "ch10.make.t0.example",
+            "checklist": [
+              "ch10.make.t0.c0",
+              "ch10.make.t0.c1",
+              "ch10.make.t0.c2"
+            ]
+          },
+          {
+            "kind": "question",
+            "prompt": "ch10.make.t1.prompt",
+            "example": "ch10.make.t1.example",
+            "checklist": [
+              "ch10.make.t1.c0",
+              "ch10.make.t1.c1",
+              "ch10.make.t1.c2"
+            ]
+          },
+          {
+            "kind": "explain",
+            "prompt": "ch10.make.t2.prompt",
+            "checklist": [
+              "ch10.make.t2.c0",
+              "ch10.make.t2.c1",
+              "ch10.make.t2.c2"
+            ]
+          }
+        ]
+      }
     }
   ],
   "paths": [
@@ -1680,6 +1853,7 @@
         "ch10-u4-read-1",
         "ch10-u4-calc-2",
         "ch10-u4-quiz-3",
+        "ch10-riddles",
         "ch10-u5-lab-1",
         "ch10-u5-do-2",
         "ch10-u5-calc-3",
@@ -1687,7 +1861,8 @@
         "ch10-u6-read-1",
         "ch10-u6-calc-2",
         "ch10-u6-challenge-3",
-        "ch10-u6-quiz-4"
+        "ch10-u6-quiz-4",
+        "ch10-make"
       ]
     }
   ],
