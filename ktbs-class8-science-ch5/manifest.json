@@ -1,0 +1,43 @@
+{
+  "format": "paath/1",
+  "id": "ktbs.class8.science.ch5",
+  "version": "1.0.0",
+  "title": "Conservation of Plants and Animals",
+  "blurb": "If a forest is cut down, who loses: the animals, the soil, the rain, or you?",
+  "subject": "Science",
+  "level": "Class 8",
+  "source": "Karnataka Textbook Society, Part 2",
+  "textbook": {
+    "title": "Class 8 Science Part 2",
+    "chapter": 5,
+    "firstPage": 1,
+    "lastPage": 13,
+    "publisher": "Karnataka Textbook Society",
+    "edition": "Revised 2022"
+  },
+  "author": {
+    "name": "Paathshaala",
+    "url": "https://paathshaala.org"
+  },
+  "licence": "CC-BY-4.0",
+  "languages": [
+    "en",
+    "kn",
+    "hi"
+  ],
+  "defaultLanguage": "en",
+  "estimatedMinutes": 240,
+  "requires": {
+    "minPlayer": 2,
+    "artifactTypes": [
+      "classifyTree",
+      "drawAlong",
+      "experiment",
+      "explainer",
+      "makeYourOwn",
+      "quiz",
+      "riddle",
+      "sortBins"
+    ]
+  }
+}

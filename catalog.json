@@ -3,6 +3,524 @@
   "generated": null,
   "packs": [
     {
+      "id": "ktbs.class8.science.ch1",
+      "dir": "ktbs-class8-science-ch1",
+      "version": "1.0.0",
+      "format": "paath/1",
+      "title": "Crop Production and Management",
+      "blurb": "How does a handful of seed become food for a whole country?",
+      "subject": "Science",
+      "level": "Class 8",
+      "chapter": 1,
+      "languages": [
+        "en",
+        "kn",
+        "hi"
+      ],
+      "defaultLanguage": "en",
+      "estimatedMinutes": 203,
+      "requires": {
+        "minPlayer": 2,
+        "artifactTypes": [
+          "challenge",
+          "drawAlong",
+          "experiment",
+          "explainer",
+          "makeYourOwn",
+          "quiz",
+          "riddle",
+          "sortBins"
+        ]
+      },
+      "audio": null,
+      "sizeBytes": 522935,
+      "textSizeBytes": 522935,
+      "stringsBytes": {
+        "en": 85735,
+        "kn": 189180,
+        "hi": 171573
+      }
+    },
+    {
+      "id": "ktbs.class8.science.ch10",
+      "dir": "ktbs-class8-science-ch10",
+      "version": "1.0.0",
+      "format": "paath/1",
+      "title": "Sound",
+      "blurb": "How does a blindfolded player know who is closest? Something shakes, something carries it, and your ear does the rest.",
+      "subject": "Science",
+      "level": "Class 8",
+      "chapter": 10,
+      "languages": [
+        "en",
+        "kn",
+        "hi"
+      ],
+      "defaultLanguage": "en",
+      "estimatedMinutes": 247,
+      "requires": {
+        "minPlayer": 2,
+        "artifactTypes": [
+          "calculate",
+          "challenge",
+          "experiment",
+          "explainer",
+          "makeYourOwn",
+          "quiz",
+          "riddle",
+          "sortBins",
+          "waveLab"
+        ]
+      },
+      "audio": null,
+      "sizeBytes": 518307,
+      "textSizeBytes": 518307,
+      "stringsBytes": {
+        "en": 88286,
+        "kn": 187181,
+        "hi": 169368
+      }
+    },
+    {
+      "id": "ktbs.class8.science.ch11",
+      "dir": "ktbs-class8-science-ch11",
+      "version": "1.0.0",
+      "format": "paath/1",
+      "title": "Chemical Effects of Electric Current",
+      "blurb": "Why should you never touch a switch with wet hands, and how does a cheap tap end up wearing a coat of shiny chromium?",
+      "subject": "Science",
+      "level": "Class 8",
+      "chapter": 11,
+      "languages": [
+        "en",
+        "kn",
+        "hi"
+      ],
+      "defaultLanguage": "en",
+      "estimatedMinutes": 241,
+      "requires": {
+        "minPlayer": 2,
+        "artifactTypes": [
+          "challenge",
+          "experiment",
+          "explainer",
+          "lab",
+          "makeYourOwn",
+          "quiz",
+          "riddle",
+          "sortBins"
+        ]
+      },
+      "audio": null,
+      "sizeBytes": 440463,
+      "textSizeBytes": 440463,
+      "stringsBytes": {
+        "en": 72785,
+        "kn": 159352,
+        "hi": 141206
+      }
+    },
+    {
+      "id": "ktbs.class8.science.ch12",
+      "dir": "ktbs-class8-science-ch12",
+      "version": "1.0.0",
+      "format": "paath/1",
+      "title": "Some Natural Phenomena",
+      "blurb": "Why does a sweater crackle in the dark, and what does that have to do with lightning?",
+      "subject": "Science",
+      "level": "Class 8",
+      "chapter": 12,
+      "languages": [
+        "en",
+        "kn",
+        "hi"
+      ],
+      "defaultLanguage": "en",
+      "estimatedMinutes": 248,
+      "requires": {
+        "minPlayer": 2,
+        "artifactTypes": [
+          "calculate",
+          "challenge",
+          "drawAlong",
+          "experiment",
+          "explainer",
+          "makeYourOwn",
+          "quiz",
+          "riddle",
+          "sortBins"
+        ]
+      },
+      "audio": null,
+      "sizeBytes": 555869,
+      "textSizeBytes": 555869,
+      "stringsBytes": {
+        "en": 92135,
+        "kn": 192219,
+        "hi": 185537
+      }
+    },
+    {
+      "id": "ktbs.class8.science.ch13",
+      "dir": "ktbs-class8-science-ch13",
+      "version": "1.0.0",
+      "format": "paath/1",
+      "title": "Light",
+      "blurb": "If light bounces off everything, why does only a mirror show you your face?",
+      "subject": "Science",
+      "level": "Class 8",
+      "chapter": 13,
+      "languages": [
+        "en",
+        "kn",
+        "hi"
+      ],
+      "defaultLanguage": "en",
+      "estimatedMinutes": 351,
+      "requires": {
+        "minPlayer": 2,
+        "artifactTypes": [
+          "calculate",
+          "classifyTree",
+          "drawAlong",
+          "experiment",
+          "explainer",
+          "makeYourOwn",
+          "quiz",
+          "riddle",
+          "sortBins"
+        ]
+      },
+      "audio": null,
+      "sizeBytes": 704173,
+      "textSizeBytes": 704173,
+      "stringsBytes": {
+        "en": 111749,
+        "kn": 254757,
+        "hi": 231945
+      }
+    },
+    {
+      "id": "ktbs.class8.science.ch2",
+      "dir": "ktbs-class8-science-ch2",
+      "version": "1.0.0",
+      "format": "paath/1",
+      "title": "Microorganisms: Friend and Foe",
+      "blurb": "Who sets the curd overnight, and who spoils the mangoes?",
+      "subject": "Science",
+      "level": "Class 8",
+      "chapter": 2,
+      "languages": [
+        "en",
+        "kn",
+        "hi"
+      ],
+      "defaultLanguage": "en",
+      "estimatedMinutes": 219,
+      "requires": {
+        "minPlayer": 2,
+        "artifactTypes": [
+          "challenge",
+          "drawAlong",
+          "experiment",
+          "explainer",
+          "makeYourOwn",
+          "quiz",
+          "riddle",
+          "sortBins"
+        ]
+      },
+      "audio": null,
+      "sizeBytes": 539928,
+      "textSizeBytes": 539928,
+      "stringsBytes": {
+        "en": 86789,
+        "kn": 197494,
+        "hi": 177561
+      }
+    },
+    {
+      "id": "ktbs.class8.science.ch3",
+      "dir": "ktbs-class8-science-ch3",
+      "version": "1.0.0",
+      "format": "paath/1",
+      "title": "Coal and Petroleum",
+      "blurb": "The petrol in a scooter took millions of years to make. How long will it last?",
+      "subject": "Science",
+      "level": "Class 8",
+      "chapter": 3,
+      "languages": [
+        "en",
+        "kn",
+        "hi"
+      ],
+      "defaultLanguage": "en",
+      "estimatedMinutes": 214,
+      "requires": {
+        "minPlayer": 2,
+        "artifactTypes": [
+          "calculate",
+          "challenge",
+          "drawAlong",
+          "experiment",
+          "explainer",
+          "makeYourOwn",
+          "quiz",
+          "riddle",
+          "sortBins"
+        ]
+      },
+      "audio": null,
+      "sizeBytes": 472538,
+      "textSizeBytes": 472538,
+      "stringsBytes": {
+        "en": 77180,
+        "kn": 169838,
+        "hi": 153087
+      }
+    },
+    {
+      "id": "ktbs.class8.science.ch4",
+      "dir": "ktbs-class8-science-ch4",
+      "version": "1.0.0",
+      "format": "paath/1",
+      "title": "Combustion and Flame",
+      "blurb": "Why does a paper cup full of water sit in a candle flame without burning?",
+      "subject": "Science",
+      "level": "Class 8",
+      "chapter": 4,
+      "languages": [
+        "en",
+        "kn",
+        "hi"
+      ],
+      "defaultLanguage": "en",
+      "estimatedMinutes": 293,
+      "requires": {
+        "minPlayer": 2,
+        "artifactTypes": [
+          "calculate",
+          "challenge",
+          "drawAlong",
+          "experiment",
+          "explainer",
+          "lab",
+          "makeYourOwn",
+          "quiz",
+          "riddle",
+          "sortBins"
+        ]
+      },
+      "audio": null,
+      "sizeBytes": 605624,
+      "textSizeBytes": 605624,
+      "stringsBytes": {
+        "en": 102231,
+        "kn": 212539,
+        "hi": 197508
+      }
+    },
+    {
+      "id": "ktbs.class8.science.ch5",
+      "dir": "ktbs-class8-science-ch5",
+      "version": "1.0.0",
+      "format": "paath/1",
+      "title": "Conservation of Plants and Animals",
+      "blurb": "If a forest is cut down, who loses: the animals, the soil, the rain, or you?",
+      "subject": "Science",
+      "level": "Class 8",
+      "chapter": 5,
+      "languages": [
+        "en",
+        "kn",
+        "hi"
+      ],
+      "defaultLanguage": "en",
+      "estimatedMinutes": 240,
+      "requires": {
+        "minPlayer": 2,
+        "artifactTypes": [
+          "classifyTree",
+          "drawAlong",
+          "experiment",
+          "explainer",
+          "makeYourOwn",
+          "quiz",
+          "riddle",
+          "sortBins"
+        ]
+      },
+      "audio": null,
+      "sizeBytes": 541392,
+      "textSizeBytes": 541392,
+      "stringsBytes": {
+        "en": 87260,
+        "kn": 197087,
+        "hi": 182205
+      }
+    },
+    {
+      "id": "ktbs.class8.science.ch6",
+      "dir": "ktbs-class8-science-ch6",
+      "version": "1.0.0",
+      "format": "paath/1",
+      "title": "Reproduction in Animals",
+      "blurb": "A frog lays hundreds of eggs and a cow has one calf at a time. Why so different?",
+      "subject": "Science",
+      "level": "Class 8",
+      "chapter": 6,
+      "languages": [
+        "en",
+        "kn",
+        "hi"
+      ],
+      "defaultLanguage": "en",
+      "estimatedMinutes": 216,
+      "requires": {
+        "minPlayer": 2,
+        "artifactTypes": [
+          "classifyTree",
+          "drawAlong",
+          "experiment",
+          "explainer",
+          "makeYourOwn",
+          "quiz",
+          "riddle",
+          "sortBins"
+        ]
+      },
+      "audio": null,
+      "sizeBytes": 472148,
+      "textSizeBytes": 472148,
+      "stringsBytes": {
+        "en": 75859,
+        "kn": 172862,
+        "hi": 152609
+      }
+    },
+    {
+      "id": "ktbs.class8.science.ch7",
+      "dir": "ktbs-class8-science-ch7",
+      "version": "1.0.0",
+      "format": "paath/1",
+      "title": "Reaching the Age of Adolescence",
+      "blurb": "Why does a body change so much between 11 and 19, and what is quietly in charge of it all?",
+      "subject": "Science",
+      "level": "Class 8",
+      "chapter": 7,
+      "languages": [
+        "en",
+        "kn",
+        "hi"
+      ],
+      "defaultLanguage": "en",
+      "estimatedMinutes": 278,
+      "requires": {
+        "minPlayer": 2,
+        "artifactTypes": [
+          "calculate",
+          "challenge",
+          "drawAlong",
+          "experiment",
+          "explainer",
+          "makeYourOwn",
+          "quiz",
+          "riddle",
+          "sortBins"
+        ]
+      },
+      "audio": null,
+      "sizeBytes": 601033,
+      "textSizeBytes": 601033,
+      "stringsBytes": {
+        "en": 96921,
+        "kn": 221646,
+        "hi": 199819
+      }
+    },
+    {
+      "id": "ktbs.class8.science.ch8",
+      "dir": "ktbs-class8-science-ch8",
+      "version": "1.0.0",
+      "format": "paath/1",
+      "title": "Force and Pressure",
+      "blurb": "Why does a sharp knife cut when a blunt one, pushed just as hard, does not?",
+      "subject": "Science",
+      "level": "Class 8",
+      "chapter": 8,
+      "languages": [
+        "en",
+        "kn",
+        "hi"
+      ],
+      "defaultLanguage": "en",
+      "estimatedMinutes": 269,
+      "requires": {
+        "minPlayer": 2,
+        "artifactTypes": [
+          "calculate",
+          "experiment",
+          "explainer",
+          "forceTest",
+          "makeYourOwn",
+          "motionLab",
+          "quiz",
+          "riddle",
+          "sortBins"
+        ]
+      },
+      "audio": null,
+      "sizeBytes": 521492,
+      "textSizeBytes": 521492,
+      "stringsBytes": {
+        "en": 87581,
+        "kn": 189225,
+        "hi": 167122
+      }
+    },
+    {
+      "id": "ktbs.class8.science.ch9",
+      "dir": "ktbs-class8-science-ch9",
+      "version": "1.0.0",
+      "format": "paath/1",
+      "title": "Friction",
+      "blurb": "Why does a rolling ball stop by itself, and why can nobody walk on a banana peel?",
+      "subject": "Science",
+      "level": "Class 8",
+      "chapter": 9,
+      "languages": [
+        "en",
+        "kn",
+        "hi"
+      ],
+      "defaultLanguage": "en",
+      "estimatedMinutes": 262,
+      "requires": {
+        "minPlayer": 2,
+        "artifactTypes": [
+          "challenge",
+          "classifyTree",
+          "drawAlong",
+          "experiment",
+          "explainer",
+          "lab",
+          "makeYourOwn",
+          "motionLab",
+          "quiz",
+          "riddle",
+          "sortBins"
+        ]
+      },
+      "audio": null,
+      "sizeBytes": 516870,
+      "textSizeBytes": 516870,
+      "stringsBytes": {
+        "en": 84361,
+        "kn": 185907,
+        "hi": 167709
+      }
+    },
+    {
       "id": "ktbs.class9.science.ch1",
       "dir": "ktbs-class9-science-ch1",
       "version": "1.3.0",

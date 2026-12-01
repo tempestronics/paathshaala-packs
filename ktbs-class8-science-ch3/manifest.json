@@ -1,0 +1,44 @@
+{
+  "format": "paath/1",
+  "id": "ktbs.class8.science.ch3",
+  "version": "1.0.0",
+  "title": "Coal and Petroleum",
+  "blurb": "The petrol in a scooter took millions of years to make. How long will it last?",
+  "subject": "Science",
+  "level": "Class 8",
+  "source": "Karnataka Textbook Society, Part 1",
+  "textbook": {
+    "title": "Class 8 Science Part 1",
+    "chapter": 3,
+    "firstPage": 32,
+    "lastPage": 39,
+    "publisher": "Karnataka Textbook Society",
+    "edition": "Revised 2022"
+  },
+  "author": {
+    "name": "Paathshaala",
+    "url": "https://paathshaala.org"
+  },
+  "licence": "CC-BY-4.0",
+  "languages": [
+    "en",
+    "kn",
+    "hi"
+  ],
+  "defaultLanguage": "en",
+  "estimatedMinutes": 214,
+  "requires": {
+    "minPlayer": 2,
+    "artifactTypes": [
+      "calculate",
+      "challenge",
+      "drawAlong",
+      "experiment",
+      "explainer",
+      "makeYourOwn",
+      "quiz",
+      "riddle",
+      "sortBins"
+    ]
+  }
+}

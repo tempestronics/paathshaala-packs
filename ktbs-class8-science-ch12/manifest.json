@@ -1,0 +1,44 @@
+{
+  "format": "paath/1",
+  "id": "ktbs.class8.science.ch12",
+  "version": "1.0.0",
+  "title": "Some Natural Phenomena",
+  "blurb": "Why does a sweater crackle in the dark, and what does that have to do with lightning?",
+  "subject": "Science",
+  "level": "Class 8",
+  "source": "Karnataka Textbook Society, Part 2",
+  "textbook": {
+    "title": "Class 8 Science Part 2",
+    "chapter": 12,
+    "firstPage": 68,
+    "lastPage": 82,
+    "publisher": "Karnataka Textbook Society",
+    "edition": "Revised 2022"
+  },
+  "author": {
+    "name": "Paathshaala",
+    "url": "https://paathshaala.org"
+  },
+  "licence": "CC-BY-4.0",
+  "languages": [
+    "en",
+    "kn",
+    "hi"
+  ],
+  "defaultLanguage": "en",
+  "estimatedMinutes": 248,
+  "requires": {
+    "minPlayer": 2,
+    "artifactTypes": [
+      "calculate",
+      "challenge",
+      "drawAlong",
+      "experiment",
+      "explainer",
+      "makeYourOwn",
+      "quiz",
+      "riddle",
+      "sortBins"
+    ]
+  }
+}

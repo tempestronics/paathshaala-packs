@@ -1,0 +1,2634 @@
+{
+  "sections": [
+    {
+      "id": "s.u1",
+      "title": "c8ch2.s.u1.title",
+      "blurb": "c8ch2.s.u1.blurb",
+      "recap": [
+        {
+          "ask": "c8ch2.recap.s.u1.q1.ask",
+          "answer": "c8ch2.recap.s.u1.q1.answer",
+          "listenFor": "c8ch2.recap.s.u1.q1.listenFor",
+          "sourceRef": {
+            "page": 29,
+            "label": "Exercise 4"
+          }
+        },
+        {
+          "ask": "c8ch2.recap.s.u1.q2.ask",
+          "answer": "c8ch2.recap.s.u1.q2.answer",
+          "listenFor": "c8ch2.recap.s.u1.q2.listenFor",
+          "sourceRef": {
+            "page": 30,
+            "label": "Exercise 5"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s.u2",
+      "title": "c8ch2.s.u2.title",
+      "blurb": "c8ch2.s.u2.blurb",
+      "recap": [
+        {
+          "ask": "c8ch2.recap.s.u2.q1.ask",
+          "answer": "c8ch2.recap.s.u2.q1.answer",
+          "listenFor": "c8ch2.recap.s.u2.q1.listenFor",
+          "sourceRef": {
+            "page": 29,
+            "label": "Exercise 2"
+          }
+        },
+        {
+          "ask": "c8ch2.recap.s.u2.q2.ask",
+          "answer": "c8ch2.recap.s.u2.q2.answer",
+          "listenFor": "c8ch2.recap.s.u2.q2.listenFor",
+          "sourceRef": {
+            "page": 29,
+            "label": "Exercise 3"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s.u3",
+      "title": "c8ch2.s.u3.title",
+      "blurb": "c8ch2.s.u3.blurb",
+      "recap": [
+        {
+          "ask": "c8ch2.recap.s.u3.q1.ask",
+          "answer": "c8ch2.recap.s.u3.q1.answer",
+          "listenFor": "c8ch2.recap.s.u3.q1.listenFor",
+          "sourceRef": {
+            "page": 30,
+            "label": "Exercise 9"
+          }
+        },
+        {
+          "ask": "c8ch2.recap.s.u3.q2.ask",
+          "answer": "c8ch2.recap.s.u3.q2.answer",
+          "listenFor": "c8ch2.recap.s.u3.q2.listenFor",
+          "sourceRef": {
+            "page": 22,
+            "section": "2.3",
+            "label": "Activity 2.5"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s.u4",
+      "title": "c8ch2.s.u4.title",
+      "blurb": "c8ch2.s.u4.blurb",
+      "recap": [
+        {
+          "ask": "c8ch2.recap.s.u4.q1.ask",
+          "answer": "c8ch2.recap.s.u4.q1.answer",
+          "listenFor": "c8ch2.recap.s.u4.q1.listenFor",
+          "sourceRef": {
+            "page": 23,
+            "section": "2.4"
+          }
+        },
+        {
+          "ask": "c8ch2.recap.s.u4.q2.ask",
+          "answer": "c8ch2.recap.s.u4.q2.answer",
+          "listenFor": "c8ch2.recap.s.u4.q2.listenFor",
+          "sourceRef": {
+            "page": 24,
+            "label": "Table 2.1"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s.u5",
+      "title": "c8ch2.s.u5.title",
+      "blurb": "c8ch2.s.u5.blurb",
+      "recap": [
+        {
+          "ask": "c8ch2.recap.s.u5.q1.ask",
+          "answer": "c8ch2.recap.s.u5.q1.answer",
+          "listenFor": "c8ch2.recap.s.u5.q1.listenFor",
+          "sourceRef": {
+            "page": 26,
+            "section": "2.5"
+          }
+        },
+        {
+          "ask": "c8ch2.recap.s.u5.q2.ask",
+          "answer": "c8ch2.recap.s.u5.q2.answer",
+          "listenFor": "c8ch2.recap.s.u5.q2.listenFor",
+          "sourceRef": {
+            "page": 26,
+            "section": "2.5"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s.u6",
+      "title": "c8ch2.s.u6.title",
+      "blurb": "c8ch2.s.u6.blurb",
+      "recap": [
+        {
+          "ask": "c8ch2.recap.s.u6.q1.ask",
+          "answer": "c8ch2.recap.s.u6.q1.answer",
+          "listenFor": "c8ch2.recap.s.u6.q1.listenFor",
+          "sourceRef": {
+            "page": 30,
+            "label": "Exercise 6"
+          }
+        },
+        {
+          "ask": "c8ch2.recap.s.u6.q2.ask",
+          "answer": "c8ch2.recap.s.u6.q2.answer",
+          "listenFor": "c8ch2.recap.s.u6.q2.listenFor",
+          "sourceRef": {
+            "page": 27,
+            "section": "2.7",
+            "label": "Fig. 2.10"
+          }
+        }
+      ]
+    }
+  ],
+  "misconceptions": [
+    {
+      "id": "all-microbes-harmful",
+      "statement": "c8ch2.mis.all-microbes-harmful.statement",
+      "correction": "c8ch2.mis.all-microbes-harmful.correction"
+    },
+    {
+      "id": "microbes-seen-by-eye",
+      "statement": "c8ch2.mis.microbes-seen-by-eye.statement",
+      "correction": "c8ch2.mis.microbes-seen-by-eye.correction"
+    },
+    {
+      "id": "virus-is-small-bacterium",
+      "statement": "c8ch2.mis.virus-is-small-bacterium.statement",
+      "correction": "c8ch2.mis.virus-is-small-bacterium.correction"
+    },
+    {
+      "id": "microbes-only-in-dirt",
+      "statement": "c8ch2.mis.microbes-only-in-dirt.statement",
+      "correction": "c8ch2.mis.microbes-only-in-dirt.correction"
+    },
+    {
+      "id": "microbes-all-one-cell",
+      "statement": "c8ch2.mis.microbes-all-one-cell.statement",
+      "correction": "c8ch2.mis.microbes-all-one-cell.correction"
+    },
+    {
+      "id": "mould-is-dust",
+      "statement": "c8ch2.mis.mould-is-dust.statement",
+      "correction": "c8ch2.mis.mould-is-dust.correction"
+    },
+    {
+      "id": "dough-rises-by-kneading",
+      "statement": "c8ch2.mis.dough-rises-by-kneading.statement",
+      "correction": "c8ch2.mis.dough-rises-by-kneading.correction"
+    },
+    {
+      "id": "curd-sets-by-heat",
+      "statement": "c8ch2.mis.curd-sets-by-heat.statement",
+      "correction": "c8ch2.mis.curd-sets-by-heat.correction"
+    },
+    {
+      "id": "yeast-is-a-chemical",
+      "statement": "c8ch2.mis.yeast-is-a-chemical.statement",
+      "correction": "c8ch2.mis.yeast-is-a-chemical.correction"
+    },
+    {
+      "id": "fermentation-is-rotting",
+      "statement": "c8ch2.mis.fermentation-is-rotting.statement",
+      "correction": "c8ch2.mis.fermentation-is-rotting.correction"
+    },
+    {
+      "id": "bubbles-are-oxygen",
+      "statement": "c8ch2.mis.bubbles-are-oxygen.statement",
+      "correction": "c8ch2.mis.bubbles-are-oxygen.correction"
+    },
+    {
+      "id": "antibiotics-cure-cold",
+      "statement": "c8ch2.mis.antibiotics-cure-cold.statement",
+      "correction": "c8ch2.mis.antibiotics-cure-cold.correction"
+    },
+    {
+      "id": "stop-when-better",
+      "statement": "c8ch2.mis.stop-when-better.statement",
+      "correction": "c8ch2.mis.stop-when-better.correction"
+    },
+    {
+      "id": "vaccine-cures-illness",
+      "statement": "c8ch2.mis.vaccine-cures-illness.statement",
+      "correction": "c8ch2.mis.vaccine-cures-illness.correction"
+    },
+    {
+      "id": "vaccine-kills-germs",
+      "statement": "c8ch2.mis.vaccine-kills-germs.statement",
+      "correction": "c8ch2.mis.vaccine-kills-germs.correction"
+    },
+    {
+      "id": "everything-decomposes",
+      "statement": "c8ch2.mis.everything-decomposes.statement",
+      "correction": "c8ch2.mis.everything-decomposes.correction"
+    },
+    {
+      "id": "decay-is-useless",
+      "statement": "c8ch2.mis.decay-is-useless.statement",
+      "correction": "c8ch2.mis.decay-is-useless.correction"
+    },
+    {
+      "id": "spread-only-by-touch",
+      "statement": "c8ch2.mis.spread-only-by-touch.statement",
+      "correction": "c8ch2.mis.spread-only-by-touch.correction"
+    },
+    {
+      "id": "housefly-bites",
+      "statement": "c8ch2.mis.housefly-bites.statement",
+      "correction": "c8ch2.mis.housefly-bites.correction"
+    },
+    {
+      "id": "mosquito-is-the-germ",
+      "statement": "c8ch2.mis.mosquito-is-the-germ.statement",
+      "correction": "c8ch2.mis.mosquito-is-the-germ.correction"
+    },
+    {
+      "id": "malaria-is-bacterial",
+      "statement": "c8ch2.mis.malaria-is-bacterial.statement",
+      "correction": "c8ch2.mis.malaria-is-bacterial.correction"
+    },
+    {
+      "id": "only-humans-get-sick",
+      "statement": "c8ch2.mis.only-humans-get-sick.statement",
+      "correction": "c8ch2.mis.only-humans-get-sick.correction"
+    },
+    {
+      "id": "food-poison-is-added",
+      "statement": "c8ch2.mis.food-poison-is-added.statement",
+      "correction": "c8ch2.mis.food-poison-is-added.correction"
+    },
+    {
+      "id": "fridge-kills-microbes",
+      "statement": "c8ch2.mis.fridge-kills-microbes.statement",
+      "correction": "c8ch2.mis.fridge-kills-microbes.correction"
+    },
+    {
+      "id": "salt-sugar-for-taste",
+      "statement": "c8ch2.mis.salt-sugar-for-taste.statement",
+      "correction": "c8ch2.mis.salt-sugar-for-taste.correction"
+    },
+    {
+      "id": "pasteurised-means-boiled",
+      "statement": "c8ch2.mis.pasteurised-means-boiled.statement",
+      "correction": "c8ch2.mis.pasteurised-means-boiled.correction"
+    },
+    {
+      "id": "spoiling-is-just-age",
+      "statement": "c8ch2.mis.spoiling-is-just-age.statement",
+      "correction": "c8ch2.mis.spoiling-is-just-age.correction"
+    },
+    {
+      "id": "plants-take-air-nitrogen",
+      "statement": "c8ch2.mis.plants-take-air-nitrogen.statement",
+      "correction": "c8ch2.mis.plants-take-air-nitrogen.correction"
+    },
+    {
+      "id": "nitrogen-runs-out",
+      "statement": "c8ch2.mis.nitrogen-runs-out.statement",
+      "correction": "c8ch2.mis.nitrogen-runs-out.correction"
+    },
+    {
+      "id": "nodules-are-disease",
+      "statement": "c8ch2.mis.nodules-are-disease.statement",
+      "correction": "c8ch2.mis.nodules-are-disease.correction"
+    },
+    {
+      "id": "animals-breathe-nitrogen",
+      "statement": "c8ch2.mis.animals-breathe-nitrogen.statement",
+      "correction": "c8ch2.mis.animals-breathe-nitrogen.correction"
+    }
+  ],
+  "artifacts": [
+    {
+      "id": "c8ch2-u1-read-1",
+      "type": "explainer",
+      "section": "s.u1",
+      "title": "c8ch2.a.c8ch2-u1-read-1.title",
+      "minutes": 4,
+      "sourceRef": {
+        "page": 17,
+        "section": "2.1"
+      },
+      "config": {
+        "text": "c8ch2.s.u1.read1.text"
+      },
+      "followUps": [
+        {
+          "question": "c8ch2.ask.c8ch2-u1-read-1.spots.q",
+          "answer": "c8ch2.ask.c8ch2-u1-read-1.spots.a"
+        }
+      ]
+    },
+    {
+      "id": "c8ch2-u1-do-2",
+      "type": "experiment",
+      "section": "s.u1",
+      "title": "c8ch2.a.c8ch2-u1-do-2.title",
+      "blurb": "c8ch2.a.c8ch2-u1-do-2.blurb",
+      "minutes": 15,
+      "sourceRef": {
+        "page": 17,
+        "section": "2.1",
+        "label": "Activity 2.1, Activity 2.2"
+      },
+      "wrap": {
+        "predict": {
+          "prompt": "c8ch2.s.u1.do2.predict.prompt",
+          "options": [
+            "c8ch2.s.u1.do2.predict.o0",
+            "c8ch2.s.u1.do2.predict.o1",
+            "c8ch2.s.u1.do2.predict.o2",
+            "c8ch2.s.u1.do2.predict.o3"
+          ],
+          "correct": 2
+        },
+        "observe": "c8ch2.s.u1.do2.observe",
+        "explain": "c8ch2.s.u1.do2.explain"
+      },
+      "config": {
+        "equipment": [
+          "a beaker or steel tumbler",
+          "a handful of moist soil",
+          "a few drops of pond water",
+          "a dropper or a straw",
+          "glass slides",
+          "a microscope (or a strong magnifying glass)",
+          "a slice of mouldy bread (optional)"
+        ],
+        "steps": "c8ch2.s.u1.do2.steps",
+        "watchFor": "c8ch2.s.u1.do2.watch",
+        "supervision": false,
+        "printable": true
+      },
+      "followUps": [
+        {
+          "question": "c8ch2.ask.c8ch2-u1-do-2.drink.q",
+          "answer": "c8ch2.ask.c8ch2-u1-do-2.drink.a"
+        }
+      ]
+    },
+    {
+      "id": "c8ch2-u1-sort-3",
+      "type": "sortBins",
+      "section": "s.u1",
+      "title": "c8ch2.a.c8ch2-u1-sort-3.title",
+      "blurb": "c8ch2.a.c8ch2-u1-sort-3.blurb",
+      "minutes": 9,
+      "sourceRef": {
+        "page": 18,
+        "section": "2.1",
+        "label": "Fig. 2.1 to 2.4"
+      },
+      "config": {
+        "bins": [
+          "c8ch2.s.u1.sort3.bin.0",
+          "c8ch2.s.u1.sort3.bin.1",
+          "c8ch2.s.u1.sort3.bin.2",
+          "c8ch2.s.u1.sort3.bin.3"
+        ],
+        "items": [
+          {
+            "label": "c8ch2.s.u1.sort3.i0.label",
+            "bin": "c8ch2.s.u1.sort3.bin.0",
+            "why": "c8ch2.s.u1.sort3.i0.why"
+          },
+          {
+            "label": "c8ch2.s.u1.sort3.i1.label",
+            "bin": "c8ch2.s.u1.sort3.bin.0",
+            "why": "c8ch2.s.u1.sort3.i1.why"
+          },
+          {
+            "label": "c8ch2.s.u1.sort3.i2.label",
+            "bin": "c8ch2.s.u1.sort3.bin.0",
+            "why": "c8ch2.s.u1.sort3.i2.why"
+          },
+          {
+            "label": "c8ch2.s.u1.sort3.i3.label",
+            "bin": "c8ch2.s.u1.sort3.bin.1",
+            "why": "c8ch2.s.u1.sort3.i3.why"
+          },
+          {
+            "label": "c8ch2.s.u1.sort3.i4.label",
+            "bin": "c8ch2.s.u1.sort3.bin.1",
+            "why": "c8ch2.s.u1.sort3.i4.why"
+          },
+          {
+            "label": "c8ch2.s.u1.sort3.i5.label",
+            "bin": "c8ch2.s.u1.sort3.bin.1",
+            "why": "c8ch2.s.u1.sort3.i5.why"
+          },
+          {
+            "label": "c8ch2.s.u1.sort3.i6.label",
+            "bin": "c8ch2.s.u1.sort3.bin.1",
+            "why": "c8ch2.s.u1.sort3.i6.why",
+            "tricky": true
+          },
+          {
+            "label": "c8ch2.s.u1.sort3.i7.label",
+            "bin": "c8ch2.s.u1.sort3.bin.2",
+            "why": "c8ch2.s.u1.sort3.i7.why"
+          },
+          {
+            "label": "c8ch2.s.u1.sort3.i8.label",
+            "bin": "c8ch2.s.u1.sort3.bin.2",
+            "why": "c8ch2.s.u1.sort3.i8.why"
+          },
+          {
+            "label": "c8ch2.s.u1.sort3.i9.label",
+            "bin": "c8ch2.s.u1.sort3.bin.2",
+            "why": "c8ch2.s.u1.sort3.i9.why",
+            "tricky": true
+          },
+          {
+            "label": "c8ch2.s.u1.sort3.i10.label",
+            "bin": "c8ch2.s.u1.sort3.bin.3",
+            "why": "c8ch2.s.u1.sort3.i10.why"
+          },
+          {
+            "label": "c8ch2.s.u1.sort3.i11.label",
+            "bin": "c8ch2.s.u1.sort3.bin.3",
+            "why": "c8ch2.s.u1.sort3.i11.why",
+            "tricky": true
+          }
+        ]
+      },
+      "followUps": [
+        {
+          "question": "c8ch2.ask.c8ch2-u1-sort-3.virus.q",
+          "answer": "c8ch2.ask.c8ch2-u1-sort-3.virus.a"
+        }
+      ]
+    },
+    {
+      "id": "c8ch2-u1-read-4",
+      "type": "explainer",
+      "section": "s.u1",
+      "title": "c8ch2.a.c8ch2-u1-read-4.title",
+      "minutes": 3,
+      "sourceRef": {
+        "page": 19,
+        "section": "2.2"
+      },
+      "config": {
+        "text": "c8ch2.s.u1.read4.text"
+      },
+      "followUps": [
+        {
+          "question": "c8ch2.ask.c8ch2-u1-read-4.extreme.q",
+          "answer": "c8ch2.ask.c8ch2-u1-read-4.extreme.a"
+        }
+      ]
+    },
+    {
+      "id": "c8ch2-u1-quiz-5",
+      "type": "quiz",
+      "section": "s.u1",
+      "title": "c8ch2.a.c8ch2-u1-quiz-5.title",
+      "minutes": 6,
+      "sourceRef": {
+        "page": 29,
+        "label": "Exercise 4"
+      },
+      "breaks": [
+        "microbes-seen-by-eye",
+        "microbes-only-in-dirt",
+        "virus-is-small-bacterium",
+        "microbes-all-one-cell",
+        "mould-is-dust"
+      ],
+      "config": {
+        "questions": [
+          {
+            "prompt": "c8ch2.s.u1.quiz.q0.prompt",
+            "options": [
+              {
+                "text": "c8ch2.s.u1.quiz.q0.o0",
+                "correct": true,
+                "feedback": "c8ch2.s.u1.quiz.q0.f0"
+              },
+              {
+                "text": "c8ch2.s.u1.quiz.q0.o1",
+                "correct": false,
+                "feedback": "c8ch2.s.u1.quiz.q0.f1",
+                "misconception": "microbes-seen-by-eye"
+              },
+              {
+                "text": "c8ch2.s.u1.quiz.q0.o2",
+                "correct": false,
+                "feedback": "c8ch2.s.u1.quiz.q0.f2",
+                "misconception": "microbes-only-in-dirt"
+              },
+              {
+                "text": "c8ch2.s.u1.quiz.q0.o3",
+                "correct": false,
+                "feedback": "c8ch2.s.u1.quiz.q0.f3",
+                "misconception": "microbes-only-in-dirt"
+              }
+            ],
+            "askWhy": true,
+            "why": "c8ch2.s.u1.quiz.q0.why",
+            "group": "c8ch2.part.choose"
+          },
+          {
+            "prompt": "c8ch2.s.u1.quiz.q1.prompt",
+            "options": [
+              {
+                "text": "c8ch2.s.u1.quiz.q1.o0",
+                "correct": true,
+                "feedback": "c8ch2.s.u1.quiz.q1.f0"
+              },
+              {
+                "text": "c8ch2.s.u1.quiz.q1.o1",
+                "correct": false,
+                "feedback": "c8ch2.s.u1.quiz.q1.f1",
+                "misconception": "virus-is-small-bacterium"
+              },
+              {
+                "text": "c8ch2.s.u1.quiz.q1.o2",
+                "correct": false,
+                "feedback": "c8ch2.s.u1.quiz.q1.f2",
+                "misconception": "virus-is-small-bacterium"
+              },
+              {
+                "text": "c8ch2.s.u1.quiz.q1.o3",
+                "correct": false,
+                "feedback": "c8ch2.s.u1.quiz.q1.f3",
+                "misconception": "microbes-all-one-cell"
+              }
+            ],
+            "askWhy": true,
+            "why": "c8ch2.s.u1.quiz.q1.why",
+            "group": "c8ch2.part.choose"
+          },
+          {
+            "prompt": "c8ch2.s.u1.quiz.q2.prompt",
+            "options": [
+              {
+                "text": "c8ch2.s.u1.quiz.q2.o0",
+                "correct": true,
+                "feedback": "c8ch2.s.u1.quiz.q2.f0"
+              },
+              {
+                "text": "c8ch2.s.u1.quiz.q2.o1",
+                "correct": false,
+                "feedback": "c8ch2.s.u1.quiz.q2.f1",
+                "misconception": "mould-is-dust"
+              },
+              {
+                "text": "c8ch2.s.u1.quiz.q2.o2",
+                "correct": false,
+                "feedback": "c8ch2.s.u1.quiz.q2.f2",
+                "misconception": "microbes-seen-by-eye"
+              },
+              {
+                "text": "c8ch2.s.u1.quiz.q2.o3",
+                "correct": false,
+                "feedback": "c8ch2.s.u1.quiz.q2.f3",
+                "misconception": "microbes-only-in-dirt"
+              }
+            ],
+            "askWhy": true,
+            "why": "c8ch2.s.u1.quiz.q2.why",
+            "group": "c8ch2.part.choose"
+          },
+          {
+            "prompt": "c8ch2.s.u1.quiz.q3.prompt",
+            "options": [
+              {
+                "text": "c8ch2.s.u1.quiz.q3.o0",
+                "correct": true,
+                "feedback": "c8ch2.s.u1.quiz.q3.f0"
+              },
+              {
+                "text": "c8ch2.s.u1.quiz.q3.o1",
+                "correct": false,
+                "feedback": "c8ch2.s.u1.quiz.q3.f1",
+                "misconception": "microbes-all-one-cell"
+              },
+              {
+                "text": "c8ch2.s.u1.quiz.q3.o2",
+                "correct": false,
+                "feedback": "c8ch2.s.u1.quiz.q3.f2",
+                "misconception": "microbes-all-one-cell"
+              },
+              {
+                "text": "c8ch2.s.u1.quiz.q3.o3",
+                "correct": false,
+                "feedback": "c8ch2.s.u1.quiz.q3.f3",
+                "misconception": "microbes-all-one-cell"
+              }
+            ],
+            "group": "c8ch2.part.choose"
+          },
+          {
+            "prompt": "c8ch2.s.u1.more.q0.prompt",
+            "answer": "c8ch2.s.u1.more.q0.answer",
+            "why": "c8ch2.s.u1.more.q0.why",
+            "group": "c8ch2.part.recall"
+          },
+          {
+            "prompt": "c8ch2.s.u1.more.q1.prompt",
+            "answer": "c8ch2.s.u1.more.q1.answer",
+            "why": "c8ch2.s.u1.more.q1.why",
+            "group": "c8ch2.part.recall"
+          }
+        ]
+      }
+    },
+    {
+      "id": "c8ch2-u2-read-1",
+      "type": "explainer",
+      "section": "s.u2",
+      "title": "c8ch2.a.c8ch2-u2-read-1.title",
+      "minutes": 4,
+      "sourceRef": {
+        "page": 19,
+        "section": "2.3"
+      },
+      "config": {
+        "text": "c8ch2.s.u2.read1.text"
+      },
+      "followUps": [
+        {
+          "question": "c8ch2.ask.c8ch2-u2-read-1.nocurd.q",
+          "answer": "c8ch2.ask.c8ch2-u2-read-1.nocurd.a"
+        }
+      ]
+    },
+    {
+      "id": "c8ch2-u2-do-2",
+      "type": "experiment",
+      "section": "s.u2",
+      "title": "c8ch2.a.c8ch2-u2-do-2.title",
+      "blurb": "c8ch2.a.c8ch2-u2-do-2.blurb",
+      "minutes": 15,
+      "sourceRef": {
+        "page": 20,
+        "section": "2.3",
+        "label": "Activity 2.3"
+      },
+      "wrap": {
+        "predict": {
+          "prompt": "c8ch2.s.u2.do2.predict.prompt",
+          "options": [
+            "c8ch2.s.u2.do2.predict.o0",
+            "c8ch2.s.u2.do2.predict.o1",
+            "c8ch2.s.u2.do2.predict.o2",
+            "c8ch2.s.u2.do2.predict.o3"
+          ],
+          "correct": 1
+        },
+        "observe": "c8ch2.s.u2.do2.observe",
+        "explain": "c8ch2.s.u2.do2.explain"
+      },
+      "config": {
+        "equipment": [
+          "half a kilogram of atta or maida",
+          "a spoon of sugar",
+          "warm water",
+          "a small packet of yeast powder",
+          "two bowls",
+          "a cloth to cover"
+        ],
+        "steps": "c8ch2.s.u2.do2.steps",
+        "watchFor": "c8ch2.s.u2.do2.watch",
+        "supervision": false,
+        "printable": true
+      },
+      "followUps": [
+        {
+          "question": "c8ch2.ask.c8ch2-u2-do-2.baked.q",
+          "answer": "c8ch2.ask.c8ch2-u2-do-2.baked.a"
+        }
+      ]
+    },
+    {
+      "id": "c8ch2-u2-do-3",
+      "type": "experiment",
+      "section": "s.u2",
+      "title": "c8ch2.a.c8ch2-u2-do-3.title",
+      "blurb": "c8ch2.a.c8ch2-u2-do-3.blurb",
+      "minutes": 10,
+      "sourceRef": {
+        "page": 20,
+        "section": "2.3",
+        "label": "Activity 2.4"
+      },
+      "wrap": {
+        "predict": {
+          "prompt": "c8ch2.s.u2.do3.predict.prompt",
+          "options": [
+            "c8ch2.s.u2.do3.predict.o0",
+            "c8ch2.s.u2.do3.predict.o1",
+            "c8ch2.s.u2.do3.predict.o2",
+            "c8ch2.s.u2.do3.predict.o3"
+          ],
+          "correct": 2
+        },
+        "observe": "c8ch2.s.u2.do3.observe",
+        "explain": "c8ch2.s.u2.do3.explain"
+      },
+      "config": {
+        "equipment": [
+          "a 500 mL beaker or a glass jar",
+          "water",
+          "two or three teaspoons of sugar",
+          "half a spoon of yeast powder",
+          "a lid or a plate to cover"
+        ],
+        "steps": "c8ch2.s.u2.do3.steps",
+        "watchFor": "c8ch2.s.u2.do3.watch",
+        "supervision": false,
+        "printable": true
+      }
+    },
+    {
+      "id": "c8ch2-u2-read-4",
+      "type": "explainer",
+      "section": "s.u2",
+      "title": "c8ch2.a.c8ch2-u2-read-4.title",
+      "minutes": 3,
+      "sourceRef": {
+        "page": 20,
+        "section": "2.3"
+      },
+      "config": {
+        "text": "c8ch2.s.u2.read4.text"
+      },
+      "followUps": [
+        {
+          "question": "c8ch2.ask.c8ch2-u2-read-4.sour.q",
+          "answer": "c8ch2.ask.c8ch2-u2-read-4.sour.a"
+        }
+      ]
+    },
+    {
+      "id": "c8ch2-u2-quiz-5",
+      "type": "quiz",
+      "section": "s.u2",
+      "title": "c8ch2.a.c8ch2-u2-quiz-5.title",
+      "minutes": 6,
+      "sourceRef": {
+        "page": 29,
+        "label": "Exercise 2"
+      },
+      "breaks": [
+        "dough-rises-by-kneading",
+        "yeast-is-a-chemical",
+        "bubbles-are-oxygen",
+        "curd-sets-by-heat",
+        "all-microbes-harmful",
+        "fermentation-is-rotting"
+      ],
+      "config": {
+        "questions": [
+          {
+            "prompt": "c8ch2.s.u2.quiz.q0.prompt",
+            "options": [
+              {
+                "text": "c8ch2.s.u2.quiz.q0.o0",
+                "correct": true,
+                "feedback": "c8ch2.s.u2.quiz.q0.f0"
+              },
+              {
+                "text": "c8ch2.s.u2.quiz.q0.o1",
+                "correct": false,
+                "feedback": "c8ch2.s.u2.quiz.q0.f1",
+                "misconception": "dough-rises-by-kneading"
+              },
+              {
+                "text": "c8ch2.s.u2.quiz.q0.o2",
+                "correct": false,
+                "feedback": "c8ch2.s.u2.quiz.q0.f2",
+                "misconception": "yeast-is-a-chemical"
+              },
+              {
+                "text": "c8ch2.s.u2.quiz.q0.o3",
+                "correct": false,
+                "feedback": "c8ch2.s.u2.quiz.q0.f3",
+                "misconception": "bubbles-are-oxygen"
+              }
+            ],
+            "askWhy": true,
+            "why": "c8ch2.s.u2.quiz.q0.why",
+            "group": "c8ch2.part.choose"
+          },
+          {
+            "prompt": "c8ch2.s.u2.quiz.q1.prompt",
+            "options": [
+              {
+                "text": "c8ch2.s.u2.quiz.q1.o0",
+                "correct": true,
+                "feedback": "c8ch2.s.u2.quiz.q1.f0"
+              },
+              {
+                "text": "c8ch2.s.u2.quiz.q1.o1",
+                "correct": false,
+                "feedback": "c8ch2.s.u2.quiz.q1.f1",
+                "misconception": "curd-sets-by-heat"
+              },
+              {
+                "text": "c8ch2.s.u2.quiz.q1.o2",
+                "correct": false,
+                "feedback": "c8ch2.s.u2.quiz.q1.f2",
+                "misconception": "all-microbes-harmful"
+              },
+              {
+                "text": "c8ch2.s.u2.quiz.q1.o3",
+                "correct": false,
+                "feedback": "c8ch2.s.u2.quiz.q1.f3",
+                "misconception": "fermentation-is-rotting"
+              }
+            ],
+            "askWhy": true,
+            "why": "c8ch2.s.u2.quiz.q1.why",
+            "group": "c8ch2.part.choose"
+          },
+          {
+            "prompt": "c8ch2.s.u2.quiz.q2.prompt",
+            "options": [
+              {
+                "text": "c8ch2.s.u2.quiz.q2.o0",
+                "correct": true,
+                "feedback": "c8ch2.s.u2.quiz.q2.f0"
+              },
+              {
+                "text": "c8ch2.s.u2.quiz.q2.o1",
+                "correct": false,
+                "feedback": "c8ch2.s.u2.quiz.q2.f1",
+                "misconception": "fermentation-is-rotting"
+              },
+              {
+                "text": "c8ch2.s.u2.quiz.q2.o2",
+                "correct": false,
+                "feedback": "c8ch2.s.u2.quiz.q2.f2",
+                "misconception": "bubbles-are-oxygen"
+              },
+              {
+                "text": "c8ch2.s.u2.quiz.q2.o3",
+                "correct": false,
+                "feedback": "c8ch2.s.u2.quiz.q2.f3",
+                "misconception": "yeast-is-a-chemical"
+              }
+            ],
+            "group": "c8ch2.part.choose"
+          },
+          {
+            "prompt": "c8ch2.s.u2.more.q0.prompt",
+            "answer": "c8ch2.s.u2.more.q0.answer",
+            "why": "c8ch2.s.u2.more.q0.why",
+            "group": "c8ch2.part.recall"
+          },
+          {
+            "prompt": "c8ch2.s.u2.more.q1.prompt",
+            "answer": "c8ch2.s.u2.more.q1.answer",
+            "why": "c8ch2.s.u2.more.q1.why",
+            "group": "c8ch2.part.recall"
+          }
+        ]
+      }
+    },
+    {
+      "id": "c8ch2-u3-read-1",
+      "type": "explainer",
+      "section": "s.u3",
+      "title": "c8ch2.a.c8ch2-u3-read-1.title",
+      "minutes": 4,
+      "sourceRef": {
+        "page": 20,
+        "section": "2.3"
+      },
+      "config": {
+        "text": "c8ch2.s.u3.read1.text"
+      },
+      "followUps": [
+        {
+          "question": "c8ch2.ask.c8ch2-u3-read-1.lesswell.q",
+          "answer": "c8ch2.ask.c8ch2-u3-read-1.lesswell.a"
+        }
+      ]
+    },
+    {
+      "id": "c8ch2-u3-read-2",
+      "type": "explainer",
+      "section": "s.u3",
+      "title": "c8ch2.a.c8ch2-u3-read-2.title",
+      "minutes": 4,
+      "sourceRef": {
+        "page": 21,
+        "section": "2.3"
+      },
+      "config": {
+        "text": "c8ch2.s.u3.read2.text"
+      },
+      "followUps": [
+        {
+          "question": "c8ch2.ask.c8ch2-u3-read-2.why-children.q",
+          "answer": "c8ch2.ask.c8ch2-u3-read-2.why-children.a"
+        }
+      ]
+    },
+    {
+      "id": "c8ch2-u3-do-3",
+      "type": "experiment",
+      "section": "s.u3",
+      "title": "c8ch2.a.c8ch2-u3-do-3.title",
+      "blurb": "c8ch2.a.c8ch2-u3-do-3.blurb",
+      "minutes": 10,
+      "sourceRef": {
+        "page": 22,
+        "section": "2.3",
+        "label": "Activity 2.5"
+      },
+      "wrap": {
+        "predict": {
+          "prompt": "c8ch2.s.u3.do3.predict.prompt",
+          "options": [
+            "c8ch2.s.u3.do3.predict.o0",
+            "c8ch2.s.u3.do3.predict.o1",
+            "c8ch2.s.u3.do3.predict.o2",
+            "c8ch2.s.u3.do3.predict.o3"
+          ],
+          "correct": 2
+        },
+        "observe": "c8ch2.s.u3.do3.observe",
+        "explain": "c8ch2.s.u3.do3.explain"
+      },
+      "config": {
+        "equipment": [
+          "two old pots or tins",
+          "soil",
+          "plant waste: peels, leaves, flowers",
+          "polythene bags, a small glass bottle, broken plastic toys",
+          "labels A and B"
+        ],
+        "steps": "c8ch2.s.u3.do3.steps",
+        "watchFor": "c8ch2.s.u3.do3.watch",
+        "supervision": false,
+        "printable": true
+      }
+    },
+    {
+      "id": "c8ch2-u3-sort-4",
+      "type": "sortBins",
+      "section": "s.u3",
+      "title": "c8ch2.a.c8ch2-u3-sort-4.title",
+      "blurb": "c8ch2.a.c8ch2-u3-sort-4.blurb",
+      "minutes": 8,
+      "sourceRef": {
+        "page": 22,
+        "section": "2.3",
+        "label": "Activity 2.5"
+      },
+      "config": {
+        "bins": [
+          "c8ch2.s.u3.sort4.bin.0",
+          "c8ch2.s.u3.sort4.bin.1"
+        ],
+        "items": [
+          {
+            "label": "c8ch2.s.u3.sort4.i0.label",
+            "bin": "c8ch2.s.u3.sort4.bin.0",
+            "why": "c8ch2.s.u3.sort4.i0.why"
+          },
+          {
+            "label": "c8ch2.s.u3.sort4.i1.label",
+            "bin": "c8ch2.s.u3.sort4.bin.0",
+            "why": "c8ch2.s.u3.sort4.i1.why"
+          },
+          {
+            "label": "c8ch2.s.u3.sort4.i2.label",
+            "bin": "c8ch2.s.u3.sort4.bin.0",
+            "why": "c8ch2.s.u3.sort4.i2.why"
+          },
+          {
+            "label": "c8ch2.s.u3.sort4.i3.label",
+            "bin": "c8ch2.s.u3.sort4.bin.0",
+            "why": "c8ch2.s.u3.sort4.i3.why"
+          },
+          {
+            "label": "c8ch2.s.u3.sort4.i4.label",
+            "bin": "c8ch2.s.u3.sort4.bin.0",
+            "why": "c8ch2.s.u3.sort4.i4.why"
+          },
+          {
+            "label": "c8ch2.s.u3.sort4.i5.label",
+            "bin": "c8ch2.s.u3.sort4.bin.0",
+            "why": "c8ch2.s.u3.sort4.i5.why",
+            "tricky": true
+          },
+          {
+            "label": "c8ch2.s.u3.sort4.i6.label",
+            "bin": "c8ch2.s.u3.sort4.bin.0",
+            "why": "c8ch2.s.u3.sort4.i6.why",
+            "tricky": true
+          },
+          {
+            "label": "c8ch2.s.u3.sort4.i7.label",
+            "bin": "c8ch2.s.u3.sort4.bin.1",
+            "why": "c8ch2.s.u3.sort4.i7.why"
+          },
+          {
+            "label": "c8ch2.s.u3.sort4.i8.label",
+            "bin": "c8ch2.s.u3.sort4.bin.1",
+            "why": "c8ch2.s.u3.sort4.i8.why"
+          },
+          {
+            "label": "c8ch2.s.u3.sort4.i9.label",
+            "bin": "c8ch2.s.u3.sort4.bin.1",
+            "why": "c8ch2.s.u3.sort4.i9.why"
+          },
+          {
+            "label": "c8ch2.s.u3.sort4.i10.label",
+            "bin": "c8ch2.s.u3.sort4.bin.1",
+            "why": "c8ch2.s.u3.sort4.i10.why"
+          },
+          {
+            "label": "c8ch2.s.u3.sort4.i11.label",
+            "bin": "c8ch2.s.u3.sort4.bin.1",
+            "why": "c8ch2.s.u3.sort4.i11.why",
+            "tricky": true
+          }
+        ]
+      },
+      "followUps": [
+        {
+          "question": "c8ch2.ask.c8ch2-u3-sort-4.manure.q",
+          "answer": "c8ch2.ask.c8ch2-u3-sort-4.manure.a"
+        }
+      ]
+    },
+    {
+      "id": "c8ch2-u3-quiz-5",
+      "type": "quiz",
+      "section": "s.u3",
+      "title": "c8ch2.a.c8ch2-u3-quiz-5.title",
+      "minutes": 7,
+      "sourceRef": {
+        "page": 30,
+        "label": "Exercise 9"
+      },
+      "breaks": [
+        "antibiotics-cure-cold",
+        "stop-when-better",
+        "vaccine-cures-illness",
+        "vaccine-kills-germs",
+        "decay-is-useless",
+        "everything-decomposes",
+        "spoiling-is-just-age"
+      ],
+      "config": {
+        "questions": [
+          {
+            "prompt": "c8ch2.s.u3.quiz.q0.prompt",
+            "options": [
+              {
+                "text": "c8ch2.s.u3.quiz.q0.o0",
+                "correct": true,
+                "feedback": "c8ch2.s.u3.quiz.q0.f0"
+              },
+              {
+                "text": "c8ch2.s.u3.quiz.q0.o1",
+                "correct": false,
+                "feedback": "c8ch2.s.u3.quiz.q0.f1",
+                "misconception": "antibiotics-cure-cold"
+              },
+              {
+                "text": "c8ch2.s.u3.quiz.q0.o2",
+                "correct": false,
+                "feedback": "c8ch2.s.u3.quiz.q0.f2",
+                "misconception": "stop-when-better"
+              },
+              {
+                "text": "c8ch2.s.u3.quiz.q0.o3",
+                "correct": false,
+                "feedback": "c8ch2.s.u3.quiz.q0.f3",
+                "misconception": "vaccine-cures-illness"
+              }
+            ],
+            "askWhy": true,
+            "why": "c8ch2.s.u3.quiz.q0.why",
+            "group": "c8ch2.part.choose"
+          },
+          {
+            "prompt": "c8ch2.s.u3.quiz.q1.prompt",
+            "options": [
+              {
+                "text": "c8ch2.s.u3.quiz.q1.o0",
+                "correct": true,
+                "feedback": "c8ch2.s.u3.quiz.q1.f0"
+              },
+              {
+                "text": "c8ch2.s.u3.quiz.q1.o1",
+                "correct": false,
+                "feedback": "c8ch2.s.u3.quiz.q1.f1",
+                "misconception": "vaccine-kills-germs"
+              },
+              {
+                "text": "c8ch2.s.u3.quiz.q1.o2",
+                "correct": false,
+                "feedback": "c8ch2.s.u3.quiz.q1.f2",
+                "misconception": "vaccine-cures-illness"
+              },
+              {
+                "text": "c8ch2.s.u3.quiz.q1.o3",
+                "correct": false,
+                "feedback": "c8ch2.s.u3.quiz.q1.f3",
+                "misconception": "antibiotics-cure-cold"
+              }
+            ],
+            "askWhy": true,
+            "why": "c8ch2.s.u3.quiz.q1.why",
+            "group": "c8ch2.part.choose"
+          },
+          {
+            "prompt": "c8ch2.s.u3.quiz.q2.prompt",
+            "options": [
+              {
+                "text": "c8ch2.s.u3.quiz.q2.o0",
+                "correct": true,
+                "feedback": "c8ch2.s.u3.quiz.q2.f0"
+              },
+              {
+                "text": "c8ch2.s.u3.quiz.q2.o1",
+                "correct": false,
+                "feedback": "c8ch2.s.u3.quiz.q2.f1",
+                "misconception": "decay-is-useless"
+              },
+              {
+                "text": "c8ch2.s.u3.quiz.q2.o2",
+                "correct": false,
+                "feedback": "c8ch2.s.u3.quiz.q2.f2",
+                "misconception": "everything-decomposes"
+              },
+              {
+                "text": "c8ch2.s.u3.quiz.q2.o3",
+                "correct": false,
+                "feedback": "c8ch2.s.u3.quiz.q2.f3",
+                "misconception": "spoiling-is-just-age"
+              }
+            ],
+            "askWhy": true,
+            "why": "c8ch2.s.u3.quiz.q2.why",
+            "group": "c8ch2.part.choose"
+          },
+          {
+            "prompt": "c8ch2.s.u3.more.q0.prompt",
+            "answer": "c8ch2.s.u3.more.q0.answer",
+            "why": "c8ch2.s.u3.more.q0.why",
+            "group": "c8ch2.part.recall"
+          },
+          {
+            "prompt": "c8ch2.s.u3.more.q1.prompt",
+            "answer": "c8ch2.s.u3.more.q1.answer",
+            "why": "c8ch2.s.u3.more.q1.why",
+            "group": "c8ch2.part.recall"
+          },
+          {
+            "prompt": "c8ch2.s.u3.more.q2.prompt",
+            "answer": "c8ch2.s.u3.more.q2.answer",
+            "why": "c8ch2.s.u3.more.q2.why",
+            "group": "c8ch2.part.recall"
+          }
+        ]
+      }
+    },
+    {
+      "id": "c8ch2-u4-read-1",
+      "type": "explainer",
+      "section": "s.u4",
+      "title": "c8ch2.a.c8ch2-u4-read-1.title",
+      "minutes": 4,
+      "sourceRef": {
+        "page": 23,
+        "section": "2.4"
+      },
+      "config": {
+        "text": "c8ch2.s.u4.read1.text"
+      },
+      "followUps": [
+        {
+          "question": "c8ch2.ask.c8ch2-u4-read-1.everyone.q",
+          "answer": "c8ch2.ask.c8ch2-u4-read-1.everyone.a"
+        }
+      ]
+    },
+    {
+      "id": "c8ch2-u4-read-2",
+      "type": "explainer",
+      "section": "s.u4",
+      "title": "c8ch2.a.c8ch2-u4-read-2.title",
+      "minutes": 4,
+      "sourceRef": {
+        "page": 23,
+        "section": "2.4"
+      },
+      "config": {
+        "text": "c8ch2.s.u4.read2.text"
+      },
+      "followUps": [
+        {
+          "question": "c8ch2.ask.c8ch2-u4-read-2.female.q",
+          "answer": "c8ch2.ask.c8ch2-u4-read-2.female.a"
+        }
+      ]
+    },
+    {
+      "id": "c8ch2-u4-sort-3",
+      "type": "sortBins",
+      "section": "s.u4",
+      "title": "c8ch2.a.c8ch2-u4-sort-3.title",
+      "blurb": "c8ch2.a.c8ch2-u4-sort-3.blurb",
+      "minutes": 10,
+      "sourceRef": {
+        "page": 24,
+        "section": "2.4",
+        "label": "Table 2.1, Table 2.2"
+      },
+      "config": {
+        "bins": [
+          "c8ch2.s.u4.sort3.bin.0",
+          "c8ch2.s.u4.sort3.bin.1",
+          "c8ch2.s.u4.sort3.bin.2",
+          "c8ch2.s.u4.sort3.bin.3"
+        ],
+        "items": [
+          {
+            "label": "c8ch2.s.u4.sort3.i0.label",
+            "bin": "c8ch2.s.u4.sort3.bin.0",
+            "why": "c8ch2.s.u4.sort3.i0.why"
+          },
+          {
+            "label": "c8ch2.s.u4.sort3.i1.label",
+            "bin": "c8ch2.s.u4.sort3.bin.0",
+            "why": "c8ch2.s.u4.sort3.i1.why"
+          },
+          {
+            "label": "c8ch2.s.u4.sort3.i2.label",
+            "bin": "c8ch2.s.u4.sort3.bin.0",
+            "why": "c8ch2.s.u4.sort3.i2.why"
+          },
+          {
+            "label": "c8ch2.s.u4.sort3.i3.label",
+            "bin": "c8ch2.s.u4.sort3.bin.0",
+            "why": "c8ch2.s.u4.sort3.i3.why",
+            "tricky": true
+          },
+          {
+            "label": "c8ch2.s.u4.sort3.i4.label",
+            "bin": "c8ch2.s.u4.sort3.bin.0",
+            "why": "c8ch2.s.u4.sort3.i4.why",
+            "tricky": true
+          },
+          {
+            "label": "c8ch2.s.u4.sort3.i5.label",
+            "bin": "c8ch2.s.u4.sort3.bin.1",
+            "why": "c8ch2.s.u4.sort3.i5.why"
+          },
+          {
+            "label": "c8ch2.s.u4.sort3.i6.label",
+            "bin": "c8ch2.s.u4.sort3.bin.1",
+            "why": "c8ch2.s.u4.sort3.i6.why"
+          },
+          {
+            "label": "c8ch2.s.u4.sort3.i7.label",
+            "bin": "c8ch2.s.u4.sort3.bin.1",
+            "why": "c8ch2.s.u4.sort3.i7.why"
+          },
+          {
+            "label": "c8ch2.s.u4.sort3.i8.label",
+            "bin": "c8ch2.s.u4.sort3.bin.1",
+            "why": "c8ch2.s.u4.sort3.i8.why"
+          },
+          {
+            "label": "c8ch2.s.u4.sort3.i9.label",
+            "bin": "c8ch2.s.u4.sort3.bin.1",
+            "why": "c8ch2.s.u4.sort3.i9.why"
+          },
+          {
+            "label": "c8ch2.s.u4.sort3.i10.label",
+            "bin": "c8ch2.s.u4.sort3.bin.1",
+            "why": "c8ch2.s.u4.sort3.i10.why",
+            "tricky": true
+          },
+          {
+            "label": "c8ch2.s.u4.sort3.i11.label",
+            "bin": "c8ch2.s.u4.sort3.bin.1",
+            "why": "c8ch2.s.u4.sort3.i11.why",
+            "tricky": true
+          },
+          {
+            "label": "c8ch2.s.u4.sort3.i12.label",
+            "bin": "c8ch2.s.u4.sort3.bin.2",
+            "why": "c8ch2.s.u4.sort3.i12.why",
+            "tricky": true
+          },
+          {
+            "label": "c8ch2.s.u4.sort3.i13.label",
+            "bin": "c8ch2.s.u4.sort3.bin.2",
+            "why": "c8ch2.s.u4.sort3.i13.why"
+          },
+          {
+            "label": "c8ch2.s.u4.sort3.i14.label",
+            "bin": "c8ch2.s.u4.sort3.bin.3",
+            "why": "c8ch2.s.u4.sort3.i14.why"
+          }
+        ]
+      },
+      "followUps": [
+        {
+          "question": "c8ch2.ask.c8ch2-u4-sort-3.plants.q",
+          "answer": "c8ch2.ask.c8ch2-u4-sort-3.plants.a"
+        }
+      ]
+    },
+    {
+      "id": "c8ch2-u4-sort-4",
+      "type": "sortBins",
+      "section": "s.u4",
+      "title": "c8ch2.a.c8ch2-u4-sort-4.title",
+      "blurb": "c8ch2.a.c8ch2-u4-sort-4.blurb",
+      "minutes": 8,
+      "sourceRef": {
+        "page": 24,
+        "section": "2.4",
+        "label": "Table 2.1"
+      },
+      "config": {
+        "bins": [
+          "c8ch2.s.u4.sort4.bin.0",
+          "c8ch2.s.u4.sort4.bin.1",
+          "c8ch2.s.u4.sort4.bin.2"
+        ],
+        "items": [
+          {
+            "label": "c8ch2.s.u4.sort4.i0.label",
+            "bin": "c8ch2.s.u4.sort4.bin.0",
+            "why": "c8ch2.s.u4.sort4.i0.why"
+          },
+          {
+            "label": "c8ch2.s.u4.sort4.i1.label",
+            "bin": "c8ch2.s.u4.sort4.bin.0",
+            "why": "c8ch2.s.u4.sort4.i1.why"
+          },
+          {
+            "label": "c8ch2.s.u4.sort4.i2.label",
+            "bin": "c8ch2.s.u4.sort4.bin.0",
+            "why": "c8ch2.s.u4.sort4.i2.why"
+          },
+          {
+            "label": "c8ch2.s.u4.sort4.i3.label",
+            "bin": "c8ch2.s.u4.sort4.bin.0",
+            "why": "c8ch2.s.u4.sort4.i3.why",
+            "tricky": true
+          },
+          {
+            "label": "c8ch2.s.u4.sort4.i4.label",
+            "bin": "c8ch2.s.u4.sort4.bin.0",
+            "why": "c8ch2.s.u4.sort4.i4.why",
+            "tricky": true
+          },
+          {
+            "label": "c8ch2.s.u4.sort4.i5.label",
+            "bin": "c8ch2.s.u4.sort4.bin.1",
+            "why": "c8ch2.s.u4.sort4.i5.why"
+          },
+          {
+            "label": "c8ch2.s.u4.sort4.i6.label",
+            "bin": "c8ch2.s.u4.sort4.bin.1",
+            "why": "c8ch2.s.u4.sort4.i6.why"
+          },
+          {
+            "label": "c8ch2.s.u4.sort4.i7.label",
+            "bin": "c8ch2.s.u4.sort4.bin.1",
+            "why": "c8ch2.s.u4.sort4.i7.why"
+          },
+          {
+            "label": "c8ch2.s.u4.sort4.i8.label",
+            "bin": "c8ch2.s.u4.sort4.bin.1",
+            "why": "c8ch2.s.u4.sort4.i8.why"
+          },
+          {
+            "label": "c8ch2.s.u4.sort4.i9.label",
+            "bin": "c8ch2.s.u4.sort4.bin.2",
+            "why": "c8ch2.s.u4.sort4.i9.why"
+          },
+          {
+            "label": "c8ch2.s.u4.sort4.i10.label",
+            "bin": "c8ch2.s.u4.sort4.bin.2",
+            "why": "c8ch2.s.u4.sort4.i10.why"
+          },
+          {
+            "label": "c8ch2.s.u4.sort4.i11.label",
+            "bin": "c8ch2.s.u4.sort4.bin.2",
+            "why": "c8ch2.s.u4.sort4.i11.why",
+            "tricky": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "c8ch2-u4-quiz-5",
+      "type": "quiz",
+      "section": "s.u4",
+      "title": "c8ch2.a.c8ch2-u4-quiz-5.title",
+      "minutes": 8,
+      "sourceRef": {
+        "page": 30,
+        "label": "Exercise 8"
+      },
+      "breaks": [
+        "housefly-bites",
+        "mosquito-is-the-germ",
+        "spread-only-by-touch",
+        "malaria-is-bacterial",
+        "food-poison-is-added",
+        "spoiling-is-just-age",
+        "only-humans-get-sick"
+      ],
+      "config": {
+        "questions": [
+          {
+            "prompt": "c8ch2.s.u4.quiz.q0.prompt",
+            "options": [
+              {
+                "text": "c8ch2.s.u4.quiz.q0.o0",
+                "correct": true,
+                "feedback": "c8ch2.s.u4.quiz.q0.f0"
+              },
+              {
+                "text": "c8ch2.s.u4.quiz.q0.o1",
+                "correct": false,
+                "feedback": "c8ch2.s.u4.quiz.q0.f1",
+                "misconception": "housefly-bites"
+              },
+              {
+                "text": "c8ch2.s.u4.quiz.q0.o2",
+                "correct": false,
+                "feedback": "c8ch2.s.u4.quiz.q0.f2",
+                "misconception": "mosquito-is-the-germ"
+              },
+              {
+                "text": "c8ch2.s.u4.quiz.q0.o3",
+                "correct": false,
+                "feedback": "c8ch2.s.u4.quiz.q0.f3",
+                "misconception": "spread-only-by-touch"
+              }
+            ],
+            "askWhy": true,
+            "why": "c8ch2.s.u4.quiz.q0.why",
+            "group": "c8ch2.part.choose"
+          },
+          {
+            "prompt": "c8ch2.s.u4.quiz.q1.prompt",
+            "options": [
+              {
+                "text": "c8ch2.s.u4.quiz.q1.o0",
+                "correct": true,
+                "feedback": "c8ch2.s.u4.quiz.q1.f0"
+              },
+              {
+                "text": "c8ch2.s.u4.quiz.q1.o1",
+                "correct": false,
+                "feedback": "c8ch2.s.u4.quiz.q1.f1",
+                "misconception": "mosquito-is-the-germ"
+              },
+              {
+                "text": "c8ch2.s.u4.quiz.q1.o2",
+                "correct": false,
+                "feedback": "c8ch2.s.u4.quiz.q1.f2",
+                "misconception": "malaria-is-bacterial"
+              },
+              {
+                "text": "c8ch2.s.u4.quiz.q1.o3",
+                "correct": false,
+                "feedback": "c8ch2.s.u4.quiz.q1.f3",
+                "misconception": "malaria-is-bacterial"
+              }
+            ],
+            "askWhy": true,
+            "why": "c8ch2.s.u4.quiz.q1.why",
+            "group": "c8ch2.part.choose"
+          },
+          {
+            "prompt": "c8ch2.s.u4.quiz.q2.prompt",
+            "options": [
+              {
+                "text": "c8ch2.s.u4.quiz.q2.o0",
+                "correct": true,
+                "feedback": "c8ch2.s.u4.quiz.q2.f0"
+              },
+              {
+                "text": "c8ch2.s.u4.quiz.q2.o1",
+                "correct": false,
+                "feedback": "c8ch2.s.u4.quiz.q2.f1",
+                "misconception": "food-poison-is-added"
+              },
+              {
+                "text": "c8ch2.s.u4.quiz.q2.o2",
+                "correct": false,
+                "feedback": "c8ch2.s.u4.quiz.q2.f2",
+                "misconception": "spoiling-is-just-age"
+              },
+              {
+                "text": "c8ch2.s.u4.quiz.q2.o3",
+                "correct": false,
+                "feedback": "c8ch2.s.u4.quiz.q2.f3",
+                "misconception": "spread-only-by-touch"
+              }
+            ],
+            "askWhy": true,
+            "why": "c8ch2.s.u4.quiz.q2.why",
+            "group": "c8ch2.part.choose"
+          },
+          {
+            "prompt": "c8ch2.s.u4.quiz.q3.prompt",
+            "options": [
+              {
+                "text": "c8ch2.s.u4.quiz.q3.o0",
+                "correct": true,
+                "feedback": "c8ch2.s.u4.quiz.q3.f0"
+              },
+              {
+                "text": "c8ch2.s.u4.quiz.q3.o1",
+                "correct": false,
+                "feedback": "c8ch2.s.u4.quiz.q3.f1",
+                "misconception": "only-humans-get-sick"
+              },
+              {
+                "text": "c8ch2.s.u4.quiz.q3.o2",
+                "correct": false,
+                "feedback": "c8ch2.s.u4.quiz.q3.f2",
+                "misconception": "only-humans-get-sick"
+              },
+              {
+                "text": "c8ch2.s.u4.quiz.q3.o3",
+                "correct": false,
+                "feedback": "c8ch2.s.u4.quiz.q3.f3",
+                "misconception": "only-humans-get-sick"
+              }
+            ],
+            "group": "c8ch2.part.choose"
+          },
+          {
+            "prompt": "c8ch2.s.u4.more.q0.prompt",
+            "answer": "c8ch2.s.u4.more.q0.answer",
+            "why": "c8ch2.s.u4.more.q0.why",
+            "group": "c8ch2.part.recall"
+          },
+          {
+            "prompt": "c8ch2.s.u4.more.q1.prompt",
+            "answer": "c8ch2.s.u4.more.q1.answer",
+            "why": "c8ch2.s.u4.more.q1.why",
+            "group": "c8ch2.part.recall"
+          },
+          {
+            "prompt": "c8ch2.s.u4.more.q2.prompt",
+            "answer": "c8ch2.s.u4.more.q2.answer",
+            "why": "c8ch2.s.u4.more.q2.why",
+            "group": "c8ch2.part.recall"
+          }
+        ]
+      }
+    },
+    {
+      "id": "c8ch2-riddles",
+      "type": "riddle",
+      "section": "s.u4",
+      "title": "c8ch2.a.c8ch2-riddles.title",
+      "minutes": 6,
+      "sourceRef": {
+        "page": 23,
+        "section": "2.4"
+      },
+      "config": {
+        "riddles": [
+          {
+            "clues": [
+              "c8ch2.riddle.r0.c0",
+              "c8ch2.riddle.r0.c1",
+              "c8ch2.riddle.r0.c2"
+            ],
+            "answer": "c8ch2.riddle.r0.answer",
+            "why": "c8ch2.riddle.r0.why"
+          },
+          {
+            "clues": [
+              "c8ch2.riddle.r1.c0",
+              "c8ch2.riddle.r1.c1",
+              "c8ch2.riddle.r1.c2"
+            ],
+            "answer": "c8ch2.riddle.r1.answer",
+            "why": "c8ch2.riddle.r1.why"
+          },
+          {
+            "clues": [
+              "c8ch2.riddle.r2.c0",
+              "c8ch2.riddle.r2.c1",
+              "c8ch2.riddle.r2.c2"
+            ],
+            "answer": "c8ch2.riddle.r2.answer",
+            "why": "c8ch2.riddle.r2.why"
+          },
+          {
+            "clues": [
+              "c8ch2.riddle.r3.c0",
+              "c8ch2.riddle.r3.c1",
+              "c8ch2.riddle.r3.c2"
+            ],
+            "answer": "c8ch2.riddle.r3.answer",
+            "why": "c8ch2.riddle.r3.why"
+          },
+          {
+            "clues": [
+              "c8ch2.riddle.r4.c0",
+              "c8ch2.riddle.r4.c1",
+              "c8ch2.riddle.r4.c2"
+            ],
+            "answer": "c8ch2.riddle.r4.answer",
+            "why": "c8ch2.riddle.r4.why"
+          },
+          {
+            "clues": [
+              "c8ch2.riddle.r5.c0",
+              "c8ch2.riddle.r5.c1",
+              "c8ch2.riddle.r5.c2"
+            ],
+            "answer": "c8ch2.riddle.r5.answer",
+            "why": "c8ch2.riddle.r5.why"
+          },
+          {
+            "clues": [
+              "c8ch2.riddle.r6.c0",
+              "c8ch2.riddle.r6.c1",
+              "c8ch2.riddle.r6.c2"
+            ],
+            "answer": "c8ch2.riddle.r6.answer",
+            "why": "c8ch2.riddle.r6.why"
+          },
+          {
+            "clues": [
+              "c8ch2.riddle.r7.c0",
+              "c8ch2.riddle.r7.c1",
+              "c8ch2.riddle.r7.c2"
+            ],
+            "answer": "c8ch2.riddle.r7.answer",
+            "why": "c8ch2.riddle.r7.why"
+          }
+        ],
+        "pick": 4
+      }
+    },
+    {
+      "id": "c8ch2-u5-read-1",
+      "type": "explainer",
+      "section": "s.u5",
+      "title": "c8ch2.a.c8ch2-u5-read-1.title",
+      "minutes": 4,
+      "sourceRef": {
+        "page": 25,
+        "section": "2.5"
+      },
+      "config": {
+        "text": "c8ch2.s.u5.read1.text"
+      },
+      "followUps": [
+        {
+          "question": "c8ch2.ask.c8ch2-u5-read-1.chemical.q",
+          "answer": "c8ch2.ask.c8ch2-u5-read-1.chemical.a"
+        }
+      ]
+    },
+    {
+      "id": "c8ch2-u5-sort-2",
+      "type": "sortBins",
+      "section": "s.u5",
+      "title": "c8ch2.a.c8ch2-u5-sort-2.title",
+      "blurb": "c8ch2.a.c8ch2-u5-sort-2.blurb",
+      "minutes": 9,
+      "sourceRef": {
+        "page": 26,
+        "section": "2.5"
+      },
+      "config": {
+        "bins": [
+          "c8ch2.s.u5.sort2.bin.0",
+          "c8ch2.s.u5.sort2.bin.1",
+          "c8ch2.s.u5.sort2.bin.2",
+          "c8ch2.s.u5.sort2.bin.3"
+        ],
+        "items": [
+          {
+            "label": "c8ch2.s.u5.sort2.i0.label",
+            "bin": "c8ch2.s.u5.sort2.bin.0",
+            "why": "c8ch2.s.u5.sort2.i0.why"
+          },
+          {
+            "label": "c8ch2.s.u5.sort2.i1.label",
+            "bin": "c8ch2.s.u5.sort2.bin.0",
+            "why": "c8ch2.s.u5.sort2.i1.why"
+          },
+          {
+            "label": "c8ch2.s.u5.sort2.i2.label",
+            "bin": "c8ch2.s.u5.sort2.bin.0",
+            "why": "c8ch2.s.u5.sort2.i2.why"
+          },
+          {
+            "label": "c8ch2.s.u5.sort2.i3.label",
+            "bin": "c8ch2.s.u5.sort2.bin.0",
+            "why": "c8ch2.s.u5.sort2.i3.why"
+          },
+          {
+            "label": "c8ch2.s.u5.sort2.i4.label",
+            "bin": "c8ch2.s.u5.sort2.bin.1",
+            "why": "c8ch2.s.u5.sort2.i4.why"
+          },
+          {
+            "label": "c8ch2.s.u5.sort2.i5.label",
+            "bin": "c8ch2.s.u5.sort2.bin.1",
+            "why": "c8ch2.s.u5.sort2.i5.why"
+          },
+          {
+            "label": "c8ch2.s.u5.sort2.i6.label",
+            "bin": "c8ch2.s.u5.sort2.bin.1",
+            "why": "c8ch2.s.u5.sort2.i6.why",
+            "tricky": true
+          },
+          {
+            "label": "c8ch2.s.u5.sort2.i7.label",
+            "bin": "c8ch2.s.u5.sort2.bin.2",
+            "why": "c8ch2.s.u5.sort2.i7.why"
+          },
+          {
+            "label": "c8ch2.s.u5.sort2.i8.label",
+            "bin": "c8ch2.s.u5.sort2.bin.2",
+            "why": "c8ch2.s.u5.sort2.i8.why"
+          },
+          {
+            "label": "c8ch2.s.u5.sort2.i9.label",
+            "bin": "c8ch2.s.u5.sort2.bin.3",
+            "why": "c8ch2.s.u5.sort2.i9.why"
+          },
+          {
+            "label": "c8ch2.s.u5.sort2.i10.label",
+            "bin": "c8ch2.s.u5.sort2.bin.3",
+            "why": "c8ch2.s.u5.sort2.i10.why"
+          },
+          {
+            "label": "c8ch2.s.u5.sort2.i11.label",
+            "bin": "c8ch2.s.u5.sort2.bin.3",
+            "why": "c8ch2.s.u5.sort2.i11.why",
+            "tricky": true
+          },
+          {
+            "label": "c8ch2.s.u5.sort2.i12.label",
+            "bin": "c8ch2.s.u5.sort2.bin.3",
+            "why": "c8ch2.s.u5.sort2.i12.why",
+            "tricky": true
+          }
+        ]
+      },
+      "followUps": [
+        {
+          "question": "c8ch2.ask.c8ch2-u5-sort-2.fridge.q",
+          "answer": "c8ch2.ask.c8ch2-u5-sort-2.fridge.a"
+        }
+      ]
+    },
+    {
+      "id": "c8ch2-u5-challenge-3",
+      "type": "challenge",
+      "section": "s.u5",
+      "title": "c8ch2.a.c8ch2-u5-challenge-3.title",
+      "blurb": "c8ch2.a.c8ch2-u5-challenge-3.blurb",
+      "minutes": 10,
+      "sourceRef": {
+        "page": 26,
+        "section": "2.5"
+      },
+      "config": {
+        "mode": "pick",
+        "goal": "c8ch2.chal.pickle.goal",
+        "target": 300,
+        "unitLabel": "c8ch2.chal.pickle.unit",
+        "lowerIsBetter": false,
+        "start": 5,
+        "justify": true,
+        "options": [
+          {
+            "id": "salt",
+            "label": "c8ch2.chal.pickle.salt.label",
+            "effect": 120,
+            "because": "c8ch2.chal.pickle.salt.because",
+            "wrongBecause": "c8ch2.chal.pickle.salt.wrong"
+          },
+          {
+            "id": "oil",
+            "label": "c8ch2.chal.pickle.oil.label",
+            "effect": 100,
+            "because": "c8ch2.chal.pickle.oil.because",
+            "wrongBecause": "c8ch2.chal.pickle.oil.wrong"
+          },
+          {
+            "id": "jar",
+            "label": "c8ch2.chal.pickle.jar.label",
+            "effect": 60,
+            "because": "c8ch2.chal.pickle.jar.because",
+            "wrongBecause": "c8ch2.chal.pickle.jar.wrong"
+          },
+          {
+            "id": "dryspoon",
+            "label": "c8ch2.chal.pickle.dryspoon.label",
+            "effect": 30,
+            "because": "c8ch2.chal.pickle.dryspoon.because",
+            "wrongBecause": "c8ch2.chal.pickle.dryspoon.wrong"
+          },
+          {
+            "id": "wash",
+            "label": "c8ch2.chal.pickle.wash.label",
+            "effect": -40,
+            "because": "c8ch2.chal.pickle.wash.because",
+            "wrongBecause": "c8ch2.chal.pickle.wash.wrong"
+          },
+          {
+            "id": "lid",
+            "label": "c8ch2.chal.pickle.lid.label",
+            "effect": -50,
+            "because": "c8ch2.chal.pickle.lid.because",
+            "wrongBecause": "c8ch2.chal.pickle.lid.wrong"
+          }
+        ],
+        "debrief": "c8ch2.chal.pickle.debrief"
+      },
+      "followUps": [
+        {
+          "question": "c8ch2.ask.c8ch2-u5-challenge-3.numbers.q",
+          "answer": "c8ch2.ask.c8ch2-u5-challenge-3.numbers.a"
+        }
+      ]
+    },
+    {
+      "id": "c8ch2-u5-read-4",
+      "type": "explainer",
+      "section": "s.u5",
+      "title": "c8ch2.a.c8ch2-u5-read-4.title",
+      "minutes": 4,
+      "sourceRef": {
+        "page": 26,
+        "section": "2.5"
+      },
+      "config": {
+        "text": "c8ch2.s.u5.read4.text"
+      },
+      "followUps": [
+        {
+          "question": "c8ch2.ask.c8ch2-u5-read-4.whynotboil.q",
+          "answer": "c8ch2.ask.c8ch2-u5-read-4.whynotboil.a"
+        }
+      ]
+    },
+    {
+      "id": "c8ch2-u5-quiz-5",
+      "type": "quiz",
+      "section": "s.u5",
+      "title": "c8ch2.a.c8ch2-u5-quiz-5.title",
+      "minutes": 7,
+      "sourceRef": {
+        "page": 26,
+        "section": "2.5"
+      },
+      "breaks": [
+        "salt-sugar-for-taste",
+        "spoiling-is-just-age",
+        "all-microbes-harmful",
+        "fridge-kills-microbes",
+        "pasteurised-means-boiled"
+      ],
+      "config": {
+        "questions": [
+          {
+            "prompt": "c8ch2.s.u5.quiz.q0.prompt",
+            "options": [
+              {
+                "text": "c8ch2.s.u5.quiz.q0.o0",
+                "correct": true,
+                "feedback": "c8ch2.s.u5.quiz.q0.f0"
+              },
+              {
+                "text": "c8ch2.s.u5.quiz.q0.o1",
+                "correct": false,
+                "feedback": "c8ch2.s.u5.quiz.q0.f1",
+                "misconception": "salt-sugar-for-taste"
+              },
+              {
+                "text": "c8ch2.s.u5.quiz.q0.o2",
+                "correct": false,
+                "feedback": "c8ch2.s.u5.quiz.q0.f2",
+                "misconception": "spoiling-is-just-age"
+              },
+              {
+                "text": "c8ch2.s.u5.quiz.q0.o3",
+                "correct": false,
+                "feedback": "c8ch2.s.u5.quiz.q0.f3",
+                "misconception": "all-microbes-harmful"
+              }
+            ],
+            "askWhy": true,
+            "why": "c8ch2.s.u5.quiz.q0.why",
+            "group": "c8ch2.part.choose"
+          },
+          {
+            "prompt": "c8ch2.s.u5.quiz.q1.prompt",
+            "options": [
+              {
+                "text": "c8ch2.s.u5.quiz.q1.o0",
+                "correct": true,
+                "feedback": "c8ch2.s.u5.quiz.q1.f0"
+              },
+              {
+                "text": "c8ch2.s.u5.quiz.q1.o1",
+                "correct": false,
+                "feedback": "c8ch2.s.u5.quiz.q1.f1",
+                "misconception": "fridge-kills-microbes"
+              },
+              {
+                "text": "c8ch2.s.u5.quiz.q1.o2",
+                "correct": false,
+                "feedback": "c8ch2.s.u5.quiz.q1.f2",
+                "misconception": "spoiling-is-just-age"
+              },
+              {
+                "text": "c8ch2.s.u5.quiz.q1.o3",
+                "correct": false,
+                "feedback": "c8ch2.s.u5.quiz.q1.f3",
+                "misconception": "all-microbes-harmful"
+              }
+            ],
+            "askWhy": true,
+            "why": "c8ch2.s.u5.quiz.q1.why",
+            "group": "c8ch2.part.choose"
+          },
+          {
+            "prompt": "c8ch2.s.u5.quiz.q2.prompt",
+            "options": [
+              {
+                "text": "c8ch2.s.u5.quiz.q2.o0",
+                "correct": true,
+                "feedback": "c8ch2.s.u5.quiz.q2.f0"
+              },
+              {
+                "text": "c8ch2.s.u5.quiz.q2.o1",
+                "correct": false,
+                "feedback": "c8ch2.s.u5.quiz.q2.f1",
+                "misconception": "pasteurised-means-boiled"
+              },
+              {
+                "text": "c8ch2.s.u5.quiz.q2.o2",
+                "correct": false,
+                "feedback": "c8ch2.s.u5.quiz.q2.f2",
+                "misconception": "fridge-kills-microbes"
+              },
+              {
+                "text": "c8ch2.s.u5.quiz.q2.o3",
+                "correct": false,
+                "feedback": "c8ch2.s.u5.quiz.q2.f3",
+                "misconception": "salt-sugar-for-taste"
+              }
+            ],
+            "askWhy": true,
+            "why": "c8ch2.s.u5.quiz.q2.why",
+            "group": "c8ch2.part.choose"
+          },
+          {
+            "prompt": "c8ch2.s.u5.more.q0.prompt",
+            "answer": "c8ch2.s.u5.more.q0.answer",
+            "why": "c8ch2.s.u5.more.q0.why",
+            "group": "c8ch2.part.recall"
+          },
+          {
+            "prompt": "c8ch2.s.u5.more.q1.prompt",
+            "answer": "c8ch2.s.u5.more.q1.answer",
+            "why": "c8ch2.s.u5.more.q1.why",
+            "group": "c8ch2.part.recall"
+          },
+          {
+            "prompt": "c8ch2.s.u5.more.q2.prompt",
+            "answer": "c8ch2.s.u5.more.q2.answer",
+            "why": "c8ch2.s.u5.more.q2.why",
+            "group": "c8ch2.part.recall"
+          }
+        ]
+      }
+    },
+    {
+      "id": "c8ch2-u6-read-1",
+      "type": "explainer",
+      "section": "s.u6",
+      "title": "c8ch2.a.c8ch2-u6-read-1.title",
+      "minutes": 4,
+      "sourceRef": {
+        "page": 26,
+        "section": "2.6"
+      },
+      "config": {
+        "text": "c8ch2.s.u6.read1.text"
+      },
+      "followUps": [
+        {
+          "question": "c8ch2.ask.c8ch2-u6-read-1.farmers.q",
+          "answer": "c8ch2.ask.c8ch2-u6-read-1.farmers.a"
+        }
+      ]
+    },
+    {
+      "id": "c8ch2-u6-read-2",
+      "type": "explainer",
+      "section": "s.u6",
+      "title": "c8ch2.a.c8ch2-u6-read-2.title",
+      "minutes": 4,
+      "sourceRef": {
+        "page": 27,
+        "section": "2.7"
+      },
+      "config": {
+        "text": "c8ch2.s.u6.read2.text"
+      },
+      "followUps": [
+        {
+          "question": "c8ch2.ask.c8ch2-u6-read-2.lightning.q",
+          "answer": "c8ch2.ask.c8ch2-u6-read-2.lightning.a"
+        }
+      ]
+    },
+    {
+      "id": "c8ch2-u6-draw-3",
+      "type": "drawAlong",
+      "section": "s.u6",
+      "title": "c8ch2.a.c8ch2-u6-draw-3.title",
+      "blurb": "c8ch2.a.c8ch2-u6-draw-3.blurb",
+      "minutes": 12,
+      "sourceRef": {
+        "page": 27,
+        "section": "2.7",
+        "label": "Fig. 2.10"
+      },
+      "config": {
+        "caption": "c8ch2.ncycle.caption",
+        "ratio": 1.5625,
+        "viewBox": "0 0 1000 640",
+        "steps": [
+          {
+            "id": "air",
+            "label": "c8ch2.ncycle.air.label",
+            "instruction": "c8ch2.ncycle.air.do",
+            "does": "c8ch2.ncycle.air.does",
+            "shapes": [
+              {
+                "kind": "rect",
+                "x": 330,
+                "y": 20,
+                "w": 340,
+                "h": 90,
+                "tone": "accent3",
+                "filled": true
+              }
+            ]
+          },
+          {
+            "id": "lightning",
+            "label": "c8ch2.ncycle.lightning.label",
+            "instruction": "c8ch2.ncycle.lightning.do",
+            "does": "c8ch2.ncycle.lightning.does",
+            "shapes": [
+              {
+                "kind": "path",
+                "d": "M300 110 L245 200 L285 205 L215 320",
+                "tone": "accent1"
+              }
+            ]
+          },
+          {
+            "id": "fixers",
+            "label": "c8ch2.ncycle.fixers.label",
+            "instruction": "c8ch2.ncycle.fixers.do",
+            "does": "c8ch2.ncycle.fixers.does",
+            "shapes": [
+              {
+                "kind": "ellipse",
+                "x": 90,
+                "y": 470,
+                "w": 190,
+                "h": 110,
+                "tone": "accent2",
+                "filled": true
+              },
+              {
+                "kind": "path",
+                "d": "M380 110 L240 455 M240 455 L238 420 M240 455 L266 432",
+                "tone": "outline"
+              }
+            ]
+          },
+          {
+            "id": "soil",
+            "label": "c8ch2.ncycle.soil.label",
+            "instruction": "c8ch2.ncycle.soil.do",
+            "does": "c8ch2.ncycle.soil.does",
+            "shapes": [
+              {
+                "kind": "rect",
+                "x": 330,
+                "y": 545,
+                "w": 340,
+                "h": 80,
+                "tone": "muted",
+                "filled": true
+              },
+              {
+                "kind": "path",
+                "d": "M285 530 L328 572 M328 572 L300 568 M328 572 L322 545",
+                "tone": "outline"
+              }
+            ]
+          },
+          {
+            "id": "plant",
+            "label": "c8ch2.ncycle.plant.label",
+            "instruction": "c8ch2.ncycle.plant.do",
+            "does": "c8ch2.ncycle.plant.does",
+            "shapes": [
+              {
+                "kind": "line",
+                "x": 500,
+                "y": 545,
+                "w": 0,
+                "h": -230,
+                "tone": "accent2",
+                "strokeWidth": 6.0
+              },
+              {
+                "kind": "ellipse",
+                "x": 410,
+                "y": 320,
+                "w": 90,
+                "h": 44,
+                "tone": "accent2",
+                "filled": true
+              },
+              {
+                "kind": "ellipse",
+                "x": 500,
+                "y": 280,
+                "w": 90,
+                "h": 44,
+                "tone": "accent2",
+                "filled": true
+              }
+            ]
+          },
+          {
+            "id": "animal",
+            "label": "c8ch2.ncycle.animal.label",
+            "instruction": "c8ch2.ncycle.animal.do",
+            "does": "c8ch2.ncycle.animal.does",
+            "shapes": [
+              {
+                "kind": "ellipse",
+                "x": 700,
+                "y": 300,
+                "w": 170,
+                "h": 90,
+                "tone": "accent4",
+                "filled": true
+              },
+              {
+                "kind": "ellipse",
+                "x": 850,
+                "y": 270,
+                "w": 70,
+                "h": 56,
+                "tone": "accent4",
+                "filled": true
+              },
+              {
+                "kind": "path",
+                "d": "M590 310 L692 335 M692 335 L668 318 M692 335 L666 345",
+                "tone": "outline"
+              }
+            ]
+          },
+          {
+            "id": "decomposers",
+            "label": "c8ch2.ncycle.decomposers.label",
+            "instruction": "c8ch2.ncycle.decomposers.do",
+            "does": "c8ch2.ncycle.decomposers.does",
+            "shapes": [
+              {
+                "kind": "dots",
+                "x": 720,
+                "y": 455,
+                "w": 170,
+                "h": 70,
+                "tone": "outline",
+                "n": 14
+              },
+              {
+                "kind": "line",
+                "x": 785,
+                "y": 395,
+                "w": 0,
+                "h": 55,
+                "tone": "outline",
+                "strokeWidth": 4.0
+              },
+              {
+                "kind": "path",
+                "d": "M720 520 L672 570 M672 570 L680 545 M672 570 L698 563",
+                "tone": "outline"
+              }
+            ]
+          },
+          {
+            "id": "return",
+            "label": "c8ch2.ncycle.return.label",
+            "instruction": "c8ch2.ncycle.return.do",
+            "does": "c8ch2.ncycle.return.does",
+            "shapes": [
+              {
+                "kind": "path",
+                "d": "M672 590 C 985 560, 985 120, 672 70 M672 70 L700 58 M672 70 L696 88",
+                "tone": "accent3"
+              }
+            ]
+          }
+        ]
+      },
+      "followUps": [
+        {
+          "question": "c8ch2.ask.c8ch2-u6-draw-3.start.q",
+          "answer": "c8ch2.ask.c8ch2-u6-draw-3.start.a"
+        }
+      ]
+    },
+    {
+      "id": "c8ch2-u6-quiz-4",
+      "type": "quiz",
+      "section": "s.u6",
+      "title": "c8ch2.a.c8ch2-u6-quiz-4.title",
+      "minutes": 7,
+      "sourceRef": {
+        "page": 30,
+        "label": "Exercise 6"
+      },
+      "breaks": [
+        "plants-take-air-nitrogen",
+        "animals-breathe-nitrogen",
+        "nodules-are-disease",
+        "nitrogen-runs-out",
+        "decay-is-useless"
+      ],
+      "config": {
+        "questions": [
+          {
+            "prompt": "c8ch2.s.u6.quiz.q0.prompt",
+            "options": [
+              {
+                "text": "c8ch2.s.u6.quiz.q0.o0",
+                "correct": true,
+                "feedback": "c8ch2.s.u6.quiz.q0.f0"
+              },
+              {
+                "text": "c8ch2.s.u6.quiz.q0.o1",
+                "correct": false,
+                "feedback": "c8ch2.s.u6.quiz.q0.f1",
+                "misconception": "plants-take-air-nitrogen"
+              },
+              {
+                "text": "c8ch2.s.u6.quiz.q0.o2",
+                "correct": false,
+                "feedback": "c8ch2.s.u6.quiz.q0.f2",
+                "misconception": "animals-breathe-nitrogen"
+              },
+              {
+                "text": "c8ch2.s.u6.quiz.q0.o3",
+                "correct": false,
+                "feedback": "c8ch2.s.u6.quiz.q0.f3",
+                "misconception": "nodules-are-disease"
+              }
+            ],
+            "askWhy": true,
+            "why": "c8ch2.s.u6.quiz.q0.why",
+            "group": "c8ch2.part.choose"
+          },
+          {
+            "prompt": "c8ch2.s.u6.quiz.q1.prompt",
+            "options": [
+              {
+                "text": "c8ch2.s.u6.quiz.q1.o0",
+                "correct": true,
+                "feedback": "c8ch2.s.u6.quiz.q1.f0"
+              },
+              {
+                "text": "c8ch2.s.u6.quiz.q1.o1",
+                "correct": false,
+                "feedback": "c8ch2.s.u6.quiz.q1.f1",
+                "misconception": "nitrogen-runs-out"
+              },
+              {
+                "text": "c8ch2.s.u6.quiz.q1.o2",
+                "correct": false,
+                "feedback": "c8ch2.s.u6.quiz.q1.f2",
+                "misconception": "animals-breathe-nitrogen"
+              },
+              {
+                "text": "c8ch2.s.u6.quiz.q1.o3",
+                "correct": false,
+                "feedback": "c8ch2.s.u6.quiz.q1.f3",
+                "misconception": "decay-is-useless"
+              }
+            ],
+            "askWhy": true,
+            "why": "c8ch2.s.u6.quiz.q1.why",
+            "group": "c8ch2.part.choose"
+          },
+          {
+            "prompt": "c8ch2.s.u6.quiz.q2.prompt",
+            "options": [
+              {
+                "text": "c8ch2.s.u6.quiz.q2.o0",
+                "correct": true,
+                "feedback": "c8ch2.s.u6.quiz.q2.f0"
+              },
+              {
+                "text": "c8ch2.s.u6.quiz.q2.o1",
+                "correct": false,
+                "feedback": "c8ch2.s.u6.quiz.q2.f1",
+                "misconception": "animals-breathe-nitrogen"
+              },
+              {
+                "text": "c8ch2.s.u6.quiz.q2.o2",
+                "correct": false,
+                "feedback": "c8ch2.s.u6.quiz.q2.f2",
+                "misconception": "nodules-are-disease"
+              },
+              {
+                "text": "c8ch2.s.u6.quiz.q2.o3",
+                "correct": false,
+                "feedback": "c8ch2.s.u6.quiz.q2.f3",
+                "misconception": "plants-take-air-nitrogen"
+              }
+            ],
+            "group": "c8ch2.part.choose"
+          },
+          {
+            "prompt": "c8ch2.s.u6.more.q0.prompt",
+            "answer": "c8ch2.s.u6.more.q0.answer",
+            "why": "c8ch2.s.u6.more.q0.why",
+            "group": "c8ch2.part.recall"
+          },
+          {
+            "prompt": "c8ch2.s.u6.more.q1.prompt",
+            "answer": "c8ch2.s.u6.more.q1.answer",
+            "why": "c8ch2.s.u6.more.q1.why",
+            "group": "c8ch2.part.recall"
+          }
+        ]
+      }
+    },
+    {
+      "id": "c8ch2-make",
+      "type": "makeYourOwn",
+      "section": "s.u6",
+      "title": "c8ch2.a.c8ch2-make.title",
+      "minutes": 10,
+      "sourceRef": {
+        "page": 29,
+        "label": "Exercises"
+      },
+      "config": {
+        "tasks": [
+          {
+            "kind": "riddle",
+            "prompt": "c8ch2.make.t0.prompt",
+            "example": "c8ch2.make.t0.example",
+            "checklist": [
+              "c8ch2.make.t0.c0",
+              "c8ch2.make.t0.c1",
+              "c8ch2.make.t0.c2"
+            ]
+          },
+          {
+            "kind": "question",
+            "prompt": "c8ch2.make.t1.prompt",
+            "example": "c8ch2.make.t1.example",
+            "checklist": [
+              "c8ch2.make.t1.c0",
+              "c8ch2.make.t1.c1",
+              "c8ch2.make.t1.c2"
+            ]
+          },
+          {
+            "kind": "explain",
+            "prompt": "c8ch2.make.t2.prompt",
+            "checklist": [
+              "c8ch2.make.t2.c0",
+              "c8ch2.make.t2.c1",
+              "c8ch2.make.t2.c2"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "paths": [
+    {
+      "id": "guided",
+      "title": "c8ch2.path.guided.title",
+      "blurb": "c8ch2.path.guided.blurb",
+      "artifacts": [
+        "c8ch2-u1-read-1",
+        "c8ch2-u1-do-2",
+        "c8ch2-u1-sort-3",
+        "c8ch2-u1-read-4",
+        "c8ch2-u1-quiz-5",
+        "c8ch2-u2-read-1",
+        "c8ch2-u2-do-2",
+        "c8ch2-u2-do-3",
+        "c8ch2-u2-read-4",
+        "c8ch2-u2-quiz-5",
+        "c8ch2-u3-read-1",
+        "c8ch2-u3-read-2",
+        "c8ch2-u3-do-3",
+        "c8ch2-u3-sort-4",
+        "c8ch2-u3-quiz-5",
+        "c8ch2-u4-read-1",
+        "c8ch2-u4-read-2",
+        "c8ch2-u4-sort-3",
+        "c8ch2-u4-sort-4",
+        "c8ch2-u4-quiz-5",
+        "c8ch2-riddles",
+        "c8ch2-u5-read-1",
+        "c8ch2-u5-sort-2",
+        "c8ch2-u5-challenge-3",
+        "c8ch2-u5-read-4",
+        "c8ch2-u5-quiz-5",
+        "c8ch2-u6-read-1",
+        "c8ch2-u6-read-2",
+        "c8ch2-u6-draw-3",
+        "c8ch2-u6-quiz-4",
+        "c8ch2-make"
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "id": "microorganism",
+      "definition": "gloss.microorganism",
+      "seeAlso": [
+        "bacteria",
+        "virus"
+      ]
+    },
+    {
+      "id": "bacteria",
+      "definition": "gloss.bacteria",
+      "seeAlso": [
+        "microorganism"
+      ]
+    },
+    {
+      "id": "fungus",
+      "definition": "gloss.fungus",
+      "seeAlso": [
+        "microorganism"
+      ]
+    },
+    {
+      "id": "protozoa",
+      "definition": "gloss.protozoa",
+      "seeAlso": [
+        "microorganism"
+      ]
+    },
+    {
+      "id": "algae",
+      "definition": "gloss.algae",
+      "seeAlso": [
+        "microorganism"
+      ]
+    },
+    {
+      "id": "virus",
+      "definition": "gloss.virus",
+      "seeAlso": [
+        "microorganism"
+      ]
+    },
+    {
+      "id": "fermentation",
+      "definition": "gloss.fermentation",
+      "seeAlso": [
+        "microorganism"
+      ]
+    },
+    {
+      "id": "antibiotic",
+      "definition": "gloss.antibiotic",
+      "seeAlso": [
+        "pathogen"
+      ]
+    },
+    {
+      "id": "vaccine",
+      "definition": "gloss.vaccine",
+      "seeAlso": [
+        "antibody"
+      ]
+    },
+    {
+      "id": "antibody",
+      "definition": "gloss.antibody",
+      "seeAlso": [
+        "vaccine"
+      ]
+    },
+    {
+      "id": "pathogen",
+      "definition": "gloss.pathogen",
+      "seeAlso": [
+        "communicable-disease"
+      ]
+    },
+    {
+      "id": "communicable-disease",
+      "definition": "gloss.communicable-disease",
+      "seeAlso": [
+        "pathogen",
+        "carrier"
+      ]
+    },
+    {
+      "id": "carrier",
+      "definition": "gloss.carrier",
+      "seeAlso": [
+        "pathogen"
+      ]
+    },
+    {
+      "id": "preservative",
+      "definition": "gloss.preservative",
+      "seeAlso": [
+        "pasteurisation"
+      ]
+    },
+    {
+      "id": "pasteurisation",
+      "definition": "gloss.pasteurisation",
+      "seeAlso": [
+        "preservative"
+      ]
+    },
+    {
+      "id": "nitrogen-fixation",
+      "definition": "gloss.nitrogen-fixation",
+      "seeAlso": [
+        "root-nodule"
+      ]
+    },
+    {
+      "id": "root-nodule",
+      "definition": "gloss.root-nodule",
+      "seeAlso": [
+        "nitrogen-fixation"
+      ]
+    },
+    {
+      "id": "decompose",
+      "definition": "gloss.decompose",
+      "seeAlso": [
+        "microorganism"
+      ],
+      "hard": false
+    },
+    {
+      "id": "symbiotic",
+      "definition": "gloss.symbiotic",
+      "seeAlso": [
+        "root-nodule"
+      ],
+      "hard": false
+    }
+  ]
+}

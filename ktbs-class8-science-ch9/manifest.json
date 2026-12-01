@@ -1,0 +1,46 @@
+{
+  "format": "paath/1",
+  "id": "ktbs.class8.science.ch9",
+  "version": "1.0.0",
+  "title": "Friction",
+  "blurb": "Why does a rolling ball stop by itself, and why can nobody walk on a banana peel?",
+  "subject": "Science",
+  "level": "Class 8",
+  "source": "Karnataka Textbook Society, Part 1",
+  "textbook": {
+    "title": "Class 8 Science Part 1",
+    "chapter": 9,
+    "firstPage": 72,
+    "lastPage": 82,
+    "publisher": "Karnataka Textbook Society",
+    "edition": "Revised 2022"
+  },
+  "author": {
+    "name": "Paathshaala",
+    "url": "https://paathshaala.org"
+  },
+  "licence": "CC-BY-4.0",
+  "languages": [
+    "en",
+    "kn",
+    "hi"
+  ],
+  "defaultLanguage": "en",
+  "estimatedMinutes": 262,
+  "requires": {
+    "minPlayer": 2,
+    "artifactTypes": [
+      "challenge",
+      "classifyTree",
+      "drawAlong",
+      "experiment",
+      "explainer",
+      "lab",
+      "makeYourOwn",
+      "motionLab",
+      "quiz",
+      "riddle",
+      "sortBins"
+    ]
+  }
+}

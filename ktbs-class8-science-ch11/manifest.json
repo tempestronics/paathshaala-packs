@@ -1,0 +1,43 @@
+{
+  "format": "paath/1",
+  "id": "ktbs.class8.science.ch11",
+  "version": "1.0.0",
+  "title": "Chemical Effects of Electric Current",
+  "blurb": "Why should you never touch a switch with wet hands, and how does a cheap tap end up wearing a coat of shiny chromium?",
+  "subject": "Science",
+  "level": "Class 8",
+  "source": "Karnataka Textbook Society, Part 2",
+  "textbook": {
+    "title": "Class 8 Science Part 2",
+    "chapter": 11,
+    "firstPage": 56,
+    "lastPage": 67,
+    "publisher": "Karnataka Textbook Society",
+    "edition": "Revised 2022"
+  },
+  "author": {
+    "name": "Paathshaala",
+    "url": "https://paathshaala.org"
+  },
+  "licence": "CC-BY-4.0",
+  "languages": [
+    "en",
+    "kn",
+    "hi"
+  ],
+  "defaultLanguage": "en",
+  "estimatedMinutes": 241,
+  "requires": {
+    "minPlayer": 2,
+    "artifactTypes": [
+      "challenge",
+      "experiment",
+      "explainer",
+      "lab",
+      "makeYourOwn",
+      "quiz",
+      "riddle",
+      "sortBins"
+    ]
+  }
+}

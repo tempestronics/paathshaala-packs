@@ -1,0 +1,2491 @@
+{
+  "sections": [
+    {
+      "id": "s.u1",
+      "title": "c8ch6.s.u1.title",
+      "blurb": "c8ch6.s.u1.blurb",
+      "recap": [
+        {
+          "ask": "c8ch6.recap.s.u1.q1.ask",
+          "answer": "c8ch6.recap.s.u1.q1.answer",
+          "listenFor": "c8ch6.recap.s.u1.q1.listenFor",
+          "sourceRef": {
+            "page": 24,
+            "label": "Exercise 1"
+          }
+        },
+        {
+          "ask": "c8ch6.recap.s.u1.q2.ask",
+          "answer": "c8ch6.recap.s.u1.q2.answer",
+          "listenFor": "c8ch6.recap.s.u1.q2.listenFor",
+          "sourceRef": {
+            "page": 14,
+            "section": "6.1"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s.u2",
+      "title": "c8ch6.s.u2.title",
+      "blurb": "c8ch6.s.u2.blurb",
+      "recap": [
+        {
+          "ask": "c8ch6.recap.s.u2.q1.ask",
+          "answer": "c8ch6.recap.s.u2.q1.answer",
+          "listenFor": "c8ch6.recap.s.u2.q1.listenFor",
+          "sourceRef": {
+            "page": 15,
+            "section": "6.2"
+          }
+        },
+        {
+          "ask": "c8ch6.recap.s.u2.q2.ask",
+          "answer": "c8ch6.recap.s.u2.q2.answer",
+          "listenFor": "c8ch6.recap.s.u2.q2.listenFor",
+          "sourceRef": {
+            "page": 24,
+            "label": "Exercise 4"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s.u3",
+      "title": "c8ch6.s.u3.title",
+      "blurb": "c8ch6.s.u3.blurb",
+      "recap": [
+        {
+          "ask": "c8ch6.recap.s.u3.q1.ask",
+          "answer": "c8ch6.recap.s.u3.q1.answer",
+          "listenFor": "c8ch6.recap.s.u3.q1.listenFor",
+          "sourceRef": {
+            "page": 24,
+            "label": "Exercise 2"
+          }
+        },
+        {
+          "ask": "c8ch6.recap.s.u3.q2.ask",
+          "answer": "c8ch6.recap.s.u3.q2.answer",
+          "listenFor": "c8ch6.recap.s.u3.q2.listenFor",
+          "sourceRef": {
+            "page": 24,
+            "label": "Exercise 9"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s.u4",
+      "title": "c8ch6.s.u4.title",
+      "blurb": "c8ch6.s.u4.blurb",
+      "recap": [
+        {
+          "ask": "c8ch6.recap.s.u4.q1.ask",
+          "answer": "c8ch6.recap.s.u4.q1.answer",
+          "listenFor": "c8ch6.recap.s.u4.q1.listenFor",
+          "sourceRef": {
+            "page": 24,
+            "label": "Exercise 5"
+          }
+        },
+        {
+          "ask": "c8ch6.recap.s.u4.q2.ask",
+          "answer": "c8ch6.recap.s.u4.q2.answer",
+          "listenFor": "c8ch6.recap.s.u4.q2.listenFor",
+          "sourceRef": {
+            "page": 19,
+            "section": "6.2"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s.u5",
+      "title": "c8ch6.s.u5.title",
+      "blurb": "c8ch6.s.u5.blurb",
+      "recap": [
+        {
+          "ask": "c8ch6.recap.s.u5.q1.ask",
+          "answer": "c8ch6.recap.s.u5.q1.answer",
+          "listenFor": "c8ch6.recap.s.u5.q1.listenFor",
+          "sourceRef": {
+            "page": 24,
+            "label": "Exercise 8"
+          }
+        },
+        {
+          "ask": "c8ch6.recap.s.u5.q2.ask",
+          "answer": "c8ch6.recap.s.u5.q2.answer",
+          "listenFor": "c8ch6.recap.s.u5.q2.listenFor",
+          "sourceRef": {
+            "page": 19,
+            "section": "6.2",
+            "label": "Activity 6.2"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s.u6",
+      "title": "c8ch6.s.u6.title",
+      "blurb": "c8ch6.s.u6.blurb",
+      "recap": [
+        {
+          "ask": "c8ch6.recap.s.u6.q1.ask",
+          "answer": "c8ch6.recap.s.u6.q1.answer",
+          "listenFor": "c8ch6.recap.s.u6.q1.listenFor",
+          "sourceRef": {
+            "page": 24,
+            "label": "Exercise 6"
+          }
+        },
+        {
+          "ask": "c8ch6.recap.s.u6.q2.ask",
+          "answer": "c8ch6.recap.s.u6.q2.answer",
+          "listenFor": "c8ch6.recap.s.u6.q2.listenFor",
+          "sourceRef": {
+            "page": 22,
+            "section": "6.3"
+          }
+        }
+      ]
+    }
+  ],
+  "trees": [
+    {
+      "id": "begin",
+      "root": "parents",
+      "nodes": [
+        {
+          "id": "parents",
+          "label": "c8ch6.tree.parents.label",
+          "question": "c8ch6.tree.parents.q",
+          "options": [
+            {
+              "label": "c8ch6.tree.parents.o0",
+              "goes": "asexual"
+            },
+            {
+              "label": "c8ch6.tree.parents.o1",
+              "goes": "sexual"
+            }
+          ]
+        },
+        {
+          "id": "asexual",
+          "label": "c8ch6.tree.asexual.label",
+          "question": "c8ch6.tree.asexual.q",
+          "options": [
+            {
+              "label": "c8ch6.tree.asexual.o0",
+              "goes": "budding"
+            },
+            {
+              "label": "c8ch6.tree.asexual.o1",
+              "goes": "fission"
+            }
+          ]
+        },
+        {
+          "id": "sexual",
+          "label": "c8ch6.tree.sexual.label",
+          "question": "c8ch6.tree.sexual.q",
+          "options": [
+            {
+              "label": "c8ch6.tree.sexual.o0",
+              "goes": "external"
+            },
+            {
+              "label": "c8ch6.tree.sexual.o1",
+              "goes": "internal"
+            }
+          ]
+        },
+        {
+          "id": "internal",
+          "label": "c8ch6.tree.internal.label",
+          "question": "c8ch6.tree.internal.q",
+          "options": [
+            {
+              "label": "c8ch6.tree.internal.o0",
+              "goes": "intovi"
+            },
+            {
+              "label": "c8ch6.tree.internal.o1",
+              "goes": "intvivi"
+            }
+          ]
+        },
+        {
+          "id": "budding",
+          "label": "c8ch6.tree.budding.label"
+        },
+        {
+          "id": "fission",
+          "label": "c8ch6.tree.fission.label"
+        },
+        {
+          "id": "external",
+          "label": "c8ch6.tree.external.label"
+        },
+        {
+          "id": "intovi",
+          "label": "c8ch6.tree.intovi.label"
+        },
+        {
+          "id": "intvivi",
+          "label": "c8ch6.tree.intvivi.label"
+        }
+      ]
+    }
+  ],
+  "misconceptions": [
+    {
+      "id": "reproduction-keeps-individual-alive",
+      "statement": "c8ch6.mis.reproduction-keeps-individual-alive.statement",
+      "correction": "c8ch6.mis.reproduction-keeps-individual-alive.correction"
+    },
+    {
+      "id": "modes-are-eggs-or-birth",
+      "statement": "c8ch6.mis.modes-are-eggs-or-birth.statement",
+      "correction": "c8ch6.mis.modes-are-eggs-or-birth.correction"
+    },
+    {
+      "id": "asexual-only-plants",
+      "statement": "c8ch6.mis.asexual-only-plants.statement",
+      "correction": "c8ch6.mis.asexual-only-plants.correction"
+    },
+    {
+      "id": "gamete-is-many-cells",
+      "statement": "c8ch6.mis.gamete-is-many-cells.statement",
+      "correction": "c8ch6.mis.gamete-is-many-cells.correction"
+    },
+    {
+      "id": "organ-jobs-mixed",
+      "statement": "c8ch6.mis.organ-jobs-mixed.statement",
+      "correction": "c8ch6.mis.organ-jobs-mixed.correction"
+    },
+    {
+      "id": "zygote-two-nuclei",
+      "statement": "c8ch6.mis.zygote-two-nuclei.statement",
+      "correction": "c8ch6.mis.zygote-two-nuclei.correction"
+    },
+    {
+      "id": "all-sperms-fuse",
+      "statement": "c8ch6.mis.all-sperms-fuse.statement",
+      "correction": "c8ch6.mis.all-sperms-fuse.correction"
+    },
+    {
+      "id": "egg-laying-means-external",
+      "statement": "c8ch6.mis.egg-laying-means-external.statement",
+      "correction": "c8ch6.mis.egg-laying-means-external.correction"
+    },
+    {
+      "id": "every-egg-becomes-young",
+      "statement": "c8ch6.mis.every-egg-becomes-young.statement",
+      "correction": "c8ch6.mis.every-egg-becomes-young.correction"
+    },
+    {
+      "id": "test-tube-baby-grows-in-tube",
+      "statement": "c8ch6.mis.test-tube-baby-grows-in-tube.statement",
+      "correction": "c8ch6.mis.test-tube-baby-grows-in-tube.correction"
+    },
+    {
+      "id": "inherit-from-mother-only",
+      "statement": "c8ch6.mis.inherit-from-mother-only.statement",
+      "correction": "c8ch6.mis.inherit-from-mother-only.correction"
+    },
+    {
+      "id": "laid-egg-is-one-cell",
+      "statement": "c8ch6.mis.laid-egg-is-one-cell.statement",
+      "correction": "c8ch6.mis.laid-egg-is-one-cell.correction"
+    },
+    {
+      "id": "baby-forms-at-once",
+      "statement": "c8ch6.mis.baby-forms-at-once.statement",
+      "correction": "c8ch6.mis.baby-forms-at-once.correction"
+    },
+    {
+      "id": "embryo-is-single-cell",
+      "statement": "c8ch6.mis.embryo-is-single-cell.statement",
+      "correction": "c8ch6.mis.embryo-is-single-cell.correction"
+    },
+    {
+      "id": "water-means-eggs",
+      "statement": "c8ch6.mis.water-means-eggs.statement",
+      "correction": "c8ch6.mis.water-means-eggs.correction"
+    },
+    {
+      "id": "oviparous-means-birth",
+      "statement": "c8ch6.mis.oviparous-means-birth.statement",
+      "correction": "c8ch6.mis.oviparous-means-birth.correction"
+    },
+    {
+      "id": "humans-metamorphose",
+      "statement": "c8ch6.mis.humans-metamorphose.statement",
+      "correction": "c8ch6.mis.humans-metamorphose.correction"
+    },
+    {
+      "id": "tadpole-is-different-animal",
+      "statement": "c8ch6.mis.tadpole-is-different-animal.statement",
+      "correction": "c8ch6.mis.tadpole-is-different-animal.correction"
+    },
+    {
+      "id": "young-always-look-like-adults",
+      "statement": "c8ch6.mis.young-always-look-like-adults.statement",
+      "correction": "c8ch6.mis.young-always-look-like-adults.correction"
+    },
+    {
+      "id": "amoeba-buds",
+      "statement": "c8ch6.mis.amoeba-buds.statement",
+      "correction": "c8ch6.mis.amoeba-buds.correction"
+    },
+    {
+      "id": "asexual-needs-fertilisation",
+      "statement": "c8ch6.mis.asexual-needs-fertilisation.statement",
+      "correction": "c8ch6.mis.asexual-needs-fertilisation.correction"
+    },
+    {
+      "id": "bud-is-injury",
+      "statement": "c8ch6.mis.bud-is-injury.statement",
+      "correction": "c8ch6.mis.bud-is-injury.correction"
+    },
+    {
+      "id": "clone-looks-like-birth-mother",
+      "statement": "c8ch6.mis.clone-looks-like-birth-mother.statement",
+      "correction": "c8ch6.mis.clone-looks-like-birth-mother.correction"
+    }
+  ],
+  "artifacts": [
+    {
+      "id": "c8ch6-u1-read-1",
+      "type": "explainer",
+      "section": "s.u1",
+      "title": "c8ch6.a.c8ch6-u1-read-1.title",
+      "minutes": 4,
+      "sourceRef": {
+        "page": 14,
+        "section": "6.1"
+      },
+      "config": {
+        "text": "c8ch6.u1.read1.text"
+      },
+      "followUps": [
+        {
+          "question": "c8ch6.ask.c8ch6-u1-read-1.mule.q",
+          "answer": "c8ch6.ask.c8ch6-u1-read-1.mule.a"
+        }
+      ]
+    },
+    {
+      "id": "c8ch6-u1-sort-2",
+      "type": "sortBins",
+      "section": "s.u1",
+      "title": "c8ch6.a.c8ch6-u1-sort-2.title",
+      "blurb": "c8ch6.a.c8ch6-u1-sort-2.blurb",
+      "minutes": 6,
+      "sourceRef": {
+        "page": 14,
+        "section": "6.1"
+      },
+      "config": {
+        "bins": [
+          "c8ch6.u1.sort.bin.0",
+          "c8ch6.u1.sort.bin.1"
+        ],
+        "items": [
+          {
+            "label": "c8ch6.u1.sort.i0.label",
+            "bin": "c8ch6.u1.sort.bin.0",
+            "why": "c8ch6.u1.sort.i0.why"
+          },
+          {
+            "label": "c8ch6.u1.sort.i1.label",
+            "bin": "c8ch6.u1.sort.bin.0",
+            "why": "c8ch6.u1.sort.i1.why"
+          },
+          {
+            "label": "c8ch6.u1.sort.i2.label",
+            "bin": "c8ch6.u1.sort.bin.0",
+            "why": "c8ch6.u1.sort.i2.why"
+          },
+          {
+            "label": "c8ch6.u1.sort.i3.label",
+            "bin": "c8ch6.u1.sort.bin.0",
+            "why": "c8ch6.u1.sort.i3.why"
+          },
+          {
+            "label": "c8ch6.u1.sort.i4.label",
+            "bin": "c8ch6.u1.sort.bin.0",
+            "why": "c8ch6.u1.sort.i4.why"
+          },
+          {
+            "label": "c8ch6.u1.sort.i5.label",
+            "bin": "c8ch6.u1.sort.bin.1",
+            "why": "c8ch6.u1.sort.i5.why"
+          },
+          {
+            "label": "c8ch6.u1.sort.i6.label",
+            "bin": "c8ch6.u1.sort.bin.1",
+            "why": "c8ch6.u1.sort.i6.why"
+          },
+          {
+            "label": "c8ch6.u1.sort.i7.label",
+            "bin": "c8ch6.u1.sort.bin.1",
+            "why": "c8ch6.u1.sort.i7.why"
+          },
+          {
+            "label": "c8ch6.u1.sort.i8.label",
+            "bin": "c8ch6.u1.sort.bin.1",
+            "why": "c8ch6.u1.sort.i8.why",
+            "tricky": true
+          },
+          {
+            "label": "c8ch6.u1.sort.i9.label",
+            "bin": "c8ch6.u1.sort.bin.0",
+            "why": "c8ch6.u1.sort.i9.why",
+            "tricky": true
+          },
+          {
+            "label": "c8ch6.u1.sort.i10.label",
+            "bin": "c8ch6.u1.sort.bin.1",
+            "why": "c8ch6.u1.sort.i10.why",
+            "tricky": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "c8ch6-u1-quiz-3",
+      "type": "quiz",
+      "section": "s.u1",
+      "title": "c8ch6.a.c8ch6-u1-quiz-3.title",
+      "minutes": 5,
+      "sourceRef": {
+        "page": 24,
+        "label": "Exercise 1"
+      },
+      "breaks": [
+        "reproduction-keeps-individual-alive",
+        "modes-are-eggs-or-birth",
+        "asexual-only-plants"
+      ],
+      "config": {
+        "questions": [
+          {
+            "prompt": "c8ch6.u1.quiz.q0.prompt",
+            "options": [
+              {
+                "text": "c8ch6.u1.quiz.q0.o0",
+                "correct": false,
+                "feedback": "c8ch6.u1.quiz.q0.f0",
+                "misconception": "reproduction-keeps-individual-alive"
+              },
+              {
+                "text": "c8ch6.u1.quiz.q0.o1",
+                "correct": true,
+                "feedback": "c8ch6.u1.quiz.q0.f1"
+              },
+              {
+                "text": "c8ch6.u1.quiz.q0.o2",
+                "correct": false,
+                "feedback": "c8ch6.u1.quiz.q0.f2",
+                "misconception": "reproduction-keeps-individual-alive"
+              }
+            ],
+            "askWhy": true,
+            "why": "c8ch6.u1.quiz.q0.why",
+            "group": "c8ch6.part.choose"
+          },
+          {
+            "prompt": "c8ch6.u1.quiz.q1.prompt",
+            "options": [
+              {
+                "text": "c8ch6.u1.quiz.q1.o0",
+                "correct": true,
+                "feedback": "c8ch6.u1.quiz.q1.f0"
+              },
+              {
+                "text": "c8ch6.u1.quiz.q1.o1",
+                "correct": false,
+                "feedback": "c8ch6.u1.quiz.q1.f1",
+                "misconception": "modes-are-eggs-or-birth"
+              },
+              {
+                "text": "c8ch6.u1.quiz.q1.o2",
+                "correct": false,
+                "feedback": "c8ch6.u1.quiz.q1.f2",
+                "misconception": "asexual-only-plants"
+              }
+            ],
+            "group": "c8ch6.part.choose"
+          },
+          {
+            "prompt": "c8ch6.u1.quiz.q2.prompt",
+            "answer": "c8ch6.u1.quiz.q2.answer",
+            "why": "c8ch6.u1.quiz.q2.why",
+            "group": "c8ch6.part.recall"
+          },
+          {
+            "prompt": "c8ch6.u1.quiz.q3.prompt",
+            "answer": "c8ch6.u1.quiz.q3.answer",
+            "why": "c8ch6.u1.quiz.q3.why",
+            "group": "c8ch6.part.recall"
+          }
+        ],
+        "shuffleOptions": true,
+        "shuffleQuestions": true,
+        "pick": null
+      }
+    },
+    {
+      "id": "c8ch6-u2-read-1",
+      "type": "explainer",
+      "section": "s.u2",
+      "title": "c8ch6.a.c8ch6-u2-read-1.title",
+      "minutes": 5,
+      "sourceRef": {
+        "page": 15,
+        "section": "6.2"
+      },
+      "config": {
+        "text": "c8ch6.u2.read1.text"
+      }
+    },
+    {
+      "id": "c8ch6-u2-draw-2",
+      "type": "drawAlong",
+      "section": "s.u2",
+      "title": "c8ch6.a.c8ch6-u2-draw-2.title",
+      "blurb": "c8ch6.a.c8ch6-u2-draw-2.blurb",
+      "minutes": 8,
+      "sourceRef": {
+        "page": 15,
+        "section": "6.2",
+        "label": "Fig. 6.2"
+      },
+      "config": {
+        "caption": "c8ch6.u2.sperm.caption",
+        "ratio": 2.0,
+        "viewBox": "0 0 1000 500",
+        "steps": [
+          {
+            "id": "head",
+            "label": "c8ch6.u2.sperm.head.label",
+            "instruction": "c8ch6.u2.sperm.head.do",
+            "does": "c8ch6.u2.sperm.head.does",
+            "shapes": [
+              {
+                "kind": "ellipse",
+                "x": 90.0,
+                "y": 160.0,
+                "w": 230,
+                "h": 180,
+                "tone": "accent3",
+                "filled": true
+              }
+            ]
+          },
+          {
+            "id": "nucleus",
+            "label": "c8ch6.u2.sperm.nucleus.label",
+            "instruction": "c8ch6.u2.sperm.nucleus.do",
+            "does": "c8ch6.u2.sperm.nucleus.does",
+            "shapes": [
+              {
+                "kind": "ellipse",
+                "x": 130.0,
+                "y": 195.0,
+                "w": 150,
+                "h": 110,
+                "tone": "accent4",
+                "filled": true
+              }
+            ]
+          },
+          {
+            "id": "middle",
+            "label": "c8ch6.u2.sperm.middle.label",
+            "instruction": "c8ch6.u2.sperm.middle.do",
+            "does": "c8ch6.u2.sperm.middle.does",
+            "shapes": [
+              {
+                "kind": "rect",
+                "x": 320.0,
+                "y": 215.0,
+                "w": 150,
+                "h": 70,
+                "tone": "accent2",
+                "filled": true
+              }
+            ]
+          },
+          {
+            "id": "tail",
+            "label": "c8ch6.u2.sperm.tail.label",
+            "instruction": "c8ch6.u2.sperm.tail.do",
+            "does": "c8ch6.u2.sperm.tail.does",
+            "shapes": [
+              {
+                "kind": "path",
+                "d": "M470 250 C530 170 590 330 650 250 C710 170 770 330 830 250 C870 200 910 290 950 250",
+                "tone": "outline"
+              }
+            ]
+          }
+        ]
+      },
+      "followUps": [
+        {
+          "question": "c8ch6.ask.c8ch6-u2-draw-2.millions.q",
+          "answer": "c8ch6.ask.c8ch6-u2-draw-2.millions.a"
+        }
+      ]
+    },
+    {
+      "id": "c8ch6-u2-sort-3",
+      "type": "sortBins",
+      "section": "s.u2",
+      "title": "c8ch6.a.c8ch6-u2-sort-3.title",
+      "blurb": "c8ch6.a.c8ch6-u2-sort-3.blurb",
+      "minutes": 6,
+      "sourceRef": {
+        "page": 15,
+        "section": "6.2"
+      },
+      "config": {
+        "bins": [
+          "c8ch6.u2.sort.bin.0",
+          "c8ch6.u2.sort.bin.1"
+        ],
+        "items": [
+          {
+            "label": "c8ch6.u2.sort.i0.label",
+            "bin": "c8ch6.u2.sort.bin.0",
+            "why": "c8ch6.u2.sort.i0.why"
+          },
+          {
+            "label": "c8ch6.u2.sort.i1.label",
+            "bin": "c8ch6.u2.sort.bin.0",
+            "why": "c8ch6.u2.sort.i1.why"
+          },
+          {
+            "label": "c8ch6.u2.sort.i2.label",
+            "bin": "c8ch6.u2.sort.bin.0",
+            "why": "c8ch6.u2.sort.i2.why"
+          },
+          {
+            "label": "c8ch6.u2.sort.i3.label",
+            "bin": "c8ch6.u2.sort.bin.0",
+            "why": "c8ch6.u2.sort.i3.why"
+          },
+          {
+            "label": "c8ch6.u2.sort.i4.label",
+            "bin": "c8ch6.u2.sort.bin.1",
+            "why": "c8ch6.u2.sort.i4.why"
+          },
+          {
+            "label": "c8ch6.u2.sort.i5.label",
+            "bin": "c8ch6.u2.sort.bin.1",
+            "why": "c8ch6.u2.sort.i5.why"
+          },
+          {
+            "label": "c8ch6.u2.sort.i6.label",
+            "bin": "c8ch6.u2.sort.bin.1",
+            "why": "c8ch6.u2.sort.i6.why",
+            "tricky": true
+          },
+          {
+            "label": "c8ch6.u2.sort.i7.label",
+            "bin": "c8ch6.u2.sort.bin.1",
+            "why": "c8ch6.u2.sort.i7.why"
+          },
+          {
+            "label": "c8ch6.u2.sort.i8.label",
+            "bin": "c8ch6.u2.sort.bin.1",
+            "why": "c8ch6.u2.sort.i8.why"
+          },
+          {
+            "label": "c8ch6.u2.sort.i9.label",
+            "bin": "c8ch6.u2.sort.bin.0",
+            "why": "c8ch6.u2.sort.i9.why",
+            "tricky": true
+          },
+          {
+            "label": "c8ch6.u2.sort.i10.label",
+            "bin": "c8ch6.u2.sort.bin.0",
+            "why": "c8ch6.u2.sort.i10.why",
+            "tricky": true
+          },
+          {
+            "label": "c8ch6.u2.sort.i11.label",
+            "bin": "c8ch6.u2.sort.bin.1",
+            "why": "c8ch6.u2.sort.i11.why"
+          }
+        ]
+      }
+    },
+    {
+      "id": "c8ch6-u2-quiz-4",
+      "type": "quiz",
+      "section": "s.u2",
+      "title": "c8ch6.a.c8ch6-u2-quiz-4.title",
+      "minutes": 6,
+      "sourceRef": {
+        "page": 15,
+        "label": "Exercise 4"
+      },
+      "breaks": [
+        "gamete-is-many-cells",
+        "organ-jobs-mixed"
+      ],
+      "config": {
+        "questions": [
+          {
+            "prompt": "c8ch6.u2.quiz.q0.prompt",
+            "options": [
+              {
+                "text": "c8ch6.u2.quiz.q0.o0",
+                "correct": true,
+                "feedback": "c8ch6.u2.quiz.q0.f0"
+              },
+              {
+                "text": "c8ch6.u2.quiz.q0.o1",
+                "correct": false,
+                "feedback": "c8ch6.u2.quiz.q0.f1",
+                "misconception": "gamete-is-many-cells"
+              },
+              {
+                "text": "c8ch6.u2.quiz.q0.o2",
+                "correct": false,
+                "feedback": "c8ch6.u2.quiz.q0.f2",
+                "misconception": "gamete-is-many-cells"
+              }
+            ],
+            "askWhy": true,
+            "why": "c8ch6.u2.quiz.q0.why",
+            "group": "c8ch6.part.choose"
+          },
+          {
+            "prompt": "c8ch6.u2.quiz.q1.prompt",
+            "options": [
+              {
+                "text": "c8ch6.u2.quiz.q1.o0",
+                "correct": true,
+                "feedback": "c8ch6.u2.quiz.q1.f0"
+              },
+              {
+                "text": "c8ch6.u2.quiz.q1.o1",
+                "correct": false,
+                "feedback": "c8ch6.u2.quiz.q1.f1",
+                "misconception": "gamete-is-many-cells"
+              },
+              {
+                "text": "c8ch6.u2.quiz.q1.o2",
+                "correct": false,
+                "feedback": "c8ch6.u2.quiz.q1.f2",
+                "misconception": "gamete-is-many-cells"
+              }
+            ],
+            "askWhy": true,
+            "why": "c8ch6.u2.quiz.q1.why",
+            "group": "c8ch6.part.choose"
+          },
+          {
+            "prompt": "c8ch6.u2.quiz.q2.prompt",
+            "options": [
+              {
+                "text": "c8ch6.u2.quiz.q2.o0",
+                "correct": true,
+                "feedback": "c8ch6.u2.quiz.q2.f0"
+              },
+              {
+                "text": "c8ch6.u2.quiz.q2.o1",
+                "correct": false,
+                "feedback": "c8ch6.u2.quiz.q2.f1",
+                "misconception": "organ-jobs-mixed"
+              },
+              {
+                "text": "c8ch6.u2.quiz.q2.o2",
+                "correct": false,
+                "feedback": "c8ch6.u2.quiz.q2.f2",
+                "misconception": "organ-jobs-mixed"
+              }
+            ],
+            "group": "c8ch6.part.choose"
+          },
+          {
+            "prompt": "c8ch6.u2.quiz.q3.prompt",
+            "answer": "c8ch6.u2.quiz.q3.answer",
+            "why": "c8ch6.u2.quiz.q3.why",
+            "group": "c8ch6.part.recall"
+          },
+          {
+            "prompt": "c8ch6.u2.quiz.q4.prompt",
+            "answer": "c8ch6.u2.quiz.q4.answer",
+            "why": "c8ch6.u2.quiz.q4.why",
+            "group": "c8ch6.part.recall"
+          }
+        ],
+        "shuffleOptions": true,
+        "shuffleQuestions": true,
+        "pick": null
+      }
+    },
+    {
+      "id": "c8ch6-u3-read-1",
+      "type": "explainer",
+      "section": "s.u3",
+      "title": "c8ch6.a.c8ch6-u3-read-1.title",
+      "minutes": 4,
+      "sourceRef": {
+        "page": 16,
+        "section": "6.2"
+      },
+      "config": {
+        "text": "c8ch6.u3.read1.text"
+      },
+      "followUps": [
+        {
+          "question": "c8ch6.ask.c8ch6-u3-read-1.ivf.q",
+          "answer": "c8ch6.ask.c8ch6-u3-read-1.ivf.a"
+        }
+      ]
+    },
+    {
+      "id": "c8ch6-u3-read-2",
+      "type": "explainer",
+      "section": "s.u3",
+      "title": "c8ch6.a.c8ch6-u3-read-2.title",
+      "minutes": 4,
+      "sourceRef": {
+        "page": 17,
+        "section": "6.2",
+        "label": "Activity 6.1"
+      },
+      "config": {
+        "text": "c8ch6.u3.read2.text"
+      },
+      "followUps": [
+        {
+          "question": "c8ch6.ask.c8ch6-u3-read-2.land.q",
+          "answer": "c8ch6.ask.c8ch6-u3-read-2.land.a"
+        }
+      ]
+    },
+    {
+      "id": "c8ch6-u3-do-3",
+      "type": "experiment",
+      "section": "s.u3",
+      "title": "c8ch6.a.c8ch6-u3-do-3.title",
+      "blurb": "c8ch6.a.c8ch6-u3-do-3.blurb",
+      "minutes": 20,
+      "sourceRef": {
+        "page": 17,
+        "section": "6.2",
+        "label": "Activity 6.1"
+      },
+      "wrap": {
+        "predict": {
+          "prompt": "c8ch6.u3.do.predict.prompt",
+          "options": [
+            "c8ch6.u3.do.predict.o0",
+            "c8ch6.u3.do.predict.o1",
+            "c8ch6.u3.do.predict.o2",
+            "c8ch6.u3.do.predict.o3"
+          ],
+          "correct": 1
+        },
+        "observe": "c8ch6.u3.do.observe",
+        "explain": "c8ch6.u3.do.explain"
+      },
+      "config": {
+        "equipment": [
+          "a pond or slow stream in the rainy season",
+          "a clear glass jar or steel tumbler",
+          "a hand lens, if you have one",
+          "a notebook and pencil",
+          "an adult to come with you"
+        ],
+        "steps": "c8ch6.u3.do.steps",
+        "watchFor": "c8ch6.u3.do.watch",
+        "supervision": true,
+        "printable": true
+      }
+    },
+    {
+      "id": "c8ch6-u3-sort-4",
+      "type": "sortBins",
+      "section": "s.u3",
+      "title": "c8ch6.a.c8ch6-u3-sort-4.title",
+      "blurb": "c8ch6.a.c8ch6-u3-sort-4.blurb",
+      "minutes": 7,
+      "sourceRef": {
+        "page": 17,
+        "section": "6.2"
+      },
+      "config": {
+        "bins": [
+          "c8ch6.u3.sort.bin.0",
+          "c8ch6.u3.sort.bin.1"
+        ],
+        "items": [
+          {
+            "label": "c8ch6.u3.sort.i0.label",
+            "bin": "c8ch6.u3.sort.bin.0",
+            "why": "c8ch6.u3.sort.i0.why"
+          },
+          {
+            "label": "c8ch6.u3.sort.i1.label",
+            "bin": "c8ch6.u3.sort.bin.0",
+            "why": "c8ch6.u3.sort.i1.why"
+          },
+          {
+            "label": "c8ch6.u3.sort.i2.label",
+            "bin": "c8ch6.u3.sort.bin.0",
+            "why": "c8ch6.u3.sort.i2.why"
+          },
+          {
+            "label": "c8ch6.u3.sort.i3.label",
+            "bin": "c8ch6.u3.sort.bin.0",
+            "why": "c8ch6.u3.sort.i3.why",
+            "tricky": true
+          },
+          {
+            "label": "c8ch6.u3.sort.i4.label",
+            "bin": "c8ch6.u3.sort.bin.0",
+            "why": "c8ch6.u3.sort.i4.why"
+          },
+          {
+            "label": "c8ch6.u3.sort.i5.label",
+            "bin": "c8ch6.u3.sort.bin.0",
+            "why": "c8ch6.u3.sort.i5.why",
+            "tricky": true
+          },
+          {
+            "label": "c8ch6.u3.sort.i6.label",
+            "bin": "c8ch6.u3.sort.bin.1",
+            "why": "c8ch6.u3.sort.i6.why"
+          },
+          {
+            "label": "c8ch6.u3.sort.i7.label",
+            "bin": "c8ch6.u3.sort.bin.1",
+            "why": "c8ch6.u3.sort.i7.why"
+          },
+          {
+            "label": "c8ch6.u3.sort.i8.label",
+            "bin": "c8ch6.u3.sort.bin.1",
+            "why": "c8ch6.u3.sort.i8.why"
+          },
+          {
+            "label": "c8ch6.u3.sort.i9.label",
+            "bin": "c8ch6.u3.sort.bin.1",
+            "why": "c8ch6.u3.sort.i9.why"
+          },
+          {
+            "label": "c8ch6.u3.sort.i10.label",
+            "bin": "c8ch6.u3.sort.bin.0",
+            "why": "c8ch6.u3.sort.i10.why",
+            "tricky": true
+          },
+          {
+            "label": "c8ch6.u3.sort.i11.label",
+            "bin": "c8ch6.u3.sort.bin.1",
+            "why": "c8ch6.u3.sort.i11.why",
+            "tricky": true
+          }
+        ]
+      },
+      "followUps": [
+        {
+          "question": "c8ch6.ask.c8ch6-u3-sort-4.bees.q",
+          "answer": "c8ch6.ask.c8ch6-u3-sort-4.bees.a"
+        }
+      ]
+    },
+    {
+      "id": "c8ch6-u3-quiz-5",
+      "type": "quiz",
+      "section": "s.u3",
+      "title": "c8ch6.a.c8ch6-u3-quiz-5.title",
+      "minutes": 8,
+      "sourceRef": {
+        "page": 17,
+        "label": "Exercise 3"
+      },
+      "breaks": [
+        "zygote-two-nuclei",
+        "all-sperms-fuse",
+        "egg-laying-means-external",
+        "every-egg-becomes-young",
+        "test-tube-baby-grows-in-tube",
+        "inherit-from-mother-only"
+      ],
+      "config": {
+        "questions": [
+          {
+            "prompt": "c8ch6.u3.quiz.q0.prompt",
+            "options": [
+              {
+                "text": "c8ch6.u3.quiz.q0.o0",
+                "correct": true,
+                "feedback": "c8ch6.u3.quiz.q0.f0"
+              },
+              {
+                "text": "c8ch6.u3.quiz.q0.o1",
+                "correct": false,
+                "feedback": "c8ch6.u3.quiz.q0.f1",
+                "misconception": "zygote-two-nuclei"
+              },
+              {
+                "text": "c8ch6.u3.quiz.q0.o2",
+                "correct": false,
+                "feedback": "c8ch6.u3.quiz.q0.f2",
+                "misconception": "all-sperms-fuse"
+              }
+            ],
+            "askWhy": true,
+            "why": "c8ch6.u3.quiz.q0.why",
+            "group": "c8ch6.part.choose"
+          },
+          {
+            "prompt": "c8ch6.u3.quiz.q1.prompt",
+            "options": [
+              {
+                "text": "c8ch6.u3.quiz.q1.o0",
+                "correct": true,
+                "feedback": "c8ch6.u3.quiz.q1.f0"
+              },
+              {
+                "text": "c8ch6.u3.quiz.q1.o1",
+                "correct": false,
+                "feedback": "c8ch6.u3.quiz.q1.f1",
+                "misconception": "egg-laying-means-external"
+              },
+              {
+                "text": "c8ch6.u3.quiz.q1.o2",
+                "correct": false,
+                "feedback": "c8ch6.u3.quiz.q1.f2",
+                "misconception": "egg-laying-means-external"
+              }
+            ],
+            "askWhy": true,
+            "why": "c8ch6.u3.quiz.q1.why",
+            "group": "c8ch6.part.choose"
+          },
+          {
+            "prompt": "c8ch6.u3.quiz.q2.prompt",
+            "options": [
+              {
+                "text": "c8ch6.u3.quiz.q2.o0",
+                "correct": true,
+                "feedback": "c8ch6.u3.quiz.q2.f0"
+              },
+              {
+                "text": "c8ch6.u3.quiz.q2.o1",
+                "correct": false,
+                "feedback": "c8ch6.u3.quiz.q2.f1",
+                "misconception": "every-egg-becomes-young"
+              },
+              {
+                "text": "c8ch6.u3.quiz.q2.o2",
+                "correct": false,
+                "feedback": "c8ch6.u3.quiz.q2.f2",
+                "misconception": "all-sperms-fuse"
+              }
+            ],
+            "askWhy": true,
+            "why": "c8ch6.u3.quiz.q2.why",
+            "group": "c8ch6.part.choose"
+          },
+          {
+            "prompt": "c8ch6.u3.quiz.q3.prompt",
+            "options": [
+              {
+                "text": "c8ch6.u3.quiz.q3.o0",
+                "correct": true,
+                "feedback": "c8ch6.u3.quiz.q3.f0"
+              },
+              {
+                "text": "c8ch6.u3.quiz.q3.o1",
+                "correct": false,
+                "feedback": "c8ch6.u3.quiz.q3.f1",
+                "misconception": "test-tube-baby-grows-in-tube"
+              },
+              {
+                "text": "c8ch6.u3.quiz.q3.o2",
+                "correct": false,
+                "feedback": "c8ch6.u3.quiz.q3.f2",
+                "misconception": "test-tube-baby-grows-in-tube"
+              }
+            ],
+            "askWhy": true,
+            "why": "c8ch6.u3.quiz.q3.why",
+            "group": "c8ch6.part.choose"
+          },
+          {
+            "prompt": "c8ch6.u3.quiz.q4.prompt",
+            "options": [
+              {
+                "text": "c8ch6.u3.quiz.q4.o0",
+                "correct": true,
+                "feedback": "c8ch6.u3.quiz.q4.f0"
+              },
+              {
+                "text": "c8ch6.u3.quiz.q4.o1",
+                "correct": false,
+                "feedback": "c8ch6.u3.quiz.q4.f1",
+                "misconception": "inherit-from-mother-only"
+              },
+              {
+                "text": "c8ch6.u3.quiz.q4.o2",
+                "correct": false,
+                "feedback": "c8ch6.u3.quiz.q4.f2",
+                "misconception": "inherit-from-mother-only"
+              }
+            ],
+            "askWhy": true,
+            "why": "c8ch6.u3.quiz.q4.why",
+            "group": "c8ch6.part.choose"
+          },
+          {
+            "prompt": "c8ch6.u3.quiz.q5.prompt",
+            "answer": "c8ch6.u3.quiz.q5.answer",
+            "why": "c8ch6.u3.quiz.q5.why",
+            "group": "c8ch6.part.recall"
+          },
+          {
+            "prompt": "c8ch6.u3.quiz.q6.prompt",
+            "answer": "c8ch6.u3.quiz.q6.answer",
+            "why": "c8ch6.u3.quiz.q6.why",
+            "group": "c8ch6.part.recall"
+          }
+        ],
+        "shuffleOptions": true,
+        "shuffleQuestions": true,
+        "pick": null
+      }
+    },
+    {
+      "id": "c8ch6-u4-read-1",
+      "type": "explainer",
+      "section": "s.u4",
+      "title": "c8ch6.a.c8ch6-u4-read-1.title",
+      "minutes": 4,
+      "sourceRef": {
+        "page": 18,
+        "section": "6.2"
+      },
+      "config": {
+        "text": "c8ch6.u4.read1.text"
+      },
+      "followUps": [
+        {
+          "question": "c8ch6.ask.c8ch6-u4-read-1.twins.q",
+          "answer": "c8ch6.ask.c8ch6-u4-read-1.twins.a"
+        }
+      ]
+    },
+    {
+      "id": "c8ch6-u4-read-2",
+      "type": "explainer",
+      "section": "s.u4",
+      "title": "c8ch6.a.c8ch6-u4-read-2.title",
+      "minutes": 4,
+      "sourceRef": {
+        "page": 19,
+        "section": "6.2"
+      },
+      "config": {
+        "text": "c8ch6.u4.read2.text"
+      }
+    },
+    {
+      "id": "c8ch6-u4-do-3",
+      "type": "experiment",
+      "section": "s.u4",
+      "title": "c8ch6.a.c8ch6-u4-do-3.title",
+      "blurb": "c8ch6.a.c8ch6-u4-do-3.blurb",
+      "minutes": 15,
+      "sourceRef": {
+        "page": 26,
+        "section": "6.2",
+        "label": "Extended Learning 3"
+      },
+      "config": {
+        "equipment": [
+          "a hen's egg from a shop",
+          "a shallow bowl or plate",
+          "a spoon",
+          "a hand lens, if you have one",
+          "soap and water for washing hands"
+        ],
+        "steps": "c8ch6.u4.do.steps",
+        "watchFor": "c8ch6.u4.do.watch",
+        "supervision": false,
+        "printable": true
+      },
+      "followUps": [
+        {
+          "question": "c8ch6.ask.c8ch6-u4-do-3.market.q",
+          "answer": "c8ch6.ask.c8ch6-u4-do-3.market.a"
+        }
+      ]
+    },
+    {
+      "id": "c8ch6-u4-sort-4",
+      "type": "sortBins",
+      "section": "s.u4",
+      "title": "c8ch6.a.c8ch6-u4-sort-4.title",
+      "blurb": "c8ch6.a.c8ch6-u4-sort-4.blurb",
+      "minutes": 7,
+      "sourceRef": {
+        "page": 18,
+        "section": "6.2",
+        "label": "Fig. 6.8"
+      },
+      "config": {
+        "bins": [
+          "c8ch6.u4.sort.bin.0",
+          "c8ch6.u4.sort.bin.1",
+          "c8ch6.u4.sort.bin.2"
+        ],
+        "items": [
+          {
+            "label": "c8ch6.u4.sort.i0.label",
+            "bin": "c8ch6.u4.sort.bin.0",
+            "why": "c8ch6.u4.sort.i0.why"
+          },
+          {
+            "label": "c8ch6.u4.sort.i1.label",
+            "bin": "c8ch6.u4.sort.bin.0",
+            "why": "c8ch6.u4.sort.i1.why"
+          },
+          {
+            "label": "c8ch6.u4.sort.i2.label",
+            "bin": "c8ch6.u4.sort.bin.0",
+            "why": "c8ch6.u4.sort.i2.why",
+            "tricky": true
+          },
+          {
+            "label": "c8ch6.u4.sort.i3.label",
+            "bin": "c8ch6.u4.sort.bin.0",
+            "why": "c8ch6.u4.sort.i3.why"
+          },
+          {
+            "label": "c8ch6.u4.sort.i4.label",
+            "bin": "c8ch6.u4.sort.bin.1",
+            "why": "c8ch6.u4.sort.i4.why"
+          },
+          {
+            "label": "c8ch6.u4.sort.i5.label",
+            "bin": "c8ch6.u4.sort.bin.1",
+            "why": "c8ch6.u4.sort.i5.why"
+          },
+          {
+            "label": "c8ch6.u4.sort.i6.label",
+            "bin": "c8ch6.u4.sort.bin.1",
+            "why": "c8ch6.u4.sort.i6.why"
+          },
+          {
+            "label": "c8ch6.u4.sort.i7.label",
+            "bin": "c8ch6.u4.sort.bin.1",
+            "why": "c8ch6.u4.sort.i7.why",
+            "tricky": true
+          },
+          {
+            "label": "c8ch6.u4.sort.i8.label",
+            "bin": "c8ch6.u4.sort.bin.2",
+            "why": "c8ch6.u4.sort.i8.why"
+          },
+          {
+            "label": "c8ch6.u4.sort.i9.label",
+            "bin": "c8ch6.u4.sort.bin.2",
+            "why": "c8ch6.u4.sort.i9.why"
+          }
+        ]
+      }
+    },
+    {
+      "id": "c8ch6-u4-quiz-5",
+      "type": "quiz",
+      "section": "s.u4",
+      "title": "c8ch6.a.c8ch6-u4-quiz-5.title",
+      "minutes": 7,
+      "sourceRef": {
+        "page": 19,
+        "label": "Exercise 5"
+      },
+      "breaks": [
+        "laid-egg-is-one-cell",
+        "baby-forms-at-once",
+        "embryo-is-single-cell",
+        "organ-jobs-mixed",
+        "egg-laying-means-external"
+      ],
+      "config": {
+        "questions": [
+          {
+            "prompt": "c8ch6.u4.quiz.q0.prompt",
+            "options": [
+              {
+                "text": "c8ch6.u4.quiz.q0.o0",
+                "correct": true,
+                "feedback": "c8ch6.u4.quiz.q0.f0"
+              },
+              {
+                "text": "c8ch6.u4.quiz.q0.o1",
+                "correct": false,
+                "feedback": "c8ch6.u4.quiz.q0.f1",
+                "misconception": "laid-egg-is-one-cell"
+              },
+              {
+                "text": "c8ch6.u4.quiz.q0.o2",
+                "correct": false,
+                "feedback": "c8ch6.u4.quiz.q0.f2",
+                "misconception": "baby-forms-at-once"
+              }
+            ],
+            "askWhy": true,
+            "why": "c8ch6.u4.quiz.q0.why",
+            "group": "c8ch6.part.choose"
+          },
+          {
+            "prompt": "c8ch6.u4.quiz.q1.prompt",
+            "options": [
+              {
+                "text": "c8ch6.u4.quiz.q1.o0",
+                "correct": true,
+                "feedback": "c8ch6.u4.quiz.q1.f0"
+              },
+              {
+                "text": "c8ch6.u4.quiz.q1.o1",
+                "correct": false,
+                "feedback": "c8ch6.u4.quiz.q1.f1",
+                "misconception": "embryo-is-single-cell"
+              },
+              {
+                "text": "c8ch6.u4.quiz.q1.o2",
+                "correct": false,
+                "feedback": "c8ch6.u4.quiz.q1.f2",
+                "misconception": "baby-forms-at-once"
+              }
+            ],
+            "askWhy": true,
+            "why": "c8ch6.u4.quiz.q1.why",
+            "group": "c8ch6.part.choose"
+          },
+          {
+            "prompt": "c8ch6.u4.quiz.q2.prompt",
+            "options": [
+              {
+                "text": "c8ch6.u4.quiz.q2.o0",
+                "correct": true,
+                "feedback": "c8ch6.u4.quiz.q2.f0"
+              },
+              {
+                "text": "c8ch6.u4.quiz.q2.o1",
+                "correct": false,
+                "feedback": "c8ch6.u4.quiz.q2.f1",
+                "misconception": "organ-jobs-mixed"
+              },
+              {
+                "text": "c8ch6.u4.quiz.q2.o2",
+                "correct": false,
+                "feedback": "c8ch6.u4.quiz.q2.f2",
+                "misconception": "organ-jobs-mixed"
+              }
+            ],
+            "group": "c8ch6.part.choose"
+          },
+          {
+            "prompt": "c8ch6.u4.quiz.q3.prompt",
+            "options": [
+              {
+                "text": "c8ch6.u4.quiz.q3.o0",
+                "correct": true,
+                "feedback": "c8ch6.u4.quiz.q3.f0"
+              },
+              {
+                "text": "c8ch6.u4.quiz.q3.o1",
+                "correct": false,
+                "feedback": "c8ch6.u4.quiz.q3.f1",
+                "misconception": "egg-laying-means-external"
+              },
+              {
+                "text": "c8ch6.u4.quiz.q3.o2",
+                "correct": false,
+                "feedback": "c8ch6.u4.quiz.q3.f2",
+                "misconception": "baby-forms-at-once"
+              }
+            ],
+            "askWhy": true,
+            "why": "c8ch6.u4.quiz.q3.why",
+            "group": "c8ch6.part.choose"
+          },
+          {
+            "prompt": "c8ch6.u4.quiz.q4.prompt",
+            "answer": "c8ch6.u4.quiz.q4.answer",
+            "why": "c8ch6.u4.quiz.q4.why",
+            "group": "c8ch6.part.recall"
+          },
+          {
+            "prompt": "c8ch6.u4.quiz.q5.prompt",
+            "answer": "c8ch6.u4.quiz.q5.answer",
+            "why": "c8ch6.u4.quiz.q5.why",
+            "group": "c8ch6.part.recall"
+          }
+        ],
+        "shuffleOptions": true,
+        "shuffleQuestions": true,
+        "pick": null
+      }
+    },
+    {
+      "id": "c8ch6-u5-read-1",
+      "type": "explainer",
+      "section": "s.u5",
+      "title": "c8ch6.a.c8ch6-u5-read-1.title",
+      "minutes": 3,
+      "sourceRef": {
+        "page": 19,
+        "section": "6.2"
+      },
+      "config": {
+        "text": "c8ch6.u5.read1.text"
+      }
+    },
+    {
+      "id": "c8ch6-u5-do-2",
+      "type": "experiment",
+      "section": "s.u5",
+      "title": "c8ch6.a.c8ch6-u5-do-2.title",
+      "blurb": "c8ch6.a.c8ch6-u5-do-2.blurb",
+      "minutes": 15,
+      "sourceRef": {
+        "page": 19,
+        "section": "6.2",
+        "label": "Activity 6.2"
+      },
+      "config": {
+        "equipment": [
+          "a notebook and pencil",
+          "a hand lens, if you have one",
+          "an adult or friend to go with you"
+        ],
+        "steps": "c8ch6.u5.do.steps",
+        "watchFor": "c8ch6.u5.do.watch",
+        "supervision": false,
+        "printable": true
+      }
+    },
+    {
+      "id": "c8ch6-u5-sort-3",
+      "type": "sortBins",
+      "section": "s.u5",
+      "title": "c8ch6.a.c8ch6-u5-sort-3.title",
+      "blurb": "c8ch6.a.c8ch6-u5-sort-3.blurb",
+      "minutes": 7,
+      "sourceRef": {
+        "page": 19,
+        "section": "6.2"
+      },
+      "config": {
+        "bins": [
+          "c8ch6.u5.sort.bin.0",
+          "c8ch6.u5.sort.bin.1"
+        ],
+        "items": [
+          {
+            "label": "c8ch6.u5.sort.i0.label",
+            "bin": "c8ch6.u5.sort.bin.0",
+            "why": "c8ch6.u5.sort.i0.why"
+          },
+          {
+            "label": "c8ch6.u5.sort.i1.label",
+            "bin": "c8ch6.u5.sort.bin.0",
+            "why": "c8ch6.u5.sort.i1.why"
+          },
+          {
+            "label": "c8ch6.u5.sort.i2.label",
+            "bin": "c8ch6.u5.sort.bin.0",
+            "why": "c8ch6.u5.sort.i2.why"
+          },
+          {
+            "label": "c8ch6.u5.sort.i3.label",
+            "bin": "c8ch6.u5.sort.bin.0",
+            "why": "c8ch6.u5.sort.i3.why"
+          },
+          {
+            "label": "c8ch6.u5.sort.i4.label",
+            "bin": "c8ch6.u5.sort.bin.0",
+            "why": "c8ch6.u5.sort.i4.why"
+          },
+          {
+            "label": "c8ch6.u5.sort.i5.label",
+            "bin": "c8ch6.u5.sort.bin.0",
+            "why": "c8ch6.u5.sort.i5.why",
+            "tricky": true
+          },
+          {
+            "label": "c8ch6.u5.sort.i6.label",
+            "bin": "c8ch6.u5.sort.bin.0",
+            "why": "c8ch6.u5.sort.i6.why",
+            "tricky": true
+          },
+          {
+            "label": "c8ch6.u5.sort.i7.label",
+            "bin": "c8ch6.u5.sort.bin.1",
+            "why": "c8ch6.u5.sort.i7.why"
+          },
+          {
+            "label": "c8ch6.u5.sort.i8.label",
+            "bin": "c8ch6.u5.sort.bin.1",
+            "why": "c8ch6.u5.sort.i8.why"
+          },
+          {
+            "label": "c8ch6.u5.sort.i9.label",
+            "bin": "c8ch6.u5.sort.bin.1",
+            "why": "c8ch6.u5.sort.i9.why"
+          },
+          {
+            "label": "c8ch6.u5.sort.i10.label",
+            "bin": "c8ch6.u5.sort.bin.1",
+            "why": "c8ch6.u5.sort.i10.why",
+            "tricky": true
+          },
+          {
+            "label": "c8ch6.u5.sort.i11.label",
+            "bin": "c8ch6.u5.sort.bin.1",
+            "why": "c8ch6.u5.sort.i11.why"
+          },
+          {
+            "label": "c8ch6.u5.sort.i12.label",
+            "bin": "c8ch6.u5.sort.bin.1",
+            "why": "c8ch6.u5.sort.i12.why",
+            "tricky": true
+          },
+          {
+            "label": "c8ch6.u5.sort.i13.label",
+            "bin": "c8ch6.u5.sort.bin.1",
+            "why": "c8ch6.u5.sort.i13.why"
+          }
+        ]
+      },
+      "followUps": [
+        {
+          "question": "c8ch6.ask.c8ch6-u5-sort-3.water.q",
+          "answer": "c8ch6.ask.c8ch6-u5-sort-3.water.a"
+        }
+      ]
+    },
+    {
+      "id": "c8ch6-u5-read-4",
+      "type": "explainer",
+      "section": "s.u5",
+      "title": "c8ch6.a.c8ch6-u5-read-4.title",
+      "minutes": 3,
+      "sourceRef": {
+        "page": 20,
+        "section": "6.2",
+        "label": "Fig. 6.10"
+      },
+      "config": {
+        "text": "c8ch6.u5.read4.text"
+      }
+    },
+    {
+      "id": "c8ch6-u5-sort-5",
+      "type": "sortBins",
+      "section": "s.u5",
+      "title": "c8ch6.a.c8ch6-u5-sort-5.title",
+      "blurb": "c8ch6.a.c8ch6-u5-sort-5.blurb",
+      "minutes": 6,
+      "sourceRef": {
+        "page": 20,
+        "section": "6.2",
+        "label": "Fig. 6.10"
+      },
+      "config": {
+        "bins": [
+          "c8ch6.u5.sort2.bin.0",
+          "c8ch6.u5.sort2.bin.1"
+        ],
+        "items": [
+          {
+            "label": "c8ch6.u5.sort2.i0.label",
+            "bin": "c8ch6.u5.sort2.bin.0",
+            "why": "c8ch6.u5.sort2.i0.why"
+          },
+          {
+            "label": "c8ch6.u5.sort2.i1.label",
+            "bin": "c8ch6.u5.sort2.bin.0",
+            "why": "c8ch6.u5.sort2.i1.why"
+          },
+          {
+            "label": "c8ch6.u5.sort2.i2.label",
+            "bin": "c8ch6.u5.sort2.bin.0",
+            "why": "c8ch6.u5.sort2.i2.why"
+          },
+          {
+            "label": "c8ch6.u5.sort2.i3.label",
+            "bin": "c8ch6.u5.sort2.bin.0",
+            "why": "c8ch6.u5.sort2.i3.why",
+            "tricky": true
+          },
+          {
+            "label": "c8ch6.u5.sort2.i4.label",
+            "bin": "c8ch6.u5.sort2.bin.0",
+            "why": "c8ch6.u5.sort2.i4.why",
+            "tricky": true
+          },
+          {
+            "label": "c8ch6.u5.sort2.i5.label",
+            "bin": "c8ch6.u5.sort2.bin.0",
+            "why": "c8ch6.u5.sort2.i5.why"
+          },
+          {
+            "label": "c8ch6.u5.sort2.i6.label",
+            "bin": "c8ch6.u5.sort2.bin.1",
+            "why": "c8ch6.u5.sort2.i6.why"
+          },
+          {
+            "label": "c8ch6.u5.sort2.i7.label",
+            "bin": "c8ch6.u5.sort2.bin.1",
+            "why": "c8ch6.u5.sort2.i7.why"
+          },
+          {
+            "label": "c8ch6.u5.sort2.i8.label",
+            "bin": "c8ch6.u5.sort2.bin.1",
+            "why": "c8ch6.u5.sort2.i8.why"
+          },
+          {
+            "label": "c8ch6.u5.sort2.i9.label",
+            "bin": "c8ch6.u5.sort2.bin.1",
+            "why": "c8ch6.u5.sort2.i9.why",
+            "tricky": true
+          },
+          {
+            "label": "c8ch6.u5.sort2.i10.label",
+            "bin": "c8ch6.u5.sort2.bin.1",
+            "why": "c8ch6.u5.sort2.i10.why",
+            "tricky": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "c8ch6-u5-quiz-6",
+      "type": "quiz",
+      "section": "s.u5",
+      "title": "c8ch6.a.c8ch6-u5-quiz-6.title",
+      "minutes": 7,
+      "sourceRef": {
+        "page": 20,
+        "label": "Exercise 8"
+      },
+      "breaks": [
+        "water-means-eggs",
+        "oviparous-means-birth",
+        "modes-are-eggs-or-birth",
+        "humans-metamorphose",
+        "tadpole-is-different-animal",
+        "young-always-look-like-adults"
+      ],
+      "config": {
+        "questions": [
+          {
+            "prompt": "c8ch6.u5.quiz.q0.prompt",
+            "options": [
+              {
+                "text": "c8ch6.u5.quiz.q0.o0",
+                "correct": true,
+                "feedback": "c8ch6.u5.quiz.q0.f0"
+              },
+              {
+                "text": "c8ch6.u5.quiz.q0.o1",
+                "correct": false,
+                "feedback": "c8ch6.u5.quiz.q0.f1",
+                "misconception": "water-means-eggs"
+              },
+              {
+                "text": "c8ch6.u5.quiz.q0.o2",
+                "correct": false,
+                "feedback": "c8ch6.u5.quiz.q0.f2",
+                "misconception": "water-means-eggs"
+              }
+            ],
+            "askWhy": true,
+            "why": "c8ch6.u5.quiz.q0.why",
+            "group": "c8ch6.part.choose"
+          },
+          {
+            "prompt": "c8ch6.u5.quiz.q1.prompt",
+            "options": [
+              {
+                "text": "c8ch6.u5.quiz.q1.o0",
+                "correct": true,
+                "feedback": "c8ch6.u5.quiz.q1.f0"
+              },
+              {
+                "text": "c8ch6.u5.quiz.q1.o1",
+                "correct": false,
+                "feedback": "c8ch6.u5.quiz.q1.f1",
+                "misconception": "oviparous-means-birth"
+              },
+              {
+                "text": "c8ch6.u5.quiz.q1.o2",
+                "correct": false,
+                "feedback": "c8ch6.u5.quiz.q1.f2",
+                "misconception": "modes-are-eggs-or-birth"
+              }
+            ],
+            "group": "c8ch6.part.choose"
+          },
+          {
+            "prompt": "c8ch6.u5.quiz.q2.prompt",
+            "options": [
+              {
+                "text": "c8ch6.u5.quiz.q2.o0",
+                "correct": true,
+                "feedback": "c8ch6.u5.quiz.q2.f0"
+              },
+              {
+                "text": "c8ch6.u5.quiz.q2.o1",
+                "correct": false,
+                "feedback": "c8ch6.u5.quiz.q2.f1",
+                "misconception": "humans-metamorphose"
+              },
+              {
+                "text": "c8ch6.u5.quiz.q2.o2",
+                "correct": false,
+                "feedback": "c8ch6.u5.quiz.q2.f2",
+                "misconception": "humans-metamorphose"
+              }
+            ],
+            "askWhy": true,
+            "why": "c8ch6.u5.quiz.q2.why",
+            "group": "c8ch6.part.choose"
+          },
+          {
+            "prompt": "c8ch6.u5.quiz.q3.prompt",
+            "options": [
+              {
+                "text": "c8ch6.u5.quiz.q3.o0",
+                "correct": true,
+                "feedback": "c8ch6.u5.quiz.q3.f0"
+              },
+              {
+                "text": "c8ch6.u5.quiz.q3.o1",
+                "correct": false,
+                "feedback": "c8ch6.u5.quiz.q3.f1",
+                "misconception": "tadpole-is-different-animal"
+              },
+              {
+                "text": "c8ch6.u5.quiz.q3.o2",
+                "correct": false,
+                "feedback": "c8ch6.u5.quiz.q3.f2",
+                "misconception": "young-always-look-like-adults"
+              }
+            ],
+            "askWhy": true,
+            "why": "c8ch6.u5.quiz.q3.why",
+            "group": "c8ch6.part.choose"
+          },
+          {
+            "prompt": "c8ch6.u5.quiz.q4.prompt",
+            "answer": "c8ch6.u5.quiz.q4.answer",
+            "why": "c8ch6.u5.quiz.q4.why",
+            "group": "c8ch6.part.recall"
+          },
+          {
+            "prompt": "c8ch6.u5.quiz.q5.prompt",
+            "answer": "c8ch6.u5.quiz.q5.answer",
+            "why": "c8ch6.u5.quiz.q5.why",
+            "group": "c8ch6.part.recall"
+          }
+        ],
+        "shuffleOptions": true,
+        "shuffleQuestions": true,
+        "pick": null
+      }
+    },
+    {
+      "id": "c8ch6-u6-read-1",
+      "type": "explainer",
+      "section": "s.u6",
+      "title": "c8ch6.a.c8ch6-u6-read-1.title",
+      "minutes": 4,
+      "sourceRef": {
+        "page": 21,
+        "section": "6.3"
+      },
+      "config": {
+        "text": "c8ch6.u6.read1.text"
+      },
+      "followUps": [
+        {
+          "question": "c8ch6.ask.c8ch6-u6-read-1.copy.q",
+          "answer": "c8ch6.ask.c8ch6-u6-read-1.copy.a"
+        }
+      ]
+    },
+    {
+      "id": "c8ch6-u6-do-2",
+      "type": "experiment",
+      "section": "s.u6",
+      "title": "c8ch6.a.c8ch6-u6-do-2.title",
+      "blurb": "c8ch6.a.c8ch6-u6-do-2.blurb",
+      "minutes": 15,
+      "sourceRef": {
+        "page": 21,
+        "section": "6.3",
+        "label": "Activity 6.3"
+      },
+      "wrap": {
+        "predict": {
+          "prompt": "c8ch6.u6.do.predict.prompt",
+          "options": [
+            "c8ch6.u6.do.predict.o0",
+            "c8ch6.u6.do.predict.o1",
+            "c8ch6.u6.do.predict.o2",
+            "c8ch6.u6.do.predict.o3"
+          ],
+          "correct": 1
+        },
+        "observe": "c8ch6.u6.do.observe",
+        "explain": "c8ch6.u6.do.explain"
+      },
+      "config": {
+        "equipment": [
+          "permanent slides of hydra",
+          "a hand lens or a microscope",
+          "a notebook and pencil",
+          "or, instead: water weeds and pond water in a glass jar, and a watch glass"
+        ],
+        "steps": "c8ch6.u6.do.steps",
+        "watchFor": "c8ch6.u6.do.watch",
+        "supervision": false,
+        "printable": true
+      }
+    },
+    {
+      "id": "c8ch6-u6-read-3",
+      "type": "explainer",
+      "section": "s.u6",
+      "title": "c8ch6.a.c8ch6-u6-read-3.title",
+      "minutes": 4,
+      "sourceRef": {
+        "page": 22,
+        "section": "6.3"
+      },
+      "config": {
+        "text": "c8ch6.u6.read3.text"
+      },
+      "followUps": [
+        {
+          "question": "c8ch6.ask.c8ch6-u6-read-3.farms.q",
+          "answer": "c8ch6.ask.c8ch6-u6-read-3.farms.a"
+        }
+      ]
+    },
+    {
+      "id": "c8ch6-u6-quiz-4",
+      "type": "quiz",
+      "section": "s.u6",
+      "title": "c8ch6.a.c8ch6-u6-quiz-4.title",
+      "minutes": 7,
+      "sourceRef": {
+        "page": 21,
+        "label": "Exercise 6"
+      },
+      "breaks": [
+        "amoeba-buds",
+        "asexual-needs-fertilisation",
+        "bud-is-injury",
+        "clone-looks-like-birth-mother"
+      ],
+      "config": {
+        "questions": [
+          {
+            "prompt": "c8ch6.u6.quiz.q0.prompt",
+            "options": [
+              {
+                "text": "c8ch6.u6.quiz.q0.o0",
+                "correct": true,
+                "feedback": "c8ch6.u6.quiz.q0.f0"
+              },
+              {
+                "text": "c8ch6.u6.quiz.q0.o1",
+                "correct": false,
+                "feedback": "c8ch6.u6.quiz.q0.f1",
+                "misconception": "amoeba-buds"
+              },
+              {
+                "text": "c8ch6.u6.quiz.q0.o2",
+                "correct": false,
+                "feedback": "c8ch6.u6.quiz.q0.f2",
+                "misconception": "asexual-needs-fertilisation"
+              }
+            ],
+            "askWhy": true,
+            "why": "c8ch6.u6.quiz.q0.why",
+            "group": "c8ch6.part.choose"
+          },
+          {
+            "prompt": "c8ch6.u6.quiz.q1.prompt",
+            "options": [
+              {
+                "text": "c8ch6.u6.quiz.q1.o0",
+                "correct": true,
+                "feedback": "c8ch6.u6.quiz.q1.f0"
+              },
+              {
+                "text": "c8ch6.u6.quiz.q1.o1",
+                "correct": false,
+                "feedback": "c8ch6.u6.quiz.q1.f1",
+                "misconception": "bud-is-injury"
+              },
+              {
+                "text": "c8ch6.u6.quiz.q1.o2",
+                "correct": false,
+                "feedback": "c8ch6.u6.quiz.q1.f2",
+                "misconception": "asexual-needs-fertilisation"
+              }
+            ],
+            "askWhy": true,
+            "why": "c8ch6.u6.quiz.q1.why",
+            "group": "c8ch6.part.choose"
+          },
+          {
+            "prompt": "c8ch6.u6.quiz.q2.prompt",
+            "options": [
+              {
+                "text": "c8ch6.u6.quiz.q2.o0",
+                "correct": true,
+                "feedback": "c8ch6.u6.quiz.q2.f0"
+              },
+              {
+                "text": "c8ch6.u6.quiz.q2.o1",
+                "correct": false,
+                "feedback": "c8ch6.u6.quiz.q2.f1",
+                "misconception": "clone-looks-like-birth-mother"
+              },
+              {
+                "text": "c8ch6.u6.quiz.q2.o2",
+                "correct": false,
+                "feedback": "c8ch6.u6.quiz.q2.f2",
+                "misconception": "clone-looks-like-birth-mother"
+              }
+            ],
+            "askWhy": true,
+            "why": "c8ch6.u6.quiz.q2.why",
+            "group": "c8ch6.part.choose"
+          },
+          {
+            "prompt": "c8ch6.u6.quiz.q3.prompt",
+            "options": [
+              {
+                "text": "c8ch6.u6.quiz.q3.o0",
+                "correct": true,
+                "feedback": "c8ch6.u6.quiz.q3.f0"
+              },
+              {
+                "text": "c8ch6.u6.quiz.q3.o1",
+                "correct": false,
+                "feedback": "c8ch6.u6.quiz.q3.f1",
+                "misconception": "asexual-needs-fertilisation"
+              },
+              {
+                "text": "c8ch6.u6.quiz.q3.o2",
+                "correct": false,
+                "feedback": "c8ch6.u6.quiz.q3.f2",
+                "misconception": "bud-is-injury"
+              }
+            ],
+            "group": "c8ch6.part.choose"
+          },
+          {
+            "prompt": "c8ch6.u6.quiz.q4.prompt",
+            "options": [
+              {
+                "text": "c8ch6.u6.quiz.q4.o0",
+                "correct": true,
+                "feedback": "c8ch6.u6.quiz.q4.f0"
+              },
+              {
+                "text": "c8ch6.u6.quiz.q4.o1",
+                "correct": false,
+                "feedback": "c8ch6.u6.quiz.q4.f1",
+                "misconception": "amoeba-buds"
+              },
+              {
+                "text": "c8ch6.u6.quiz.q4.o2",
+                "correct": false,
+                "feedback": "c8ch6.u6.quiz.q4.f2",
+                "misconception": "asexual-needs-fertilisation"
+              }
+            ],
+            "askWhy": true,
+            "why": "c8ch6.u6.quiz.q4.why",
+            "group": "c8ch6.part.choose"
+          },
+          {
+            "prompt": "c8ch6.u6.quiz.q5.prompt",
+            "answer": "c8ch6.u6.quiz.q5.answer",
+            "why": "c8ch6.u6.quiz.q5.why",
+            "group": "c8ch6.part.recall"
+          },
+          {
+            "prompt": "c8ch6.u6.quiz.q6.prompt",
+            "answer": "c8ch6.u6.quiz.q6.answer",
+            "why": "c8ch6.u6.quiz.q6.why",
+            "group": "c8ch6.part.recall"
+          }
+        ],
+        "shuffleOptions": true,
+        "shuffleQuestions": true,
+        "pick": null
+      }
+    },
+    {
+      "id": "c8ch6-u6-tree-5",
+      "type": "classifyTree",
+      "section": "s.u6",
+      "title": "c8ch6.a.c8ch6-u6-tree-5.title",
+      "blurb": "c8ch6.a.c8ch6-u6-tree-5.blurb",
+      "minutes": 9,
+      "sourceRef": {
+        "page": 23,
+        "label": "What you have learnt"
+      },
+      "config": {
+        "tree": "begin",
+        "mode": "forward",
+        "items": [
+          {
+            "id": "human",
+            "label": "c8ch6.tree.item.human",
+            "leaf": "intvivi"
+          },
+          {
+            "id": "cow",
+            "label": "c8ch6.tree.item.cow",
+            "leaf": "intvivi"
+          },
+          {
+            "id": "dog",
+            "label": "c8ch6.tree.item.dog",
+            "leaf": "intvivi"
+          },
+          {
+            "id": "cat",
+            "label": "c8ch6.tree.item.cat",
+            "leaf": "intvivi"
+          },
+          {
+            "id": "hen",
+            "label": "c8ch6.tree.item.hen",
+            "leaf": "intovi"
+          },
+          {
+            "id": "crow",
+            "label": "c8ch6.tree.item.crow",
+            "leaf": "intovi"
+          },
+          {
+            "id": "lizard",
+            "label": "c8ch6.tree.item.lizard",
+            "leaf": "intovi"
+          },
+          {
+            "id": "frog",
+            "label": "c8ch6.tree.item.frog",
+            "leaf": "external"
+          },
+          {
+            "id": "fish",
+            "label": "c8ch6.tree.item.fish",
+            "leaf": "external"
+          },
+          {
+            "id": "starfish",
+            "label": "c8ch6.tree.item.starfish",
+            "leaf": "external"
+          },
+          {
+            "id": "hydra",
+            "label": "c8ch6.tree.item.hydra",
+            "leaf": "budding"
+          },
+          {
+            "id": "amoeba",
+            "label": "c8ch6.tree.item.amoeba",
+            "leaf": "fission"
+          }
+        ]
+      }
+    },
+    {
+      "id": "c8ch6-riddles",
+      "type": "riddle",
+      "section": "s.u6",
+      "title": "c8ch6.a.c8ch6-riddles.title",
+      "minutes": 6,
+      "sourceRef": {
+        "page": 23,
+        "label": "What you have learnt"
+      },
+      "config": {
+        "riddles": [
+          {
+            "clues": [
+              "c8ch6.riddle.r0.c0",
+              "c8ch6.riddle.r0.c1",
+              "c8ch6.riddle.r0.c2"
+            ],
+            "answer": "c8ch6.riddle.r0.answer",
+            "why": "c8ch6.riddle.r0.why"
+          },
+          {
+            "clues": [
+              "c8ch6.riddle.r1.c0",
+              "c8ch6.riddle.r1.c1",
+              "c8ch6.riddle.r1.c2"
+            ],
+            "answer": "c8ch6.riddle.r1.answer",
+            "why": "c8ch6.riddle.r1.why"
+          },
+          {
+            "clues": [
+              "c8ch6.riddle.r2.c0",
+              "c8ch6.riddle.r2.c1",
+              "c8ch6.riddle.r2.c2"
+            ],
+            "answer": "c8ch6.riddle.r2.answer",
+            "why": "c8ch6.riddle.r2.why"
+          },
+          {
+            "clues": [
+              "c8ch6.riddle.r3.c0",
+              "c8ch6.riddle.r3.c1",
+              "c8ch6.riddle.r3.c2"
+            ],
+            "answer": "c8ch6.riddle.r3.answer",
+            "why": "c8ch6.riddle.r3.why"
+          },
+          {
+            "clues": [
+              "c8ch6.riddle.r4.c0",
+              "c8ch6.riddle.r4.c1",
+              "c8ch6.riddle.r4.c2"
+            ],
+            "answer": "c8ch6.riddle.r4.answer",
+            "why": "c8ch6.riddle.r4.why"
+          },
+          {
+            "clues": [
+              "c8ch6.riddle.r5.c0",
+              "c8ch6.riddle.r5.c1",
+              "c8ch6.riddle.r5.c2"
+            ],
+            "answer": "c8ch6.riddle.r5.answer",
+            "why": "c8ch6.riddle.r5.why"
+          },
+          {
+            "clues": [
+              "c8ch6.riddle.r6.c0",
+              "c8ch6.riddle.r6.c1",
+              "c8ch6.riddle.r6.c2"
+            ],
+            "answer": "c8ch6.riddle.r6.answer",
+            "why": "c8ch6.riddle.r6.why"
+          },
+          {
+            "clues": [
+              "c8ch6.riddle.r7.c0",
+              "c8ch6.riddle.r7.c1",
+              "c8ch6.riddle.r7.c2"
+            ],
+            "answer": "c8ch6.riddle.r7.answer",
+            "why": "c8ch6.riddle.r7.why"
+          }
+        ],
+        "pick": 4
+      }
+    },
+    {
+      "id": "c8ch6-make",
+      "type": "makeYourOwn",
+      "section": "s.u6",
+      "title": "c8ch6.a.c8ch6-make.title",
+      "minutes": 10,
+      "sourceRef": {
+        "page": 24,
+        "label": "Exercises"
+      },
+      "config": {
+        "tasks": [
+          {
+            "kind": "riddle",
+            "prompt": "c8ch6.make.t0.prompt",
+            "example": "c8ch6.make.t0.example",
+            "checklist": [
+              "c8ch6.make.t0.c0",
+              "c8ch6.make.t0.c1",
+              "c8ch6.make.t0.c2"
+            ]
+          },
+          {
+            "kind": "question",
+            "prompt": "c8ch6.make.t1.prompt",
+            "example": "c8ch6.make.t1.example",
+            "checklist": [
+              "c8ch6.make.t1.c0",
+              "c8ch6.make.t1.c1",
+              "c8ch6.make.t1.c2"
+            ]
+          },
+          {
+            "kind": "explain",
+            "prompt": "c8ch6.make.t2.prompt",
+            "checklist": [
+              "c8ch6.make.t2.c0",
+              "c8ch6.make.t2.c1",
+              "c8ch6.make.t2.c2"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "paths": [
+    {
+      "id": "guided",
+      "title": "c8ch6.path.guided.title",
+      "blurb": "c8ch6.path.guided.blurb",
+      "artifacts": [
+        "c8ch6-u1-read-1",
+        "c8ch6-u1-sort-2",
+        "c8ch6-u1-quiz-3",
+        "c8ch6-u2-read-1",
+        "c8ch6-u2-draw-2",
+        "c8ch6-u2-sort-3",
+        "c8ch6-u2-quiz-4",
+        "c8ch6-u3-read-1",
+        "c8ch6-u3-read-2",
+        "c8ch6-u3-do-3",
+        "c8ch6-u3-sort-4",
+        "c8ch6-u3-quiz-5",
+        "c8ch6-u4-read-1",
+        "c8ch6-u4-read-2",
+        "c8ch6-u4-do-3",
+        "c8ch6-u4-sort-4",
+        "c8ch6-u4-quiz-5",
+        "c8ch6-u5-read-1",
+        "c8ch6-u5-do-2",
+        "c8ch6-u5-sort-3",
+        "c8ch6-u5-read-4",
+        "c8ch6-u5-sort-5",
+        "c8ch6-u5-quiz-6",
+        "c8ch6-u6-read-1",
+        "c8ch6-u6-do-2",
+        "c8ch6-u6-read-3",
+        "c8ch6-u6-quiz-4",
+        "c8ch6-u6-tree-5",
+        "c8ch6-riddles",
+        "c8ch6-make"
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "id": "reproduction",
+      "definition": "c8ch6.gloss.reproduction",
+      "seeAlso": [
+        "sexual-reproduction",
+        "asexual-reproduction"
+      ]
+    },
+    {
+      "id": "sexual-reproduction",
+      "definition": "c8ch6.gloss.sexual-reproduction",
+      "seeAlso": [
+        "gamete",
+        "fertilisation"
+      ]
+    },
+    {
+      "id": "asexual-reproduction",
+      "definition": "c8ch6.gloss.asexual-reproduction",
+      "seeAlso": [
+        "budding",
+        "binary-fission"
+      ]
+    },
+    {
+      "id": "gamete",
+      "definition": "c8ch6.gloss.gamete",
+      "seeAlso": [
+        "sperm",
+        "ovum"
+      ]
+    },
+    {
+      "id": "sperm",
+      "definition": "c8ch6.gloss.sperm",
+      "seeAlso": [
+        "testis",
+        "gamete"
+      ]
+    },
+    {
+      "id": "ovum",
+      "definition": "c8ch6.gloss.ovum",
+      "seeAlso": [
+        "ovary",
+        "gamete"
+      ]
+    },
+    {
+      "id": "testis",
+      "definition": "c8ch6.gloss.testis",
+      "seeAlso": [
+        "sperm"
+      ]
+    },
+    {
+      "id": "ovary",
+      "definition": "c8ch6.gloss.ovary",
+      "seeAlso": [
+        "ovum",
+        "oviduct"
+      ]
+    },
+    {
+      "id": "oviduct",
+      "definition": "c8ch6.gloss.oviduct",
+      "seeAlso": [
+        "ovary",
+        "uterus"
+      ]
+    },
+    {
+      "id": "uterus",
+      "definition": "c8ch6.gloss.uterus",
+      "seeAlso": [
+        "embryo",
+        "foetus"
+      ]
+    },
+    {
+      "id": "fertilisation",
+      "definition": "c8ch6.gloss.fertilisation",
+      "seeAlso": [
+        "zygote",
+        "internal-fertilisation",
+        "external-fertilisation"
+      ]
+    },
+    {
+      "id": "zygote",
+      "definition": "c8ch6.gloss.zygote",
+      "seeAlso": [
+        "fertilisation",
+        "embryo"
+      ]
+    },
+    {
+      "id": "embryo",
+      "definition": "c8ch6.gloss.embryo",
+      "seeAlso": [
+        "zygote",
+        "foetus"
+      ]
+    },
+    {
+      "id": "foetus",
+      "definition": "c8ch6.gloss.foetus",
+      "seeAlso": [
+        "embryo",
+        "uterus"
+      ]
+    },
+    {
+      "id": "internal-fertilisation",
+      "definition": "c8ch6.gloss.internal-fertilisation",
+      "seeAlso": [
+        "external-fertilisation"
+      ]
+    },
+    {
+      "id": "external-fertilisation",
+      "definition": "c8ch6.gloss.external-fertilisation",
+      "seeAlso": [
+        "internal-fertilisation"
+      ]
+    },
+    {
+      "id": "ivf",
+      "definition": "c8ch6.gloss.ivf",
+      "seeAlso": [
+        "fertilisation"
+      ]
+    },
+    {
+      "id": "viviparous",
+      "definition": "c8ch6.gloss.viviparous",
+      "seeAlso": [
+        "oviparous"
+      ]
+    },
+    {
+      "id": "oviparous",
+      "definition": "c8ch6.gloss.oviparous",
+      "seeAlso": [
+        "viviparous"
+      ]
+    },
+    {
+      "id": "larva",
+      "definition": "c8ch6.gloss.larva",
+      "seeAlso": [
+        "tadpole",
+        "metamorphosis"
+      ]
+    },
+    {
+      "id": "tadpole",
+      "definition": "c8ch6.gloss.tadpole",
+      "seeAlso": [
+        "larva"
+      ]
+    },
+    {
+      "id": "metamorphosis",
+      "definition": "c8ch6.gloss.metamorphosis",
+      "seeAlso": [
+        "larva"
+      ]
+    },
+    {
+      "id": "budding",
+      "definition": "c8ch6.gloss.budding",
+      "seeAlso": [
+        "asexual-reproduction"
+      ]
+    },
+    {
+      "id": "binary-fission",
+      "definition": "c8ch6.gloss.binary-fission",
+      "seeAlso": [
+        "asexual-reproduction"
+      ]
+    },
+    {
+      "id": "clone",
+      "definition": "c8ch6.gloss.clone"
+    }
+  ]
+}

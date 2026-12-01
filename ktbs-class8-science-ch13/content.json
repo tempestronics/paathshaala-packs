@@ -1,0 +1,3697 @@
+{
+  "sections": [
+    {
+      "id": "s.u1",
+      "title": "s.u1.title",
+      "blurb": "s.u1.blurb",
+      "recap": [
+        {
+          "ask": "recap.s.u1.q1.ask",
+          "answer": "recap.s.u1.q1.answer",
+          "listenFor": "recap.s.u1.q1.listenFor",
+          "sourceRef": {
+            "page": 96,
+            "label": "Exercise 1"
+          }
+        },
+        {
+          "ask": "recap.s.u1.q2.ask",
+          "answer": "recap.s.u1.q2.answer",
+          "listenFor": "recap.s.u1.q2.listenFor",
+          "sourceRef": {
+            "page": 87
+          }
+        }
+      ]
+    },
+    {
+      "id": "s.u2",
+      "title": "s.u2.title",
+      "blurb": "s.u2.blurb",
+      "recap": [
+        {
+          "ask": "recap.s.u2.q1.ask",
+          "answer": "recap.s.u2.q1.answer",
+          "listenFor": "recap.s.u2.q1.listenFor",
+          "sourceRef": {
+            "page": 96,
+            "label": "Exercise 4"
+          }
+        },
+        {
+          "ask": "recap.s.u2.q2.ask",
+          "answer": "recap.s.u2.q2.answer",
+          "listenFor": "recap.s.u2.q2.listenFor",
+          "sourceRef": {
+            "page": 97,
+            "label": "Exercise 13"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s.u3",
+      "title": "s.u3.title",
+      "blurb": "s.u3.blurb",
+      "recap": [
+        {
+          "ask": "recap.s.u3.q1.ask",
+          "answer": "recap.s.u3.q1.answer",
+          "listenFor": "recap.s.u3.q1.listenFor",
+          "sourceRef": {
+            "page": 85
+          }
+        },
+        {
+          "ask": "recap.s.u3.q2.ask",
+          "answer": "recap.s.u3.q2.answer",
+          "listenFor": "recap.s.u3.q2.listenFor",
+          "sourceRef": {
+            "page": 96,
+            "label": "Exercise 6"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s.u4",
+      "title": "s.u4.title",
+      "blurb": "s.u4.blurb",
+      "recap": [
+        {
+          "ask": "recap.s.u4.q1.ask",
+          "answer": "recap.s.u4.q1.answer",
+          "listenFor": "recap.s.u4.q1.listenFor",
+          "sourceRef": {
+            "page": 96,
+            "label": "Exercise 2"
+          }
+        },
+        {
+          "ask": "recap.s.u4.q2.ask",
+          "answer": "recap.s.u4.q2.answer",
+          "listenFor": "recap.s.u4.q2.listenFor",
+          "sourceRef": {
+            "page": 96,
+            "label": "Exercise 3"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s.u5",
+      "title": "s.u5.title",
+      "blurb": "s.u5.blurb",
+      "recap": [
+        {
+          "ask": "recap.s.u5.q1.ask",
+          "answer": "recap.s.u5.q1.answer",
+          "listenFor": "recap.s.u5.q1.listenFor",
+          "sourceRef": {
+            "page": 97,
+            "label": "Exercise 14"
+          }
+        },
+        {
+          "ask": "recap.s.u5.q2.ask",
+          "answer": "recap.s.u5.q2.answer",
+          "listenFor": "recap.s.u5.q2.listenFor",
+          "sourceRef": {
+            "page": 96,
+            "label": "Exercise 9"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s.u6",
+      "title": "s.u6.title",
+      "blurb": "s.u6.blurb",
+      "recap": [
+        {
+          "ask": "recap.s.u6.q1.ask",
+          "answer": "recap.s.u6.q1.answer",
+          "listenFor": "recap.s.u6.q1.listenFor",
+          "sourceRef": {
+            "page": 89,
+            "section": "13.6"
+          }
+        },
+        {
+          "ask": "recap.s.u6.q2.ask",
+          "answer": "recap.s.u6.q2.answer",
+          "listenFor": "recap.s.u6.q2.listenFor",
+          "sourceRef": {
+            "page": 89,
+            "section": "13.6",
+            "label": "Activity 13.7"
+          }
+        }
+      ],
+      "memoryAid": {
+        "technique": "acronym",
+        "word": "VIBGYOR",
+        "meaning": "aid.s.u6.meaning",
+        "letters": [
+          {
+            "letter": "V",
+            "property": "aid.s.u6.V.property"
+          },
+          {
+            "letter": "I",
+            "property": "aid.s.u6.I.property"
+          },
+          {
+            "letter": "B",
+            "property": "aid.s.u6.B.property"
+          },
+          {
+            "letter": "G",
+            "property": "aid.s.u6.G.property"
+          },
+          {
+            "letter": "Y",
+            "property": "aid.s.u6.Y.property"
+          },
+          {
+            "letter": "O",
+            "property": "aid.s.u6.O.property"
+          },
+          {
+            "letter": "R",
+            "property": "aid.s.u6.R.property"
+          }
+        ]
+      }
+    },
+    {
+      "id": "s.u7",
+      "title": "s.u7.title",
+      "blurb": "s.u7.blurb",
+      "recap": [
+        {
+          "ask": "recap.s.u7.q1.ask",
+          "answer": "recap.s.u7.q1.answer",
+          "listenFor": "recap.s.u7.q1.listenFor",
+          "sourceRef": {
+            "page": 96,
+            "label": "Exercise 10"
+          }
+        },
+        {
+          "ask": "recap.s.u7.q2.ask",
+          "answer": "recap.s.u7.q2.answer",
+          "listenFor": "recap.s.u7.q2.listenFor",
+          "sourceRef": {
+            "page": 96,
+            "label": "Exercise 6"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s.u8",
+      "title": "s.u8.title",
+      "blurb": "s.u8.blurb",
+      "recap": [
+        {
+          "ask": "recap.s.u8.q1.ask",
+          "answer": "recap.s.u8.q1.answer",
+          "listenFor": "recap.s.u8.q1.listenFor",
+          "sourceRef": {
+            "page": 96,
+            "label": "Exercise 6"
+          }
+        },
+        {
+          "ask": "recap.s.u8.q2.ask",
+          "answer": "recap.s.u8.q2.answer",
+          "listenFor": "recap.s.u8.q2.listenFor",
+          "sourceRef": {
+            "page": 91,
+            "section": "13.7"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s.u9",
+      "title": "s.u9.title",
+      "blurb": "s.u9.blurb",
+      "recap": [
+        {
+          "ask": "recap.s.u9.q1.ask",
+          "answer": "recap.s.u9.q1.answer",
+          "listenFor": "recap.s.u9.q1.listenFor",
+          "sourceRef": {
+            "page": 97,
+            "label": "Exercise 11"
+          }
+        },
+        {
+          "ask": "recap.s.u9.q2.ask",
+          "answer": "recap.s.u9.q2.answer",
+          "listenFor": "recap.s.u9.q2.listenFor",
+          "sourceRef": {
+            "page": 97,
+            "label": "Exercise 12"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s.u10",
+      "title": "s.u10.title",
+      "blurb": "s.u10.blurb",
+      "recap": [
+        {
+          "ask": "recap.s.u10.q1.ask",
+          "answer": "recap.s.u10.q1.answer",
+          "listenFor": "recap.s.u10.q1.listenFor",
+          "sourceRef": {
+            "page": 93,
+            "section": "13.10"
+          }
+        },
+        {
+          "ask": "recap.s.u10.q2.ask",
+          "answer": "recap.s.u10.q2.answer",
+          "listenFor": "recap.s.u10.q2.listenFor",
+          "sourceRef": {
+            "page": 93,
+            "section": "13.9"
+          }
+        }
+      ]
+    }
+  ],
+  "misconceptions": [
+    {
+      "id": "eyes-send-out-light",
+      "statement": "mis.eyes-send-out-light.statement",
+      "correction": "mis.eyes-send-out-light.correction"
+    },
+    {
+      "id": "eyes-adjust-to-total-dark",
+      "statement": "mis.eyes-adjust-to-total-dark.statement",
+      "correction": "mis.eyes-adjust-to-total-dark.correction"
+    },
+    {
+      "id": "moon-is-luminous",
+      "statement": "mis.moon-is-luminous.statement",
+      "correction": "mis.moon-is-luminous.correction"
+    },
+    {
+      "id": "mirror-is-just-glass",
+      "statement": "mis.mirror-is-just-glass.statement",
+      "correction": "mis.mirror-is-just-glass.correction"
+    },
+    {
+      "id": "dull-surfaces-reflect-nothing",
+      "statement": "mis.dull-surfaces-reflect-nothing.statement",
+      "correction": "mis.dull-surfaces-reflect-nothing.correction"
+    },
+    {
+      "id": "angle-measured-from-mirror",
+      "statement": "mis.angle-measured-from-mirror.statement",
+      "correction": "mis.angle-measured-from-mirror.correction"
+    },
+    {
+      "id": "angle-between-rays-is-reflection",
+      "statement": "mis.angle-between-rays-is-reflection.statement",
+      "correction": "mis.angle-between-rays-is-reflection.correction"
+    },
+    {
+      "id": "reflection-angle-varies",
+      "statement": "mis.reflection-angle-varies.statement",
+      "correction": "mis.reflection-angle-varies.correction"
+    },
+    {
+      "id": "reflected-ray-any-plane",
+      "statement": "mis.reflected-ray-any-plane.statement",
+      "correction": "mis.reflected-ray-any-plane.correction"
+    },
+    {
+      "id": "image-on-screen",
+      "statement": "mis.image-on-screen.statement",
+      "correction": "mis.image-on-screen.correction"
+    },
+    {
+      "id": "image-on-mirror-surface",
+      "statement": "mis.image-on-mirror-surface.statement",
+      "correction": "mis.image-on-mirror-surface.correction"
+    },
+    {
+      "id": "image-smaller-than-object",
+      "statement": "mis.image-smaller-than-object.statement",
+      "correction": "mis.image-smaller-than-object.correction"
+    },
+    {
+      "id": "mirror-flips-upside-down",
+      "statement": "mis.mirror-flips-upside-down.statement",
+      "correction": "mis.mirror-flips-upside-down.correction"
+    },
+    {
+      "id": "no-lateral-inversion",
+      "statement": "mis.no-lateral-inversion.statement",
+      "correction": "mis.no-lateral-inversion.correction"
+    },
+    {
+      "id": "diffused-breaks-laws",
+      "statement": "mis.diffused-breaks-laws.statement",
+      "correction": "mis.diffused-breaks-laws.correction"
+    },
+    {
+      "id": "shiny-means-luminous",
+      "statement": "mis.shiny-means-luminous.statement",
+      "correction": "mis.shiny-means-luminous.correction"
+    },
+    {
+      "id": "white-means-regular",
+      "statement": "mis.white-means-regular.statement",
+      "correction": "mis.white-means-regular.correction"
+    },
+    {
+      "id": "water-always-regular",
+      "statement": "mis.water-always-regular.statement",
+      "correction": "mis.water-always-regular.correction"
+    },
+    {
+      "id": "two-mirrors-two-images",
+      "statement": "mis.two-mirrors-two-images.statement",
+      "correction": "mis.two-mirrors-two-images.correction"
+    },
+    {
+      "id": "parallel-mirrors-few-images",
+      "statement": "mis.parallel-mirrors-few-images.statement",
+      "correction": "mis.parallel-mirrors-few-images.correction"
+    },
+    {
+      "id": "light-bends-round-corners",
+      "statement": "mis.light-bends-round-corners.statement",
+      "correction": "mis.light-bends-round-corners.correction"
+    },
+    {
+      "id": "periscope-magnifies",
+      "statement": "mis.periscope-magnifies.statement",
+      "correction": "mis.periscope-magnifies.correction"
+    },
+    {
+      "id": "kaleidoscope-has-many-pieces",
+      "statement": "mis.kaleidoscope-has-many-pieces.statement",
+      "correction": "mis.kaleidoscope-has-many-pieces.correction"
+    },
+    {
+      "id": "white-light-is-one-colour",
+      "statement": "mis.white-light-is-one-colour.statement",
+      "correction": "mis.white-light-is-one-colour.correction"
+    },
+    {
+      "id": "prism-adds-colour",
+      "statement": "mis.prism-adds-colour.statement",
+      "correction": "mis.prism-adds-colour.correction"
+    },
+    {
+      "id": "dispersion-is-reflection",
+      "statement": "mis.dispersion-is-reflection.statement",
+      "correction": "mis.dispersion-is-reflection.correction"
+    },
+    {
+      "id": "pupil-is-coloured-part",
+      "statement": "mis.pupil-is-coloured-part.statement",
+      "correction": "mis.pupil-is-coloured-part.correction"
+    },
+    {
+      "id": "pupil-bigger-in-bright-light",
+      "statement": "mis.pupil-bigger-in-bright-light.statement",
+      "correction": "mis.pupil-bigger-in-bright-light.correction"
+    },
+    {
+      "id": "lens-controls-light",
+      "statement": "mis.lens-controls-light.statement",
+      "correction": "mis.lens-controls-light.correction"
+    },
+    {
+      "id": "eye-sees-without-brain",
+      "statement": "mis.eye-sees-without-brain.statement",
+      "correction": "mis.eye-sees-without-brain.correction"
+    },
+    {
+      "id": "rods-sense-colour",
+      "statement": "mis.rods-sense-colour.statement",
+      "correction": "mis.rods-sense-colour.correction"
+    },
+    {
+      "id": "blind-spot-only-in-weak-eyes",
+      "statement": "mis.blind-spot-only-in-weak-eyes.statement",
+      "correction": "mis.blind-spot-only-in-weak-eyes.correction"
+    },
+    {
+      "id": "picture-vanishes-instantly",
+      "statement": "mis.picture-vanishes-instantly.statement",
+      "correction": "mis.picture-vanishes-instantly.correction"
+    },
+    {
+      "id": "film-really-moves",
+      "statement": "mis.film-really-moves.statement",
+      "correction": "mis.film-really-moves.correction"
+    },
+    {
+      "id": "night-birds-more-cones",
+      "statement": "mis.night-birds-more-cones.statement",
+      "correction": "mis.night-birds-more-cones.correction"
+    },
+    {
+      "id": "cataract-untreatable",
+      "statement": "mis.cataract-untreatable.statement",
+      "correction": "mis.cataract-untreatable.correction"
+    },
+    {
+      "id": "carrots-cure-all",
+      "statement": "mis.carrots-cure-all.statement",
+      "correction": "mis.carrots-cure-all.correction"
+    },
+    {
+      "id": "bright-light-always-better",
+      "statement": "mis.bright-light-always-better.statement",
+      "correction": "mis.bright-light-always-better.correction"
+    },
+    {
+      "id": "rub-eyes-to-clean",
+      "statement": "mis.rub-eyes-to-clean.statement",
+      "correction": "mis.rub-eyes-to-clean.correction"
+    },
+    {
+      "id": "food-does-not-affect-eyes",
+      "statement": "mis.food-does-not-affect-eyes.statement",
+      "correction": "mis.food-does-not-affect-eyes.correction"
+    },
+    {
+      "id": "braille-dot-per-letter",
+      "statement": "mis.braille-dot-per-letter.statement",
+      "correction": "mis.braille-dot-per-letter.correction"
+    },
+    {
+      "id": "braille-is-a-language",
+      "statement": "mis.braille-is-a-language.statement",
+      "correction": "mis.braille-is-a-language.correction"
+    },
+    {
+      "id": "braille-only-english",
+      "statement": "mis.braille-only-english.statement",
+      "correction": "mis.braille-only-english.correction"
+    },
+    {
+      "id": "blind-cannot-read",
+      "statement": "mis.blind-cannot-read.statement",
+      "correction": "mis.blind-cannot-read.correction"
+    }
+  ],
+  "artifacts": [
+    {
+      "id": "c8ch13-u1-read-1",
+      "type": "explainer",
+      "section": "s.u1",
+      "title": "a.c8ch13-u1-read-1.title",
+      "minutes": 5,
+      "sourceRef": {
+        "page": 83,
+        "section": "13.1"
+      },
+      "config": {
+        "text": "c8ch13.u1.see"
+      },
+      "followUps": [
+        {
+          "question": "ask.c8ch13-u1-read-1.cats.q",
+          "answer": "ask.c8ch13-u1-read-1.cats.a"
+        }
+      ]
+    },
+    {
+      "id": "c8ch13-u1-sort-2",
+      "type": "sortBins",
+      "section": "s.u1",
+      "title": "a.c8ch13-u1-sort-2.title",
+      "blurb": "a.c8ch13-u1-sort-2.blurb",
+      "minutes": 8,
+      "sourceRef": {
+        "page": 87
+      },
+      "config": {
+        "bins": [
+          "c8ch13.u1.sort.bin.0",
+          "c8ch13.u1.sort.bin.1"
+        ],
+        "items": [
+          {
+            "label": "c8ch13.u1.sort.i0.label",
+            "bin": "c8ch13.u1.sort.bin.0",
+            "why": "c8ch13.u1.sort.i0.why"
+          },
+          {
+            "label": "c8ch13.u1.sort.i1.label",
+            "bin": "c8ch13.u1.sort.bin.0",
+            "why": "c8ch13.u1.sort.i1.why"
+          },
+          {
+            "label": "c8ch13.u1.sort.i2.label",
+            "bin": "c8ch13.u1.sort.bin.1",
+            "why": "c8ch13.u1.sort.i2.why",
+            "tricky": true
+          },
+          {
+            "label": "c8ch13.u1.sort.i3.label",
+            "bin": "c8ch13.u1.sort.bin.0",
+            "why": "c8ch13.u1.sort.i3.why"
+          },
+          {
+            "label": "c8ch13.u1.sort.i4.label",
+            "bin": "c8ch13.u1.sort.bin.1",
+            "why": "c8ch13.u1.sort.i4.why",
+            "tricky": true
+          },
+          {
+            "label": "c8ch13.u1.sort.i5.label",
+            "bin": "c8ch13.u1.sort.bin.1",
+            "why": "c8ch13.u1.sort.i5.why"
+          },
+          {
+            "label": "c8ch13.u1.sort.i6.label",
+            "bin": "c8ch13.u1.sort.bin.0",
+            "why": "c8ch13.u1.sort.i6.why",
+            "tricky": true
+          },
+          {
+            "label": "c8ch13.u1.sort.i7.label",
+            "bin": "c8ch13.u1.sort.bin.0",
+            "why": "c8ch13.u1.sort.i7.why"
+          },
+          {
+            "label": "c8ch13.u1.sort.i8.label",
+            "bin": "c8ch13.u1.sort.bin.1",
+            "why": "c8ch13.u1.sort.i8.why",
+            "tricky": true
+          },
+          {
+            "label": "c8ch13.u1.sort.i9.label",
+            "bin": "c8ch13.u1.sort.bin.1",
+            "why": "c8ch13.u1.sort.i9.why"
+          },
+          {
+            "label": "c8ch13.u1.sort.i10.label",
+            "bin": "c8ch13.u1.sort.bin.0",
+            "why": "c8ch13.u1.sort.i10.why",
+            "tricky": true
+          },
+          {
+            "label": "c8ch13.u1.sort.i11.label",
+            "bin": "c8ch13.u1.sort.bin.1",
+            "why": "c8ch13.u1.sort.i11.why",
+            "tricky": true
+          },
+          {
+            "label": "c8ch13.u1.sort.i12.label",
+            "bin": "c8ch13.u1.sort.bin.0",
+            "why": "c8ch13.u1.sort.i12.why"
+          },
+          {
+            "label": "c8ch13.u1.sort.i13.label",
+            "bin": "c8ch13.u1.sort.bin.1",
+            "why": "c8ch13.u1.sort.i13.why"
+          }
+        ]
+      }
+    },
+    {
+      "id": "c8ch13-u1-quiz-3",
+      "type": "quiz",
+      "section": "s.u1",
+      "title": "a.c8ch13-u1-quiz-3.title",
+      "minutes": 6,
+      "sourceRef": {
+        "page": 83,
+        "section": "13.1"
+      },
+      "config": {
+        "questions": [
+          {
+            "prompt": "c8ch13.u1.quiz.q0.prompt",
+            "options": [
+              {
+                "text": "c8ch13.u1.quiz.q0.o0",
+                "correct": true,
+                "feedback": "c8ch13.u1.quiz.q0.f0"
+              },
+              {
+                "text": "c8ch13.u1.quiz.q0.o1",
+                "correct": false,
+                "feedback": "c8ch13.u1.quiz.q0.f1",
+                "misconception": "eyes-adjust-to-total-dark"
+              },
+              {
+                "text": "c8ch13.u1.quiz.q0.o2",
+                "correct": false,
+                "feedback": "c8ch13.u1.quiz.q0.f2",
+                "misconception": "eyes-send-out-light"
+              }
+            ],
+            "askWhy": true,
+            "why": "c8ch13.u1.quiz.q0.why",
+            "group": "c8ch13.part.choose"
+          },
+          {
+            "prompt": "c8ch13.u1.quiz.q1.prompt",
+            "options": [
+              {
+                "text": "c8ch13.u1.quiz.q1.o0",
+                "correct": true,
+                "feedback": "c8ch13.u1.quiz.q1.f0"
+              },
+              {
+                "text": "c8ch13.u1.quiz.q1.o1",
+                "correct": false,
+                "feedback": "c8ch13.u1.quiz.q1.f1",
+                "misconception": "moon-is-luminous"
+              },
+              {
+                "text": "c8ch13.u1.quiz.q1.o2",
+                "correct": false,
+                "feedback": "c8ch13.u1.quiz.q1.f2",
+                "misconception": "eyes-send-out-light"
+              }
+            ],
+            "group": "c8ch13.part.choose"
+          },
+          {
+            "prompt": "c8ch13.u1.quiz.q2.prompt",
+            "options": [
+              {
+                "text": "c8ch13.u1.quiz.q2.o0",
+                "correct": true,
+                "feedback": "c8ch13.u1.quiz.q2.f0"
+              },
+              {
+                "text": "c8ch13.u1.quiz.q2.o1",
+                "correct": false,
+                "feedback": "c8ch13.u1.quiz.q2.f1",
+                "misconception": "dull-surfaces-reflect-nothing"
+              },
+              {
+                "text": "c8ch13.u1.quiz.q2.o2",
+                "correct": false,
+                "feedback": "c8ch13.u1.quiz.q2.f2",
+                "misconception": "mirror-is-just-glass"
+              }
+            ],
+            "group": "c8ch13.part.choose"
+          },
+          {
+            "prompt": "c8ch13.u1.quiz.more.q0.prompt",
+            "answer": "c8ch13.u1.quiz.more.q0.answer",
+            "why": "c8ch13.u1.quiz.more.q0.why",
+            "group": "c8ch13.part.recall"
+          }
+        ]
+      },
+      "breaks": [
+        "dull-surfaces-reflect-nothing",
+        "eyes-adjust-to-total-dark",
+        "eyes-send-out-light",
+        "mirror-is-just-glass",
+        "moon-is-luminous"
+      ]
+    },
+    {
+      "id": "c8ch13-u2-do-1",
+      "type": "experiment",
+      "section": "s.u2",
+      "title": "a.c8ch13-u2-do-1.title",
+      "blurb": "a.c8ch13-u2-do-1.blurb",
+      "minutes": 15,
+      "sourceRef": {
+        "page": 83,
+        "section": "13.2",
+        "label": "Activity 13.1"
+      },
+      "wrap": {
+        "predict": {
+          "prompt": "c8ch13.u2.comb.predict.prompt",
+          "options": [
+            "c8ch13.u2.comb.predict.o0",
+            "c8ch13.u2.comb.predict.o1",
+            "c8ch13.u2.comb.predict.o2",
+            "c8ch13.u2.comb.predict.o3"
+          ],
+          "correct": 1
+        },
+        "observe": "c8ch13.u2.comb.observe",
+        "explain": "c8ch13.u2.comb.explain"
+      },
+      "config": {
+        "equipment": [
+          "a comb",
+          "black paper or tape to cover the comb's gaps",
+          "a torch",
+          "a strip of plane mirror",
+          "a sheet of white paper",
+          "a protractor and a pencil",
+          "a drawing board or table"
+        ],
+        "steps": "c8ch13.u2.comb.do.steps",
+        "watchFor": "c8ch13.u2.comb.do.watch",
+        "printable": true
+      },
+      "followUps": [
+        {
+          "question": "ask.c8ch13-u2-do-1.normal.q",
+          "answer": "ask.c8ch13-u2-do-1.normal.a"
+        }
+      ],
+      "breaks": [
+        "angle-measured-from-mirror",
+        "reflection-angle-varies"
+      ]
+    },
+    {
+      "id": "c8ch13-u2-draw-2",
+      "type": "drawAlong",
+      "section": "s.u2",
+      "title": "a.c8ch13-u2-draw-2.title",
+      "blurb": "a.c8ch13-u2-draw-2.blurb",
+      "minutes": 10,
+      "sourceRef": {
+        "page": 84,
+        "section": "13.2",
+        "label": "Fig. 13.3"
+      },
+      "config": {
+        "caption": "c8ch13.u2.draw.caption",
+        "ratio": 1.61,
+        "viewBox": "0 0 1000 620",
+        "steps": [
+          {
+            "id": "mirror",
+            "label": "c8ch13.u2.draw.mirror.label",
+            "instruction": "c8ch13.u2.draw.mirror.do",
+            "does": "c8ch13.u2.draw.mirror.does",
+            "shapes": [
+              {
+                "kind": "rect",
+                "x": 150.0,
+                "y": 480.0,
+                "w": 700.0,
+                "h": 26.0,
+                "tone": "muted",
+                "filled": true
+              },
+              {
+                "kind": "line",
+                "x": 150.0,
+                "y": 480.0,
+                "w": 700.0,
+                "h": 0.0,
+                "tone": "outline",
+                "strokeWidth": 6.0
+              }
+            ]
+          },
+          {
+            "id": "normal",
+            "label": "c8ch13.u2.draw.normal.label",
+            "instruction": "c8ch13.u2.draw.normal.do",
+            "does": "c8ch13.u2.draw.normal.does",
+            "shapes": [
+              {
+                "kind": "path",
+                "d": "M 500.0 480.0 L 500.0 459.6 M 500.0 443.0 L 500.0 422.6 M 500.0 406.0 L 500.0 385.6 M 500.0 369.0 L 500.0 348.6 M 500.0 332.0 L 500.0 311.6 M 500.0 295.0 L 500.0 274.7 M 500.0 258.0 L 500.0 237.6 M 500.0 221.0 L 500.0 200.6 M 500.0 184.0 L 500.0 163.6 M 500.0 147.0 L 500.0 126.6",
+                "tone": "accent3",
+                "strokeWidth": 3.0
+              }
+            ]
+          },
+          {
+            "id": "incident",
+            "label": "c8ch13.u2.draw.incident.label",
+            "instruction": "c8ch13.u2.draw.incident.do",
+            "does": "c8ch13.u2.draw.incident.does",
+            "shapes": [
+              {
+                "kind": "line",
+                "x": 230.0,
+                "y": 150.0,
+                "w": 270.0,
+                "h": 330.0,
+                "tone": "accent1",
+                "strokeWidth": 5.0
+              },
+              {
+                "kind": "path",
+                "d": "M 358.5 322.3 L 378.5 331.5 L 373.4 310.1",
+                "tone": "accent1",
+                "strokeWidth": 5.0
+              }
+            ]
+          },
+          {
+            "id": "reflected",
+            "label": "c8ch13.u2.draw.reflected.label",
+            "instruction": "c8ch13.u2.draw.reflected.do",
+            "does": "c8ch13.u2.draw.reflected.does",
+            "shapes": [
+              {
+                "kind": "line",
+                "x": 500.0,
+                "y": 480.0,
+                "w": 270.0,
+                "h": -330.0,
+                "tone": "accent2",
+                "strokeWidth": 5.0
+              },
+              {
+                "kind": "path",
+                "d": "M 643.4 319.9 L 648.5 298.5 L 628.5 307.7",
+                "tone": "accent2",
+                "strokeWidth": 5.0
+              }
+            ]
+          },
+          {
+            "id": "angles",
+            "label": "c8ch13.u2.draw.angles.label",
+            "instruction": "c8ch13.u2.draw.angles.do",
+            "does": "c8ch13.u2.draw.angles.does",
+            "detail": {
+              "points": [
+                "c8ch13.u2.draw.angles.p0",
+                "c8ch13.u2.draw.angles.p1",
+                "c8ch13.u2.draw.angles.p2",
+                "c8ch13.u2.draw.angles.p3"
+              ]
+            },
+            "shapes": [
+              {
+                "kind": "path",
+                "d": "M 500 390 A 90 90 0 0 0 445.5 408.5",
+                "tone": "accent4",
+                "strokeWidth": 4.0
+              },
+              {
+                "kind": "path",
+                "d": "M 500 390 A 90 90 0 0 1 554.5 408.5",
+                "tone": "accent4",
+                "strokeWidth": 4.0
+              }
+            ]
+          }
+        ]
+      },
+      "followUps": [
+        {
+          "question": "ask.c8ch13-u2-draw-2.ray.q",
+          "answer": "ask.c8ch13-u2-draw-2.ray.a"
+        }
+      ]
+    },
+    {
+      "id": "c8ch13-u2-do-3",
+      "type": "experiment",
+      "section": "s.u2",
+      "title": "a.c8ch13-u2-do-3.title",
+      "blurb": "a.c8ch13-u2-do-3.blurb",
+      "minutes": 10,
+      "sourceRef": {
+        "page": 84,
+        "section": "13.2",
+        "label": "Activity 13.2"
+      },
+      "wrap": {
+        "predict": {
+          "prompt": "c8ch13.u2.fold.predict.prompt",
+          "options": [
+            "c8ch13.u2.fold.predict.o0",
+            "c8ch13.u2.fold.predict.o1",
+            "c8ch13.u2.fold.predict.o2",
+            "c8ch13.u2.fold.predict.o3"
+          ],
+          "correct": 1
+        },
+        "observe": "c8ch13.u2.fold.observe",
+        "explain": "c8ch13.u2.fold.explain"
+      },
+      "config": {
+        "equipment": [
+          "a sheet of stiff chart paper",
+          "the comb, torch and mirror strip from the last activity",
+          "scissors",
+          "a table with a straight edge"
+        ],
+        "steps": "c8ch13.u2.fold.do.steps",
+        "watchFor": "c8ch13.u2.fold.do.watch",
+        "printable": true
+      },
+      "breaks": [
+        "reflected-ray-any-plane"
+      ]
+    },
+    {
+      "id": "c8ch13-u2-read-4",
+      "type": "explainer",
+      "section": "s.u2",
+      "title": "a.c8ch13-u2-read-4.title",
+      "minutes": 5,
+      "sourceRef": {
+        "page": 84,
+        "section": "13.2"
+      },
+      "config": {
+        "text": "c8ch13.u2.laws"
+      }
+    },
+    {
+      "id": "c8ch13-u2-calc-5",
+      "type": "calculate",
+      "section": "s.u2",
+      "title": "a.c8ch13-u2-calc-5.title",
+      "minutes": 10,
+      "sourceRef": {
+        "page": 84,
+        "section": "13.2"
+      },
+      "config": {
+        "items": [
+          {
+            "prompt": "c8ch13.u2.calc.c0.prompt",
+            "given": [
+              "c8ch13.u2.calc.c0.g0"
+            ],
+            "steps": [
+              "c8ch13.u2.calc.c0.s0",
+              "c8ch13.u2.calc.c0.s1"
+            ],
+            "answer": "35",
+            "unit": "°",
+            "trap": "c8ch13.u2.calc.c0.trap"
+          },
+          {
+            "prompt": "c8ch13.u2.calc.c1.prompt",
+            "given": [
+              "c8ch13.u2.calc.c1.g0",
+              "c8ch13.u2.calc.c1.g1"
+            ],
+            "steps": [
+              "c8ch13.u2.calc.c1.s0",
+              "c8ch13.u2.calc.c1.s1",
+              "c8ch13.u2.calc.c1.s2"
+            ],
+            "answer": "70",
+            "unit": "°",
+            "trap": "c8ch13.u2.calc.c1.trap"
+          },
+          {
+            "prompt": "c8ch13.u2.calc.c2.prompt",
+            "given": [
+              "c8ch13.u2.calc.c2.g0"
+            ],
+            "steps": [
+              "c8ch13.u2.calc.c2.s0",
+              "c8ch13.u2.calc.c2.s1",
+              "c8ch13.u2.calc.c2.s2"
+            ],
+            "answer": "50",
+            "unit": "°",
+            "trap": "c8ch13.u2.calc.c2.trap",
+            "sourceRef": "Exercise 13"
+          },
+          {
+            "prompt": "c8ch13.u2.calc.c3.prompt",
+            "given": [
+              "c8ch13.u2.calc.c3.g0"
+            ],
+            "steps": [
+              "c8ch13.u2.calc.c3.s0",
+              "c8ch13.u2.calc.c3.s1",
+              "c8ch13.u2.calc.c3.s2"
+            ],
+            "answer": "60",
+            "unit": "°",
+            "trap": "c8ch13.u2.calc.c3.trap"
+          },
+          {
+            "prompt": "c8ch13.u2.calc.c4.prompt",
+            "given": [
+              "c8ch13.u2.calc.c4.g0"
+            ],
+            "steps": [
+              "c8ch13.u2.calc.c4.s0",
+              "c8ch13.u2.calc.c4.s1",
+              "c8ch13.u2.calc.c4.s2"
+            ],
+            "answer": "0",
+            "unit": "°",
+            "trap": "c8ch13.u2.calc.c4.trap"
+          }
+        ]
+      }
+    },
+    {
+      "id": "c8ch13-u2-quiz-6",
+      "type": "quiz",
+      "section": "s.u2",
+      "title": "a.c8ch13-u2-quiz-6.title",
+      "minutes": 6,
+      "sourceRef": {
+        "page": 96,
+        "label": "Exercise 7"
+      },
+      "config": {
+        "questions": [
+          {
+            "prompt": "c8ch13.u2.quiz.q0.prompt",
+            "options": [
+              {
+                "text": "c8ch13.u2.quiz.q0.o0",
+                "correct": true,
+                "feedback": "c8ch13.u2.quiz.q0.f0"
+              },
+              {
+                "text": "c8ch13.u2.quiz.q0.o1",
+                "correct": false,
+                "feedback": "c8ch13.u2.quiz.q0.f1",
+                "misconception": "angle-measured-from-mirror"
+              },
+              {
+                "text": "c8ch13.u2.quiz.q0.o2",
+                "correct": false,
+                "feedback": "c8ch13.u2.quiz.q0.f2",
+                "misconception": "angle-between-rays-is-reflection"
+              }
+            ],
+            "askWhy": true,
+            "why": "c8ch13.u2.quiz.q0.why",
+            "group": "c8ch13.part.choose"
+          },
+          {
+            "prompt": "c8ch13.u2.quiz.q1.prompt",
+            "options": [
+              {
+                "text": "c8ch13.u2.quiz.q1.o0",
+                "correct": true,
+                "feedback": "c8ch13.u2.quiz.q1.f0"
+              },
+              {
+                "text": "c8ch13.u2.quiz.q1.o1",
+                "correct": false,
+                "feedback": "c8ch13.u2.quiz.q1.f1",
+                "misconception": "reflection-angle-varies"
+              },
+              {
+                "text": "c8ch13.u2.quiz.q1.o2",
+                "correct": false,
+                "feedback": "c8ch13.u2.quiz.q1.f2",
+                "misconception": "diffused-breaks-laws"
+              }
+            ],
+            "group": "c8ch13.part.choose"
+          },
+          {
+            "prompt": "c8ch13.u2.quiz.q2.prompt",
+            "options": [
+              {
+                "text": "c8ch13.u2.quiz.q2.o0",
+                "correct": true,
+                "feedback": "c8ch13.u2.quiz.q2.f0"
+              },
+              {
+                "text": "c8ch13.u2.quiz.q2.o1",
+                "correct": false,
+                "feedback": "c8ch13.u2.quiz.q2.f1",
+                "misconception": "reflected-ray-any-plane"
+              },
+              {
+                "text": "c8ch13.u2.quiz.q2.o2",
+                "correct": false,
+                "feedback": "c8ch13.u2.quiz.q2.f2",
+                "misconception": "reflection-angle-varies"
+              }
+            ],
+            "askWhy": true,
+            "why": "c8ch13.u2.quiz.q2.why",
+            "group": "c8ch13.part.choose"
+          },
+          {
+            "prompt": "c8ch13.u2.quiz.more.q0.prompt",
+            "answer": "c8ch13.u2.quiz.more.q0.answer",
+            "why": "c8ch13.u2.quiz.more.q0.why",
+            "group": "c8ch13.part.recall"
+          }
+        ]
+      },
+      "breaks": [
+        "angle-between-rays-is-reflection",
+        "angle-measured-from-mirror",
+        "diffused-breaks-laws",
+        "reflected-ray-any-plane",
+        "reflection-angle-varies"
+      ]
+    },
+    {
+      "id": "c8ch13-u3-read-1",
+      "type": "explainer",
+      "section": "s.u3",
+      "title": "a.c8ch13-u3-read-1.title",
+      "minutes": 5,
+      "sourceRef": {
+        "page": 85,
+        "section": "13.2"
+      },
+      "config": {
+        "text": "c8ch13.u3.image"
+      },
+      "followUps": [
+        {
+          "question": "ask.c8ch13-u3-read-1.updown.q",
+          "answer": "ask.c8ch13-u3-read-1.updown.a"
+        }
+      ]
+    },
+    {
+      "id": "c8ch13-u3-draw-2",
+      "type": "drawAlong",
+      "section": "s.u3",
+      "title": "a.c8ch13-u3-draw-2.title",
+      "blurb": "a.c8ch13-u3-draw-2.blurb",
+      "minutes": 12,
+      "sourceRef": {
+        "page": 85,
+        "section": "13.2",
+        "label": "Activity 13.3"
+      },
+      "config": {
+        "caption": "c8ch13.u3.draw.caption",
+        "ratio": 1.43,
+        "viewBox": "0 0 1000 700",
+        "steps": [
+          {
+            "id": "mirror",
+            "label": "c8ch13.u3.draw.mirror.label",
+            "instruction": "c8ch13.u3.draw.mirror.do",
+            "does": "c8ch13.u3.draw.mirror.does",
+            "shapes": [
+              {
+                "kind": "rect",
+                "x": 150.0,
+                "y": 400.0,
+                "w": 700.0,
+                "h": 22.0,
+                "tone": "muted",
+                "filled": true
+              },
+              {
+                "kind": "line",
+                "x": 150.0,
+                "y": 400.0,
+                "w": 700.0,
+                "h": 0.0,
+                "tone": "outline",
+                "strokeWidth": 6.0
+              }
+            ]
+          },
+          {
+            "id": "object",
+            "label": "c8ch13.u3.draw.object.label",
+            "instruction": "c8ch13.u3.draw.object.do",
+            "does": "c8ch13.u3.draw.object.does",
+            "shapes": [
+              {
+                "kind": "ellipse",
+                "x": 318.0,
+                "y": 188.0,
+                "w": 24.0,
+                "h": 24.0,
+                "tone": "accent1",
+                "filled": true
+              }
+            ]
+          },
+          {
+            "id": "rays",
+            "label": "c8ch13.u3.draw.rays.label",
+            "instruction": "c8ch13.u3.draw.rays.do",
+            "does": "c8ch13.u3.draw.rays.does",
+            "shapes": [
+              {
+                "kind": "line",
+                "x": 330.0,
+                "y": 200.0,
+                "w": 120.0,
+                "h": 200.0,
+                "tone": "accent1",
+                "strokeWidth": 4.0
+              },
+              {
+                "kind": "path",
+                "d": "M 377.6 298.0 L 396.0 310.0 L 394.1 288.1",
+                "tone": "accent1",
+                "strokeWidth": 4.0
+              },
+              {
+                "kind": "line",
+                "x": 330.0,
+                "y": 200.0,
+                "w": 240.0,
+                "h": 200.0,
+                "tone": "accent1",
+                "strokeWidth": 4.0
+              },
+              {
+                "kind": "path",
+                "d": "M 440.6 304.8 L 462.0 310.0 L 453.0 289.9",
+                "tone": "accent1",
+                "strokeWidth": 4.0
+              }
+            ]
+          },
+          {
+            "id": "normals",
+            "label": "c8ch13.u3.draw.normals.label",
+            "instruction": "c8ch13.u3.draw.normals.do",
+            "does": "c8ch13.u3.draw.normals.does",
+            "shapes": [
+              {
+                "kind": "path",
+                "d": "M 450.0 400.0 L 450.0 384.4 M 450.0 371.7 L 450.0 356.1 M 450.0 343.3 L 450.0 327.8 M 450.0 315.0 L 450.0 299.4 M 450.0 286.7 L 450.0 271.1 M 450.0 258.3 L 450.0 242.8",
+                "tone": "accent3",
+                "strokeWidth": 3.0
+              },
+              {
+                "kind": "path",
+                "d": "M 570.0 400.0 L 570.0 384.4 M 570.0 371.7 L 570.0 356.1 M 570.0 343.3 L 570.0 327.8 M 570.0 315.0 L 570.0 299.4 M 570.0 286.7 L 570.0 271.1 M 570.0 258.3 L 570.0 242.8",
+                "tone": "accent3",
+                "strokeWidth": 3.0
+              }
+            ]
+          },
+          {
+            "id": "reflected",
+            "label": "c8ch13.u3.draw.reflected.label",
+            "instruction": "c8ch13.u3.draw.reflected.do",
+            "does": "c8ch13.u3.draw.reflected.does",
+            "shapes": [
+              {
+                "kind": "line",
+                "x": 450.0,
+                "y": 400.0,
+                "w": 150.0,
+                "h": -250.0,
+                "tone": "accent2",
+                "strokeWidth": 4.0
+              },
+              {
+                "kind": "path",
+                "d": "M 530.6 284.4 L 532.5 262.5 L 514.1 274.5",
+                "tone": "accent2",
+                "strokeWidth": 4.0
+              },
+              {
+                "kind": "line",
+                "x": 570.0,
+                "y": 400.0,
+                "w": 240.0,
+                "h": -200.0,
+                "tone": "accent2",
+                "strokeWidth": 4.0
+              },
+              {
+                "kind": "path",
+                "d": "M 693.0 310.1 L 702.0 290.0 L 680.6 295.2",
+                "tone": "accent2",
+                "strokeWidth": 4.0
+              }
+            ]
+          },
+          {
+            "id": "traceback",
+            "label": "c8ch13.u3.draw.traceback.label",
+            "instruction": "c8ch13.u3.draw.traceback.do",
+            "does": "c8ch13.u3.draw.traceback.does",
+            "shapes": [
+              {
+                "kind": "path",
+                "d": "M 450.0 400.0 L 441.8 413.8 M 435.0 425.0 L 426.8 438.8 M 420.0 450.0 L 411.8 463.8 M 405.0 475.0 L 396.8 488.8 M 390.0 500.0 L 381.8 513.8 M 375.0 525.0 L 366.8 538.8 M 360.0 550.0 L 351.8 563.8 M 345.0 575.0 L 336.8 588.8",
+                "tone": "outline",
+                "strokeWidth": 2.5
+              },
+              {
+                "kind": "path",
+                "d": "M 570.0 400.0 L 553.5 413.8 M 540.0 425.0 L 523.5 438.8 M 510.0 450.0 L 493.5 463.8 M 480.0 475.0 L 463.5 488.8 M 450.0 500.0 L 433.5 513.8 M 420.0 525.0 L 403.5 538.8 M 390.0 550.0 L 373.5 563.8 M 360.0 575.0 L 343.5 588.8",
+                "tone": "outline",
+                "strokeWidth": 2.5
+              }
+            ]
+          },
+          {
+            "id": "image",
+            "label": "c8ch13.u3.draw.image.label",
+            "instruction": "c8ch13.u3.draw.image.do",
+            "does": "c8ch13.u3.draw.image.does",
+            "detail": {
+              "points": [
+                "c8ch13.u3.draw.image.p0",
+                "c8ch13.u3.draw.image.p1",
+                "c8ch13.u3.draw.image.p2",
+                "c8ch13.u3.draw.image.p3"
+              ]
+            },
+            "shapes": [
+              {
+                "kind": "ellipse",
+                "x": 316.0,
+                "y": 586.0,
+                "w": 28.0,
+                "h": 28.0,
+                "tone": "accent4"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "c8ch13-u3-do-3",
+      "type": "experiment",
+      "section": "s.u3",
+      "title": "a.c8ch13-u3-do-3.title",
+      "blurb": "a.c8ch13-u3-do-3.blurb",
+      "minutes": 10,
+      "sourceRef": {
+        "page": 86,
+        "section": "13.2"
+      },
+      "wrap": {
+        "predict": {
+          "prompt": "c8ch13.u3.writing.predict.prompt",
+          "options": [
+            "c8ch13.u3.writing.predict.o0",
+            "c8ch13.u3.writing.predict.o1",
+            "c8ch13.u3.writing.predict.o2",
+            "c8ch13.u3.writing.predict.o3"
+          ],
+          "correct": 1
+        },
+        "observe": "c8ch13.u3.writing.observe",
+        "explain": "c8ch13.u3.writing.explain"
+      },
+      "config": {
+        "equipment": [
+          "a plane mirror",
+          "a sheet of paper",
+          "a sketch pen",
+          "a ruler",
+          "an eraser"
+        ],
+        "steps": "c8ch13.u3.writing.do.steps",
+        "watchFor": "c8ch13.u3.writing.do.watch",
+        "printable": true
+      },
+      "breaks": [
+        "image-smaller-than-object",
+        "mirror-flips-upside-down",
+        "no-lateral-inversion"
+      ]
+    },
+    {
+      "id": "c8ch13-u3-calc-4",
+      "type": "calculate",
+      "section": "s.u3",
+      "title": "a.c8ch13-u3-calc-4.title",
+      "minutes": 8,
+      "sourceRef": {
+        "page": 86,
+        "section": "13.2"
+      },
+      "config": {
+        "items": [
+          {
+            "prompt": "c8ch13.u3.calc.c0.prompt",
+            "given": [
+              "c8ch13.u3.calc.c0.g0"
+            ],
+            "steps": [
+              "c8ch13.u3.calc.c0.s0",
+              "c8ch13.u3.calc.c0.s1"
+            ],
+            "answer": "4",
+            "unit": "m",
+            "trap": "c8ch13.u3.calc.c0.trap",
+            "sourceRef": "Exercise 6(a)"
+          },
+          {
+            "prompt": "c8ch13.u3.calc.c1.prompt",
+            "given": [
+              "c8ch13.u3.calc.c1.g0"
+            ],
+            "steps": [
+              "c8ch13.u3.calc.c1.s0",
+              "c8ch13.u3.calc.c1.s1"
+            ],
+            "answer": "1.5",
+            "unit": "m",
+            "trap": "c8ch13.u3.calc.c1.trap"
+          },
+          {
+            "prompt": "c8ch13.u3.calc.c2.prompt",
+            "given": [
+              "c8ch13.u3.calc.c2.g0",
+              "c8ch13.u3.calc.c2.g1"
+            ],
+            "steps": [
+              "c8ch13.u3.calc.c2.s0",
+              "c8ch13.u3.calc.c2.s1",
+              "c8ch13.u3.calc.c2.s2"
+            ],
+            "answer": "4",
+            "unit": "m",
+            "trap": "c8ch13.u3.calc.c2.trap"
+          }
+        ]
+      }
+    },
+    {
+      "id": "c8ch13-u3-quiz-5",
+      "type": "quiz",
+      "section": "s.u3",
+      "title": "a.c8ch13-u3-quiz-5.title",
+      "minutes": 6,
+      "sourceRef": {
+        "page": 96,
+        "label": "Exercise 8"
+      },
+      "config": {
+        "questions": [
+          {
+            "prompt": "c8ch13.u3.quiz.q0.prompt",
+            "options": [
+              {
+                "text": "c8ch13.u3.quiz.q0.o0",
+                "correct": true,
+                "feedback": "c8ch13.u3.quiz.q0.f0"
+              },
+              {
+                "text": "c8ch13.u3.quiz.q0.o1",
+                "correct": false,
+                "feedback": "c8ch13.u3.quiz.q0.f1",
+                "misconception": "image-on-screen"
+              },
+              {
+                "text": "c8ch13.u3.quiz.q0.o2",
+                "correct": false,
+                "feedback": "c8ch13.u3.quiz.q0.f2",
+                "misconception": "mirror-flips-upside-down"
+              }
+            ],
+            "askWhy": true,
+            "why": "c8ch13.u3.quiz.q0.why",
+            "group": "c8ch13.part.choose"
+          },
+          {
+            "prompt": "c8ch13.u3.quiz.q1.prompt",
+            "options": [
+              {
+                "text": "c8ch13.u3.quiz.q1.o0",
+                "correct": true,
+                "feedback": "c8ch13.u3.quiz.q1.f0"
+              },
+              {
+                "text": "c8ch13.u3.quiz.q1.o1",
+                "correct": false,
+                "feedback": "c8ch13.u3.quiz.q1.f1",
+                "misconception": "image-on-mirror-surface"
+              },
+              {
+                "text": "c8ch13.u3.quiz.q1.o2",
+                "correct": false,
+                "feedback": "c8ch13.u3.quiz.q1.f2",
+                "misconception": "image-smaller-than-object"
+              }
+            ],
+            "group": "c8ch13.part.choose"
+          },
+          {
+            "prompt": "c8ch13.u3.quiz.q2.prompt",
+            "options": [
+              {
+                "text": "c8ch13.u3.quiz.q2.o0",
+                "correct": true,
+                "feedback": "c8ch13.u3.quiz.q2.f0"
+              },
+              {
+                "text": "c8ch13.u3.quiz.q2.o1",
+                "correct": false,
+                "feedback": "c8ch13.u3.quiz.q2.f1",
+                "misconception": "no-lateral-inversion"
+              },
+              {
+                "text": "c8ch13.u3.quiz.q2.o2",
+                "correct": false,
+                "feedback": "c8ch13.u3.quiz.q2.f2",
+                "misconception": "mirror-flips-upside-down"
+              }
+            ],
+            "askWhy": true,
+            "why": "c8ch13.u3.quiz.q2.why",
+            "group": "c8ch13.part.choose"
+          },
+          {
+            "prompt": "c8ch13.u3.quiz.more.q0.prompt",
+            "answer": "c8ch13.u3.quiz.more.q0.answer",
+            "why": "c8ch13.u3.quiz.more.q0.why",
+            "group": "c8ch13.part.recall"
+          }
+        ]
+      },
+      "breaks": [
+        "image-on-mirror-surface",
+        "image-on-screen",
+        "image-smaller-than-object",
+        "mirror-flips-upside-down",
+        "no-lateral-inversion"
+      ]
+    },
+    {
+      "id": "c8ch13-u4-read-1",
+      "type": "explainer",
+      "section": "s.u4",
+      "title": "a.c8ch13-u4-read-1.title",
+      "minutes": 5,
+      "sourceRef": {
+        "page": 86,
+        "section": "13.3",
+        "label": "Activity 13.4"
+      },
+      "config": {
+        "text": "c8ch13.u4.surfaces"
+      },
+      "followUps": [
+        {
+          "question": "ask.c8ch13-u4-read-1.wetroad.q",
+          "answer": "ask.c8ch13-u4-read-1.wetroad.a"
+        }
+      ]
+    },
+    {
+      "id": "c8ch13-u4-sort-2",
+      "type": "sortBins",
+      "section": "s.u4",
+      "title": "a.c8ch13-u4-sort-2.title",
+      "blurb": "a.c8ch13-u4-sort-2.blurb",
+      "minutes": 8,
+      "sourceRef": {
+        "page": 86,
+        "section": "13.3"
+      },
+      "config": {
+        "bins": [
+          "c8ch13.u4.sort.bin.0",
+          "c8ch13.u4.sort.bin.1"
+        ],
+        "items": [
+          {
+            "label": "c8ch13.u4.sort.i0.label",
+            "bin": "c8ch13.u4.sort.bin.0",
+            "why": "c8ch13.u4.sort.i0.why"
+          },
+          {
+            "label": "c8ch13.u4.sort.i1.label",
+            "bin": "c8ch13.u4.sort.bin.1",
+            "why": "c8ch13.u4.sort.i1.why"
+          },
+          {
+            "label": "c8ch13.u4.sort.i2.label",
+            "bin": "c8ch13.u4.sort.bin.0",
+            "why": "c8ch13.u4.sort.i2.why"
+          },
+          {
+            "label": "c8ch13.u4.sort.i3.label",
+            "bin": "c8ch13.u4.sort.bin.1",
+            "why": "c8ch13.u4.sort.i3.why"
+          },
+          {
+            "label": "c8ch13.u4.sort.i4.label",
+            "bin": "c8ch13.u4.sort.bin.0",
+            "why": "c8ch13.u4.sort.i4.why"
+          },
+          {
+            "label": "c8ch13.u4.sort.i5.label",
+            "bin": "c8ch13.u4.sort.bin.1",
+            "why": "c8ch13.u4.sort.i5.why"
+          },
+          {
+            "label": "c8ch13.u4.sort.i6.label",
+            "bin": "c8ch13.u4.sort.bin.0",
+            "why": "c8ch13.u4.sort.i6.why",
+            "tricky": true
+          },
+          {
+            "label": "c8ch13.u4.sort.i7.label",
+            "bin": "c8ch13.u4.sort.bin.1",
+            "why": "c8ch13.u4.sort.i7.why"
+          },
+          {
+            "label": "c8ch13.u4.sort.i8.label",
+            "bin": "c8ch13.u4.sort.bin.1",
+            "why": "c8ch13.u4.sort.i8.why"
+          },
+          {
+            "label": "c8ch13.u4.sort.i9.label",
+            "bin": "c8ch13.u4.sort.bin.0",
+            "why": "c8ch13.u4.sort.i9.why",
+            "tricky": true
+          },
+          {
+            "label": "c8ch13.u4.sort.i10.label",
+            "bin": "c8ch13.u4.sort.bin.1",
+            "why": "c8ch13.u4.sort.i10.why",
+            "tricky": true
+          },
+          {
+            "label": "c8ch13.u4.sort.i11.label",
+            "bin": "c8ch13.u4.sort.bin.0",
+            "why": "c8ch13.u4.sort.i11.why",
+            "tricky": true
+          },
+          {
+            "label": "c8ch13.u4.sort.i12.label",
+            "bin": "c8ch13.u4.sort.bin.1",
+            "why": "c8ch13.u4.sort.i12.why",
+            "tricky": true
+          },
+          {
+            "label": "c8ch13.u4.sort.i13.label",
+            "bin": "c8ch13.u4.sort.bin.1",
+            "why": "c8ch13.u4.sort.i13.why",
+            "tricky": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "c8ch13-u4-tree-3",
+      "type": "classifyTree",
+      "section": "s.u4",
+      "title": "a.c8ch13-u4-tree-3.title",
+      "blurb": "a.c8ch13-u4-tree-3.blurb",
+      "minutes": 8,
+      "sourceRef": {
+        "page": 87
+      },
+      "config": {
+        "tree": "seen",
+        "mode": "forward",
+        "items": [
+          {
+            "id": "candle",
+            "leaf": "luminous",
+            "label": "c8ch13.u4.item.candle"
+          },
+          {
+            "id": "mirror",
+            "leaf": "regular",
+            "label": "c8ch13.u4.item.mirror"
+          },
+          {
+            "id": "newspaper",
+            "leaf": "diffused",
+            "label": "c8ch13.u4.item.newspaper"
+          },
+          {
+            "id": "sun",
+            "leaf": "luminous",
+            "label": "c8ch13.u4.item.sun"
+          },
+          {
+            "id": "lake",
+            "leaf": "regular",
+            "label": "c8ch13.u4.item.lake"
+          },
+          {
+            "id": "sweater",
+            "leaf": "diffused",
+            "label": "c8ch13.u4.item.sweater"
+          },
+          {
+            "id": "tubelight",
+            "leaf": "luminous",
+            "label": "c8ch13.u4.item.tubelight"
+          },
+          {
+            "id": "moon",
+            "leaf": "diffused",
+            "label": "c8ch13.u4.item.moon"
+          },
+          {
+            "id": "tumbler",
+            "leaf": "regular",
+            "label": "c8ch13.u4.item.tumbler"
+          },
+          {
+            "id": "brick",
+            "leaf": "diffused",
+            "label": "c8ch13.u4.item.brick"
+          }
+        ]
+      }
+    },
+    {
+      "id": "c8ch13-u4-quiz-4",
+      "type": "quiz",
+      "section": "s.u4",
+      "title": "a.c8ch13-u4-quiz-4.title",
+      "minutes": 6,
+      "sourceRef": {
+        "page": 96,
+        "label": "Exercise 2"
+      },
+      "config": {
+        "questions": [
+          {
+            "prompt": "c8ch13.u4.quiz.q0.prompt",
+            "options": [
+              {
+                "text": "c8ch13.u4.quiz.q0.o0",
+                "correct": true,
+                "feedback": "c8ch13.u4.quiz.q0.f0"
+              },
+              {
+                "text": "c8ch13.u4.quiz.q0.o1",
+                "correct": false,
+                "feedback": "c8ch13.u4.quiz.q0.f1",
+                "misconception": "diffused-breaks-laws"
+              },
+              {
+                "text": "c8ch13.u4.quiz.q0.o2",
+                "correct": false,
+                "feedback": "c8ch13.u4.quiz.q0.f2",
+                "misconception": "dull-surfaces-reflect-nothing"
+              }
+            ],
+            "askWhy": true,
+            "why": "c8ch13.u4.quiz.q0.why",
+            "group": "c8ch13.part.choose"
+          },
+          {
+            "prompt": "c8ch13.u4.quiz.q1.prompt",
+            "options": [
+              {
+                "text": "c8ch13.u4.quiz.q1.o0",
+                "correct": true,
+                "feedback": "c8ch13.u4.quiz.q1.f0"
+              },
+              {
+                "text": "c8ch13.u4.quiz.q1.o1",
+                "correct": false,
+                "feedback": "c8ch13.u4.quiz.q1.f1",
+                "misconception": "dull-surfaces-reflect-nothing"
+              },
+              {
+                "text": "c8ch13.u4.quiz.q1.o2",
+                "correct": false,
+                "feedback": "c8ch13.u4.quiz.q1.f2",
+                "misconception": "shiny-means-luminous"
+              }
+            ],
+            "group": "c8ch13.part.choose"
+          },
+          {
+            "prompt": "c8ch13.u4.quiz.q2.prompt",
+            "options": [
+              {
+                "text": "c8ch13.u4.quiz.q2.o0",
+                "correct": true,
+                "feedback": "c8ch13.u4.quiz.q2.f0"
+              },
+              {
+                "text": "c8ch13.u4.quiz.q2.o1",
+                "correct": false,
+                "feedback": "c8ch13.u4.quiz.q2.f1",
+                "misconception": "white-means-regular"
+              },
+              {
+                "text": "c8ch13.u4.quiz.q2.o2",
+                "correct": false,
+                "feedback": "c8ch13.u4.quiz.q2.f2",
+                "misconception": "water-always-regular"
+              }
+            ],
+            "askWhy": true,
+            "why": "c8ch13.u4.quiz.q2.why",
+            "group": "c8ch13.part.choose"
+          },
+          {
+            "prompt": "c8ch13.u4.quiz.more.q0.prompt",
+            "answer": "c8ch13.u4.quiz.more.q0.answer",
+            "why": "c8ch13.u4.quiz.more.q0.why",
+            "group": "c8ch13.part.recall"
+          }
+        ]
+      },
+      "breaks": [
+        "diffused-breaks-laws",
+        "dull-surfaces-reflect-nothing",
+        "shiny-means-luminous",
+        "water-always-regular",
+        "white-means-regular"
+      ]
+    },
+    {
+      "id": "c8ch13-u5-read-1",
+      "type": "explainer",
+      "section": "s.u5",
+      "title": "a.c8ch13-u5-read-1.title",
+      "minutes": 5,
+      "sourceRef": {
+        "page": 87,
+        "section": "13.4"
+      },
+      "config": {
+        "text": "c8ch13.u5.again"
+      }
+    },
+    {
+      "id": "c8ch13-u5-do-2",
+      "type": "experiment",
+      "section": "s.u5",
+      "title": "a.c8ch13-u5-do-2.title",
+      "blurb": "a.c8ch13-u5-do-2.blurb",
+      "minutes": 12,
+      "sourceRef": {
+        "page": 88,
+        "section": "13.5",
+        "label": "Activity 13.5"
+      },
+      "wrap": {
+        "predict": {
+          "prompt": "c8ch13.u5.hinge.predict.prompt",
+          "options": [
+            "c8ch13.u5.hinge.predict.o0",
+            "c8ch13.u5.hinge.predict.o1",
+            "c8ch13.u5.hinge.predict.o2",
+            "c8ch13.u5.hinge.predict.o3"
+          ],
+          "correct": 2
+        },
+        "observe": "c8ch13.u5.hinge.observe",
+        "explain": "c8ch13.u5.hinge.explain"
+      },
+      "config": {
+        "equipment": [
+          "two plane mirrors of the same size",
+          "adhesive tape",
+          "a coin",
+          "a small eraser or a candle",
+          "a protractor"
+        ],
+        "steps": "c8ch13.u5.hinge.do.steps",
+        "watchFor": "c8ch13.u5.hinge.do.watch",
+        "supervision": true,
+        "printable": true
+      },
+      "followUps": [
+        {
+          "question": "ask.c8ch13-u5-do-2.dim.q",
+          "answer": "ask.c8ch13-u5-do-2.dim.a"
+        }
+      ],
+      "breaks": [
+        "parallel-mirrors-few-images",
+        "two-mirrors-two-images"
+      ]
+    },
+    {
+      "id": "c8ch13-u5-do-3",
+      "type": "experiment",
+      "section": "s.u5",
+      "title": "a.c8ch13-u5-do-3.title",
+      "blurb": "a.c8ch13-u5-do-3.blurb",
+      "minutes": 25,
+      "sourceRef": {
+        "page": 88,
+        "section": "13.5",
+        "label": "Activity 13.6"
+      },
+      "config": {
+        "equipment": [
+          "three mirror strips, about 15 cm by 4 cm",
+          "a cardboard tube, or thick chart paper rolled into a tube",
+          "a cardboard disc with a small hole in the centre",
+          "a piece of clear plastic sheet",
+          "a round plane glass plate and a ground glass plate",
+          "small pieces of coloured glass or broken bangles",
+          "tape, and coloured paper to wrap the tube"
+        ],
+        "steps": "c8ch13.u5.kaleido.do.steps",
+        "watchFor": "c8ch13.u5.kaleido.do.watch",
+        "supervision": true,
+        "printable": true
+      }
+    },
+    {
+      "id": "c8ch13-u5-quiz-4",
+      "type": "quiz",
+      "section": "s.u5",
+      "title": "a.c8ch13-u5-quiz-4.title",
+      "minutes": 6,
+      "sourceRef": {
+        "page": 97,
+        "label": "Exercise 14"
+      },
+      "config": {
+        "questions": [
+          {
+            "prompt": "c8ch13.u5.quiz.q0.prompt",
+            "options": [
+              {
+                "text": "c8ch13.u5.quiz.q0.o0",
+                "correct": true,
+                "feedback": "c8ch13.u5.quiz.q0.f0"
+              },
+              {
+                "text": "c8ch13.u5.quiz.q0.o1",
+                "correct": false,
+                "feedback": "c8ch13.u5.quiz.q0.f1",
+                "misconception": "two-mirrors-two-images"
+              },
+              {
+                "text": "c8ch13.u5.quiz.q0.o2",
+                "correct": false,
+                "feedback": "c8ch13.u5.quiz.q0.f2",
+                "misconception": "parallel-mirrors-few-images"
+              }
+            ],
+            "askWhy": true,
+            "why": "c8ch13.u5.quiz.q0.why",
+            "group": "c8ch13.part.choose"
+          },
+          {
+            "prompt": "c8ch13.u5.quiz.q1.prompt",
+            "options": [
+              {
+                "text": "c8ch13.u5.quiz.q1.o0",
+                "correct": true,
+                "feedback": "c8ch13.u5.quiz.q1.f0"
+              },
+              {
+                "text": "c8ch13.u5.quiz.q1.o1",
+                "correct": false,
+                "feedback": "c8ch13.u5.quiz.q1.f1",
+                "misconception": "light-bends-round-corners"
+              },
+              {
+                "text": "c8ch13.u5.quiz.q1.o2",
+                "correct": false,
+                "feedback": "c8ch13.u5.quiz.q1.f2",
+                "misconception": "periscope-magnifies"
+              }
+            ],
+            "group": "c8ch13.part.choose"
+          },
+          {
+            "prompt": "c8ch13.u5.quiz.q2.prompt",
+            "options": [
+              {
+                "text": "c8ch13.u5.quiz.q2.o0",
+                "correct": true,
+                "feedback": "c8ch13.u5.quiz.q2.f0"
+              },
+              {
+                "text": "c8ch13.u5.quiz.q2.o1",
+                "correct": false,
+                "feedback": "c8ch13.u5.quiz.q2.f1",
+                "misconception": "kaleidoscope-has-many-pieces"
+              },
+              {
+                "text": "c8ch13.u5.quiz.q2.o2",
+                "correct": false,
+                "feedback": "c8ch13.u5.quiz.q2.f2",
+                "misconception": "kaleidoscope-has-many-pieces"
+              }
+            ],
+            "group": "c8ch13.part.choose"
+          },
+          {
+            "prompt": "c8ch13.u5.quiz.more.q0.prompt",
+            "answer": "c8ch13.u5.quiz.more.q0.answer",
+            "why": "c8ch13.u5.quiz.more.q0.why",
+            "group": "c8ch13.part.recall"
+          }
+        ]
+      },
+      "breaks": [
+        "kaleidoscope-has-many-pieces",
+        "light-bends-round-corners",
+        "parallel-mirrors-few-images",
+        "periscope-magnifies",
+        "two-mirrors-two-images"
+      ]
+    },
+    {
+      "id": "c8ch13-u6-do-1",
+      "type": "experiment",
+      "section": "s.u6",
+      "title": "a.c8ch13-u6-do-1.title",
+      "blurb": "a.c8ch13-u6-do-1.blurb",
+      "minutes": 12,
+      "sourceRef": {
+        "page": 89,
+        "section": "13.6",
+        "label": "Activity 13.7"
+      },
+      "wrap": {
+        "predict": {
+          "prompt": "c8ch13.u6.katori.predict.prompt",
+          "options": [
+            "c8ch13.u6.katori.predict.o0",
+            "c8ch13.u6.katori.predict.o1",
+            "c8ch13.u6.katori.predict.o2",
+            "c8ch13.u6.katori.predict.o3"
+          ],
+          "correct": 1
+        },
+        "observe": "c8ch13.u6.katori.observe",
+        "explain": "c8ch13.u6.katori.explain"
+      },
+      "config": {
+        "equipment": [
+          "a small plane mirror",
+          "a katori or bowl",
+          "water",
+          "a sheet of white paper",
+          "a sunny window"
+        ],
+        "steps": "c8ch13.u6.katori.do.steps",
+        "watchFor": "c8ch13.u6.katori.do.watch",
+        "printable": true
+      },
+      "breaks": [
+        "prism-adds-colour",
+        "white-light-is-one-colour"
+      ]
+    },
+    {
+      "id": "c8ch13-u6-read-2",
+      "type": "explainer",
+      "section": "s.u6",
+      "title": "a.c8ch13-u6-read-2.title",
+      "minutes": 4,
+      "sourceRef": {
+        "page": 89,
+        "section": "13.6"
+      },
+      "config": {
+        "text": "c8ch13.u6.dispersion"
+      },
+      "followUps": [
+        {
+          "question": "ask.c8ch13-u6-read-2.together.q",
+          "answer": "ask.c8ch13-u6-read-2.together.a"
+        }
+      ]
+    },
+    {
+      "id": "c8ch13-u6-quiz-3",
+      "type": "quiz",
+      "section": "s.u6",
+      "title": "a.c8ch13-u6-quiz-3.title",
+      "minutes": 5,
+      "sourceRef": {
+        "page": 89,
+        "section": "13.6"
+      },
+      "config": {
+        "questions": [
+          {
+            "prompt": "c8ch13.u6.quiz.q0.prompt",
+            "options": [
+              {
+                "text": "c8ch13.u6.quiz.q0.o0",
+                "correct": true,
+                "feedback": "c8ch13.u6.quiz.q0.f0"
+              },
+              {
+                "text": "c8ch13.u6.quiz.q0.o1",
+                "correct": false,
+                "feedback": "c8ch13.u6.quiz.q0.f1",
+                "misconception": "prism-adds-colour"
+              },
+              {
+                "text": "c8ch13.u6.quiz.q0.o2",
+                "correct": false,
+                "feedback": "c8ch13.u6.quiz.q0.f2",
+                "misconception": "white-light-is-one-colour"
+              }
+            ],
+            "askWhy": true,
+            "why": "c8ch13.u6.quiz.q0.why",
+            "group": "c8ch13.part.choose"
+          },
+          {
+            "prompt": "c8ch13.u6.quiz.q1.prompt",
+            "options": [
+              {
+                "text": "c8ch13.u6.quiz.q1.o0",
+                "correct": true,
+                "feedback": "c8ch13.u6.quiz.q1.f0"
+              },
+              {
+                "text": "c8ch13.u6.quiz.q1.o1",
+                "correct": false,
+                "feedback": "c8ch13.u6.quiz.q1.f1",
+                "misconception": "dispersion-is-reflection"
+              },
+              {
+                "text": "c8ch13.u6.quiz.q1.o2",
+                "correct": false,
+                "feedback": "c8ch13.u6.quiz.q1.f2",
+                "misconception": "moon-is-luminous"
+              }
+            ],
+            "group": "c8ch13.part.choose"
+          },
+          {
+            "prompt": "c8ch13.u6.quiz.q2.prompt",
+            "options": [
+              {
+                "text": "c8ch13.u6.quiz.q2.o0",
+                "correct": true,
+                "feedback": "c8ch13.u6.quiz.q2.f0"
+              },
+              {
+                "text": "c8ch13.u6.quiz.q2.o1",
+                "correct": false,
+                "feedback": "c8ch13.u6.quiz.q2.f1",
+                "misconception": "white-light-is-one-colour"
+              },
+              {
+                "text": "c8ch13.u6.quiz.q2.o2",
+                "correct": false,
+                "feedback": "c8ch13.u6.quiz.q2.f2",
+                "misconception": "prism-adds-colour"
+              }
+            ],
+            "group": "c8ch13.part.choose"
+          },
+          {
+            "prompt": "c8ch13.u6.quiz.more.q0.prompt",
+            "answer": "c8ch13.u6.quiz.more.q0.answer",
+            "why": "c8ch13.u6.quiz.more.q0.why",
+            "group": "c8ch13.part.recall"
+          }
+        ]
+      },
+      "breaks": [
+        "dispersion-is-reflection",
+        "moon-is-luminous",
+        "prism-adds-colour",
+        "white-light-is-one-colour"
+      ]
+    },
+    {
+      "id": "c8ch13-u7-read-1",
+      "type": "explainer",
+      "section": "s.u7",
+      "title": "a.c8ch13-u7-read-1.title",
+      "minutes": 5,
+      "sourceRef": {
+        "page": 89,
+        "section": "13.7"
+      },
+      "config": {
+        "text": "c8ch13.u7.parts"
+      }
+    },
+    {
+      "id": "c8ch13-u7-draw-2",
+      "type": "drawAlong",
+      "section": "s.u7",
+      "title": "a.c8ch13-u7-draw-2.title",
+      "blurb": "a.c8ch13-u7-draw-2.blurb",
+      "minutes": 15,
+      "sourceRef": {
+        "page": 90,
+        "section": "13.7",
+        "label": "Fig. 13.14"
+      },
+      "config": {
+        "caption": "c8ch13.u7.draw.caption",
+        "ratio": 1.56,
+        "viewBox": "0 0 1000 640",
+        "steps": [
+          {
+            "id": "coat",
+            "label": "c8ch13.u7.draw.coat.label",
+            "instruction": "c8ch13.u7.draw.coat.do",
+            "does": "c8ch13.u7.draw.coat.does",
+            "shapes": [
+              {
+                "kind": "ellipse",
+                "x": 300.0,
+                "y": 80.0,
+                "w": 480.0,
+                "h": 480.0,
+                "tone": "surface",
+                "filled": true
+              },
+              {
+                "kind": "ellipse",
+                "x": 300.0,
+                "y": 80.0,
+                "w": 480.0,
+                "h": 480.0,
+                "tone": "outline"
+              }
+            ]
+          },
+          {
+            "id": "cornea",
+            "label": "c8ch13.u7.draw.cornea.label",
+            "instruction": "c8ch13.u7.draw.cornea.do",
+            "does": "c8ch13.u7.draw.cornea.does",
+            "shapes": [
+              {
+                "kind": "path",
+                "d": "M 332 200 Q 222 320 332 440",
+                "tone": "accent3",
+                "strokeWidth": 5.0
+              }
+            ]
+          },
+          {
+            "id": "iris",
+            "label": "c8ch13.u7.draw.iris.label",
+            "instruction": "c8ch13.u7.draw.iris.do",
+            "does": "c8ch13.u7.draw.iris.does",
+            "shapes": [
+              {
+                "kind": "ellipse",
+                "x": 338.0,
+                "y": 222.0,
+                "w": 26.0,
+                "h": 76.0,
+                "tone": "accent2",
+                "filled": true
+              },
+              {
+                "kind": "ellipse",
+                "x": 338.0,
+                "y": 342.0,
+                "w": 26.0,
+                "h": 76.0,
+                "tone": "accent2",
+                "filled": true
+              }
+            ]
+          },
+          {
+            "id": "pupil",
+            "label": "c8ch13.u7.draw.pupil.label",
+            "instruction": "c8ch13.u7.draw.pupil.do",
+            "does": "c8ch13.u7.draw.pupil.does",
+            "shapes": [
+              {
+                "kind": "ellipse",
+                "x": 343.0,
+                "y": 300.0,
+                "w": 16.0,
+                "h": 40.0,
+                "tone": "outline"
+              }
+            ]
+          },
+          {
+            "id": "lens",
+            "label": "c8ch13.u7.draw.lens.label",
+            "instruction": "c8ch13.u7.draw.lens.do",
+            "does": "c8ch13.u7.draw.lens.does",
+            "shapes": [
+              {
+                "kind": "ellipse",
+                "x": 372.0,
+                "y": 255.0,
+                "w": 56.0,
+                "h": 130.0,
+                "tone": "accent1",
+                "filled": true
+              }
+            ]
+          },
+          {
+            "id": "retina",
+            "label": "c8ch13.u7.draw.retina.label",
+            "instruction": "c8ch13.u7.draw.retina.do",
+            "does": "c8ch13.u7.draw.retina.does",
+            "detail": {
+              "points": [
+                "c8ch13.u7.draw.retina.p0",
+                "c8ch13.u7.draw.retina.p1",
+                "c8ch13.u7.draw.retina.p2",
+                "c8ch13.u7.draw.retina.p3"
+              ]
+            },
+            "shapes": [
+              {
+                "kind": "path",
+                "d": "M 600 102 A 226 226 0 0 1 600 538",
+                "tone": "accent4",
+                "strokeWidth": 9.0
+              }
+            ]
+          },
+          {
+            "id": "nerve",
+            "label": "c8ch13.u7.draw.nerve.label",
+            "instruction": "c8ch13.u7.draw.nerve.do",
+            "does": "c8ch13.u7.draw.nerve.does",
+            "shapes": [
+              {
+                "kind": "line",
+                "x": 775.0,
+                "y": 302.0,
+                "w": 165.0,
+                "h": -20.0,
+                "tone": "outline",
+                "strokeWidth": 5.0
+              },
+              {
+                "kind": "line",
+                "x": 775.0,
+                "y": 338.0,
+                "w": 165.0,
+                "h": 20.0,
+                "tone": "outline",
+                "strokeWidth": 5.0
+              }
+            ]
+          },
+          {
+            "id": "light",
+            "label": "c8ch13.u7.draw.light.label",
+            "instruction": "c8ch13.u7.draw.light.do",
+            "does": "c8ch13.u7.draw.light.does",
+            "shapes": [
+              {
+                "kind": "path",
+                "d": "M 60 262 L 351 308 L 762 320",
+                "tone": "accent1",
+                "strokeWidth": 3.0
+              },
+              {
+                "kind": "path",
+                "d": "M 60 378 L 351 332 L 762 320",
+                "tone": "accent1",
+                "strokeWidth": 3.0
+              }
+            ]
+          }
+        ]
+      },
+      "followUps": [
+        {
+          "question": "ask.c8ch13-u7-draw-2.black.q",
+          "answer": "ask.c8ch13-u7-draw-2.black.a"
+        }
+      ]
+    },
+    {
+      "id": "c8ch13-u7-do-3",
+      "type": "experiment",
+      "section": "s.u7",
+      "title": "a.c8ch13-u7-do-3.title",
+      "blurb": "a.c8ch13-u7-do-3.blurb",
+      "minutes": 8,
+      "sourceRef": {
+        "page": 90,
+        "section": "13.7",
+        "label": "Activity 13.8"
+      },
+      "wrap": {
+        "predict": {
+          "prompt": "c8ch13.u7.pupil.predict.prompt",
+          "options": [
+            "c8ch13.u7.pupil.predict.o0",
+            "c8ch13.u7.pupil.predict.o1",
+            "c8ch13.u7.pupil.predict.o2",
+            "c8ch13.u7.pupil.predict.o3"
+          ],
+          "correct": 1
+        },
+        "observe": "c8ch13.u7.pupil.observe",
+        "explain": "c8ch13.u7.pupil.explain"
+      },
+      "config": {
+        "equipment": [
+          "an ordinary torch (never a laser torch)",
+          "a partner",
+          "a corner of the room that can be made dim"
+        ],
+        "steps": "c8ch13.u7.pupil.do.steps",
+        "watchFor": "c8ch13.u7.pupil.do.watch",
+        "supervision": true,
+        "printable": true
+      },
+      "breaks": [
+        "pupil-bigger-in-bright-light",
+        "pupil-is-coloured-part"
+      ]
+    },
+    {
+      "id": "c8ch13-u7-read-4",
+      "type": "explainer",
+      "section": "s.u7",
+      "title": "a.c8ch13-u7-read-4.title",
+      "minutes": 5,
+      "sourceRef": {
+        "page": 90,
+        "section": "13.7"
+      },
+      "config": {
+        "text": "c8ch13.u7.retina"
+      }
+    },
+    {
+      "id": "c8ch13-riddles",
+      "type": "riddle",
+      "section": "s.u7",
+      "title": "a.c8ch13-riddles.title",
+      "minutes": 6,
+      "sourceRef": {
+        "page": 90,
+        "section": "13.7"
+      },
+      "config": {
+        "riddles": [
+          {
+            "clues": [
+              "c8ch13.riddle.r0.c0",
+              "c8ch13.riddle.r0.c1",
+              "c8ch13.riddle.r0.c2"
+            ],
+            "answer": "c8ch13.riddle.r0.answer",
+            "why": "c8ch13.riddle.r0.why"
+          },
+          {
+            "clues": [
+              "c8ch13.riddle.r1.c0",
+              "c8ch13.riddle.r1.c1",
+              "c8ch13.riddle.r1.c2"
+            ],
+            "answer": "c8ch13.riddle.r1.answer",
+            "why": "c8ch13.riddle.r1.why"
+          },
+          {
+            "clues": [
+              "c8ch13.riddle.r2.c0",
+              "c8ch13.riddle.r2.c1",
+              "c8ch13.riddle.r2.c2"
+            ],
+            "answer": "c8ch13.riddle.r2.answer",
+            "why": "c8ch13.riddle.r2.why"
+          },
+          {
+            "clues": [
+              "c8ch13.riddle.r3.c0",
+              "c8ch13.riddle.r3.c1",
+              "c8ch13.riddle.r3.c2"
+            ],
+            "answer": "c8ch13.riddle.r3.answer",
+            "why": "c8ch13.riddle.r3.why"
+          },
+          {
+            "clues": [
+              "c8ch13.riddle.r4.c0",
+              "c8ch13.riddle.r4.c1",
+              "c8ch13.riddle.r4.c2"
+            ],
+            "answer": "c8ch13.riddle.r4.answer",
+            "why": "c8ch13.riddle.r4.why"
+          },
+          {
+            "clues": [
+              "c8ch13.riddle.r5.c0",
+              "c8ch13.riddle.r5.c1",
+              "c8ch13.riddle.r5.c2"
+            ],
+            "answer": "c8ch13.riddle.r5.answer",
+            "why": "c8ch13.riddle.r5.why"
+          },
+          {
+            "clues": [
+              "c8ch13.riddle.r6.c0",
+              "c8ch13.riddle.r6.c1",
+              "c8ch13.riddle.r6.c2"
+            ],
+            "answer": "c8ch13.riddle.r6.answer",
+            "why": "c8ch13.riddle.r6.why"
+          }
+        ],
+        "pick": 3
+      }
+    },
+    {
+      "id": "c8ch13-u7-quiz-5",
+      "type": "quiz",
+      "section": "s.u7",
+      "title": "a.c8ch13-u7-quiz-5.title",
+      "minutes": 7,
+      "sourceRef": {
+        "page": 90,
+        "section": "13.7"
+      },
+      "config": {
+        "questions": [
+          {
+            "prompt": "c8ch13.u7.quiz.q0.prompt",
+            "options": [
+              {
+                "text": "c8ch13.u7.quiz.q0.o0",
+                "correct": true,
+                "feedback": "c8ch13.u7.quiz.q0.f0"
+              },
+              {
+                "text": "c8ch13.u7.quiz.q0.o1",
+                "correct": false,
+                "feedback": "c8ch13.u7.quiz.q0.f1",
+                "misconception": "pupil-is-coloured-part"
+              }
+            ],
+            "group": "c8ch13.part.choose"
+          },
+          {
+            "prompt": "c8ch13.u7.quiz.q1.prompt",
+            "options": [
+              {
+                "text": "c8ch13.u7.quiz.q1.o0",
+                "correct": true,
+                "feedback": "c8ch13.u7.quiz.q1.f0"
+              },
+              {
+                "text": "c8ch13.u7.quiz.q1.o1",
+                "correct": false,
+                "feedback": "c8ch13.u7.quiz.q1.f1",
+                "misconception": "lens-controls-light"
+              },
+              {
+                "text": "c8ch13.u7.quiz.q1.o2",
+                "correct": false,
+                "feedback": "c8ch13.u7.quiz.q1.f2",
+                "misconception": "pupil-is-coloured-part"
+              }
+            ],
+            "askWhy": true,
+            "why": "c8ch13.u7.quiz.q1.why",
+            "group": "c8ch13.part.choose"
+          },
+          {
+            "prompt": "c8ch13.u7.quiz.q2.prompt",
+            "options": [
+              {
+                "text": "c8ch13.u7.quiz.q2.o0",
+                "correct": true,
+                "feedback": "c8ch13.u7.quiz.q2.f0"
+              },
+              {
+                "text": "c8ch13.u7.quiz.q2.o1",
+                "correct": false,
+                "feedback": "c8ch13.u7.quiz.q2.f1",
+                "misconception": "eye-sees-without-brain"
+              }
+            ],
+            "askWhy": true,
+            "why": "c8ch13.u7.quiz.q2.why",
+            "group": "c8ch13.part.choose"
+          },
+          {
+            "prompt": "c8ch13.u7.quiz.q3.prompt",
+            "options": [
+              {
+                "text": "c8ch13.u7.quiz.q3.o0",
+                "correct": true,
+                "feedback": "c8ch13.u7.quiz.q3.f0"
+              },
+              {
+                "text": "c8ch13.u7.quiz.q3.o1",
+                "correct": false,
+                "feedback": "c8ch13.u7.quiz.q3.f1",
+                "misconception": "rods-sense-colour"
+              },
+              {
+                "text": "c8ch13.u7.quiz.q3.o2",
+                "correct": false,
+                "feedback": "c8ch13.u7.quiz.q3.f2",
+                "misconception": "rods-sense-colour"
+              }
+            ],
+            "group": "c8ch13.part.choose"
+          },
+          {
+            "prompt": "c8ch13.u7.quiz.more.q0.prompt",
+            "answer": "c8ch13.u7.quiz.more.q0.answer",
+            "why": "c8ch13.u7.quiz.more.q0.why",
+            "group": "c8ch13.part.recall"
+          }
+        ]
+      },
+      "breaks": [
+        "eye-sees-without-brain",
+        "lens-controls-light",
+        "pupil-is-coloured-part",
+        "rods-sense-colour"
+      ]
+    },
+    {
+      "id": "c8ch13-u8-do-1",
+      "type": "experiment",
+      "section": "s.u8",
+      "title": "a.c8ch13-u8-do-1.title",
+      "blurb": "a.c8ch13-u8-do-1.blurb",
+      "minutes": 8,
+      "sourceRef": {
+        "page": 90,
+        "section": "13.7",
+        "label": "Activity 13.9"
+      },
+      "wrap": {
+        "predict": {
+          "prompt": "c8ch13.u8.blind.predict.prompt",
+          "options": [
+            "c8ch13.u8.blind.predict.o0",
+            "c8ch13.u8.blind.predict.o1",
+            "c8ch13.u8.blind.predict.o2",
+            "c8ch13.u8.blind.predict.o3"
+          ],
+          "correct": 1
+        },
+        "observe": "c8ch13.u8.blind.observe",
+        "explain": "c8ch13.u8.blind.explain"
+      },
+      "config": {
+        "equipment": [
+          "a sheet of white paper",
+          "a black sketch pen",
+          "a ruler"
+        ],
+        "steps": "c8ch13.u8.blind.do.steps",
+        "watchFor": "c8ch13.u8.blind.do.watch",
+        "printable": true
+      },
+      "followUps": [
+        {
+          "question": "ask.c8ch13-u8-do-1.hole.q",
+          "answer": "ask.c8ch13-u8-do-1.hole.a"
+        }
+      ],
+      "breaks": [
+        "blind-spot-only-in-weak-eyes"
+      ]
+    },
+    {
+      "id": "c8ch13-u8-do-2",
+      "type": "experiment",
+      "section": "s.u8",
+      "title": "a.c8ch13-u8-do-2.title",
+      "blurb": "a.c8ch13-u8-do-2.blurb",
+      "minutes": 10,
+      "sourceRef": {
+        "page": 91,
+        "section": "13.7",
+        "label": "Activity 13.10"
+      },
+      "wrap": {
+        "predict": {
+          "prompt": "c8ch13.u8.bird.predict.prompt",
+          "options": [
+            "c8ch13.u8.bird.predict.o0",
+            "c8ch13.u8.bird.predict.o1",
+            "c8ch13.u8.bird.predict.o2",
+            "c8ch13.u8.bird.predict.o3"
+          ],
+          "correct": 2
+        },
+        "observe": "c8ch13.u8.bird.observe",
+        "explain": "c8ch13.u8.bird.explain"
+      },
+      "config": {
+        "equipment": [
+          "a square of cardboard, 6 to 8 cm across",
+          "a thread about 50 cm long",
+          "a pencil and colours",
+          "a compass point or pin to make holes"
+        ],
+        "steps": "c8ch13.u8.bird.do.steps",
+        "watchFor": "c8ch13.u8.bird.do.watch",
+        "printable": true
+      },
+      "breaks": [
+        "picture-vanishes-instantly"
+      ]
+    },
+    {
+      "id": "c8ch13-u8-read-3",
+      "type": "explainer",
+      "section": "s.u8",
+      "title": "a.c8ch13-u8-read-3.title",
+      "minutes": 4,
+      "sourceRef": {
+        "page": 91,
+        "section": "13.7"
+      },
+      "config": {
+        "text": "c8ch13.u8.persist"
+      }
+    },
+    {
+      "id": "c8ch13-u8-calc-4",
+      "type": "calculate",
+      "section": "s.u8",
+      "title": "a.c8ch13-u8-calc-4.title",
+      "minutes": 6,
+      "sourceRef": {
+        "page": 91,
+        "section": "13.7"
+      },
+      "config": {
+        "items": [
+          {
+            "prompt": "c8ch13.u8.calc.c0.prompt",
+            "given": [
+              "c8ch13.u8.calc.c0.g0",
+              "c8ch13.u8.calc.c0.g1"
+            ],
+            "steps": [
+              "c8ch13.u8.calc.c0.s0",
+              "c8ch13.u8.calc.c0.s1"
+            ],
+            "answer": "120",
+            "trap": "c8ch13.u8.calc.c0.trap"
+          },
+          {
+            "prompt": "c8ch13.u8.calc.c1.prompt",
+            "given": [
+              "c8ch13.u8.calc.c1.g0",
+              "c8ch13.u8.calc.c1.g1"
+            ],
+            "steps": [
+              "c8ch13.u8.calc.c1.s0",
+              "c8ch13.u8.calc.c1.s1",
+              "c8ch13.u8.calc.c1.s2"
+            ],
+            "answer": "3",
+            "unit": "s",
+            "trap": "c8ch13.u8.calc.c1.trap"
+          }
+        ]
+      }
+    },
+    {
+      "id": "c8ch13-u8-read-5",
+      "type": "explainer",
+      "section": "s.u8",
+      "title": "a.c8ch13-u8-read-5.title",
+      "minutes": 5,
+      "sourceRef": {
+        "page": 91,
+        "section": "13.7"
+      },
+      "config": {
+        "text": "c8ch13.u8.defects"
+      }
+    },
+    {
+      "id": "c8ch13-u8-quiz-6",
+      "type": "quiz",
+      "section": "s.u8",
+      "title": "a.c8ch13-u8-quiz-6.title",
+      "minutes": 7,
+      "sourceRef": {
+        "page": 91,
+        "section": "13.7"
+      },
+      "config": {
+        "questions": [
+          {
+            "prompt": "c8ch13.u8.quiz.q0.prompt",
+            "options": [
+              {
+                "text": "c8ch13.u8.quiz.q0.o0",
+                "correct": true,
+                "feedback": "c8ch13.u8.quiz.q0.f0"
+              },
+              {
+                "text": "c8ch13.u8.quiz.q0.o1",
+                "correct": false,
+                "feedback": "c8ch13.u8.quiz.q0.f1",
+                "misconception": "film-really-moves"
+              },
+              {
+                "text": "c8ch13.u8.quiz.q0.o2",
+                "correct": false,
+                "feedback": "c8ch13.u8.quiz.q0.f2",
+                "misconception": "picture-vanishes-instantly"
+              }
+            ],
+            "askWhy": true,
+            "why": "c8ch13.u8.quiz.q0.why",
+            "group": "c8ch13.part.choose"
+          },
+          {
+            "prompt": "c8ch13.u8.quiz.q1.prompt",
+            "options": [
+              {
+                "text": "c8ch13.u8.quiz.q1.o0",
+                "correct": true,
+                "feedback": "c8ch13.u8.quiz.q1.f0"
+              },
+              {
+                "text": "c8ch13.u8.quiz.q1.o1",
+                "correct": false,
+                "feedback": "c8ch13.u8.quiz.q1.f1",
+                "misconception": "blind-spot-only-in-weak-eyes"
+              }
+            ],
+            "group": "c8ch13.part.choose"
+          },
+          {
+            "prompt": "c8ch13.u8.quiz.q2.prompt",
+            "options": [
+              {
+                "text": "c8ch13.u8.quiz.q2.o0",
+                "correct": true,
+                "feedback": "c8ch13.u8.quiz.q2.f0"
+              },
+              {
+                "text": "c8ch13.u8.quiz.q2.o1",
+                "correct": false,
+                "feedback": "c8ch13.u8.quiz.q2.f1",
+                "misconception": "night-birds-more-cones"
+              },
+              {
+                "text": "c8ch13.u8.quiz.q2.o2",
+                "correct": false,
+                "feedback": "c8ch13.u8.quiz.q2.f2",
+                "misconception": "eyes-send-out-light"
+              }
+            ],
+            "askWhy": true,
+            "why": "c8ch13.u8.quiz.q2.why",
+            "group": "c8ch13.part.choose"
+          },
+          {
+            "prompt": "c8ch13.u8.quiz.q3.prompt",
+            "options": [
+              {
+                "text": "c8ch13.u8.quiz.q3.o0",
+                "correct": true,
+                "feedback": "c8ch13.u8.quiz.q3.f0"
+              },
+              {
+                "text": "c8ch13.u8.quiz.q3.o1",
+                "correct": false,
+                "feedback": "c8ch13.u8.quiz.q3.f1",
+                "misconception": "cataract-untreatable"
+              },
+              {
+                "text": "c8ch13.u8.quiz.q3.o2",
+                "correct": false,
+                "feedback": "c8ch13.u8.quiz.q3.f2",
+                "misconception": "carrots-cure-all"
+              }
+            ],
+            "group": "c8ch13.part.choose"
+          },
+          {
+            "prompt": "c8ch13.u8.quiz.more.q0.prompt",
+            "answer": "c8ch13.u8.quiz.more.q0.answer",
+            "why": "c8ch13.u8.quiz.more.q0.why",
+            "group": "c8ch13.part.recall"
+          }
+        ]
+      },
+      "breaks": [
+        "blind-spot-only-in-weak-eyes",
+        "carrots-cure-all",
+        "cataract-untreatable",
+        "eyes-send-out-light",
+        "film-really-moves",
+        "night-birds-more-cones",
+        "picture-vanishes-instantly"
+      ]
+    },
+    {
+      "id": "c8ch13-u9-read-1",
+      "type": "explainer",
+      "section": "s.u9",
+      "title": "a.c8ch13-u9-read-1.title",
+      "minutes": 5,
+      "sourceRef": {
+        "page": 91,
+        "section": "13.8"
+      },
+      "config": {
+        "text": "c8ch13.u9.care"
+      },
+      "followUps": [
+        {
+          "question": "ask.c8ch13-u9-read-1.carrots.q",
+          "answer": "ask.c8ch13-u9-read-1.carrots.a"
+        }
+      ]
+    },
+    {
+      "id": "c8ch13-u9-sort-2",
+      "type": "sortBins",
+      "section": "s.u9",
+      "title": "a.c8ch13-u9-sort-2.title",
+      "blurb": "a.c8ch13-u9-sort-2.blurb",
+      "minutes": 8,
+      "sourceRef": {
+        "page": 92,
+        "section": "13.8"
+      },
+      "config": {
+        "bins": [
+          "c8ch13.u9.sort.bin.0",
+          "c8ch13.u9.sort.bin.1"
+        ],
+        "items": [
+          {
+            "label": "c8ch13.u9.sort.i0.label",
+            "bin": "c8ch13.u9.sort.bin.0",
+            "why": "c8ch13.u9.sort.i0.why"
+          },
+          {
+            "label": "c8ch13.u9.sort.i1.label",
+            "bin": "c8ch13.u9.sort.bin.1",
+            "why": "c8ch13.u9.sort.i1.why"
+          },
+          {
+            "label": "c8ch13.u9.sort.i2.label",
+            "bin": "c8ch13.u9.sort.bin.0",
+            "why": "c8ch13.u9.sort.i2.why"
+          },
+          {
+            "label": "c8ch13.u9.sort.i3.label",
+            "bin": "c8ch13.u9.sort.bin.1",
+            "why": "c8ch13.u9.sort.i3.why"
+          },
+          {
+            "label": "c8ch13.u9.sort.i4.label",
+            "bin": "c8ch13.u9.sort.bin.1",
+            "why": "c8ch13.u9.sort.i4.why"
+          },
+          {
+            "label": "c8ch13.u9.sort.i5.label",
+            "bin": "c8ch13.u9.sort.bin.0",
+            "why": "c8ch13.u9.sort.i5.why"
+          },
+          {
+            "label": "c8ch13.u9.sort.i6.label",
+            "bin": "c8ch13.u9.sort.bin.1",
+            "why": "c8ch13.u9.sort.i6.why"
+          },
+          {
+            "label": "c8ch13.u9.sort.i7.label",
+            "bin": "c8ch13.u9.sort.bin.0",
+            "why": "c8ch13.u9.sort.i7.why"
+          },
+          {
+            "label": "c8ch13.u9.sort.i8.label",
+            "bin": "c8ch13.u9.sort.bin.1",
+            "why": "c8ch13.u9.sort.i8.why"
+          },
+          {
+            "label": "c8ch13.u9.sort.i9.label",
+            "bin": "c8ch13.u9.sort.bin.0",
+            "why": "c8ch13.u9.sort.i9.why"
+          },
+          {
+            "label": "c8ch13.u9.sort.i10.label",
+            "bin": "c8ch13.u9.sort.bin.1",
+            "why": "c8ch13.u9.sort.i10.why",
+            "tricky": true
+          },
+          {
+            "label": "c8ch13.u9.sort.i11.label",
+            "bin": "c8ch13.u9.sort.bin.0",
+            "why": "c8ch13.u9.sort.i11.why",
+            "tricky": true
+          },
+          {
+            "label": "c8ch13.u9.sort.i12.label",
+            "bin": "c8ch13.u9.sort.bin.1",
+            "why": "c8ch13.u9.sort.i12.why",
+            "tricky": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "c8ch13-u9-quiz-3",
+      "type": "quiz",
+      "section": "s.u9",
+      "title": "a.c8ch13-u9-quiz-3.title",
+      "minutes": 6,
+      "sourceRef": {
+        "page": 97,
+        "label": "Exercise 11"
+      },
+      "config": {
+        "questions": [
+          {
+            "prompt": "c8ch13.u9.quiz.q0.prompt",
+            "options": [
+              {
+                "text": "c8ch13.u9.quiz.q0.o0",
+                "correct": true,
+                "feedback": "c8ch13.u9.quiz.q0.f0"
+              },
+              {
+                "text": "c8ch13.u9.quiz.q0.o1",
+                "correct": false,
+                "feedback": "c8ch13.u9.quiz.q0.f1",
+                "misconception": "bright-light-always-better"
+              }
+            ],
+            "askWhy": true,
+            "why": "c8ch13.u9.quiz.q0.why",
+            "group": "c8ch13.part.choose"
+          },
+          {
+            "prompt": "c8ch13.u9.quiz.q1.prompt",
+            "options": [
+              {
+                "text": "c8ch13.u9.quiz.q1.o0",
+                "correct": true,
+                "feedback": "c8ch13.u9.quiz.q1.f0"
+              },
+              {
+                "text": "c8ch13.u9.quiz.q1.o1",
+                "correct": false,
+                "feedback": "c8ch13.u9.quiz.q1.f1",
+                "misconception": "rub-eyes-to-clean"
+              }
+            ],
+            "group": "c8ch13.part.choose"
+          },
+          {
+            "prompt": "c8ch13.u9.quiz.q2.prompt",
+            "options": [
+              {
+                "text": "c8ch13.u9.quiz.q2.o0",
+                "correct": true,
+                "feedback": "c8ch13.u9.quiz.q2.f0"
+              },
+              {
+                "text": "c8ch13.u9.quiz.q2.o1",
+                "correct": false,
+                "feedback": "c8ch13.u9.quiz.q2.f1",
+                "misconception": "food-does-not-affect-eyes"
+              }
+            ],
+            "group": "c8ch13.part.choose"
+          },
+          {
+            "prompt": "c8ch13.u9.quiz.q3.prompt",
+            "options": [
+              {
+                "text": "c8ch13.u9.quiz.q3.o0",
+                "correct": true,
+                "feedback": "c8ch13.u9.quiz.q3.f0"
+              },
+              {
+                "text": "c8ch13.u9.quiz.q3.o1",
+                "correct": false,
+                "feedback": "c8ch13.u9.quiz.q3.f1",
+                "misconception": "bright-light-always-better"
+              }
+            ],
+            "group": "c8ch13.part.choose"
+          },
+          {
+            "prompt": "c8ch13.u9.quiz.more.q0.prompt",
+            "answer": "c8ch13.u9.quiz.more.q0.answer",
+            "why": "c8ch13.u9.quiz.more.q0.why",
+            "group": "c8ch13.part.recall"
+          }
+        ]
+      },
+      "breaks": [
+        "bright-light-always-better",
+        "food-does-not-affect-eyes",
+        "rub-eyes-to-clean"
+      ]
+    },
+    {
+      "id": "c8ch13-u10-read-1",
+      "type": "explainer",
+      "section": "s.u10",
+      "title": "a.c8ch13-u10-read-1.title",
+      "minutes": 5,
+      "sourceRef": {
+        "page": 92,
+        "section": "13.9"
+      },
+      "config": {
+        "text": "c8ch13.u10.aids"
+      }
+    },
+    {
+      "id": "c8ch13-u10-read-2",
+      "type": "explainer",
+      "section": "s.u10",
+      "title": "a.c8ch13-u10-read-2.title",
+      "minutes": 5,
+      "sourceRef": {
+        "page": 93,
+        "section": "13.10"
+      },
+      "config": {
+        "text": "c8ch13.u10.braille"
+      },
+      "followUps": [
+        {
+          "question": "ask.c8ch13-u10-read-2.sixtythree.q",
+          "answer": "ask.c8ch13-u10-read-2.sixtythree.a"
+        }
+      ]
+    },
+    {
+      "id": "c8ch13-u10-sort-3",
+      "type": "sortBins",
+      "section": "s.u10",
+      "title": "a.c8ch13-u10-sort-3.title",
+      "blurb": "a.c8ch13-u10-sort-3.blurb",
+      "minutes": 8,
+      "sourceRef": {
+        "page": 93,
+        "section": "13.9"
+      },
+      "config": {
+        "bins": [
+          "c8ch13.u10.sort.bin.0",
+          "c8ch13.u10.sort.bin.1",
+          "c8ch13.u10.sort.bin.2"
+        ],
+        "items": [
+          {
+            "label": "c8ch13.u10.sort.i0.label",
+            "bin": "c8ch13.u10.sort.bin.0",
+            "why": "c8ch13.u10.sort.i0.why"
+          },
+          {
+            "label": "c8ch13.u10.sort.i1.label",
+            "bin": "c8ch13.u10.sort.bin.1",
+            "why": "c8ch13.u10.sort.i1.why"
+          },
+          {
+            "label": "c8ch13.u10.sort.i2.label",
+            "bin": "c8ch13.u10.sort.bin.2",
+            "why": "c8ch13.u10.sort.i2.why"
+          },
+          {
+            "label": "c8ch13.u10.sort.i3.label",
+            "bin": "c8ch13.u10.sort.bin.0",
+            "why": "c8ch13.u10.sort.i3.why"
+          },
+          {
+            "label": "c8ch13.u10.sort.i4.label",
+            "bin": "c8ch13.u10.sort.bin.1",
+            "why": "c8ch13.u10.sort.i4.why",
+            "tricky": true
+          },
+          {
+            "label": "c8ch13.u10.sort.i5.label",
+            "bin": "c8ch13.u10.sort.bin.2",
+            "why": "c8ch13.u10.sort.i5.why",
+            "tricky": true
+          },
+          {
+            "label": "c8ch13.u10.sort.i6.label",
+            "bin": "c8ch13.u10.sort.bin.2",
+            "why": "c8ch13.u10.sort.i6.why"
+          },
+          {
+            "label": "c8ch13.u10.sort.i7.label",
+            "bin": "c8ch13.u10.sort.bin.1",
+            "why": "c8ch13.u10.sort.i7.why",
+            "tricky": true
+          },
+          {
+            "label": "c8ch13.u10.sort.i8.label",
+            "bin": "c8ch13.u10.sort.bin.2",
+            "why": "c8ch13.u10.sort.i8.why"
+          },
+          {
+            "label": "c8ch13.u10.sort.i9.label",
+            "bin": "c8ch13.u10.sort.bin.1",
+            "why": "c8ch13.u10.sort.i9.why"
+          },
+          {
+            "label": "c8ch13.u10.sort.i10.label",
+            "bin": "c8ch13.u10.sort.bin.0",
+            "why": "c8ch13.u10.sort.i10.why",
+            "tricky": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "c8ch13-u10-quiz-4",
+      "type": "quiz",
+      "section": "s.u10",
+      "title": "a.c8ch13-u10-quiz-4.title",
+      "minutes": 6,
+      "sourceRef": {
+        "page": 93,
+        "section": "13.10"
+      },
+      "config": {
+        "questions": [
+          {
+            "prompt": "c8ch13.u10.quiz.q0.prompt",
+            "options": [
+              {
+                "text": "c8ch13.u10.quiz.q0.o0",
+                "correct": true,
+                "feedback": "c8ch13.u10.quiz.q0.f0"
+              },
+              {
+                "text": "c8ch13.u10.quiz.q0.o1",
+                "correct": false,
+                "feedback": "c8ch13.u10.quiz.q0.f1",
+                "misconception": "braille-dot-per-letter"
+              }
+            ],
+            "group": "c8ch13.part.choose"
+          },
+          {
+            "prompt": "c8ch13.u10.quiz.q1.prompt",
+            "options": [
+              {
+                "text": "c8ch13.u10.quiz.q1.o0",
+                "correct": true,
+                "feedback": "c8ch13.u10.quiz.q1.f0"
+              },
+              {
+                "text": "c8ch13.u10.quiz.q1.o1",
+                "correct": false,
+                "feedback": "c8ch13.u10.quiz.q1.f1",
+                "misconception": "braille-is-a-language"
+              },
+              {
+                "text": "c8ch13.u10.quiz.q1.o2",
+                "correct": false,
+                "feedback": "c8ch13.u10.quiz.q1.f2",
+                "misconception": "braille-only-english"
+              }
+            ],
+            "askWhy": true,
+            "why": "c8ch13.u10.quiz.q1.why",
+            "group": "c8ch13.part.choose"
+          },
+          {
+            "prompt": "c8ch13.u10.quiz.q2.prompt",
+            "options": [
+              {
+                "text": "c8ch13.u10.quiz.q2.o0",
+                "correct": true,
+                "feedback": "c8ch13.u10.quiz.q2.f0"
+              },
+              {
+                "text": "c8ch13.u10.quiz.q2.o1",
+                "correct": false,
+                "feedback": "c8ch13.u10.quiz.q2.f1",
+                "misconception": "blind-cannot-read"
+              },
+              {
+                "text": "c8ch13.u10.quiz.q2.o2",
+                "correct": false,
+                "feedback": "c8ch13.u10.quiz.q2.f2",
+                "misconception": "blind-cannot-read"
+              }
+            ],
+            "group": "c8ch13.part.choose"
+          },
+          {
+            "prompt": "c8ch13.u10.quiz.more.q0.prompt",
+            "answer": "c8ch13.u10.quiz.more.q0.answer",
+            "why": "c8ch13.u10.quiz.more.q0.why",
+            "group": "c8ch13.part.recall"
+          }
+        ]
+      },
+      "breaks": [
+        "blind-cannot-read",
+        "braille-dot-per-letter",
+        "braille-is-a-language",
+        "braille-only-english"
+      ]
+    },
+    {
+      "id": "c8ch13-make",
+      "type": "makeYourOwn",
+      "section": "s.u10",
+      "title": "a.c8ch13-make.title",
+      "minutes": 10,
+      "sourceRef": {
+        "page": 95
+      },
+      "config": {
+        "tasks": [
+          {
+            "kind": "riddle",
+            "prompt": "c8ch13.make.t0.prompt",
+            "example": "c8ch13.make.t0.example",
+            "checklist": [
+              "c8ch13.make.t0.c0",
+              "c8ch13.make.t0.c1",
+              "c8ch13.make.t0.c2"
+            ]
+          },
+          {
+            "kind": "question",
+            "prompt": "c8ch13.make.t1.prompt",
+            "example": "c8ch13.make.t1.example",
+            "checklist": [
+              "c8ch13.make.t1.c0",
+              "c8ch13.make.t1.c1",
+              "c8ch13.make.t1.c2"
+            ]
+          },
+          {
+            "kind": "explain",
+            "prompt": "c8ch13.make.t2.prompt",
+            "checklist": [
+              "c8ch13.make.t2.c0",
+              "c8ch13.make.t2.c1",
+              "c8ch13.make.t2.c2"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "paths": [
+    {
+      "id": "guided",
+      "title": "path.guided.title",
+      "blurb": "path.guided.blurb",
+      "artifacts": [
+        "c8ch13-u1-read-1",
+        "c8ch13-u1-sort-2",
+        "c8ch13-u1-quiz-3",
+        "c8ch13-u2-do-1",
+        "c8ch13-u2-draw-2",
+        "c8ch13-u2-do-3",
+        "c8ch13-u2-read-4",
+        "c8ch13-u2-calc-5",
+        "c8ch13-u2-quiz-6",
+        "c8ch13-u3-read-1",
+        "c8ch13-u3-draw-2",
+        "c8ch13-u3-do-3",
+        "c8ch13-u3-calc-4",
+        "c8ch13-u3-quiz-5",
+        "c8ch13-u4-read-1",
+        "c8ch13-u4-sort-2",
+        "c8ch13-u4-tree-3",
+        "c8ch13-u4-quiz-4",
+        "c8ch13-u5-read-1",
+        "c8ch13-u5-do-2",
+        "c8ch13-u5-do-3",
+        "c8ch13-u5-quiz-4",
+        "c8ch13-u6-do-1",
+        "c8ch13-u6-read-2",
+        "c8ch13-u6-quiz-3",
+        "c8ch13-u7-read-1",
+        "c8ch13-u7-draw-2",
+        "c8ch13-u7-do-3",
+        "c8ch13-u7-read-4",
+        "c8ch13-riddles",
+        "c8ch13-u7-quiz-5",
+        "c8ch13-u8-do-1",
+        "c8ch13-u8-do-2",
+        "c8ch13-u8-read-3",
+        "c8ch13-u8-calc-4",
+        "c8ch13-u8-read-5",
+        "c8ch13-u8-quiz-6",
+        "c8ch13-u9-read-1",
+        "c8ch13-u9-sort-2",
+        "c8ch13-u9-quiz-3",
+        "c8ch13-u10-read-1",
+        "c8ch13-u10-read-2",
+        "c8ch13-u10-sort-3",
+        "c8ch13-u10-quiz-4",
+        "c8ch13-make"
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "id": "luminous",
+      "definition": "gloss.luminous",
+      "seeAlso": [
+        "illuminated"
+      ]
+    },
+    {
+      "id": "illuminated",
+      "definition": "gloss.illuminated",
+      "seeAlso": [
+        "luminous",
+        "reflection"
+      ]
+    },
+    {
+      "id": "reflection",
+      "definition": "gloss.reflection",
+      "seeAlso": [
+        "incident-ray",
+        "reflected-ray"
+      ]
+    },
+    {
+      "id": "incident-ray",
+      "definition": "gloss.incident-ray",
+      "seeAlso": [
+        "reflected-ray",
+        "normal"
+      ]
+    },
+    {
+      "id": "reflected-ray",
+      "definition": "gloss.reflected-ray",
+      "seeAlso": [
+        "incident-ray",
+        "normal"
+      ]
+    },
+    {
+      "id": "normal",
+      "definition": "gloss.normal",
+      "seeAlso": [
+        "angle-of-incidence",
+        "angle-of-reflection"
+      ]
+    },
+    {
+      "id": "angle-of-incidence",
+      "definition": "gloss.angle-of-incidence",
+      "seeAlso": [
+        "angle-of-reflection",
+        "normal"
+      ]
+    },
+    {
+      "id": "angle-of-reflection",
+      "definition": "gloss.angle-of-reflection",
+      "seeAlso": [
+        "angle-of-incidence",
+        "normal"
+      ]
+    },
+    {
+      "id": "virtual-image",
+      "definition": "gloss.virtual-image",
+      "seeAlso": [
+        "lateral-inversion"
+      ]
+    },
+    {
+      "id": "lateral-inversion",
+      "definition": "gloss.lateral-inversion",
+      "seeAlso": [
+        "virtual-image"
+      ]
+    },
+    {
+      "id": "regular-reflection",
+      "definition": "gloss.regular-reflection",
+      "seeAlso": [
+        "diffused-reflection"
+      ]
+    },
+    {
+      "id": "diffused-reflection",
+      "definition": "gloss.diffused-reflection",
+      "seeAlso": [
+        "regular-reflection"
+      ]
+    },
+    {
+      "id": "periscope",
+      "definition": "gloss.periscope",
+      "seeAlso": [
+        "kaleidoscope"
+      ]
+    },
+    {
+      "id": "kaleidoscope",
+      "definition": "gloss.kaleidoscope",
+      "seeAlso": [
+        "periscope"
+      ]
+    },
+    {
+      "id": "dispersion",
+      "definition": "gloss.dispersion"
+    },
+    {
+      "id": "cornea",
+      "definition": "gloss.cornea",
+      "seeAlso": [
+        "iris",
+        "pupil"
+      ]
+    },
+    {
+      "id": "iris",
+      "definition": "gloss.iris",
+      "seeAlso": [
+        "pupil",
+        "cornea"
+      ]
+    },
+    {
+      "id": "pupil",
+      "definition": "gloss.pupil",
+      "seeAlso": [
+        "iris"
+      ]
+    },
+    {
+      "id": "retina",
+      "definition": "gloss.retina",
+      "seeAlso": [
+        "rods",
+        "cones",
+        "optic-nerve"
+      ]
+    },
+    {
+      "id": "optic-nerve",
+      "definition": "gloss.optic-nerve",
+      "seeAlso": [
+        "retina",
+        "blind-spot"
+      ]
+    },
+    {
+      "id": "rods",
+      "definition": "gloss.rods",
+      "seeAlso": [
+        "cones",
+        "retina"
+      ]
+    },
+    {
+      "id": "cones",
+      "definition": "gloss.cones",
+      "seeAlso": [
+        "rods",
+        "retina"
+      ]
+    },
+    {
+      "id": "blind-spot",
+      "definition": "gloss.blind-spot",
+      "seeAlso": [
+        "optic-nerve",
+        "retina"
+      ]
+    },
+    {
+      "id": "cataract",
+      "definition": "gloss.cataract"
+    },
+    {
+      "id": "night-blindness",
+      "definition": "gloss.night-blindness",
+      "seeAlso": [
+        "rods"
+      ]
+    },
+    {
+      "id": "braille",
+      "definition": "gloss.braille"
+    }
+  ],
+  "trees": [
+    {
+      "id": "seen",
+      "root": "root",
+      "nodes": [
+        {
+          "id": "root",
+          "label": "c8ch13.tree.seen.root.label",
+          "question": "c8ch13.tree.seen.root.q",
+          "options": [
+            {
+              "label": "c8ch13.tree.seen.root.o0",
+              "goes": "luminous"
+            },
+            {
+              "label": "c8ch13.tree.seen.root.o1",
+              "goes": "reflects"
+            }
+          ]
+        },
+        {
+          "id": "reflects",
+          "label": "c8ch13.tree.seen.reflects.label",
+          "question": "c8ch13.tree.seen.reflects.q",
+          "options": [
+            {
+              "label": "c8ch13.tree.seen.reflects.o0",
+              "goes": "regular"
+            },
+            {
+              "label": "c8ch13.tree.seen.reflects.o1",
+              "goes": "diffused"
+            }
+          ]
+        },
+        {
+          "id": "luminous",
+          "label": "c8ch13.tree.seen.luminous.label"
+        },
+        {
+          "id": "regular",
+          "label": "c8ch13.tree.seen.regular.label"
+        },
+        {
+          "id": "diffused",
+          "label": "c8ch13.tree.seen.diffused.label"
+        }
+      ]
+    }
+  ]
+}

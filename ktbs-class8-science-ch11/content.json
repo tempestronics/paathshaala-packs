@@ -1,0 +1,2354 @@
+{
+  "sections": [
+    {
+      "id": "s.u1",
+      "title": "s.u1.title",
+      "blurb": "s.u1.blurb",
+      "recap": [
+        {
+          "ask": "recap.s.u1.q1.ask",
+          "answer": "recap.s.u1.q1.answer",
+          "listenFor": "recap.s.u1.q1.listenFor",
+          "sourceRef": {
+            "page": 65,
+            "label": "Exercise 4"
+          }
+        },
+        {
+          "ask": "recap.s.u1.q2.ask",
+          "answer": "recap.s.u1.q2.answer",
+          "listenFor": "recap.s.u1.q2.listenFor",
+          "sourceRef": {
+            "page": 64,
+            "label": "Exercise 2"
+          }
+        },
+        {
+          "ask": "recap.s.u1.q3.ask",
+          "answer": "recap.s.u1.q3.answer",
+          "listenFor": "recap.s.u1.q3.listenFor",
+          "sourceRef": {
+            "page": 57,
+            "section": "11.1",
+            "label": "Activity 11.1"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s.u2",
+      "title": "s.u2.title",
+      "blurb": "s.u2.blurb",
+      "recap": [
+        {
+          "ask": "recap.s.u2.q1.ask",
+          "answer": "recap.s.u2.q1.answer",
+          "listenFor": "recap.s.u2.q1.listenFor",
+          "sourceRef": {
+            "page": 65,
+            "label": "Exercise 6"
+          }
+        },
+        {
+          "ask": "recap.s.u2.q2.ask",
+          "answer": "recap.s.u2.q2.answer",
+          "listenFor": "recap.s.u2.q2.listenFor",
+          "sourceRef": {
+            "page": 65,
+            "label": "Exercise 9"
+          }
+        },
+        {
+          "ask": "recap.s.u2.q3.ask",
+          "answer": "recap.s.u2.q3.answer",
+          "listenFor": "recap.s.u2.q3.listenFor",
+          "sourceRef": {
+            "page": 64,
+            "label": "Exercise 3"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s.u3",
+      "title": "s.u3.title",
+      "blurb": "s.u3.blurb",
+      "recap": [
+        {
+          "ask": "recap.s.u3.q1.ask",
+          "answer": "recap.s.u3.q1.answer",
+          "listenFor": "recap.s.u3.q1.listenFor",
+          "sourceRef": {
+            "page": 61,
+            "section": "11.2",
+            "label": "Activity 11.6"
+          }
+        },
+        {
+          "ask": "recap.s.u3.q2.ask",
+          "answer": "recap.s.u3.q2.answer",
+          "listenFor": "recap.s.u3.q2.listenFor",
+          "sourceRef": {
+            "page": 61,
+            "section": "11.2"
+          }
+        },
+        {
+          "ask": "recap.s.u3.q3.ask",
+          "answer": "recap.s.u3.q3.answer",
+          "sourceRef": {
+            "page": 60,
+            "section": "11.2"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s.u4",
+      "title": "s.u4.title",
+      "blurb": "s.u4.blurb",
+      "memoryAid": {
+        "technique": "acronym",
+        "word": "SORT",
+        "meaning": "aid.s.u4.meaning",
+        "letters": [
+          {
+            "letter": "S",
+            "property": "aid.s.u4.S.property",
+            "note": "aid.s.u4.S.note"
+          },
+          {
+            "letter": "O",
+            "property": "aid.s.u4.O.property",
+            "note": "aid.s.u4.O.note"
+          },
+          {
+            "letter": "R",
+            "property": "aid.s.u4.R.property",
+            "note": "aid.s.u4.R.note"
+          },
+          {
+            "letter": "T",
+            "property": "aid.s.u4.T.property",
+            "note": "aid.s.u4.T.note"
+          }
+        ]
+      },
+      "recap": [
+        {
+          "ask": "recap.s.u4.q1.ask",
+          "answer": "recap.s.u4.q1.answer",
+          "listenFor": "recap.s.u4.q1.listenFor",
+          "sourceRef": {
+            "page": 64,
+            "label": "Exercise 1"
+          }
+        },
+        {
+          "ask": "recap.s.u4.q2.ask",
+          "answer": "recap.s.u4.q2.answer",
+          "listenFor": "recap.s.u4.q2.listenFor",
+          "sourceRef": {
+            "page": 65,
+            "label": "Exercise 12"
+          }
+        },
+        {
+          "ask": "recap.s.u4.q3.ask",
+          "answer": "recap.s.u4.q3.answer",
+          "listenFor": "recap.s.u4.q3.listenFor",
+          "sourceRef": {
+            "page": 65,
+            "label": "Exercise 11"
+          }
+        }
+      ]
+    }
+  ],
+  "misconceptions": [
+    {
+      "id": "all-liquids-conduct",
+      "statement": "mis.all-liquids-conduct.statement",
+      "correction": "mis.all-liquids-conduct.correction"
+    },
+    {
+      "id": "no-liquid-conducts",
+      "statement": "mis.no-liquid-conducts.statement",
+      "correction": "mis.no-liquid-conducts.correction"
+    },
+    {
+      "id": "no-glow-means-no-current",
+      "statement": "mis.no-glow-means-no-current.statement",
+      "correction": "mis.no-glow-means-no-current.correction"
+    },
+    {
+      "id": "brightness-says-nothing",
+      "statement": "mis.brightness-says-nothing.statement",
+      "correction": "mis.brightness-says-nothing.correction"
+    },
+    {
+      "id": "natural-water-is-pure",
+      "statement": "mis.natural-water-is-pure.statement",
+      "correction": "mis.natural-water-is-pure.correction"
+    },
+    {
+      "id": "pure-water-conducts-well",
+      "statement": "mis.pure-water-conducts-well.statement",
+      "correction": "mis.pure-water-conducts-well.correction"
+    },
+    {
+      "id": "any-dissolved-thing-conducts",
+      "statement": "mis.any-dissolved-thing-conducts.statement",
+      "correction": "mis.any-dissolved-thing-conducts.correction"
+    },
+    {
+      "id": "insulators-never-conduct",
+      "statement": "mis.insulators-never-conduct.statement",
+      "correction": "mis.insulators-never-conduct.correction"
+    },
+    {
+      "id": "current-cannot-change-liquid",
+      "statement": "mis.current-cannot-change-liquid.statement",
+      "correction": "mis.current-cannot-change-liquid.correction"
+    },
+    {
+      "id": "bubbles-are-boiling",
+      "statement": "mis.bubbles-are-boiling.statement",
+      "correction": "mis.bubbles-are-boiling.correction"
+    },
+    {
+      "id": "both-electrodes-same",
+      "statement": "mis.both-electrodes-same.statement",
+      "correction": "mis.both-electrodes-same.correction"
+    },
+    {
+      "id": "coat-on-positive",
+      "statement": "mis.coat-on-positive.statement",
+      "correction": "mis.coat-on-positive.correction"
+    },
+    {
+      "id": "solution-runs-out",
+      "statement": "mis.solution-runs-out.statement",
+      "correction": "mis.solution-runs-out.correction"
+    },
+    {
+      "id": "plated-means-solid",
+      "statement": "mis.plated-means-solid.statement",
+      "correction": "mis.plated-means-solid.correction"
+    },
+    {
+      "id": "plating-just-for-looks",
+      "statement": "mis.plating-just-for-looks.statement",
+      "correction": "mis.plating-just-for-looks.correction"
+    }
+  ],
+  "artifacts": [
+    {
+      "id": "c8ch11-u1-read-1",
+      "type": "explainer",
+      "section": "s.u1",
+      "title": "a.c8ch11-u1-read-1.title",
+      "minutes": 4,
+      "sourceRef": {
+        "page": 56,
+        "section": "11.1"
+      },
+      "config": {
+        "text": "c8ch11.u1.intro"
+      }
+    },
+    {
+      "id": "c8ch11-u1-do-2",
+      "type": "experiment",
+      "section": "s.u1",
+      "title": "a.c8ch11-u1-do-2.title",
+      "blurb": "a.c8ch11-u1-do-2.blurb",
+      "minutes": 10,
+      "sourceRef": {
+        "page": 57,
+        "section": "11.1",
+        "label": "Activities 11.1 and 11.2"
+      },
+      "wrap": {
+        "predict": {
+          "prompt": "c8ch11.u1.lemon.predict.prompt",
+          "options": [
+            "c8ch11.u1.lemon.predict.o0",
+            "c8ch11.u1.lemon.predict.o1",
+            "c8ch11.u1.lemon.predict.o2",
+            "c8ch11.u1.lemon.predict.o3"
+          ],
+          "correct": 1
+        },
+        "observe": "c8ch11.u1.lemon.observe",
+        "explain": "c8ch11.u1.lemon.explain"
+      },
+      "config": {
+        "equipment": [
+          "a tester: 2 to 4 cells in a holder, a torch bulb in a holder, wires",
+          "clean plastic bottle caps",
+          "lemon juice or vinegar",
+          "a spare bulb and fresh cells, in case the tester fails"
+        ],
+        "steps": "c8ch11.u1.do.steps",
+        "watchFor": "c8ch11.u1.do.watch",
+        "supervision": false,
+        "printable": true
+      },
+      "breaks": [
+        "no-glow-means-no-current"
+      ]
+    },
+    {
+      "id": "c8ch11-u1-read-3",
+      "type": "explainer",
+      "section": "s.u1",
+      "title": "a.c8ch11-u1-read-3.title",
+      "minutes": 4,
+      "sourceRef": {
+        "page": 58,
+        "section": "11.1"
+      },
+      "config": {
+        "text": "c8ch11.u1.weak"
+      },
+      "followUps": [
+        {
+          "question": "ask.c8ch11-u1-read-3.longleg.q",
+          "answer": "ask.c8ch11-u1-read-3.longleg.a"
+        }
+      ]
+    },
+    {
+      "id": "c8ch11-u1-do-4",
+      "type": "experiment",
+      "section": "s.u1",
+      "title": "a.c8ch11-u1-do-4.title",
+      "blurb": "a.c8ch11-u1-do-4.blurb",
+      "minutes": 12,
+      "sourceRef": {
+        "page": 58,
+        "section": "11.1",
+        "label": "Activity 11.3"
+      },
+      "config": {
+        "equipment": [
+          "the inner tray of an empty matchbox",
+          "about 1 m of thin insulated wire",
+          "a small magnetic compass",
+          "a battery of 2 to 4 cells",
+          "a second short wire",
+          "bottle caps with lemon juice, tap water, vegetable oil, milk and honey",
+          "a cloth to wipe the wire ends"
+        ],
+        "steps": "c8ch11.u1.compass.steps",
+        "watchFor": "c8ch11.u1.compass.watch",
+        "supervision": false,
+        "printable": true
+      }
+    },
+    {
+      "id": "c8ch11-u1-lab-5",
+      "type": "lab",
+      "section": "s.u1",
+      "title": "a.c8ch11-u1-lab-5.title",
+      "blurb": "a.c8ch11-u1-lab-5.blurb",
+      "minutes": 12,
+      "sourceRef": {
+        "page": 59,
+        "section": "11.1",
+        "label": "Table 11.1"
+      },
+      "wrap": {
+        "predict": {
+          "prompt": "c8ch11.u1.lab.predict.prompt",
+          "options": [
+            "c8ch11.u1.lab.predict.o0",
+            "c8ch11.u1.lab.predict.o1",
+            "c8ch11.u1.lab.predict.o2"
+          ],
+          "correct": 1
+        },
+        "observe": "c8ch11.u1.lab.observe",
+        "explain": "c8ch11.u1.lab.explain"
+      },
+      "config": {
+        "bench": "matrix",
+        "subjects": [
+          {
+            "id": "lemon",
+            "label": "c8ch11.u1.lab.s.lemon"
+          },
+          {
+            "id": "vinegar",
+            "label": "c8ch11.u1.lab.s.vinegar"
+          },
+          {
+            "id": "tap",
+            "label": "c8ch11.u1.lab.s.tap"
+          },
+          {
+            "id": "oil",
+            "label": "c8ch11.u1.lab.s.oil"
+          },
+          {
+            "id": "milk",
+            "label": "c8ch11.u1.lab.s.milk"
+          },
+          {
+            "id": "honey",
+            "label": "c8ch11.u1.lab.s.honey"
+          }
+        ],
+        "tests": [
+          {
+            "id": "bulb",
+            "label": "c8ch11.u1.lab.t.bulb"
+          },
+          {
+            "id": "compass",
+            "label": "c8ch11.u1.lab.t.compass"
+          }
+        ],
+        "results": [
+          {
+            "subject": "lemon",
+            "test": "bulb",
+            "outcome": "c8ch11.u1.lab.r.lemon.bulb"
+          },
+          {
+            "subject": "lemon",
+            "test": "compass",
+            "outcome": "c8ch11.u1.lab.r.lemon.compass",
+            "tells": "c8ch11.u1.lab.tells.lemon"
+          },
+          {
+            "subject": "vinegar",
+            "test": "bulb",
+            "outcome": "c8ch11.u1.lab.r.vinegar.bulb"
+          },
+          {
+            "subject": "vinegar",
+            "test": "compass",
+            "outcome": "c8ch11.u1.lab.r.vinegar.compass",
+            "tells": "c8ch11.u1.lab.tells.vinegar"
+          },
+          {
+            "subject": "tap",
+            "test": "bulb",
+            "outcome": "c8ch11.u1.lab.r.tap.bulb"
+          },
+          {
+            "subject": "tap",
+            "test": "compass",
+            "outcome": "c8ch11.u1.lab.r.tap.compass",
+            "tells": "c8ch11.u1.lab.tells.tap"
+          },
+          {
+            "subject": "oil",
+            "test": "bulb",
+            "outcome": "c8ch11.u1.lab.r.oil.bulb"
+          },
+          {
+            "subject": "oil",
+            "test": "compass",
+            "outcome": "c8ch11.u1.lab.r.oil.compass",
+            "tells": "c8ch11.u1.lab.tells.oil"
+          },
+          {
+            "subject": "milk",
+            "test": "bulb",
+            "outcome": "c8ch11.u1.lab.r.milk.bulb"
+          },
+          {
+            "subject": "milk",
+            "test": "compass",
+            "outcome": "c8ch11.u1.lab.r.milk.compass",
+            "tells": "c8ch11.u1.lab.tells.milk"
+          },
+          {
+            "subject": "honey",
+            "test": "bulb",
+            "outcome": "c8ch11.u1.lab.r.honey.bulb"
+          },
+          {
+            "subject": "honey",
+            "test": "compass",
+            "outcome": "c8ch11.u1.lab.r.honey.compass",
+            "tells": "c8ch11.u1.lab.tells.honey"
+          }
+        ],
+        "bins": [
+          {
+            "id": "good",
+            "label": "c8ch11.u1.lab.b.good"
+          },
+          {
+            "id": "poor",
+            "label": "c8ch11.u1.lab.b.poor"
+          }
+        ],
+        "answers": [
+          {
+            "subject": "lemon",
+            "bin": "good"
+          },
+          {
+            "subject": "vinegar",
+            "bin": "good"
+          },
+          {
+            "subject": "tap",
+            "bin": "good"
+          },
+          {
+            "subject": "oil",
+            "bin": "poor"
+          },
+          {
+            "subject": "milk",
+            "bin": "good"
+          },
+          {
+            "subject": "honey",
+            "bin": "poor"
+          }
+        ],
+        "closing": "c8ch11.u1.lab.closing"
+      },
+      "breaks": [
+        "no-glow-means-no-current",
+        "all-liquids-conduct",
+        "natural-water-is-pure"
+      ],
+      "followUps": [
+        {
+          "question": "ask.c8ch11-u1-lab-5.wipe.q",
+          "answer": "ask.c8ch11-u1-lab-5.wipe.a"
+        }
+      ]
+    },
+    {
+      "id": "c8ch11-u1-quiz-6",
+      "type": "quiz",
+      "section": "s.u1",
+      "title": "a.c8ch11-u1-quiz-6.title",
+      "minutes": 7,
+      "sourceRef": {
+        "page": 65,
+        "label": "Exercises 4 and 5"
+      },
+      "breaks": [
+        "no-glow-means-no-current",
+        "no-liquid-conducts",
+        "brightness-says-nothing",
+        "all-liquids-conduct",
+        "natural-water-is-pure"
+      ],
+      "config": {
+        "questions": [
+          {
+            "prompt": "c8ch11.u1.quiz.q0.prompt",
+            "options": [
+              {
+                "text": "c8ch11.u1.quiz.q0.o0",
+                "correct": true,
+                "feedback": "c8ch11.u1.quiz.q0.f0"
+              },
+              {
+                "text": "c8ch11.u1.quiz.q0.o1",
+                "correct": false,
+                "feedback": "c8ch11.u1.quiz.q0.f1",
+                "misconception": "no-glow-means-no-current"
+              },
+              {
+                "text": "c8ch11.u1.quiz.q0.o2",
+                "correct": false,
+                "feedback": "c8ch11.u1.quiz.q0.f2",
+                "misconception": "no-liquid-conducts"
+              }
+            ],
+            "askWhy": true,
+            "why": "c8ch11.u1.quiz.q0.why",
+            "group": "c8ch11.part.choose"
+          },
+          {
+            "prompt": "c8ch11.u1.quiz.q1.prompt",
+            "options": [
+              {
+                "text": "c8ch11.u1.quiz.q1.o0",
+                "correct": true,
+                "feedback": "c8ch11.u1.quiz.q1.f0"
+              },
+              {
+                "text": "c8ch11.u1.quiz.q1.o1",
+                "correct": false,
+                "feedback": "c8ch11.u1.quiz.q1.f1",
+                "misconception": "brightness-says-nothing"
+              },
+              {
+                "text": "c8ch11.u1.quiz.q1.o2",
+                "correct": false,
+                "feedback": "c8ch11.u1.quiz.q1.f2",
+                "misconception": "no-liquid-conducts"
+              }
+            ],
+            "askWhy": true,
+            "why": "c8ch11.u1.quiz.q1.why",
+            "group": "c8ch11.part.choose"
+          },
+          {
+            "prompt": "c8ch11.u1.quiz.q2.prompt",
+            "options": [
+              {
+                "text": "c8ch11.u1.quiz.q2.o0",
+                "correct": true,
+                "feedback": "c8ch11.u1.quiz.q2.f0"
+              },
+              {
+                "text": "c8ch11.u1.quiz.q2.o1",
+                "correct": false,
+                "feedback": "c8ch11.u1.quiz.q2.f1",
+                "misconception": "natural-water-is-pure"
+              },
+              {
+                "text": "c8ch11.u1.quiz.q2.o2",
+                "correct": false,
+                "feedback": "c8ch11.u1.quiz.q2.f2",
+                "misconception": "all-liquids-conduct"
+              }
+            ],
+            "group": "c8ch11.part.choose"
+          },
+          {
+            "prompt": "c8ch11.u1.quiz.q3.prompt",
+            "options": [
+              {
+                "text": "c8ch11.u1.quiz.q3.o0",
+                "correct": true,
+                "feedback": "c8ch11.u1.quiz.q3.f0"
+              },
+              {
+                "text": "c8ch11.u1.quiz.q3.o1",
+                "correct": false,
+                "feedback": "c8ch11.u1.quiz.q3.f1",
+                "misconception": "no-glow-means-no-current"
+              },
+              {
+                "text": "c8ch11.u1.quiz.q3.o2",
+                "correct": false,
+                "feedback": "c8ch11.u1.quiz.q3.f2",
+                "misconception": "no-liquid-conducts"
+              }
+            ],
+            "group": "c8ch11.part.choose"
+          },
+          {
+            "prompt": "c8ch11.u1.quiz.r0.prompt",
+            "answer": "c8ch11.u1.quiz.r0.answer",
+            "why": "c8ch11.u1.quiz.r0.why",
+            "group": "c8ch11.part.recall"
+          },
+          {
+            "prompt": "c8ch11.u1.quiz.r1.prompt",
+            "answer": "c8ch11.u1.quiz.r1.answer",
+            "why": "c8ch11.u1.quiz.r1.why",
+            "group": "c8ch11.part.recall"
+          }
+        ],
+        "shuffleOptions": true,
+        "shuffleQuestions": true,
+        "pick": null
+      }
+    },
+    {
+      "id": "c8ch11-u2-read-1",
+      "type": "explainer",
+      "section": "s.u2",
+      "title": "a.c8ch11-u2-read-1.title",
+      "minutes": 3,
+      "sourceRef": {
+        "page": 59,
+        "section": "11.1"
+      },
+      "config": {
+        "text": "c8ch11.u2.poor"
+      },
+      "followUps": [
+        {
+          "question": "ask.c8ch11-u2-read-1.lightning.q",
+          "answer": "ask.c8ch11-u2-read-1.lightning.a",
+          "leadsTo": "ktbs.class8.science.ch12"
+        }
+      ],
+      "breaks": [
+        "insulators-never-conduct"
+      ]
+    },
+    {
+      "id": "c8ch11-u2-do-2",
+      "type": "experiment",
+      "section": "s.u2",
+      "title": "a.c8ch11-u2-do-2.title",
+      "blurb": "a.c8ch11-u2-do-2.blurb",
+      "minutes": 8,
+      "sourceRef": {
+        "page": 59,
+        "section": "11.1",
+        "label": "Activity 11.4"
+      },
+      "wrap": {
+        "predict": {
+          "prompt": "c8ch11.u2.distilled.predict.prompt",
+          "options": [
+            "c8ch11.u2.distilled.predict.o0",
+            "c8ch11.u2.distilled.predict.o1",
+            "c8ch11.u2.distilled.predict.o2"
+          ],
+          "correct": 1
+        },
+        "observe": "c8ch11.u2.distilled.observe",
+        "explain": "c8ch11.u2.distilled.explain"
+      },
+      "config": {
+        "equipment": [
+          "two teaspoons of distilled water (school lab, medical store or battery shop)",
+          "a clean, dry bottle cap",
+          "common salt",
+          "the compass tester or an LED tester"
+        ],
+        "steps": "c8ch11.u2.distilled.steps",
+        "watchFor": "c8ch11.u2.distilled.watch",
+        "supervision": false,
+        "printable": true
+      },
+      "breaks": [
+        "pure-water-conducts-well"
+      ],
+      "followUps": [
+        {
+          "question": "ask.c8ch11-u2-do-2.wethands.q",
+          "answer": "ask.c8ch11-u2-do-2.wethands.a"
+        }
+      ]
+    },
+    {
+      "id": "c8ch11-u2-read-3",
+      "type": "explainer",
+      "section": "s.u2",
+      "title": "a.c8ch11-u2-read-3.title",
+      "minutes": 3,
+      "sourceRef": {
+        "page": 60,
+        "section": "11.1"
+      },
+      "config": {
+        "text": "c8ch11.u2.tap"
+      },
+      "followUps": [
+        {
+          "question": "ask.c8ch11-u2-read-3.body.q",
+          "answer": "ask.c8ch11-u2-read-3.body.a"
+        }
+      ],
+      "breaks": [
+        "natural-water-is-pure"
+      ]
+    },
+    {
+      "id": "c8ch11-u2-lab-4",
+      "type": "lab",
+      "section": "s.u2",
+      "title": "a.c8ch11-u2-lab-4.title",
+      "blurb": "a.c8ch11-u2-lab-4.blurb",
+      "minutes": 10,
+      "sourceRef": {
+        "page": 60,
+        "section": "11.1",
+        "label": "Activity 11.5"
+      },
+      "wrap": {
+        "predict": {
+          "prompt": "c8ch11.u2.lab.predict.prompt",
+          "options": [
+            "c8ch11.u2.lab.predict.o0",
+            "c8ch11.u2.lab.predict.o1",
+            "c8ch11.u2.lab.predict.o2",
+            "c8ch11.u2.lab.predict.o3"
+          ],
+          "correct": 2
+        },
+        "observe": "c8ch11.u2.lab.observe",
+        "explain": "c8ch11.u2.lab.explain"
+      },
+      "config": {
+        "bench": "matrix",
+        "subjects": [
+          {
+            "id": "plain",
+            "label": "c8ch11.u2.lab.s.plain"
+          },
+          {
+            "id": "salt",
+            "label": "c8ch11.u2.lab.s.salt"
+          },
+          {
+            "id": "lemon",
+            "label": "c8ch11.u2.lab.s.lemon"
+          },
+          {
+            "id": "soda",
+            "label": "c8ch11.u2.lab.s.soda"
+          },
+          {
+            "id": "sugar",
+            "label": "c8ch11.u2.lab.s.sugar"
+          },
+          {
+            "id": "tap",
+            "label": "c8ch11.u2.lab.s.tap"
+          }
+        ],
+        "tests": [
+          {
+            "id": "test",
+            "label": "c8ch11.u2.lab.t.test"
+          }
+        ],
+        "results": [
+          {
+            "subject": "plain",
+            "test": "test",
+            "outcome": "c8ch11.u2.lab.r.plain.test",
+            "tells": "c8ch11.u2.lab.tells.plain"
+          },
+          {
+            "subject": "salt",
+            "test": "test",
+            "outcome": "c8ch11.u2.lab.r.salt.test",
+            "tells": "c8ch11.u2.lab.tells.salt"
+          },
+          {
+            "subject": "lemon",
+            "test": "test",
+            "outcome": "c8ch11.u2.lab.r.lemon.test",
+            "tells": "c8ch11.u2.lab.tells.lemon"
+          },
+          {
+            "subject": "soda",
+            "test": "test",
+            "outcome": "c8ch11.u2.lab.r.soda.test",
+            "tells": "c8ch11.u2.lab.tells.soda"
+          },
+          {
+            "subject": "sugar",
+            "test": "test",
+            "outcome": "c8ch11.u2.lab.r.sugar.test",
+            "tells": "c8ch11.u2.lab.tells.sugar"
+          },
+          {
+            "subject": "tap",
+            "test": "test",
+            "outcome": "c8ch11.u2.lab.r.tap.test",
+            "tells": "c8ch11.u2.lab.tells.tap"
+          }
+        ],
+        "bins": [
+          {
+            "id": "good",
+            "label": "c8ch11.u2.lab.b.good"
+          },
+          {
+            "id": "poor",
+            "label": "c8ch11.u2.lab.b.poor"
+          }
+        ],
+        "answers": [
+          {
+            "subject": "plain",
+            "bin": "poor"
+          },
+          {
+            "subject": "salt",
+            "bin": "good"
+          },
+          {
+            "subject": "lemon",
+            "bin": "good"
+          },
+          {
+            "subject": "soda",
+            "bin": "good"
+          },
+          {
+            "subject": "sugar",
+            "bin": "poor"
+          },
+          {
+            "subject": "tap",
+            "bin": "good"
+          }
+        ],
+        "closing": "c8ch11.u2.lab.closing"
+      },
+      "breaks": [
+        "any-dissolved-thing-conducts",
+        "pure-water-conducts-well"
+      ]
+    },
+    {
+      "id": "c8ch11-u2-sort-5",
+      "type": "sortBins",
+      "section": "s.u2",
+      "title": "a.c8ch11-u2-sort-5.title",
+      "blurb": "a.c8ch11-u2-sort-5.blurb",
+      "minutes": 8,
+      "sourceRef": {
+        "page": 59,
+        "section": "11.1"
+      },
+      "config": {
+        "bins": [
+          "c8ch11.u2.sort.bin.good",
+          "c8ch11.u2.sort.bin.poor"
+        ],
+        "items": [
+          {
+            "label": "c8ch11.u2.sort.i0.label",
+            "bin": "c8ch11.u2.sort.bin.good",
+            "why": "c8ch11.u2.sort.i0.why"
+          },
+          {
+            "label": "c8ch11.u2.sort.i1.label",
+            "bin": "c8ch11.u2.sort.bin.good",
+            "why": "c8ch11.u2.sort.i1.why"
+          },
+          {
+            "label": "c8ch11.u2.sort.i2.label",
+            "bin": "c8ch11.u2.sort.bin.poor",
+            "why": "c8ch11.u2.sort.i2.why"
+          },
+          {
+            "label": "c8ch11.u2.sort.i3.label",
+            "bin": "c8ch11.u2.sort.bin.poor",
+            "why": "c8ch11.u2.sort.i3.why"
+          },
+          {
+            "label": "c8ch11.u2.sort.i4.label",
+            "bin": "c8ch11.u2.sort.bin.poor",
+            "why": "c8ch11.u2.sort.i4.why"
+          },
+          {
+            "label": "c8ch11.u2.sort.i5.label",
+            "bin": "c8ch11.u2.sort.bin.good",
+            "why": "c8ch11.u2.sort.i5.why"
+          },
+          {
+            "label": "c8ch11.u2.sort.i6.label",
+            "bin": "c8ch11.u2.sort.bin.good",
+            "why": "c8ch11.u2.sort.i6.why"
+          },
+          {
+            "label": "c8ch11.u2.sort.i7.label",
+            "bin": "c8ch11.u2.sort.bin.good",
+            "why": "c8ch11.u2.sort.i7.why"
+          },
+          {
+            "label": "c8ch11.u2.sort.i8.label",
+            "bin": "c8ch11.u2.sort.bin.good",
+            "why": "c8ch11.u2.sort.i8.why",
+            "tricky": true
+          },
+          {
+            "label": "c8ch11.u2.sort.i9.label",
+            "bin": "c8ch11.u2.sort.bin.poor",
+            "why": "c8ch11.u2.sort.i9.why",
+            "tricky": true
+          },
+          {
+            "label": "c8ch11.u2.sort.i10.label",
+            "bin": "c8ch11.u2.sort.bin.poor",
+            "why": "c8ch11.u2.sort.i10.why",
+            "tricky": true
+          },
+          {
+            "label": "c8ch11.u2.sort.i11.label",
+            "bin": "c8ch11.u2.sort.bin.poor",
+            "why": "c8ch11.u2.sort.i11.why"
+          },
+          {
+            "label": "c8ch11.u2.sort.i12.label",
+            "bin": "c8ch11.u2.sort.bin.poor",
+            "why": "c8ch11.u2.sort.i12.why"
+          },
+          {
+            "label": "c8ch11.u2.sort.i13.label",
+            "bin": "c8ch11.u2.sort.bin.good",
+            "why": "c8ch11.u2.sort.i13.why",
+            "tricky": true
+          }
+        ]
+      },
+      "breaks": [
+        "natural-water-is-pure",
+        "any-dissolved-thing-conducts",
+        "all-liquids-conduct"
+      ]
+    },
+    {
+      "id": "c8ch11-u2-quiz-6",
+      "type": "quiz",
+      "section": "s.u2",
+      "title": "a.c8ch11-u2-quiz-6.title",
+      "minutes": 8,
+      "sourceRef": {
+        "page": 65,
+        "label": "Exercises 6 to 10"
+      },
+      "breaks": [
+        "no-liquid-conducts",
+        "pure-water-conducts-well",
+        "all-liquids-conduct",
+        "any-dissolved-thing-conducts",
+        "natural-water-is-pure",
+        "insulators-never-conduct",
+        "brightness-says-nothing"
+      ],
+      "config": {
+        "questions": [
+          {
+            "prompt": "c8ch11.u2.quiz.q0.prompt",
+            "options": [
+              {
+                "text": "c8ch11.u2.quiz.q0.o0",
+                "correct": true,
+                "feedback": "c8ch11.u2.quiz.q0.f0"
+              },
+              {
+                "text": "c8ch11.u2.quiz.q0.o1",
+                "correct": false,
+                "feedback": "c8ch11.u2.quiz.q0.f1",
+                "misconception": "no-liquid-conducts"
+              },
+              {
+                "text": "c8ch11.u2.quiz.q0.o2",
+                "correct": false,
+                "feedback": "c8ch11.u2.quiz.q0.f2",
+                "misconception": "pure-water-conducts-well"
+              }
+            ],
+            "askWhy": true,
+            "why": "c8ch11.u2.quiz.q0.why",
+            "group": "c8ch11.part.choose"
+          },
+          {
+            "prompt": "c8ch11.u2.quiz.q1.prompt",
+            "options": [
+              {
+                "text": "c8ch11.u2.quiz.q1.o0",
+                "correct": true,
+                "feedback": "c8ch11.u2.quiz.q1.f0"
+              },
+              {
+                "text": "c8ch11.u2.quiz.q1.o1",
+                "correct": false,
+                "feedback": "c8ch11.u2.quiz.q1.f1",
+                "misconception": "any-dissolved-thing-conducts"
+              },
+              {
+                "text": "c8ch11.u2.quiz.q1.o2",
+                "correct": false,
+                "feedback": "c8ch11.u2.quiz.q1.f2",
+                "misconception": "all-liquids-conduct"
+              }
+            ],
+            "askWhy": true,
+            "why": "c8ch11.u2.quiz.q1.why",
+            "group": "c8ch11.part.choose"
+          },
+          {
+            "prompt": "c8ch11.u2.quiz.q2.prompt",
+            "options": [
+              {
+                "text": "c8ch11.u2.quiz.q2.o0",
+                "correct": true,
+                "feedback": "c8ch11.u2.quiz.q2.f0"
+              },
+              {
+                "text": "c8ch11.u2.quiz.q2.o1",
+                "correct": false,
+                "feedback": "c8ch11.u2.quiz.q2.f1",
+                "misconception": "natural-water-is-pure"
+              },
+              {
+                "text": "c8ch11.u2.quiz.q2.o2",
+                "correct": false,
+                "feedback": "c8ch11.u2.quiz.q2.f2",
+                "misconception": "insulators-never-conduct"
+              }
+            ],
+            "askWhy": true,
+            "why": "c8ch11.u2.quiz.q2.why",
+            "group": "c8ch11.part.choose"
+          },
+          {
+            "prompt": "c8ch11.u2.quiz.q3.prompt",
+            "options": [
+              {
+                "text": "c8ch11.u2.quiz.q3.o0",
+                "correct": true,
+                "feedback": "c8ch11.u2.quiz.q3.f0"
+              },
+              {
+                "text": "c8ch11.u2.quiz.q3.o1",
+                "correct": false,
+                "feedback": "c8ch11.u2.quiz.q3.f1",
+                "misconception": "insulators-never-conduct"
+              },
+              {
+                "text": "c8ch11.u2.quiz.q3.o2",
+                "correct": false,
+                "feedback": "c8ch11.u2.quiz.q3.f2",
+                "misconception": "insulators-never-conduct"
+              }
+            ],
+            "group": "c8ch11.part.choose"
+          },
+          {
+            "prompt": "c8ch11.u2.quiz.q4.prompt",
+            "options": [
+              {
+                "text": "c8ch11.u2.quiz.q4.o0",
+                "correct": true,
+                "feedback": "c8ch11.u2.quiz.q4.f0"
+              },
+              {
+                "text": "c8ch11.u2.quiz.q4.o1",
+                "correct": false,
+                "feedback": "c8ch11.u2.quiz.q4.f1",
+                "misconception": "no-liquid-conducts"
+              },
+              {
+                "text": "c8ch11.u2.quiz.q4.o2",
+                "correct": false,
+                "feedback": "c8ch11.u2.quiz.q4.f2",
+                "misconception": "natural-water-is-pure"
+              }
+            ],
+            "group": "c8ch11.part.choose"
+          },
+          {
+            "prompt": "c8ch11.u2.quiz.q5.prompt",
+            "options": [
+              {
+                "text": "c8ch11.u2.quiz.q5.o0",
+                "correct": true,
+                "feedback": "c8ch11.u2.quiz.q5.f0"
+              },
+              {
+                "text": "c8ch11.u2.quiz.q5.o1",
+                "correct": false,
+                "feedback": "c8ch11.u2.quiz.q5.f1",
+                "misconception": "natural-water-is-pure"
+              },
+              {
+                "text": "c8ch11.u2.quiz.q5.o2",
+                "correct": false,
+                "feedback": "c8ch11.u2.quiz.q5.f2",
+                "misconception": "brightness-says-nothing"
+              }
+            ],
+            "group": "c8ch11.part.choose"
+          },
+          {
+            "prompt": "c8ch11.u2.quiz.r0.prompt",
+            "answer": "c8ch11.u2.quiz.r0.answer",
+            "why": "c8ch11.u2.quiz.r0.why",
+            "group": "c8ch11.part.recall"
+          },
+          {
+            "prompt": "c8ch11.u2.quiz.r1.prompt",
+            "answer": "c8ch11.u2.quiz.r1.answer",
+            "why": "c8ch11.u2.quiz.r1.why",
+            "group": "c8ch11.part.recall"
+          }
+        ],
+        "shuffleOptions": true,
+        "shuffleQuestions": true,
+        "pick": null
+      }
+    },
+    {
+      "id": "c8ch11-u3-read-1",
+      "type": "explainer",
+      "section": "s.u3",
+      "title": "a.c8ch11-u3-read-1.title",
+      "minutes": 3,
+      "sourceRef": {
+        "page": 60,
+        "section": "11.2"
+      },
+      "config": {
+        "text": "c8ch11.u3.intro"
+      }
+    },
+    {
+      "id": "c8ch11-u3-do-2",
+      "type": "experiment",
+      "section": "s.u3",
+      "title": "a.c8ch11-u3-do-2.title",
+      "blurb": "a.c8ch11-u3-do-2.blurb",
+      "minutes": 12,
+      "sourceRef": {
+        "page": 60,
+        "section": "11.2",
+        "label": "Activity 11.6"
+      },
+      "wrap": {
+        "predict": {
+          "prompt": "c8ch11.u3.rods.predict.prompt",
+          "options": [
+            "c8ch11.u3.rods.predict.o0",
+            "c8ch11.u3.rods.predict.o1",
+            "c8ch11.u3.rods.predict.o2",
+            "c8ch11.u3.rods.predict.o3"
+          ],
+          "correct": 1
+        },
+        "observe": "c8ch11.u3.rods.observe",
+        "explain": "c8ch11.u3.rods.explain"
+      },
+      "config": {
+        "equipment": [
+          "two carbon rods from used dry cells, or two iron nails about 6 cm long",
+          "sandpaper",
+          "copper wire",
+          "a battery of 3 or 4 cells",
+          "a glass or plastic bowl with a cup of water",
+          "a teaspoon of salt or a few drops of lemon juice"
+        ],
+        "steps": "c8ch11.u3.rods.steps",
+        "watchFor": "c8ch11.u3.rods.watch",
+        "supervision": true,
+        "printable": true
+      },
+      "breaks": [
+        "current-cannot-change-liquid",
+        "bubbles-are-boiling"
+      ],
+      "followUps": [
+        {
+          "question": "ask.c8ch11-u3-do-2.caps.q",
+          "answer": "ask.c8ch11-u3-do-2.caps.a"
+        }
+      ]
+    },
+    {
+      "id": "c8ch11-u3-read-3",
+      "type": "explainer",
+      "section": "s.u3",
+      "title": "a.c8ch11-u3-read-3.title",
+      "minutes": 4,
+      "sourceRef": {
+        "page": 61,
+        "section": "11.2"
+      },
+      "config": {
+        "text": "c8ch11.u3.gases"
+      },
+      "breaks": [
+        "both-electrodes-same"
+      ],
+      "followUps": [
+        {
+          "question": "ask.c8ch11-u3-read-3.morehydrogen.q",
+          "answer": "ask.c8ch11-u3-read-3.morehydrogen.a",
+          "leadsTo": "ktbs.class9.science.ch3"
+        }
+      ]
+    },
+    {
+      "id": "c8ch11-u3-do-4",
+      "type": "experiment",
+      "section": "s.u3",
+      "title": "a.c8ch11-u3-do-4.title",
+      "blurb": "a.c8ch11-u3-do-4.blurb",
+      "minutes": 35,
+      "sourceRef": {
+        "page": 61,
+        "section": "11.2"
+      },
+      "wrap": {
+        "predict": {
+          "prompt": "c8ch11.u3.potato.predict.prompt",
+          "options": [
+            "c8ch11.u3.potato.predict.o0",
+            "c8ch11.u3.potato.predict.o1",
+            "c8ch11.u3.potato.predict.o2",
+            "c8ch11.u3.potato.predict.o3"
+          ],
+          "correct": 0
+        },
+        "observe": "c8ch11.u3.potato.observe",
+        "explain": "c8ch11.u3.potato.explain"
+      },
+      "config": {
+        "equipment": [
+          "a raw potato cut in half",
+          "a tester with two bare copper wire ends",
+          "a battery of 2 to 4 cells",
+          "a pen to mark the positive wire",
+          "a clock"
+        ],
+        "steps": "c8ch11.u3.potato.steps",
+        "watchFor": "c8ch11.u3.potato.watch",
+        "supervision": false,
+        "printable": true
+      },
+      "breaks": [
+        "both-electrodes-same",
+        "current-cannot-change-liquid"
+      ],
+      "followUps": [
+        {
+          "question": "ask.c8ch11-u3-do-4.fruit.q",
+          "answer": "ask.c8ch11-u3-do-4.fruit.a"
+        }
+      ]
+    },
+    {
+      "id": "c8ch11-u3-sort-5",
+      "type": "sortBins",
+      "section": "s.u3",
+      "title": "a.c8ch11-u3-sort-5.title",
+      "blurb": "a.c8ch11-u3-sort-5.blurb",
+      "minutes": 8,
+      "sourceRef": {
+        "page": 60,
+        "section": "11.2"
+      },
+      "config": {
+        "bins": [
+          "c8ch11.u3.sort.bin.heat",
+          "c8ch11.u3.sort.bin.magnet",
+          "c8ch11.u3.sort.bin.chem"
+        ],
+        "items": [
+          {
+            "label": "c8ch11.u3.sort.i0.label",
+            "bin": "c8ch11.u3.sort.bin.heat",
+            "why": "c8ch11.u3.sort.i0.why"
+          },
+          {
+            "label": "c8ch11.u3.sort.i1.label",
+            "bin": "c8ch11.u3.sort.bin.heat",
+            "why": "c8ch11.u3.sort.i1.why"
+          },
+          {
+            "label": "c8ch11.u3.sort.i2.label",
+            "bin": "c8ch11.u3.sort.bin.heat",
+            "why": "c8ch11.u3.sort.i2.why"
+          },
+          {
+            "label": "c8ch11.u3.sort.i3.label",
+            "bin": "c8ch11.u3.sort.bin.magnet",
+            "why": "c8ch11.u3.sort.i3.why"
+          },
+          {
+            "label": "c8ch11.u3.sort.i4.label",
+            "bin": "c8ch11.u3.sort.bin.magnet",
+            "why": "c8ch11.u3.sort.i4.why"
+          },
+          {
+            "label": "c8ch11.u3.sort.i5.label",
+            "bin": "c8ch11.u3.sort.bin.magnet",
+            "why": "c8ch11.u3.sort.i5.why"
+          },
+          {
+            "label": "c8ch11.u3.sort.i6.label",
+            "bin": "c8ch11.u3.sort.bin.chem",
+            "why": "c8ch11.u3.sort.i6.why"
+          },
+          {
+            "label": "c8ch11.u3.sort.i7.label",
+            "bin": "c8ch11.u3.sort.bin.chem",
+            "why": "c8ch11.u3.sort.i7.why"
+          },
+          {
+            "label": "c8ch11.u3.sort.i8.label",
+            "bin": "c8ch11.u3.sort.bin.chem",
+            "why": "c8ch11.u3.sort.i8.why"
+          },
+          {
+            "label": "c8ch11.u3.sort.i9.label",
+            "bin": "c8ch11.u3.sort.bin.chem",
+            "why": "c8ch11.u3.sort.i9.why"
+          },
+          {
+            "label": "c8ch11.u3.sort.i10.label",
+            "bin": "c8ch11.u3.sort.bin.chem",
+            "why": "c8ch11.u3.sort.i10.why",
+            "tricky": true
+          },
+          {
+            "label": "c8ch11.u3.sort.i11.label",
+            "bin": "c8ch11.u3.sort.bin.chem",
+            "why": "c8ch11.u3.sort.i11.why",
+            "tricky": true
+          }
+        ]
+      },
+      "breaks": [
+        "current-cannot-change-liquid",
+        "bubbles-are-boiling"
+      ]
+    },
+    {
+      "id": "c8ch11-u3-quiz-6",
+      "type": "quiz",
+      "section": "s.u3",
+      "title": "a.c8ch11-u3-quiz-6.title",
+      "minutes": 7,
+      "sourceRef": {
+        "page": 61,
+        "section": "11.2"
+      },
+      "breaks": [
+        "bubbles-are-boiling",
+        "current-cannot-change-liquid",
+        "both-electrodes-same"
+      ],
+      "config": {
+        "questions": [
+          {
+            "prompt": "c8ch11.u3.quiz.q0.prompt",
+            "options": [
+              {
+                "text": "c8ch11.u3.quiz.q0.o0",
+                "correct": true,
+                "feedback": "c8ch11.u3.quiz.q0.f0"
+              },
+              {
+                "text": "c8ch11.u3.quiz.q0.o1",
+                "correct": false,
+                "feedback": "c8ch11.u3.quiz.q0.f1",
+                "misconception": "bubbles-are-boiling"
+              },
+              {
+                "text": "c8ch11.u3.quiz.q0.o2",
+                "correct": false,
+                "feedback": "c8ch11.u3.quiz.q0.f2",
+                "misconception": "current-cannot-change-liquid"
+              }
+            ],
+            "askWhy": true,
+            "why": "c8ch11.u3.quiz.q0.why",
+            "group": "c8ch11.part.choose"
+          },
+          {
+            "prompt": "c8ch11.u3.quiz.q1.prompt",
+            "options": [
+              {
+                "text": "c8ch11.u3.quiz.q1.o0",
+                "correct": true,
+                "feedback": "c8ch11.u3.quiz.q1.f0"
+              },
+              {
+                "text": "c8ch11.u3.quiz.q1.o1",
+                "correct": false,
+                "feedback": "c8ch11.u3.quiz.q1.f1",
+                "misconception": "both-electrodes-same"
+              },
+              {
+                "text": "c8ch11.u3.quiz.q1.o2",
+                "correct": false,
+                "feedback": "c8ch11.u3.quiz.q1.f2",
+                "misconception": "current-cannot-change-liquid"
+              }
+            ],
+            "group": "c8ch11.part.choose"
+          },
+          {
+            "prompt": "c8ch11.u3.quiz.q2.prompt",
+            "options": [
+              {
+                "text": "c8ch11.u3.quiz.q2.o0",
+                "correct": true,
+                "feedback": "c8ch11.u3.quiz.q2.f0"
+              },
+              {
+                "text": "c8ch11.u3.quiz.q2.o1",
+                "correct": false,
+                "feedback": "c8ch11.u3.quiz.q2.f1",
+                "misconception": "current-cannot-change-liquid"
+              },
+              {
+                "text": "c8ch11.u3.quiz.q2.o2",
+                "correct": false,
+                "feedback": "c8ch11.u3.quiz.q2.f2",
+                "misconception": "current-cannot-change-liquid"
+              }
+            ],
+            "group": "c8ch11.part.choose"
+          },
+          {
+            "prompt": "c8ch11.u3.quiz.q3.prompt",
+            "options": [
+              {
+                "text": "c8ch11.u3.quiz.q3.o0",
+                "correct": true,
+                "feedback": "c8ch11.u3.quiz.q3.f0"
+              },
+              {
+                "text": "c8ch11.u3.quiz.q3.o1",
+                "correct": false,
+                "feedback": "c8ch11.u3.quiz.q3.f1",
+                "misconception": "both-electrodes-same"
+              },
+              {
+                "text": "c8ch11.u3.quiz.q3.o2",
+                "correct": false,
+                "feedback": "c8ch11.u3.quiz.q3.f2",
+                "misconception": "current-cannot-change-liquid"
+              }
+            ],
+            "askWhy": true,
+            "why": "c8ch11.u3.quiz.q3.why",
+            "group": "c8ch11.part.choose"
+          },
+          {
+            "prompt": "c8ch11.u3.quiz.r0.prompt",
+            "answer": "c8ch11.u3.quiz.r0.answer",
+            "why": "c8ch11.u3.quiz.r0.why",
+            "group": "c8ch11.part.recall"
+          },
+          {
+            "prompt": "c8ch11.u3.quiz.r1.prompt",
+            "answer": "c8ch11.u3.quiz.r1.answer",
+            "why": "c8ch11.u3.quiz.r1.why",
+            "group": "c8ch11.part.recall"
+          },
+          {
+            "prompt": "c8ch11.u3.quiz.r2.prompt",
+            "answer": "c8ch11.u3.quiz.r2.answer",
+            "why": "c8ch11.u3.quiz.r2.why",
+            "group": "c8ch11.part.recall"
+          }
+        ],
+        "shuffleOptions": true,
+        "shuffleQuestions": true,
+        "pick": null
+      }
+    },
+    {
+      "id": "c8ch11-u4-read-1",
+      "type": "explainer",
+      "section": "s.u4",
+      "title": "a.c8ch11-u4-read-1.title",
+      "minutes": 3,
+      "sourceRef": {
+        "page": 62,
+        "section": "11.3"
+      },
+      "config": {
+        "text": "c8ch11.u4.intro"
+      }
+    },
+    {
+      "id": "c8ch11-u4-lab-2",
+      "type": "lab",
+      "section": "s.u4",
+      "title": "a.c8ch11-u4-lab-2.title",
+      "blurb": "a.c8ch11-u4-lab-2.blurb",
+      "minutes": 10,
+      "sourceRef": {
+        "page": 62,
+        "section": "11.3",
+        "label": "Activity 11.7"
+      },
+      "wrap": {
+        "predict": {
+          "prompt": "c8ch11.u4.lab.predict.prompt",
+          "options": [
+            "c8ch11.u4.lab.predict.o0",
+            "c8ch11.u4.lab.predict.o1",
+            "c8ch11.u4.lab.predict.o2",
+            "c8ch11.u4.lab.predict.o3"
+          ],
+          "correct": 1
+        },
+        "observe": "c8ch11.u4.lab.observe",
+        "explain": "c8ch11.u4.lab.explain"
+      },
+      "config": {
+        "bench": "matrix",
+        "subjects": [
+          {
+            "id": "neg",
+            "label": "c8ch11.u4.lab.s.neg"
+          },
+          {
+            "id": "pos",
+            "label": "c8ch11.u4.lab.s.pos"
+          },
+          {
+            "id": "carbon",
+            "label": "c8ch11.u4.lab.s.carbon"
+          },
+          {
+            "id": "swap",
+            "label": "c8ch11.u4.lab.s.swap"
+          }
+        ],
+        "tests": [
+          {
+            "id": "look",
+            "label": "c8ch11.u4.lab.t.look"
+          }
+        ],
+        "results": [
+          {
+            "subject": "neg",
+            "test": "look",
+            "outcome": "c8ch11.u4.lab.r.neg.look",
+            "tells": "c8ch11.u4.lab.tells.neg"
+          },
+          {
+            "subject": "pos",
+            "test": "look",
+            "outcome": "c8ch11.u4.lab.r.pos.look",
+            "tells": "c8ch11.u4.lab.tells.pos"
+          },
+          {
+            "subject": "carbon",
+            "test": "look",
+            "outcome": "c8ch11.u4.lab.r.carbon.look",
+            "tells": "c8ch11.u4.lab.tells.carbon"
+          },
+          {
+            "subject": "swap",
+            "test": "look",
+            "outcome": "c8ch11.u4.lab.r.swap.look",
+            "tells": "c8ch11.u4.lab.tells.swap"
+          }
+        ],
+        "bins": [
+          {
+            "id": "gains",
+            "label": "c8ch11.u4.lab.b.gains"
+          },
+          {
+            "id": "loses",
+            "label": "c8ch11.u4.lab.b.loses"
+          }
+        ],
+        "answers": [
+          {
+            "subject": "neg",
+            "bin": "gains"
+          },
+          {
+            "subject": "pos",
+            "bin": "loses"
+          },
+          {
+            "subject": "carbon",
+            "bin": "gains"
+          },
+          {
+            "subject": "swap",
+            "bin": "loses"
+          }
+        ],
+        "closing": "c8ch11.u4.lab.closing"
+      },
+      "breaks": [
+        "coat-on-positive",
+        "both-electrodes-same",
+        "solution-runs-out"
+      ],
+      "followUps": [
+        {
+          "question": "ask.c8ch11-u4-lab-2.thicker.q",
+          "answer": "ask.c8ch11-u4-lab-2.thicker.a"
+        }
+      ]
+    },
+    {
+      "id": "c8ch11-u4-do-3",
+      "type": "experiment",
+      "section": "s.u4",
+      "title": "a.c8ch11-u4-do-3.title",
+      "blurb": "a.c8ch11-u4-do-3.blurb",
+      "minutes": 25,
+      "sourceRef": {
+        "page": 62,
+        "section": "11.3",
+        "label": "Activity 11.7"
+      },
+      "config": {
+        "equipment": [
+          "copper sulphate (two teaspoons)",
+          "two copper plates about 10 cm × 4 cm, or one plate and a carbon rod",
+          "250 mL of distilled water in a clean beaker",
+          "a few drops of dilute sulphuric acid (teacher only)",
+          "sandpaper",
+          "a battery of 3 or 4 cells and connecting wires",
+          "gloves, and a clock"
+        ],
+        "steps": "c8ch11.u4.plate.steps",
+        "watchFor": "c8ch11.u4.plate.watch",
+        "supervision": true,
+        "printable": true
+      },
+      "breaks": [
+        "coat-on-positive"
+      ]
+    },
+    {
+      "id": "c8ch11-u4-read-4",
+      "type": "explainer",
+      "section": "s.u4",
+      "title": "a.c8ch11-u4-read-4.title",
+      "minutes": 4,
+      "sourceRef": {
+        "page": 63,
+        "section": "11.3"
+      },
+      "config": {
+        "text": "c8ch11.u4.uses"
+      },
+      "breaks": [
+        "plated-means-solid",
+        "plating-just-for-looks"
+      ],
+      "followUps": [
+        {
+          "question": "ask.c8ch11-u4-read-4.health.q",
+          "answer": "ask.c8ch11-u4-read-4.health.a"
+        }
+      ]
+    },
+    {
+      "id": "c8ch11-u4-sort-5",
+      "type": "sortBins",
+      "section": "s.u4",
+      "title": "a.c8ch11-u4-sort-5.title",
+      "blurb": "a.c8ch11-u4-sort-5.blurb",
+      "minutes": 7,
+      "sourceRef": {
+        "page": 63,
+        "section": "11.3"
+      },
+      "config": {
+        "bins": [
+          "c8ch11.u4.sort.bin.chromium",
+          "c8ch11.u4.sort.bin.tin",
+          "c8ch11.u4.sort.bin.zinc",
+          "c8ch11.u4.sort.bin.gold"
+        ],
+        "items": [
+          {
+            "label": "c8ch11.u4.sort.i0.label",
+            "bin": "c8ch11.u4.sort.bin.chromium",
+            "why": "c8ch11.u4.sort.i0.why"
+          },
+          {
+            "label": "c8ch11.u4.sort.i1.label",
+            "bin": "c8ch11.u4.sort.bin.chromium",
+            "why": "c8ch11.u4.sort.i1.why"
+          },
+          {
+            "label": "c8ch11.u4.sort.i2.label",
+            "bin": "c8ch11.u4.sort.bin.chromium",
+            "why": "c8ch11.u4.sort.i2.why"
+          },
+          {
+            "label": "c8ch11.u4.sort.i3.label",
+            "bin": "c8ch11.u4.sort.bin.chromium",
+            "why": "c8ch11.u4.sort.i3.why"
+          },
+          {
+            "label": "c8ch11.u4.sort.i4.label",
+            "bin": "c8ch11.u4.sort.bin.tin",
+            "why": "c8ch11.u4.sort.i4.why"
+          },
+          {
+            "label": "c8ch11.u4.sort.i5.label",
+            "bin": "c8ch11.u4.sort.bin.tin",
+            "why": "c8ch11.u4.sort.i5.why"
+          },
+          {
+            "label": "c8ch11.u4.sort.i6.label",
+            "bin": "c8ch11.u4.sort.bin.zinc",
+            "why": "c8ch11.u4.sort.i6.why"
+          },
+          {
+            "label": "c8ch11.u4.sort.i7.label",
+            "bin": "c8ch11.u4.sort.bin.zinc",
+            "why": "c8ch11.u4.sort.i7.why"
+          },
+          {
+            "label": "c8ch11.u4.sort.i8.label",
+            "bin": "c8ch11.u4.sort.bin.zinc",
+            "why": "c8ch11.u4.sort.i8.why",
+            "tricky": true
+          },
+          {
+            "label": "c8ch11.u4.sort.i9.label",
+            "bin": "c8ch11.u4.sort.bin.gold",
+            "why": "c8ch11.u4.sort.i9.why"
+          },
+          {
+            "label": "c8ch11.u4.sort.i10.label",
+            "bin": "c8ch11.u4.sort.bin.gold",
+            "why": "c8ch11.u4.sort.i10.why"
+          },
+          {
+            "label": "c8ch11.u4.sort.i11.label",
+            "bin": "c8ch11.u4.sort.bin.gold",
+            "why": "c8ch11.u4.sort.i11.why",
+            "tricky": true
+          }
+        ]
+      },
+      "breaks": [
+        "plated-means-solid",
+        "plating-just-for-looks"
+      ]
+    },
+    {
+      "id": "c8ch11-u4-challenge-6",
+      "type": "challenge",
+      "section": "s.u4",
+      "title": "a.c8ch11-u4-challenge-6.title",
+      "blurb": "a.c8ch11-u4-challenge-6.blurb",
+      "minutes": 10,
+      "sourceRef": {
+        "page": 62,
+        "section": "11.3",
+        "label": "Activity 11.7"
+      },
+      "config": {
+        "mode": "build",
+        "goal": "chal.c8ch11-u4-challenge-6.goal",
+        "target": 10,
+        "unitLabel": "chal.c8ch11-u4-challenge-6.unit",
+        "lowerIsBetter": false,
+        "start": 0,
+        "justify": true,
+        "options": [
+          {
+            "id": "keyneg",
+            "label": "chal.c8ch11-u4-challenge-6.keyneg.label",
+            "effect": 4,
+            "because": "chal.c8ch11-u4-challenge-6.keyneg.because",
+            "wrongBecause": "chal.c8ch11-u4-challenge-6.keyneg.wrong"
+          },
+          {
+            "id": "clean",
+            "label": "chal.c8ch11-u4-challenge-6.clean.label",
+            "effect": 2,
+            "because": "chal.c8ch11-u4-challenge-6.clean.because",
+            "wrongBecause": "chal.c8ch11-u4-challenge-6.clean.wrong"
+          },
+          {
+            "id": "acid",
+            "label": "chal.c8ch11-u4-challenge-6.acid.label",
+            "effect": 2,
+            "because": "chal.c8ch11-u4-challenge-6.acid.because",
+            "wrongBecause": "chal.c8ch11-u4-challenge-6.acid.wrong"
+          },
+          {
+            "id": "plate",
+            "label": "chal.c8ch11-u4-challenge-6.plate.label",
+            "effect": 2,
+            "because": "chal.c8ch11-u4-challenge-6.plate.because",
+            "wrongBecause": "chal.c8ch11-u4-challenge-6.plate.wrong"
+          },
+          {
+            "id": "keypos",
+            "label": "chal.c8ch11-u4-challenge-6.keypos.label",
+            "effect": -4,
+            "because": "chal.c8ch11-u4-challenge-6.keypos.because",
+            "wrongBecause": "chal.c8ch11-u4-challenge-6.keypos.wrong"
+          },
+          {
+            "id": "sugar",
+            "label": "chal.c8ch11-u4-challenge-6.sugar.label",
+            "effect": -3,
+            "because": "chal.c8ch11-u4-challenge-6.sugar.because",
+            "wrongBecause": "chal.c8ch11-u4-challenge-6.sugar.wrong"
+          }
+        ],
+        "debrief": "c8ch11.u4.challenge.debrief"
+      },
+      "breaks": [
+        "coat-on-positive",
+        "solution-runs-out",
+        "any-dissolved-thing-conducts"
+      ],
+      "followUps": [
+        {
+          "question": "ask.c8ch11-u4-challenge-6.gold.q",
+          "answer": "ask.c8ch11-u4-challenge-6.gold.a"
+        }
+      ]
+    },
+    {
+      "id": "c8ch11-u4-quiz-7",
+      "type": "quiz",
+      "section": "s.u4",
+      "title": "a.c8ch11-u4-quiz-7.title",
+      "minutes": 8,
+      "sourceRef": {
+        "page": 64,
+        "label": "Exercises 1 and 12"
+      },
+      "breaks": [
+        "coat-on-positive",
+        "both-electrodes-same",
+        "solution-runs-out",
+        "plated-means-solid",
+        "plating-just-for-looks"
+      ],
+      "config": {
+        "questions": [
+          {
+            "prompt": "c8ch11.u4.quiz.q0.prompt",
+            "options": [
+              {
+                "text": "c8ch11.u4.quiz.q0.o0",
+                "correct": true,
+                "feedback": "c8ch11.u4.quiz.q0.f0"
+              },
+              {
+                "text": "c8ch11.u4.quiz.q0.o1",
+                "correct": false,
+                "feedback": "c8ch11.u4.quiz.q0.f1",
+                "misconception": "coat-on-positive"
+              },
+              {
+                "text": "c8ch11.u4.quiz.q0.o2",
+                "correct": false,
+                "feedback": "c8ch11.u4.quiz.q0.f2",
+                "misconception": "both-electrodes-same"
+              }
+            ],
+            "askWhy": true,
+            "why": "c8ch11.u4.quiz.q0.why",
+            "group": "c8ch11.part.choose"
+          },
+          {
+            "prompt": "c8ch11.u4.quiz.q1.prompt",
+            "options": [
+              {
+                "text": "c8ch11.u4.quiz.q1.o0",
+                "correct": true,
+                "feedback": "c8ch11.u4.quiz.q1.f0"
+              },
+              {
+                "text": "c8ch11.u4.quiz.q1.o1",
+                "correct": false,
+                "feedback": "c8ch11.u4.quiz.q1.f1",
+                "misconception": "solution-runs-out"
+              },
+              {
+                "text": "c8ch11.u4.quiz.q1.o2",
+                "correct": false,
+                "feedback": "c8ch11.u4.quiz.q1.f2",
+                "misconception": "both-electrodes-same"
+              }
+            ],
+            "askWhy": true,
+            "why": "c8ch11.u4.quiz.q1.why",
+            "group": "c8ch11.part.choose"
+          },
+          {
+            "prompt": "c8ch11.u4.quiz.q2.prompt",
+            "options": [
+              {
+                "text": "c8ch11.u4.quiz.q2.o0",
+                "correct": true,
+                "feedback": "c8ch11.u4.quiz.q2.f0"
+              },
+              {
+                "text": "c8ch11.u4.quiz.q2.o1",
+                "correct": false,
+                "feedback": "c8ch11.u4.quiz.q2.f1",
+                "misconception": "plated-means-solid"
+              },
+              {
+                "text": "c8ch11.u4.quiz.q2.o2",
+                "correct": false,
+                "feedback": "c8ch11.u4.quiz.q2.f2",
+                "misconception": "plating-just-for-looks"
+              }
+            ],
+            "group": "c8ch11.part.choose"
+          },
+          {
+            "prompt": "c8ch11.u4.quiz.q3.prompt",
+            "options": [
+              {
+                "text": "c8ch11.u4.quiz.q3.o0",
+                "correct": true,
+                "feedback": "c8ch11.u4.quiz.q3.f0"
+              },
+              {
+                "text": "c8ch11.u4.quiz.q3.o1",
+                "correct": false,
+                "feedback": "c8ch11.u4.quiz.q3.f1",
+                "misconception": "plating-just-for-looks"
+              },
+              {
+                "text": "c8ch11.u4.quiz.q3.o2",
+                "correct": false,
+                "feedback": "c8ch11.u4.quiz.q3.f2",
+                "misconception": "plated-means-solid"
+              }
+            ],
+            "group": "c8ch11.part.choose"
+          },
+          {
+            "prompt": "c8ch11.u4.quiz.q4.prompt",
+            "options": [
+              {
+                "text": "c8ch11.u4.quiz.q4.o0",
+                "correct": true,
+                "feedback": "c8ch11.u4.quiz.q4.f0"
+              },
+              {
+                "text": "c8ch11.u4.quiz.q4.o1",
+                "correct": false,
+                "feedback": "c8ch11.u4.quiz.q4.f1",
+                "misconception": "plating-just-for-looks"
+              },
+              {
+                "text": "c8ch11.u4.quiz.q4.o2",
+                "correct": false,
+                "feedback": "c8ch11.u4.quiz.q4.f2",
+                "misconception": "plated-means-solid"
+              }
+            ],
+            "group": "c8ch11.part.choose"
+          },
+          {
+            "prompt": "c8ch11.u4.quiz.q5.prompt",
+            "options": [
+              {
+                "text": "c8ch11.u4.quiz.q5.o0",
+                "correct": true,
+                "feedback": "c8ch11.u4.quiz.q5.f0"
+              },
+              {
+                "text": "c8ch11.u4.quiz.q5.o1",
+                "correct": false,
+                "feedback": "c8ch11.u4.quiz.q5.f1",
+                "misconception": "coat-on-positive"
+              },
+              {
+                "text": "c8ch11.u4.quiz.q5.o2",
+                "correct": false,
+                "feedback": "c8ch11.u4.quiz.q5.f2",
+                "misconception": "both-electrodes-same"
+              }
+            ],
+            "askWhy": true,
+            "why": "c8ch11.u4.quiz.q5.why",
+            "group": "c8ch11.part.choose"
+          },
+          {
+            "prompt": "c8ch11.u4.quiz.r0.prompt",
+            "answer": "c8ch11.u4.quiz.r0.answer",
+            "why": "c8ch11.u4.quiz.r0.why",
+            "group": "c8ch11.part.recall"
+          },
+          {
+            "prompt": "c8ch11.u4.quiz.r1.prompt",
+            "answer": "c8ch11.u4.quiz.r1.answer",
+            "why": "c8ch11.u4.quiz.r1.why",
+            "group": "c8ch11.part.recall"
+          },
+          {
+            "prompt": "c8ch11.u4.quiz.r2.prompt",
+            "answer": "c8ch11.u4.quiz.r2.answer",
+            "why": "c8ch11.u4.quiz.r2.why",
+            "group": "c8ch11.part.recall"
+          },
+          {
+            "prompt": "c8ch11.u4.quiz.r3.prompt",
+            "answer": "c8ch11.u4.quiz.r3.answer",
+            "why": "c8ch11.u4.quiz.r3.why",
+            "group": "c8ch11.part.recall"
+          }
+        ],
+        "shuffleOptions": true,
+        "shuffleQuestions": true,
+        "pick": null
+      }
+    },
+    {
+      "id": "c8ch11-riddles",
+      "type": "riddle",
+      "section": "s.u4",
+      "title": "a.c8ch11-riddles.title",
+      "minutes": 6,
+      "sourceRef": {
+        "page": 63,
+        "section": "11.3"
+      },
+      "config": {
+        "riddles": [
+          {
+            "clues": [
+              "c8ch11.riddle.r0.c0",
+              "c8ch11.riddle.r0.c1",
+              "c8ch11.riddle.r0.c2"
+            ],
+            "answer": "c8ch11.riddle.r0.answer",
+            "why": "c8ch11.riddle.r0.why"
+          },
+          {
+            "clues": [
+              "c8ch11.riddle.r1.c0",
+              "c8ch11.riddle.r1.c1",
+              "c8ch11.riddle.r1.c2"
+            ],
+            "answer": "c8ch11.riddle.r1.answer",
+            "why": "c8ch11.riddle.r1.why"
+          },
+          {
+            "clues": [
+              "c8ch11.riddle.r2.c0",
+              "c8ch11.riddle.r2.c1",
+              "c8ch11.riddle.r2.c2"
+            ],
+            "answer": "c8ch11.riddle.r2.answer",
+            "why": "c8ch11.riddle.r2.why"
+          },
+          {
+            "clues": [
+              "c8ch11.riddle.r3.c0",
+              "c8ch11.riddle.r3.c1",
+              "c8ch11.riddle.r3.c2"
+            ],
+            "answer": "c8ch11.riddle.r3.answer",
+            "why": "c8ch11.riddle.r3.why"
+          },
+          {
+            "clues": [
+              "c8ch11.riddle.r4.c0",
+              "c8ch11.riddle.r4.c1",
+              "c8ch11.riddle.r4.c2"
+            ],
+            "answer": "c8ch11.riddle.r4.answer",
+            "why": "c8ch11.riddle.r4.why"
+          },
+          {
+            "clues": [
+              "c8ch11.riddle.r5.c0",
+              "c8ch11.riddle.r5.c1",
+              "c8ch11.riddle.r5.c2"
+            ],
+            "answer": "c8ch11.riddle.r5.answer",
+            "why": "c8ch11.riddle.r5.why"
+          },
+          {
+            "clues": [
+              "c8ch11.riddle.r6.c0",
+              "c8ch11.riddle.r6.c1",
+              "c8ch11.riddle.r6.c2"
+            ],
+            "answer": "c8ch11.riddle.r6.answer",
+            "why": "c8ch11.riddle.r6.why"
+          }
+        ],
+        "pick": 3
+      }
+    },
+    {
+      "id": "c8ch11-make",
+      "type": "makeYourOwn",
+      "section": "s.u4",
+      "title": "a.c8ch11-make.title",
+      "minutes": 10,
+      "sourceRef": {
+        "page": 64
+      },
+      "config": {
+        "tasks": [
+          {
+            "kind": "riddle",
+            "prompt": "c8ch11.make.t0.prompt",
+            "example": "c8ch11.make.t0.example",
+            "checklist": [
+              "c8ch11.make.t0.c0",
+              "c8ch11.make.t0.c1",
+              "c8ch11.make.t0.c2"
+            ]
+          },
+          {
+            "kind": "question",
+            "prompt": "c8ch11.make.t1.prompt",
+            "example": "c8ch11.make.t1.example",
+            "checklist": [
+              "c8ch11.make.t1.c0",
+              "c8ch11.make.t1.c1",
+              "c8ch11.make.t1.c2"
+            ]
+          },
+          {
+            "kind": "explain",
+            "prompt": "c8ch11.make.t2.prompt",
+            "checklist": [
+              "c8ch11.make.t2.c0",
+              "c8ch11.make.t2.c1",
+              "c8ch11.make.t2.c2"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "paths": [
+    {
+      "id": "guided",
+      "title": "path.guided.title",
+      "blurb": "path.guided.blurb",
+      "artifacts": [
+        "c8ch11-u1-read-1",
+        "c8ch11-u1-do-2",
+        "c8ch11-u1-read-3",
+        "c8ch11-u1-do-4",
+        "c8ch11-u1-lab-5",
+        "c8ch11-u1-quiz-6",
+        "c8ch11-u2-read-1",
+        "c8ch11-u2-do-2",
+        "c8ch11-u2-read-3",
+        "c8ch11-u2-lab-4",
+        "c8ch11-u2-sort-5",
+        "c8ch11-u2-quiz-6",
+        "c8ch11-u3-read-1",
+        "c8ch11-u3-do-2",
+        "c8ch11-u3-read-3",
+        "c8ch11-u3-do-4",
+        "c8ch11-u3-sort-5",
+        "c8ch11-u3-quiz-6",
+        "c8ch11-u4-read-1",
+        "c8ch11-u4-lab-2",
+        "c8ch11-u4-do-3",
+        "c8ch11-u4-read-4",
+        "c8ch11-u4-sort-5",
+        "c8ch11-u4-challenge-6",
+        "c8ch11-u4-quiz-7",
+        "c8ch11-riddles",
+        "c8ch11-make"
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "id": "good-conductor",
+      "definition": "gloss.good-conductor",
+      "seeAlso": [
+        "poor-conductor"
+      ]
+    },
+    {
+      "id": "poor-conductor",
+      "definition": "gloss.poor-conductor",
+      "seeAlso": [
+        "good-conductor"
+      ]
+    },
+    {
+      "id": "tester",
+      "definition": "gloss.tester",
+      "seeAlso": [
+        "led",
+        "deflection"
+      ]
+    },
+    {
+      "id": "led",
+      "definition": "gloss.led",
+      "seeAlso": [
+        "tester"
+      ]
+    },
+    {
+      "id": "deflection",
+      "definition": "gloss.deflection",
+      "seeAlso": [
+        "tester"
+      ]
+    },
+    {
+      "id": "distilled-water",
+      "definition": "gloss.distilled-water",
+      "seeAlso": [
+        "mineral-salts"
+      ]
+    },
+    {
+      "id": "mineral-salts",
+      "definition": "gloss.mineral-salts",
+      "seeAlso": [
+        "distilled-water"
+      ],
+      "hard": false
+    },
+    {
+      "id": "acid",
+      "definition": "gloss.acid",
+      "seeAlso": [
+        "base"
+      ]
+    },
+    {
+      "id": "base",
+      "definition": "gloss.base",
+      "seeAlso": [
+        "acid"
+      ]
+    },
+    {
+      "id": "electrode",
+      "definition": "gloss.electrode",
+      "seeAlso": [
+        "chemical-effect"
+      ]
+    },
+    {
+      "id": "chemical-effect",
+      "definition": "gloss.chemical-effect",
+      "seeAlso": [
+        "electrode",
+        "electroplating"
+      ]
+    },
+    {
+      "id": "copper-sulphate",
+      "definition": "gloss.copper-sulphate",
+      "seeAlso": [
+        "electroplating"
+      ]
+    },
+    {
+      "id": "electroplating",
+      "definition": "gloss.electroplating",
+      "seeAlso": [
+        "chemical-effect",
+        "corrosion"
+      ]
+    },
+    {
+      "id": "corrosion",
+      "definition": "gloss.corrosion",
+      "seeAlso": [
+        "electroplating"
+      ]
+    }
+  ]
+}

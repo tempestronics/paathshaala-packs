@@ -1,0 +1,43 @@
+{
+  "format": "paath/1",
+  "id": "ktbs.class8.science.ch6",
+  "version": "1.0.0",
+  "title": "Reproduction in Animals",
+  "blurb": "A frog lays hundreds of eggs and a cow has one calf at a time. Why so different?",
+  "subject": "Science",
+  "level": "Class 8",
+  "source": "Karnataka Textbook Society, Part 2",
+  "textbook": {
+    "title": "Class 8 Science Part 2",
+    "chapter": 6,
+    "firstPage": 14,
+    "lastPage": 26,
+    "publisher": "Karnataka Textbook Society",
+    "edition": "Revised 2022"
+  },
+  "author": {
+    "name": "Paathshaala",
+    "url": "https://paathshaala.org"
+  },
+  "licence": "CC-BY-4.0",
+  "languages": [
+    "en",
+    "kn",
+    "hi"
+  ],
+  "defaultLanguage": "en",
+  "estimatedMinutes": 216,
+  "requires": {
+    "minPlayer": 2,
+    "artifactTypes": [
+      "classifyTree",
+      "drawAlong",
+      "experiment",
+      "explainer",
+      "makeYourOwn",
+      "quiz",
+      "riddle",
+      "sortBins"
+    ]
+  }
+}

@@ -1,0 +1,2720 @@
+{
+  "sections": [
+    {
+      "id": "s.u1",
+      "title": "c8ch8.s.u1.title",
+      "blurb": "c8ch8.s.u1.blurb",
+      "recap": [
+        {
+          "ask": "c8ch8.recap.u1.q1.ask",
+          "answer": "c8ch8.recap.u1.q1.answer",
+          "listenFor": "c8ch8.recap.u1.q1.listenFor",
+          "sourceRef": {
+            "page": 68,
+            "label": "Exercise 1"
+          }
+        },
+        {
+          "ask": "c8ch8.recap.u1.q2.ask",
+          "answer": "c8ch8.recap.u1.q2.answer",
+          "listenFor": "c8ch8.recap.u1.q2.listenFor",
+          "sourceRef": {
+            "page": 55,
+            "section": "8.2"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s.u2",
+      "title": "c8ch8.s.u2.title",
+      "blurb": "c8ch8.s.u2.blurb",
+      "recap": [
+        {
+          "ask": "c8ch8.recap.u2.q1.ask",
+          "answer": "c8ch8.recap.u2.q1.answer",
+          "listenFor": "c8ch8.recap.u2.q1.listenFor",
+          "sourceRef": {
+            "page": 56,
+            "section": "8.3",
+            "label": "Fig. 8.5"
+          }
+        },
+        {
+          "ask": "c8ch8.recap.u2.q2.ask",
+          "answer": "c8ch8.recap.u2.q2.answer",
+          "listenFor": "c8ch8.recap.u2.q2.listenFor",
+          "sourceRef": {
+            "page": 56,
+            "section": "8.3",
+            "label": "Activity 8.2"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s.u3",
+      "title": "c8ch8.s.u3.title",
+      "blurb": "c8ch8.s.u3.blurb",
+      "recap": [
+        {
+          "ask": "c8ch8.recap.u3.q1.ask",
+          "answer": "c8ch8.recap.u3.q1.answer",
+          "listenFor": "c8ch8.recap.u3.q1.listenFor",
+          "sourceRef": {
+            "page": 69,
+            "label": "Exercise 6"
+          }
+        },
+        {
+          "ask": "c8ch8.recap.u3.q2.ask",
+          "answer": "c8ch8.recap.u3.q2.answer",
+          "listenFor": "c8ch8.recap.u3.q2.listenFor",
+          "sourceRef": {
+            "page": 58,
+            "section": "8.4"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s.u4",
+      "title": "c8ch8.s.u4.title",
+      "blurb": "c8ch8.s.u4.blurb",
+      "recap": [
+        {
+          "ask": "c8ch8.recap.u4.q1.ask",
+          "answer": "c8ch8.recap.u4.q1.answer",
+          "listenFor": "c8ch8.recap.u4.q1.listenFor",
+          "sourceRef": {
+            "page": 69,
+            "label": "Exercise 4"
+          }
+        },
+        {
+          "ask": "c8ch8.recap.u4.q2.ask",
+          "answer": "c8ch8.recap.u4.q2.answer",
+          "listenFor": "c8ch8.recap.u4.q2.listenFor",
+          "sourceRef": {
+            "page": 69,
+            "label": "Exercise 9"
+          }
+        }
+      ],
+      "memoryAid": {
+        "technique": "acronym",
+        "word": "GEM",
+        "meaning": "c8ch8.aid.u4.meaning",
+        "letters": [
+          {
+            "letter": "G",
+            "property": "c8ch8.aid.u4.G.property",
+            "note": "c8ch8.aid.u4.G.note"
+          },
+          {
+            "letter": "E",
+            "property": "c8ch8.aid.u4.E.property",
+            "note": "c8ch8.aid.u4.E.note"
+          },
+          {
+            "letter": "M",
+            "property": "c8ch8.aid.u4.M.property",
+            "note": "c8ch8.aid.u4.M.note"
+          }
+        ]
+      }
+    },
+    {
+      "id": "s.u5",
+      "title": "c8ch8.s.u5.title",
+      "blurb": "c8ch8.s.u5.blurb",
+      "recap": [
+        {
+          "ask": "c8ch8.recap.u5.q1.ask",
+          "answer": "c8ch8.recap.u5.q1.answer",
+          "listenFor": "c8ch8.recap.u5.q1.listenFor",
+          "sourceRef": {
+            "page": 64,
+            "section": "8.8"
+          }
+        },
+        {
+          "ask": "c8ch8.recap.u5.q2.ask",
+          "answer": "c8ch8.recap.u5.q2.answer",
+          "listenFor": "c8ch8.recap.u5.q2.listenFor",
+          "sourceRef": {
+            "page": 64,
+            "section": "8.8"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s.u6",
+      "title": "c8ch8.s.u6.title",
+      "blurb": "c8ch8.s.u6.blurb",
+      "recap": [
+        {
+          "ask": "c8ch8.recap.u6.q1.ask",
+          "answer": "c8ch8.recap.u6.q1.answer",
+          "listenFor": "c8ch8.recap.u6.q1.listenFor",
+          "sourceRef": {
+            "page": 66,
+            "section": "8.9"
+          }
+        },
+        {
+          "ask": "c8ch8.recap.u6.q2.ask",
+          "answer": "c8ch8.recap.u6.q2.answer",
+          "listenFor": "c8ch8.recap.u6.q2.listenFor",
+          "sourceRef": {
+            "page": 65,
+            "section": "8.9",
+            "label": "Activity 8.10"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s.u7",
+      "title": "c8ch8.s.u7.title",
+      "blurb": "c8ch8.s.u7.blurb",
+      "recap": [
+        {
+          "ask": "c8ch8.recap.u7.q1.ask",
+          "answer": "c8ch8.recap.u7.q1.answer",
+          "listenFor": "c8ch8.recap.u7.q1.listenFor",
+          "sourceRef": {
+            "page": 69,
+            "label": "Exercise 10"
+          }
+        },
+        {
+          "ask": "c8ch8.recap.u7.q2.ask",
+          "answer": "c8ch8.recap.u7.q2.answer",
+          "listenFor": "c8ch8.recap.u7.q2.listenFor",
+          "sourceRef": {
+            "page": 67,
+            "section": "8.10"
+          }
+        }
+      ]
+    }
+  ],
+  "misconceptions": [
+    {
+      "id": "pull-is-not-a-force",
+      "statement": "c8ch8.mis.pull-is-not-a-force.statement",
+      "correction": "c8ch8.mis.pull-is-not-a-force.correction"
+    },
+    {
+      "id": "force-belongs-to-one-object",
+      "statement": "c8ch8.mis.force-belongs-to-one-object.statement",
+      "correction": "c8ch8.mis.force-belongs-to-one-object.correction"
+    },
+    {
+      "id": "force-needs-touch",
+      "statement": "c8ch8.mis.force-needs-touch.statement",
+      "correction": "c8ch8.mis.force-needs-touch.correction"
+    },
+    {
+      "id": "things-change-by-themselves",
+      "statement": "c8ch8.mis.things-change-by-themselves.statement",
+      "correction": "c8ch8.mis.things-change-by-themselves.correction"
+    },
+    {
+      "id": "equal-opposite-means-no-force",
+      "statement": "c8ch8.mis.equal-opposite-means-no-force.statement",
+      "correction": "c8ch8.mis.equal-opposite-means-no-force.correction"
+    },
+    {
+      "id": "forces-always-add",
+      "statement": "c8ch8.mis.forces-always-add.statement",
+      "correction": "c8ch8.mis.forces-always-add.correction"
+    },
+    {
+      "id": "direction-does-not-matter",
+      "statement": "c8ch8.mis.direction-does-not-matter.statement",
+      "correction": "c8ch8.mis.direction-does-not-matter.correction"
+    },
+    {
+      "id": "force-always-moves",
+      "statement": "c8ch8.mis.force-always-moves.statement",
+      "correction": "c8ch8.mis.force-always-moves.correction"
+    },
+    {
+      "id": "still-means-no-force",
+      "statement": "c8ch8.mis.still-means-no-force.statement",
+      "correction": "c8ch8.mis.still-means-no-force.correction"
+    },
+    {
+      "id": "force-only-speeds-up",
+      "statement": "c8ch8.mis.force-only-speeds-up.statement",
+      "correction": "c8ch8.mis.force-only-speeds-up.correction"
+    },
+    {
+      "id": "ball-stops-by-itself",
+      "statement": "c8ch8.mis.ball-stops-by-itself.statement",
+      "correction": "c8ch8.mis.ball-stops-by-itself.correction"
+    },
+    {
+      "id": "contact-means-a-hand",
+      "statement": "c8ch8.mis.contact-means-a-hand.statement",
+      "correction": "c8ch8.mis.contact-means-a-hand.correction"
+    },
+    {
+      "id": "gravity-only-when-falling",
+      "statement": "c8ch8.mis.gravity-only-when-falling.statement",
+      "correction": "c8ch8.mis.gravity-only-when-falling.correction"
+    },
+    {
+      "id": "gravity-only-earth",
+      "statement": "c8ch8.mis.gravity-only-earth.statement",
+      "correction": "c8ch8.mis.gravity-only-earth.correction"
+    },
+    {
+      "id": "sharp-means-more-force",
+      "statement": "c8ch8.mis.sharp-means-more-force.statement",
+      "correction": "c8ch8.mis.sharp-means-more-force.correction"
+    },
+    {
+      "id": "pressure-ignores-area",
+      "statement": "c8ch8.mis.pressure-ignores-area.statement",
+      "correction": "c8ch8.mis.pressure-ignores-area.correction"
+    },
+    {
+      "id": "pad-reduces-weight",
+      "statement": "c8ch8.mis.pad-reduces-weight.statement",
+      "correction": "c8ch8.mis.pad-reduces-weight.correction"
+    },
+    {
+      "id": "pressure-follows-area",
+      "statement": "c8ch8.mis.pressure-follows-area.statement",
+      "correction": "c8ch8.mis.pressure-follows-area.correction"
+    },
+    {
+      "id": "pressure-acts-one-way",
+      "statement": "c8ch8.mis.pressure-acts-one-way.statement",
+      "correction": "c8ch8.mis.pressure-acts-one-way.correction"
+    },
+    {
+      "id": "still-fluid-no-pressure",
+      "statement": "c8ch8.mis.still-fluid-no-pressure.statement",
+      "correction": "c8ch8.mis.still-fluid-no-pressure.correction"
+    },
+    {
+      "id": "depth-does-not-matter",
+      "statement": "c8ch8.mis.depth-does-not-matter.statement",
+      "correction": "c8ch8.mis.depth-does-not-matter.correction"
+    },
+    {
+      "id": "air-presses-nothing",
+      "statement": "c8ch8.mis.air-presses-nothing.statement",
+      "correction": "c8ch8.mis.air-presses-nothing.correction"
+    },
+    {
+      "id": "sucker-sucks",
+      "statement": "c8ch8.mis.sucker-sucks.statement",
+      "correction": "c8ch8.mis.sucker-sucks.correction"
+    }
+  ],
+  "artifacts": [
+    {
+      "id": "c8ch8-u1-read-1",
+      "type": "explainer",
+      "section": "s.u1",
+      "title": "c8ch8.a.u1-read-1.title",
+      "minutes": 3,
+      "sourceRef": {
+        "page": 53,
+        "section": "8.1",
+        "label": "Fig. 8.1"
+      },
+      "config": {
+        "text": "c8ch8.u1-read-1.text"
+      }
+    },
+    {
+      "id": "c8ch8-u1-sort-2",
+      "type": "sortBins",
+      "section": "s.u1",
+      "title": "c8ch8.a.u1-sort-2.title",
+      "blurb": "c8ch8.a.u1-sort-2.blurb",
+      "minutes": 7,
+      "sourceRef": {
+        "page": 54,
+        "section": "8.1",
+        "label": "Activity 8.1"
+      },
+      "config": {
+        "bins": [
+          "c8ch8.u1-sort-2.bin.0",
+          "c8ch8.u1-sort-2.bin.1"
+        ],
+        "items": [
+          {
+            "label": "c8ch8.u1-sort-2.i0.label",
+            "bin": "c8ch8.u1-sort-2.bin.0",
+            "why": "c8ch8.u1-sort-2.i0.why"
+          },
+          {
+            "label": "c8ch8.u1-sort-2.i1.label",
+            "bin": "c8ch8.u1-sort-2.bin.1",
+            "why": "c8ch8.u1-sort-2.i1.why"
+          },
+          {
+            "label": "c8ch8.u1-sort-2.i2.label",
+            "bin": "c8ch8.u1-sort-2.bin.1",
+            "why": "c8ch8.u1-sort-2.i2.why"
+          },
+          {
+            "label": "c8ch8.u1-sort-2.i3.label",
+            "bin": "c8ch8.u1-sort-2.bin.0",
+            "why": "c8ch8.u1-sort-2.i3.why"
+          },
+          {
+            "label": "c8ch8.u1-sort-2.i4.label",
+            "bin": "c8ch8.u1-sort-2.bin.0",
+            "why": "c8ch8.u1-sort-2.i4.why"
+          },
+          {
+            "label": "c8ch8.u1-sort-2.i5.label",
+            "bin": "c8ch8.u1-sort-2.bin.0",
+            "why": "c8ch8.u1-sort-2.i5.why"
+          },
+          {
+            "label": "c8ch8.u1-sort-2.i6.label",
+            "bin": "c8ch8.u1-sort-2.bin.1",
+            "why": "c8ch8.u1-sort-2.i6.why"
+          },
+          {
+            "label": "c8ch8.u1-sort-2.i7.label",
+            "bin": "c8ch8.u1-sort-2.bin.1",
+            "why": "c8ch8.u1-sort-2.i7.why"
+          },
+          {
+            "label": "c8ch8.u1-sort-2.i8.label",
+            "bin": "c8ch8.u1-sort-2.bin.0",
+            "why": "c8ch8.u1-sort-2.i8.why"
+          },
+          {
+            "label": "c8ch8.u1-sort-2.i9.label",
+            "bin": "c8ch8.u1-sort-2.bin.1",
+            "why": "c8ch8.u1-sort-2.i9.why",
+            "tricky": true
+          },
+          {
+            "label": "c8ch8.u1-sort-2.i10.label",
+            "bin": "c8ch8.u1-sort-2.bin.0",
+            "why": "c8ch8.u1-sort-2.i10.why",
+            "tricky": true
+          },
+          {
+            "label": "c8ch8.u1-sort-2.i11.label",
+            "bin": "c8ch8.u1-sort-2.bin.1",
+            "why": "c8ch8.u1-sort-2.i11.why",
+            "tricky": true
+          }
+        ]
+      },
+      "followUps": [
+        {
+          "question": "c8ch8.ask.u1-sort-2.lift.q",
+          "answer": "c8ch8.ask.u1-sort-2.lift.a"
+        }
+      ]
+    },
+    {
+      "id": "c8ch8-u1-read-3",
+      "type": "explainer",
+      "section": "s.u1",
+      "title": "c8ch8.a.u1-read-3.title",
+      "minutes": 3,
+      "sourceRef": {
+        "page": 55,
+        "section": "8.2",
+        "label": "Fig. 8.3"
+      },
+      "config": {
+        "text": "c8ch8.u1-read-3.text"
+      },
+      "followUps": [
+        {
+          "question": "c8ch8.ask.u1-read-3.gap.q",
+          "answer": "c8ch8.ask.u1-read-3.gap.a"
+        }
+      ]
+    },
+    {
+      "id": "c8ch8-u1-quiz-4",
+      "type": "quiz",
+      "section": "s.u1",
+      "title": "c8ch8.a.u1-quiz-4.title",
+      "minutes": 5,
+      "sourceRef": {
+        "page": 68,
+        "label": "Exercises 1 and 3"
+      },
+      "breaks": [
+        "pull-is-not-a-force",
+        "force-belongs-to-one-object",
+        "force-needs-touch",
+        "things-change-by-themselves"
+      ],
+      "config": {
+        "questions": [
+          {
+            "prompt": "c8ch8.u1-quiz-4.q0.prompt",
+            "askWhy": true,
+            "why": "c8ch8.u1-quiz-4.q0.why",
+            "group": "c8ch8.part.choose",
+            "options": [
+              {
+                "text": "c8ch8.u1-quiz-4.q0.o0",
+                "correct": true,
+                "feedback": "c8ch8.u1-quiz-4.q0.f0"
+              },
+              {
+                "text": "c8ch8.u1-quiz-4.q0.o1",
+                "correct": false,
+                "feedback": "c8ch8.u1-quiz-4.q0.f1",
+                "misconception": "pull-is-not-a-force"
+              },
+              {
+                "text": "c8ch8.u1-quiz-4.q0.o2",
+                "correct": false,
+                "feedback": "c8ch8.u1-quiz-4.q0.f2",
+                "misconception": "force-belongs-to-one-object"
+              }
+            ]
+          },
+          {
+            "prompt": "c8ch8.u1-quiz-4.q1.prompt",
+            "askWhy": true,
+            "why": "c8ch8.u1-quiz-4.q1.why",
+            "group": "c8ch8.part.choose",
+            "options": [
+              {
+                "text": "c8ch8.u1-quiz-4.q1.o0",
+                "correct": true,
+                "feedback": "c8ch8.u1-quiz-4.q1.f0"
+              },
+              {
+                "text": "c8ch8.u1-quiz-4.q1.o1",
+                "correct": false,
+                "feedback": "c8ch8.u1-quiz-4.q1.f1",
+                "misconception": "force-belongs-to-one-object"
+              },
+              {
+                "text": "c8ch8.u1-quiz-4.q1.o2",
+                "correct": false,
+                "feedback": "c8ch8.u1-quiz-4.q1.f2",
+                "misconception": "force-belongs-to-one-object"
+              }
+            ]
+          },
+          {
+            "prompt": "c8ch8.u1-quiz-4.q2.prompt",
+            "group": "c8ch8.part.choose",
+            "options": [
+              {
+                "text": "c8ch8.u1-quiz-4.q2.o0",
+                "correct": true,
+                "feedback": "c8ch8.u1-quiz-4.q2.f0"
+              },
+              {
+                "text": "c8ch8.u1-quiz-4.q2.o1",
+                "correct": false,
+                "feedback": "c8ch8.u1-quiz-4.q2.f1",
+                "misconception": "force-needs-touch"
+              },
+              {
+                "text": "c8ch8.u1-quiz-4.q2.o2",
+                "correct": false,
+                "feedback": "c8ch8.u1-quiz-4.q2.f2",
+                "misconception": "things-change-by-themselves"
+              }
+            ]
+          },
+          {
+            "prompt": "c8ch8.u1-quiz-4.r0.prompt",
+            "answer": "c8ch8.u1-quiz-4.r0.answer",
+            "why": "c8ch8.u1-quiz-4.r0.why",
+            "group": "c8ch8.part.recall"
+          },
+          {
+            "prompt": "c8ch8.u1-quiz-4.r1.prompt",
+            "answer": "c8ch8.u1-quiz-4.r1.answer",
+            "why": "c8ch8.u1-quiz-4.r1.why",
+            "group": "c8ch8.part.recall"
+          }
+        ],
+        "shuffleOptions": true,
+        "shuffleQuestions": true,
+        "pick": null
+      }
+    },
+    {
+      "id": "c8ch8-u2-read-1",
+      "type": "explainer",
+      "section": "s.u2",
+      "title": "c8ch8.a.u2-read-1.title",
+      "minutes": 4,
+      "sourceRef": {
+        "page": 56,
+        "section": "8.3"
+      },
+      "config": {
+        "text": "c8ch8.u2-read-1.text"
+      }
+    },
+    {
+      "id": "c8ch8-u2-do-2",
+      "type": "experiment",
+      "section": "s.u2",
+      "title": "c8ch8.a.u2-do-2.title",
+      "blurb": "c8ch8.a.u2-do-2.blurb",
+      "minutes": 10,
+      "sourceRef": {
+        "page": 56,
+        "section": "8.3",
+        "label": "Activity 8.2"
+      },
+      "wrap": {
+        "predict": {
+          "prompt": "c8ch8.u2-do-2.predict.prompt",
+          "options": [
+            "c8ch8.u2-do-2.predict.o0",
+            "c8ch8.u2-do-2.predict.o1",
+            "c8ch8.u2-do-2.predict.o2",
+            "c8ch8.u2-do-2.predict.o3"
+          ],
+          "correct": 1
+        },
+        "observe": "c8ch8.u2-do-2.observe",
+        "explain": "c8ch8.u2-do-2.explain"
+      },
+      "config": {
+        "equipment": [
+          "a heavy box, table or desk",
+          "a friend",
+          "a clear patch of floor"
+        ],
+        "steps": "c8ch8.u2-do-2.steps",
+        "watchFor": "c8ch8.u2-do-2.watchFor",
+        "supervision": false,
+        "printable": true
+      },
+      "followUps": [
+        {
+          "question": "c8ch8.ask.u2-do-2.cancel.q",
+          "answer": "c8ch8.ask.u2-do-2.cancel.a"
+        }
+      ]
+    },
+    {
+      "id": "c8ch8-u2-calc-3",
+      "type": "calculate",
+      "section": "s.u2",
+      "title": "c8ch8.a.u2-calc-3.title",
+      "minutes": 10,
+      "sourceRef": {
+        "page": 56,
+        "section": "8.3"
+      },
+      "config": {
+        "items": [
+          {
+            "prompt": "c8ch8.u2-calc-3.c0.prompt",
+            "given": [
+              "c8ch8.u2-calc-3.c0.g0",
+              "c8ch8.u2-calc-3.c0.g1"
+            ],
+            "steps": [
+              "c8ch8.u2-calc-3.c0.s0",
+              "c8ch8.u2-calc-3.c0.s1"
+            ],
+            "answer": 100,
+            "unit": "N",
+            "tolerance": 0.5,
+            "trap": "c8ch8.u2-calc-3.c0.trap"
+          },
+          {
+            "prompt": "c8ch8.u2-calc-3.c1.prompt",
+            "given": [
+              "c8ch8.u2-calc-3.c1.g0",
+              "c8ch8.u2-calc-3.c1.g1"
+            ],
+            "steps": [
+              "c8ch8.u2-calc-3.c1.s0",
+              "c8ch8.u2-calc-3.c1.s1"
+            ],
+            "answer": 50,
+            "unit": "N",
+            "tolerance": 0.5,
+            "trap": "c8ch8.u2-calc-3.c1.trap"
+          },
+          {
+            "prompt": "c8ch8.u2-calc-3.c2.prompt",
+            "given": [
+              "c8ch8.u2-calc-3.c2.g0",
+              "c8ch8.u2-calc-3.c2.g1"
+            ],
+            "steps": [
+              "c8ch8.u2-calc-3.c2.s0",
+              "c8ch8.u2-calc-3.c2.s1",
+              "c8ch8.u2-calc-3.c2.s2"
+            ],
+            "answer": 0,
+            "unit": "N",
+            "tolerance": 0.5,
+            "trap": "c8ch8.u2-calc-3.c2.trap"
+          },
+          {
+            "prompt": "c8ch8.u2-calc-3.c3.prompt",
+            "given": [
+              "c8ch8.u2-calc-3.c3.g0",
+              "c8ch8.u2-calc-3.c3.g1"
+            ],
+            "steps": [
+              "c8ch8.u2-calc-3.c3.s0",
+              "c8ch8.u2-calc-3.c3.s1"
+            ],
+            "answer": 20,
+            "unit": "N",
+            "tolerance": 0.5,
+            "trap": "c8ch8.u2-calc-3.c3.trap"
+          }
+        ]
+      }
+    },
+    {
+      "id": "c8ch8-u2-quiz-4",
+      "type": "quiz",
+      "section": "s.u2",
+      "title": "c8ch8.a.u2-quiz-4.title",
+      "minutes": 5,
+      "sourceRef": {
+        "page": 56,
+        "section": "8.3"
+      },
+      "breaks": [
+        "equal-opposite-means-no-force",
+        "forces-always-add",
+        "direction-does-not-matter"
+      ],
+      "config": {
+        "questions": [
+          {
+            "prompt": "c8ch8.u2-quiz-4.q0.prompt",
+            "askWhy": true,
+            "why": "c8ch8.u2-quiz-4.q0.why",
+            "group": "c8ch8.part.choose",
+            "options": [
+              {
+                "text": "c8ch8.u2-quiz-4.q0.o0",
+                "correct": true,
+                "feedback": "c8ch8.u2-quiz-4.q0.f0"
+              },
+              {
+                "text": "c8ch8.u2-quiz-4.q0.o1",
+                "correct": false,
+                "feedback": "c8ch8.u2-quiz-4.q0.f1",
+                "misconception": "equal-opposite-means-no-force"
+              },
+              {
+                "text": "c8ch8.u2-quiz-4.q0.o2",
+                "correct": false,
+                "feedback": "c8ch8.u2-quiz-4.q0.f2",
+                "misconception": "forces-always-add"
+              }
+            ]
+          },
+          {
+            "prompt": "c8ch8.u2-quiz-4.q1.prompt",
+            "group": "c8ch8.part.choose",
+            "options": [
+              {
+                "text": "c8ch8.u2-quiz-4.q1.o0",
+                "correct": true,
+                "feedback": "c8ch8.u2-quiz-4.q1.f0"
+              },
+              {
+                "text": "c8ch8.u2-quiz-4.q1.o1",
+                "correct": false,
+                "feedback": "c8ch8.u2-quiz-4.q1.f1",
+                "misconception": "direction-does-not-matter"
+              },
+              {
+                "text": "c8ch8.u2-quiz-4.q1.o2",
+                "correct": false,
+                "feedback": "c8ch8.u2-quiz-4.q1.f2",
+                "misconception": "direction-does-not-matter"
+              }
+            ]
+          },
+          {
+            "prompt": "c8ch8.u2-quiz-4.q2.prompt",
+            "askWhy": true,
+            "why": "c8ch8.u2-quiz-4.q2.why",
+            "group": "c8ch8.part.choose",
+            "options": [
+              {
+                "text": "c8ch8.u2-quiz-4.q2.o0",
+                "correct": true,
+                "feedback": "c8ch8.u2-quiz-4.q2.f0"
+              },
+              {
+                "text": "c8ch8.u2-quiz-4.q2.o1",
+                "correct": false,
+                "feedback": "c8ch8.u2-quiz-4.q2.f1",
+                "misconception": "forces-always-add"
+              },
+              {
+                "text": "c8ch8.u2-quiz-4.q2.o2",
+                "correct": false,
+                "feedback": "c8ch8.u2-quiz-4.q2.f2",
+                "misconception": "direction-does-not-matter"
+              }
+            ]
+          },
+          {
+            "prompt": "c8ch8.u2-quiz-4.r0.prompt",
+            "answer": "c8ch8.u2-quiz-4.r0.answer",
+            "why": "c8ch8.u2-quiz-4.r0.why",
+            "group": "c8ch8.part.recall"
+          }
+        ],
+        "shuffleOptions": true,
+        "shuffleQuestions": true,
+        "pick": null
+      }
+    },
+    {
+      "id": "c8ch8-u3-read-1",
+      "type": "explainer",
+      "section": "s.u3",
+      "title": "c8ch8.a.u3-read-1.title",
+      "minutes": 4,
+      "sourceRef": {
+        "page": 58,
+        "section": "8.4"
+      },
+      "config": {
+        "text": "c8ch8.u3-read-1.text"
+      }
+    },
+    {
+      "id": "c8ch8-u3-lab-2",
+      "type": "motionLab",
+      "section": "s.u3",
+      "title": "c8ch8.a.u3-lab-2.title",
+      "blurb": "c8ch8.a.u3-lab-2.blurb",
+      "minutes": 12,
+      "sourceRef": {
+        "page": 57,
+        "section": "8.4",
+        "label": "Activity 8.3"
+      },
+      "wrap": {
+        "predict": {
+          "prompt": "c8ch8.u3-lab-2.predict.prompt",
+          "options": [
+            "c8ch8.u3-lab-2.predict.o0",
+            "c8ch8.u3-lab-2.predict.o1",
+            "c8ch8.u3-lab-2.predict.o2",
+            "c8ch8.u3-lab-2.predict.o3"
+          ],
+          "correct": 0
+        },
+        "observe": "c8ch8.u3-lab-2.observe",
+        "explain": "c8ch8.u3-lab-2.explain"
+      },
+      "config": {
+        "track": "flat",
+        "massKg": 1.0,
+        "initialVelocity": 3.0,
+        "frictionN": 0.5,
+        "graphs": [
+          "distanceTime",
+          "velocityTime"
+        ],
+        "handles": [
+          "force"
+        ],
+        "forceRangeN": [
+          -6.0,
+          6.0
+        ],
+        "runSeconds": 6.0,
+        "tasks": [
+          {
+            "id": "t1",
+            "label": "c8ch8.u3-lab-2.t1.label",
+            "asks": "c8ch8.u3-lab-2.t1.asks",
+            "setForce": 0.0,
+            "setInitialVelocity": 3.0
+          },
+          {
+            "id": "t2",
+            "label": "c8ch8.u3-lab-2.t2.label",
+            "asks": "c8ch8.u3-lab-2.t2.asks",
+            "setForce": 4.0,
+            "setInitialVelocity": 3.0
+          },
+          {
+            "id": "t3",
+            "label": "c8ch8.u3-lab-2.t3.label",
+            "asks": "c8ch8.u3-lab-2.t3.asks",
+            "setForce": -4.0,
+            "setInitialVelocity": 3.0
+          },
+          {
+            "id": "t4",
+            "label": "c8ch8.u3-lab-2.t4.label",
+            "asks": "c8ch8.u3-lab-2.t4.asks",
+            "setForce": 0.5,
+            "setInitialVelocity": 3.0
+          }
+        ],
+        "closing": "c8ch8.u3-lab-2.closing"
+      },
+      "followUps": [
+        {
+          "question": "c8ch8.ask.u3-lab-2.stop.q",
+          "answer": "c8ch8.ask.u3-lab-2.stop.a"
+        }
+      ]
+    },
+    {
+      "id": "c8ch8-u3-do-3",
+      "type": "experiment",
+      "section": "s.u3",
+      "title": "c8ch8.a.u3-do-3.title",
+      "blurb": "c8ch8.a.u3-do-3.blurb",
+      "minutes": 8,
+      "sourceRef": {
+        "page": 58,
+        "section": "8.4",
+        "label": "Activity 8.4"
+      },
+      "config": {
+        "equipment": [
+          "a rubber or plastic ball",
+          "a ruler or a flat stick",
+          "a smooth floor or table top"
+        ],
+        "steps": "c8ch8.u3-do-3.steps",
+        "watchFor": "c8ch8.u3-do-3.watchFor",
+        "supervision": false,
+        "printable": true
+      },
+      "followUps": [
+        {
+          "question": "c8ch8.ask.u3-do-3.speed.q",
+          "answer": "c8ch8.ask.u3-do-3.speed.a"
+        }
+      ]
+    },
+    {
+      "id": "c8ch8-u3-do-4",
+      "type": "experiment",
+      "section": "s.u3",
+      "title": "c8ch8.a.u3-do-4.title",
+      "blurb": "c8ch8.a.u3-do-4.blurb",
+      "minutes": 10,
+      "sourceRef": {
+        "page": 59,
+        "section": "8.5",
+        "label": "Activity 8.5"
+      },
+      "wrap": {
+        "predict": {
+          "prompt": "c8ch8.u3-do-4.predict.prompt",
+          "options": [
+            "c8ch8.u3-do-4.predict.o0",
+            "c8ch8.u3-do-4.predict.o1",
+            "c8ch8.u3-do-4.predict.o2",
+            "c8ch8.u3-do-4.predict.o3"
+          ],
+          "correct": 1
+        },
+        "observe": "c8ch8.u3-do-4.observe",
+        "explain": "c8ch8.u3-do-4.explain"
+      },
+      "config": {
+        "equipment": [
+          "a lump of dough on a plate",
+          "a bicycle with a sprung seat",
+          "a rubber band and a nail in a wall",
+          "a small stone or weight",
+          "a plastic or steel scale",
+          "two bricks"
+        ],
+        "steps": "c8ch8.u3-do-4.steps",
+        "watchFor": "c8ch8.u3-do-4.watchFor",
+        "supervision": false,
+        "printable": true
+      },
+      "followUps": [
+        {
+          "question": "c8ch8.ask.u3-do-4.back.q",
+          "answer": "c8ch8.ask.u3-do-4.back.a"
+        }
+      ]
+    },
+    {
+      "id": "c8ch8-u3-sort-5",
+      "type": "sortBins",
+      "section": "s.u3",
+      "title": "c8ch8.a.u3-sort-5.title",
+      "blurb": "c8ch8.a.u3-sort-5.blurb",
+      "minutes": 8,
+      "sourceRef": {
+        "page": 60,
+        "section": "8.5"
+      },
+      "config": {
+        "bins": [
+          "c8ch8.u3-sort-5.bin.0",
+          "c8ch8.u3-sort-5.bin.1",
+          "c8ch8.u3-sort-5.bin.2"
+        ],
+        "items": [
+          {
+            "label": "c8ch8.u3-sort-5.i0.label",
+            "bin": "c8ch8.u3-sort-5.bin.0",
+            "why": "c8ch8.u3-sort-5.i0.why"
+          },
+          {
+            "label": "c8ch8.u3-sort-5.i1.label",
+            "bin": "c8ch8.u3-sort-5.bin.0",
+            "why": "c8ch8.u3-sort-5.i1.why"
+          },
+          {
+            "label": "c8ch8.u3-sort-5.i2.label",
+            "bin": "c8ch8.u3-sort-5.bin.0",
+            "why": "c8ch8.u3-sort-5.i2.why"
+          },
+          {
+            "label": "c8ch8.u3-sort-5.i3.label",
+            "bin": "c8ch8.u3-sort-5.bin.0",
+            "why": "c8ch8.u3-sort-5.i3.why"
+          },
+          {
+            "label": "c8ch8.u3-sort-5.i4.label",
+            "bin": "c8ch8.u3-sort-5.bin.1",
+            "why": "c8ch8.u3-sort-5.i4.why"
+          },
+          {
+            "label": "c8ch8.u3-sort-5.i5.label",
+            "bin": "c8ch8.u3-sort-5.bin.1",
+            "why": "c8ch8.u3-sort-5.i5.why",
+            "tricky": true
+          },
+          {
+            "label": "c8ch8.u3-sort-5.i6.label",
+            "bin": "c8ch8.u3-sort-5.bin.1",
+            "why": "c8ch8.u3-sort-5.i6.why",
+            "tricky": true
+          },
+          {
+            "label": "c8ch8.u3-sort-5.i7.label",
+            "bin": "c8ch8.u3-sort-5.bin.1",
+            "why": "c8ch8.u3-sort-5.i7.why"
+          },
+          {
+            "label": "c8ch8.u3-sort-5.i8.label",
+            "bin": "c8ch8.u3-sort-5.bin.2",
+            "why": "c8ch8.u3-sort-5.i8.why"
+          },
+          {
+            "label": "c8ch8.u3-sort-5.i9.label",
+            "bin": "c8ch8.u3-sort-5.bin.2",
+            "why": "c8ch8.u3-sort-5.i9.why"
+          },
+          {
+            "label": "c8ch8.u3-sort-5.i10.label",
+            "bin": "c8ch8.u3-sort-5.bin.2",
+            "why": "c8ch8.u3-sort-5.i10.why"
+          },
+          {
+            "label": "c8ch8.u3-sort-5.i11.label",
+            "bin": "c8ch8.u3-sort-5.bin.2",
+            "why": "c8ch8.u3-sort-5.i11.why",
+            "tricky": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "c8ch8-u3-quiz-6",
+      "type": "quiz",
+      "section": "s.u3",
+      "title": "c8ch8.a.u3-quiz-6.title",
+      "minutes": 6,
+      "sourceRef": {
+        "page": 68,
+        "label": "Exercises 2 and 5"
+      },
+      "breaks": [
+        "force-always-moves",
+        "still-means-no-force",
+        "force-only-speeds-up",
+        "direction-does-not-matter",
+        "ball-stops-by-itself"
+      ],
+      "config": {
+        "questions": [
+          {
+            "prompt": "c8ch8.u3-quiz-6.q0.prompt",
+            "askWhy": true,
+            "why": "c8ch8.u3-quiz-6.q0.why",
+            "group": "c8ch8.part.choose",
+            "options": [
+              {
+                "text": "c8ch8.u3-quiz-6.q0.o0",
+                "correct": true,
+                "feedback": "c8ch8.u3-quiz-6.q0.f0"
+              },
+              {
+                "text": "c8ch8.u3-quiz-6.q0.o1",
+                "correct": false,
+                "feedback": "c8ch8.u3-quiz-6.q0.f1",
+                "misconception": "force-always-moves"
+              },
+              {
+                "text": "c8ch8.u3-quiz-6.q0.o2",
+                "correct": false,
+                "feedback": "c8ch8.u3-quiz-6.q0.f2",
+                "misconception": "still-means-no-force"
+              }
+            ]
+          },
+          {
+            "prompt": "c8ch8.u3-quiz-6.q1.prompt",
+            "askWhy": true,
+            "why": "c8ch8.u3-quiz-6.q1.why",
+            "group": "c8ch8.part.choose",
+            "options": [
+              {
+                "text": "c8ch8.u3-quiz-6.q1.o0",
+                "correct": true,
+                "feedback": "c8ch8.u3-quiz-6.q1.f0"
+              },
+              {
+                "text": "c8ch8.u3-quiz-6.q1.o1",
+                "correct": false,
+                "feedback": "c8ch8.u3-quiz-6.q1.f1",
+                "misconception": "force-only-speeds-up"
+              },
+              {
+                "text": "c8ch8.u3-quiz-6.q1.o2",
+                "correct": false,
+                "feedback": "c8ch8.u3-quiz-6.q1.f2",
+                "misconception": "direction-does-not-matter"
+              }
+            ]
+          },
+          {
+            "prompt": "c8ch8.u3-quiz-6.q2.prompt",
+            "group": "c8ch8.part.choose",
+            "options": [
+              {
+                "text": "c8ch8.u3-quiz-6.q2.o0",
+                "correct": true,
+                "feedback": "c8ch8.u3-quiz-6.q2.f0"
+              },
+              {
+                "text": "c8ch8.u3-quiz-6.q2.o1",
+                "correct": false,
+                "feedback": "c8ch8.u3-quiz-6.q2.f1",
+                "misconception": "ball-stops-by-itself"
+              },
+              {
+                "text": "c8ch8.u3-quiz-6.q2.o2",
+                "correct": false,
+                "feedback": "c8ch8.u3-quiz-6.q2.f2",
+                "misconception": "ball-stops-by-itself"
+              }
+            ]
+          },
+          {
+            "prompt": "c8ch8.u3-quiz-6.q3.prompt",
+            "group": "c8ch8.part.choose",
+            "options": [
+              {
+                "text": "c8ch8.u3-quiz-6.q3.o0",
+                "correct": true,
+                "feedback": "c8ch8.u3-quiz-6.q3.f0"
+              },
+              {
+                "text": "c8ch8.u3-quiz-6.q3.o1",
+                "correct": false,
+                "feedback": "c8ch8.u3-quiz-6.q3.f1",
+                "misconception": "force-only-speeds-up"
+              },
+              {
+                "text": "c8ch8.u3-quiz-6.q3.o2",
+                "correct": false,
+                "feedback": "c8ch8.u3-quiz-6.q3.f2",
+                "misconception": "force-always-moves"
+              }
+            ]
+          },
+          {
+            "prompt": "c8ch8.u3-quiz-6.r0.prompt",
+            "answer": "c8ch8.u3-quiz-6.r0.answer",
+            "why": "c8ch8.u3-quiz-6.r0.why",
+            "group": "c8ch8.part.recall"
+          },
+          {
+            "prompt": "c8ch8.u3-quiz-6.r1.prompt",
+            "answer": "c8ch8.u3-quiz-6.r1.answer",
+            "why": "c8ch8.u3-quiz-6.r1.why",
+            "group": "c8ch8.part.recall"
+          }
+        ],
+        "shuffleOptions": true,
+        "shuffleQuestions": true,
+        "pick": null
+      }
+    },
+    {
+      "id": "c8ch8-u4-read-1",
+      "type": "explainer",
+      "section": "s.u4",
+      "title": "c8ch8.a.u4-read-1.title",
+      "minutes": 4,
+      "sourceRef": {
+        "page": 60,
+        "section": "8.6"
+      },
+      "config": {
+        "text": "c8ch8.u4-read-1.text"
+      }
+    },
+    {
+      "id": "c8ch8-u4-do-2",
+      "type": "experiment",
+      "section": "s.u4",
+      "title": "c8ch8.a.u4-do-2.title",
+      "blurb": "c8ch8.a.u4-do-2.blurb",
+      "minutes": 8,
+      "sourceRef": {
+        "page": 61,
+        "section": "8.7",
+        "label": "Activity 8.6"
+      },
+      "wrap": {
+        "predict": {
+          "prompt": "c8ch8.u4-do-2.predict.prompt",
+          "options": [
+            "c8ch8.u4-do-2.predict.o0",
+            "c8ch8.u4-do-2.predict.o1",
+            "c8ch8.u4-do-2.predict.o2",
+            "c8ch8.u4-do-2.predict.o3"
+          ],
+          "correct": 1
+        },
+        "observe": "c8ch8.u4-do-2.observe",
+        "explain": "c8ch8.u4-do-2.explain"
+      },
+      "config": {
+        "equipment": [
+          "two bar magnets",
+          "three round pencils"
+        ],
+        "steps": "c8ch8.u4-do-2.steps",
+        "watchFor": "c8ch8.u4-do-2.watchFor",
+        "supervision": false,
+        "printable": true
+      }
+    },
+    {
+      "id": "c8ch8-u4-do-3",
+      "type": "experiment",
+      "section": "s.u4",
+      "title": "c8ch8.a.u4-do-3.title",
+      "blurb": "c8ch8.a.u4-do-3.blurb",
+      "minutes": 8,
+      "sourceRef": {
+        "page": 62,
+        "section": "8.7",
+        "label": "Activity 8.7"
+      },
+      "config": {
+        "equipment": [
+          "a plastic straw cut into two halves",
+          "thread",
+          "a sheet of paper",
+          "the edge of a table"
+        ],
+        "steps": "c8ch8.u4-do-3.steps",
+        "watchFor": "c8ch8.u4-do-3.watchFor",
+        "supervision": false,
+        "printable": true
+      }
+    },
+    {
+      "id": "c8ch8-u4-read-4",
+      "type": "explainer",
+      "section": "s.u4",
+      "title": "c8ch8.a.u4-read-4.title",
+      "minutes": 4,
+      "sourceRef": {
+        "page": 62,
+        "section": "8.7"
+      },
+      "config": {
+        "text": "c8ch8.u4-read-4.text"
+      },
+      "followUps": [
+        {
+          "question": "c8ch8.ask.u4-read-4.pencil.q",
+          "answer": "c8ch8.ask.u4-read-4.pencil.a",
+          "leadsTo": "ktbs.class9.science.ch9"
+        }
+      ]
+    },
+    {
+      "id": "c8ch8-u4-sort-5",
+      "type": "sortBins",
+      "section": "s.u4",
+      "title": "c8ch8.a.u4-sort-5.title",
+      "blurb": "c8ch8.a.u4-sort-5.blurb",
+      "minutes": 8,
+      "sourceRef": {
+        "page": 61,
+        "section": "8.6"
+      },
+      "config": {
+        "bins": [
+          "c8ch8.u4-sort-5.bin.0",
+          "c8ch8.u4-sort-5.bin.1"
+        ],
+        "items": [
+          {
+            "label": "c8ch8.u4-sort-5.i0.label",
+            "bin": "c8ch8.u4-sort-5.bin.0",
+            "why": "c8ch8.u4-sort-5.i0.why"
+          },
+          {
+            "label": "c8ch8.u4-sort-5.i1.label",
+            "bin": "c8ch8.u4-sort-5.bin.0",
+            "why": "c8ch8.u4-sort-5.i1.why"
+          },
+          {
+            "label": "c8ch8.u4-sort-5.i2.label",
+            "bin": "c8ch8.u4-sort-5.bin.0",
+            "why": "c8ch8.u4-sort-5.i2.why"
+          },
+          {
+            "label": "c8ch8.u4-sort-5.i3.label",
+            "bin": "c8ch8.u4-sort-5.bin.0",
+            "why": "c8ch8.u4-sort-5.i3.why"
+          },
+          {
+            "label": "c8ch8.u4-sort-5.i4.label",
+            "bin": "c8ch8.u4-sort-5.bin.0",
+            "why": "c8ch8.u4-sort-5.i4.why",
+            "tricky": true
+          },
+          {
+            "label": "c8ch8.u4-sort-5.i5.label",
+            "bin": "c8ch8.u4-sort-5.bin.0",
+            "why": "c8ch8.u4-sort-5.i5.why",
+            "tricky": true
+          },
+          {
+            "label": "c8ch8.u4-sort-5.i6.label",
+            "bin": "c8ch8.u4-sort-5.bin.1",
+            "why": "c8ch8.u4-sort-5.i6.why"
+          },
+          {
+            "label": "c8ch8.u4-sort-5.i7.label",
+            "bin": "c8ch8.u4-sort-5.bin.1",
+            "why": "c8ch8.u4-sort-5.i7.why"
+          },
+          {
+            "label": "c8ch8.u4-sort-5.i8.label",
+            "bin": "c8ch8.u4-sort-5.bin.1",
+            "why": "c8ch8.u4-sort-5.i8.why"
+          },
+          {
+            "label": "c8ch8.u4-sort-5.i9.label",
+            "bin": "c8ch8.u4-sort-5.bin.1",
+            "why": "c8ch8.u4-sort-5.i9.why"
+          },
+          {
+            "label": "c8ch8.u4-sort-5.i10.label",
+            "bin": "c8ch8.u4-sort-5.bin.1",
+            "why": "c8ch8.u4-sort-5.i10.why"
+          },
+          {
+            "label": "c8ch8.u4-sort-5.i11.label",
+            "bin": "c8ch8.u4-sort-5.bin.1",
+            "why": "c8ch8.u4-sort-5.i11.why",
+            "tricky": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "c8ch8-u4-quiz-6",
+      "type": "quiz",
+      "section": "s.u4",
+      "title": "c8ch8.a.u4-quiz-6.title",
+      "minutes": 6,
+      "sourceRef": {
+        "page": 69,
+        "label": "Exercises 7 and 8"
+      },
+      "breaks": [
+        "force-needs-touch",
+        "things-change-by-themselves",
+        "still-means-no-force",
+        "gravity-only-when-falling",
+        "contact-means-a-hand",
+        "ball-stops-by-itself",
+        "gravity-only-earth"
+      ],
+      "config": {
+        "questions": [
+          {
+            "prompt": "c8ch8.u4-quiz-6.q0.prompt",
+            "askWhy": true,
+            "why": "c8ch8.u4-quiz-6.q0.why",
+            "group": "c8ch8.part.choose",
+            "options": [
+              {
+                "text": "c8ch8.u4-quiz-6.q0.o0",
+                "correct": true,
+                "feedback": "c8ch8.u4-quiz-6.q0.f0"
+              },
+              {
+                "text": "c8ch8.u4-quiz-6.q0.o1",
+                "correct": false,
+                "feedback": "c8ch8.u4-quiz-6.q0.f1",
+                "misconception": "force-needs-touch"
+              },
+              {
+                "text": "c8ch8.u4-quiz-6.q0.o2",
+                "correct": false,
+                "feedback": "c8ch8.u4-quiz-6.q0.f2",
+                "misconception": "things-change-by-themselves"
+              }
+            ]
+          },
+          {
+            "prompt": "c8ch8.u4-quiz-6.q1.prompt",
+            "askWhy": true,
+            "why": "c8ch8.u4-quiz-6.q1.why",
+            "group": "c8ch8.part.choose",
+            "options": [
+              {
+                "text": "c8ch8.u4-quiz-6.q1.o0",
+                "correct": true,
+                "feedback": "c8ch8.u4-quiz-6.q1.f0"
+              },
+              {
+                "text": "c8ch8.u4-quiz-6.q1.o1",
+                "correct": false,
+                "feedback": "c8ch8.u4-quiz-6.q1.f1",
+                "misconception": "still-means-no-force"
+              },
+              {
+                "text": "c8ch8.u4-quiz-6.q1.o2",
+                "correct": false,
+                "feedback": "c8ch8.u4-quiz-6.q1.f2",
+                "misconception": "gravity-only-when-falling"
+              }
+            ]
+          },
+          {
+            "prompt": "c8ch8.u4-quiz-6.q2.prompt",
+            "group": "c8ch8.part.choose",
+            "options": [
+              {
+                "text": "c8ch8.u4-quiz-6.q2.o0",
+                "correct": true,
+                "feedback": "c8ch8.u4-quiz-6.q2.f0"
+              },
+              {
+                "text": "c8ch8.u4-quiz-6.q2.o1",
+                "correct": false,
+                "feedback": "c8ch8.u4-quiz-6.q2.f1",
+                "misconception": "contact-means-a-hand"
+              },
+              {
+                "text": "c8ch8.u4-quiz-6.q2.o2",
+                "correct": false,
+                "feedback": "c8ch8.u4-quiz-6.q2.f2",
+                "misconception": "ball-stops-by-itself"
+              }
+            ]
+          },
+          {
+            "prompt": "c8ch8.u4-quiz-6.q3.prompt",
+            "group": "c8ch8.part.choose",
+            "options": [
+              {
+                "text": "c8ch8.u4-quiz-6.q3.o0",
+                "correct": true,
+                "feedback": "c8ch8.u4-quiz-6.q3.f0"
+              },
+              {
+                "text": "c8ch8.u4-quiz-6.q3.o1",
+                "correct": false,
+                "feedback": "c8ch8.u4-quiz-6.q3.f1",
+                "misconception": "gravity-only-earth"
+              },
+              {
+                "text": "c8ch8.u4-quiz-6.q3.o2",
+                "correct": false,
+                "feedback": "c8ch8.u4-quiz-6.q3.f2",
+                "misconception": "gravity-only-when-falling"
+              }
+            ]
+          },
+          {
+            "prompt": "c8ch8.u4-quiz-6.r0.prompt",
+            "answer": "c8ch8.u4-quiz-6.r0.answer",
+            "why": "c8ch8.u4-quiz-6.r0.why",
+            "group": "c8ch8.part.recall"
+          },
+          {
+            "prompt": "c8ch8.u4-quiz-6.r1.prompt",
+            "answer": "c8ch8.u4-quiz-6.r1.answer",
+            "why": "c8ch8.u4-quiz-6.r1.why",
+            "group": "c8ch8.part.recall"
+          }
+        ],
+        "shuffleOptions": true,
+        "shuffleQuestions": true,
+        "pick": null
+      }
+    },
+    {
+      "id": "c8ch8-u5-read-1",
+      "type": "explainer",
+      "section": "s.u5",
+      "title": "c8ch8.a.u5-read-1.title",
+      "minutes": 4,
+      "sourceRef": {
+        "page": 63,
+        "section": "8.8",
+        "label": "Fig. 8.12"
+      },
+      "config": {
+        "text": "c8ch8.u5-read-1.text"
+      }
+    },
+    {
+      "id": "c8ch8-u5-test-2",
+      "type": "forceTest",
+      "section": "s.u5",
+      "title": "c8ch8.a.u5-test-2.title",
+      "blurb": "c8ch8.a.u5-test-2.blurb",
+      "minutes": 10,
+      "sourceRef": {
+        "page": 63,
+        "section": "8.8",
+        "label": "Fig. 8.12"
+      },
+      "wrap": {
+        "predict": {
+          "prompt": "c8ch8.u5-test-2.predict.prompt",
+          "options": [
+            "c8ch8.u5-test-2.predict.o0",
+            "c8ch8.u5-test-2.predict.o1",
+            "c8ch8.u5-test-2.predict.o2",
+            "c8ch8.u5-test-2.predict.o3"
+          ],
+          "correct": 1
+        },
+        "observe": "c8ch8.u5-test-2.observe",
+        "explain": "c8ch8.u5-test-2.explain"
+      },
+      "config": {
+        "mode": "piston",
+        "items": [
+          {
+            "id": "head",
+            "label": "c8ch8.u5-test-2.head.label",
+            "give": 3,
+            "result": "c8ch8.u5-test-2.head.result",
+            "because": "c8ch8.u5-test-2.head.because"
+          },
+          {
+            "id": "point",
+            "label": "c8ch8.u5-test-2.point.label",
+            "give": 80,
+            "result": "c8ch8.u5-test-2.point.result",
+            "because": "c8ch8.u5-test-2.point.because"
+          },
+          {
+            "id": "blunt",
+            "label": "c8ch8.u5-test-2.blunt.label",
+            "give": 15,
+            "result": "c8ch8.u5-test-2.blunt.result",
+            "because": "c8ch8.u5-test-2.blunt.because"
+          },
+          {
+            "id": "sharp",
+            "label": "c8ch8.u5-test-2.sharp.label",
+            "give": 90,
+            "result": "c8ch8.u5-test-2.sharp.result",
+            "because": "c8ch8.u5-test-2.sharp.because"
+          },
+          {
+            "id": "legs",
+            "label": "c8ch8.u5-test-2.legs.label",
+            "give": 60,
+            "result": "c8ch8.u5-test-2.legs.result",
+            "because": "c8ch8.u5-test-2.legs.because"
+          },
+          {
+            "id": "seat",
+            "label": "c8ch8.u5-test-2.seat.label",
+            "give": 12,
+            "result": "c8ch8.u5-test-2.seat.result",
+            "because": "c8ch8.u5-test-2.seat.because"
+          }
+        ],
+        "closing": "c8ch8.u5-test-2.closing"
+      },
+      "followUps": [
+        {
+          "question": "c8ch8.ask.u5-test-2.slant.q",
+          "answer": "c8ch8.ask.u5-test-2.slant.a"
+        }
+      ]
+    },
+    {
+      "id": "c8ch8-u5-sort-3",
+      "type": "sortBins",
+      "section": "s.u5",
+      "title": "c8ch8.a.u5-sort-3.title",
+      "blurb": "c8ch8.a.u5-sort-3.blurb",
+      "minutes": 8,
+      "sourceRef": {
+        "page": 64,
+        "section": "8.8"
+      },
+      "config": {
+        "bins": [
+          "c8ch8.u5-sort-3.bin.0",
+          "c8ch8.u5-sort-3.bin.1"
+        ],
+        "items": [
+          {
+            "label": "c8ch8.u5-sort-3.i0.label",
+            "bin": "c8ch8.u5-sort-3.bin.0",
+            "why": "c8ch8.u5-sort-3.i0.why"
+          },
+          {
+            "label": "c8ch8.u5-sort-3.i1.label",
+            "bin": "c8ch8.u5-sort-3.bin.0",
+            "why": "c8ch8.u5-sort-3.i1.why"
+          },
+          {
+            "label": "c8ch8.u5-sort-3.i2.label",
+            "bin": "c8ch8.u5-sort-3.bin.0",
+            "why": "c8ch8.u5-sort-3.i2.why"
+          },
+          {
+            "label": "c8ch8.u5-sort-3.i3.label",
+            "bin": "c8ch8.u5-sort-3.bin.0",
+            "why": "c8ch8.u5-sort-3.i3.why"
+          },
+          {
+            "label": "c8ch8.u5-sort-3.i4.label",
+            "bin": "c8ch8.u5-sort-3.bin.0",
+            "why": "c8ch8.u5-sort-3.i4.why",
+            "tricky": true
+          },
+          {
+            "label": "c8ch8.u5-sort-3.i5.label",
+            "bin": "c8ch8.u5-sort-3.bin.0",
+            "why": "c8ch8.u5-sort-3.i5.why"
+          },
+          {
+            "label": "c8ch8.u5-sort-3.i6.label",
+            "bin": "c8ch8.u5-sort-3.bin.1",
+            "why": "c8ch8.u5-sort-3.i6.why"
+          },
+          {
+            "label": "c8ch8.u5-sort-3.i7.label",
+            "bin": "c8ch8.u5-sort-3.bin.1",
+            "why": "c8ch8.u5-sort-3.i7.why"
+          },
+          {
+            "label": "c8ch8.u5-sort-3.i8.label",
+            "bin": "c8ch8.u5-sort-3.bin.1",
+            "why": "c8ch8.u5-sort-3.i8.why"
+          },
+          {
+            "label": "c8ch8.u5-sort-3.i9.label",
+            "bin": "c8ch8.u5-sort-3.bin.1",
+            "why": "c8ch8.u5-sort-3.i9.why"
+          },
+          {
+            "label": "c8ch8.u5-sort-3.i10.label",
+            "bin": "c8ch8.u5-sort-3.bin.1",
+            "why": "c8ch8.u5-sort-3.i10.why",
+            "tricky": true
+          },
+          {
+            "label": "c8ch8.u5-sort-3.i11.label",
+            "bin": "c8ch8.u5-sort-3.bin.1",
+            "why": "c8ch8.u5-sort-3.i11.why",
+            "tricky": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "c8ch8-u5-calc-4",
+      "type": "calculate",
+      "section": "s.u5",
+      "title": "c8ch8.a.u5-calc-4.title",
+      "minutes": 12,
+      "sourceRef": {
+        "page": 63,
+        "section": "8.8"
+      },
+      "config": {
+        "items": [
+          {
+            "prompt": "c8ch8.u5-calc-4.c0.prompt",
+            "given": [
+              "c8ch8.u5-calc-4.c0.g0",
+              "c8ch8.u5-calc-4.c0.g1"
+            ],
+            "steps": [
+              "c8ch8.u5-calc-4.c0.s0",
+              "c8ch8.u5-calc-4.c0.s1"
+            ],
+            "answer": 300,
+            "unit": "N/m²",
+            "tolerance": 0.5,
+            "trap": "c8ch8.u5-calc-4.c0.trap"
+          },
+          {
+            "prompt": "c8ch8.u5-calc-4.c1.prompt",
+            "given": [
+              "c8ch8.u5-calc-4.c1.g0",
+              "c8ch8.u5-calc-4.c1.g1"
+            ],
+            "steps": [
+              "c8ch8.u5-calc-4.c1.s0",
+              "c8ch8.u5-calc-4.c1.s1"
+            ],
+            "answer": 1200,
+            "unit": "N/m²",
+            "tolerance": 0.5,
+            "trap": "c8ch8.u5-calc-4.c1.trap"
+          },
+          {
+            "prompt": "c8ch8.u5-calc-4.c2.prompt",
+            "given": [
+              "c8ch8.u5-calc-4.c2.g0",
+              "c8ch8.u5-calc-4.c2.g1"
+            ],
+            "steps": [
+              "c8ch8.u5-calc-4.c2.s0",
+              "c8ch8.u5-calc-4.c2.s1"
+            ],
+            "answer": 20000,
+            "unit": "N/m²",
+            "tolerance": 0.5,
+            "trap": "c8ch8.u5-calc-4.c2.trap"
+          },
+          {
+            "prompt": "c8ch8.u5-calc-4.c3.prompt",
+            "given": [
+              "c8ch8.u5-calc-4.c3.g0",
+              "c8ch8.u5-calc-4.c3.g1"
+            ],
+            "steps": [
+              "c8ch8.u5-calc-4.c3.s0",
+              "c8ch8.u5-calc-4.c3.s1"
+            ],
+            "answer": 40000,
+            "unit": "N/m²",
+            "tolerance": 0.5,
+            "trap": "c8ch8.u5-calc-4.c3.trap"
+          }
+        ]
+      },
+      "followUps": [
+        {
+          "question": "c8ch8.ask.u5-calc-4.unit.q",
+          "answer": "c8ch8.ask.u5-calc-4.unit.a",
+          "leadsTo": "ktbs.class9.science.ch9"
+        }
+      ]
+    },
+    {
+      "id": "c8ch8-u5-quiz-5",
+      "type": "quiz",
+      "section": "s.u5",
+      "title": "c8ch8.a.u5-quiz-5.title",
+      "minutes": 5,
+      "sourceRef": {
+        "page": 64,
+        "section": "8.8"
+      },
+      "breaks": [
+        "sharp-means-more-force",
+        "pressure-ignores-area",
+        "pad-reduces-weight",
+        "pressure-follows-area"
+      ],
+      "config": {
+        "questions": [
+          {
+            "prompt": "c8ch8.u5-quiz-5.q0.prompt",
+            "askWhy": true,
+            "why": "c8ch8.u5-quiz-5.q0.why",
+            "group": "c8ch8.part.choose",
+            "options": [
+              {
+                "text": "c8ch8.u5-quiz-5.q0.o0",
+                "correct": true,
+                "feedback": "c8ch8.u5-quiz-5.q0.f0"
+              },
+              {
+                "text": "c8ch8.u5-quiz-5.q0.o1",
+                "correct": false,
+                "feedback": "c8ch8.u5-quiz-5.q0.f1",
+                "misconception": "sharp-means-more-force"
+              },
+              {
+                "text": "c8ch8.u5-quiz-5.q0.o2",
+                "correct": false,
+                "feedback": "c8ch8.u5-quiz-5.q0.f2",
+                "misconception": "pressure-ignores-area"
+              }
+            ]
+          },
+          {
+            "prompt": "c8ch8.u5-quiz-5.q1.prompt",
+            "askWhy": true,
+            "why": "c8ch8.u5-quiz-5.q1.why",
+            "group": "c8ch8.part.choose",
+            "options": [
+              {
+                "text": "c8ch8.u5-quiz-5.q1.o0",
+                "correct": true,
+                "feedback": "c8ch8.u5-quiz-5.q1.f0"
+              },
+              {
+                "text": "c8ch8.u5-quiz-5.q1.o1",
+                "correct": false,
+                "feedback": "c8ch8.u5-quiz-5.q1.f1",
+                "misconception": "pad-reduces-weight"
+              },
+              {
+                "text": "c8ch8.u5-quiz-5.q1.o2",
+                "correct": false,
+                "feedback": "c8ch8.u5-quiz-5.q1.f2",
+                "misconception": "pressure-ignores-area"
+              }
+            ]
+          },
+          {
+            "prompt": "c8ch8.u5-quiz-5.q2.prompt",
+            "group": "c8ch8.part.choose",
+            "options": [
+              {
+                "text": "c8ch8.u5-quiz-5.q2.o0",
+                "correct": true,
+                "feedback": "c8ch8.u5-quiz-5.q2.f0"
+              },
+              {
+                "text": "c8ch8.u5-quiz-5.q2.o1",
+                "correct": false,
+                "feedback": "c8ch8.u5-quiz-5.q2.f1",
+                "misconception": "pressure-ignores-area"
+              },
+              {
+                "text": "c8ch8.u5-quiz-5.q2.o2",
+                "correct": false,
+                "feedback": "c8ch8.u5-quiz-5.q2.f2",
+                "misconception": "pressure-follows-area"
+              }
+            ]
+          },
+          {
+            "prompt": "c8ch8.u5-quiz-5.r0.prompt",
+            "answer": "c8ch8.u5-quiz-5.r0.answer",
+            "why": "c8ch8.u5-quiz-5.r0.why",
+            "group": "c8ch8.part.recall"
+          }
+        ],
+        "shuffleOptions": true,
+        "shuffleQuestions": true,
+        "pick": null
+      }
+    },
+    {
+      "id": "c8ch8-u6-read-1",
+      "type": "explainer",
+      "section": "s.u6",
+      "title": "c8ch8.a.u6-read-1.title",
+      "minutes": 4,
+      "sourceRef": {
+        "page": 64,
+        "section": "8.9"
+      },
+      "config": {
+        "text": "c8ch8.u6-read-1.text"
+      }
+    },
+    {
+      "id": "c8ch8-u6-do-2",
+      "type": "experiment",
+      "section": "s.u6",
+      "title": "c8ch8.a.u6-do-2.title",
+      "blurb": "c8ch8.a.u6-do-2.blurb",
+      "minutes": 10,
+      "sourceRef": {
+        "page": 64,
+        "section": "8.9",
+        "label": "Activity 8.8"
+      },
+      "wrap": {
+        "predict": {
+          "prompt": "c8ch8.u6-do-2.predict.prompt",
+          "options": [
+            "c8ch8.u6-do-2.predict.o0",
+            "c8ch8.u6-do-2.predict.o1",
+            "c8ch8.u6-do-2.predict.o2",
+            "c8ch8.u6-do-2.predict.o3"
+          ],
+          "correct": 0
+        },
+        "observe": "c8ch8.u6-do-2.observe",
+        "explain": "c8ch8.u6-do-2.explain"
+      },
+      "config": {
+        "equipment": [
+          "a clear plastic pipe about 25 cm long, or a bottle with its base cut off",
+          "a piece of balloon rubber",
+          "a rubber band or tape",
+          "a jug of water"
+        ],
+        "steps": "c8ch8.u6-do-2.steps",
+        "watchFor": "c8ch8.u6-do-2.watchFor",
+        "supervision": false,
+        "printable": true
+      },
+      "followUps": [
+        {
+          "question": "c8ch8.ask.u6-do-2.wide.q",
+          "answer": "c8ch8.ask.u6-do-2.wide.a"
+        }
+      ]
+    },
+    {
+      "id": "c8ch8-u6-do-3",
+      "type": "experiment",
+      "section": "s.u6",
+      "title": "c8ch8.a.u6-do-3.title",
+      "blurb": "c8ch8.a.u6-do-3.blurb",
+      "minutes": 10,
+      "sourceRef": {
+        "page": 64,
+        "section": "8.9",
+        "label": "Activity 8.9"
+      },
+      "config": {
+        "equipment": [
+          "a used plastic bottle",
+          "a short glass or plastic tube, a few cm long",
+          "balloon rubber and a rubber band",
+          "candle wax or glue to seal the joint",
+          "water"
+        ],
+        "steps": "c8ch8.u6-do-3.steps",
+        "watchFor": "c8ch8.u6-do-3.watchFor",
+        "supervision": true,
+        "printable": true
+      }
+    },
+    {
+      "id": "c8ch8-u6-do-4",
+      "type": "experiment",
+      "section": "s.u6",
+      "title": "c8ch8.a.u6-do-4.title",
+      "blurb": "c8ch8.a.u6-do-4.blurb",
+      "minutes": 8,
+      "sourceRef": {
+        "page": 65,
+        "section": "8.9",
+        "label": "Activity 8.10"
+      },
+      "wrap": {
+        "predict": {
+          "prompt": "c8ch8.u6-do-4.predict.prompt",
+          "options": [
+            "c8ch8.u6-do-4.predict.o0",
+            "c8ch8.u6-do-4.predict.o1",
+            "c8ch8.u6-do-4.predict.o2",
+            "c8ch8.u6-do-4.predict.o3"
+          ],
+          "correct": 0
+        },
+        "observe": "c8ch8.u6-do-4.observe",
+        "explain": "c8ch8.u6-do-4.explain"
+      },
+      "config": {
+        "equipment": [
+          "an empty plastic bottle or tin can",
+          "a nail to make holes, used by an adult",
+          "water",
+          "a tray, or a spot outdoors"
+        ],
+        "steps": "c8ch8.u6-do-4.steps",
+        "watchFor": "c8ch8.u6-do-4.watchFor",
+        "supervision": true,
+        "printable": true
+      }
+    },
+    {
+      "id": "c8ch8-u6-do-5",
+      "type": "experiment",
+      "section": "s.u6",
+      "title": "c8ch8.a.u6-do-5.title",
+      "blurb": "c8ch8.a.u6-do-5.blurb",
+      "minutes": 10,
+      "sourceRef": {
+        "page": 71,
+        "label": "Extended Learning 3"
+      },
+      "config": {
+        "equipment": [
+          "4 or 5 plastic bottles of different shapes",
+          "short pieces of rubber or plastic tube",
+          "glue or wax to seal the joints",
+          "water"
+        ],
+        "steps": "c8ch8.u6-do-5.steps",
+        "watchFor": "c8ch8.u6-do-5.watchFor",
+        "supervision": true,
+        "printable": true
+      },
+      "followUps": [
+        {
+          "question": "c8ch8.ask.u6-do-5.level.q",
+          "answer": "c8ch8.ask.u6-do-5.level.a"
+        }
+      ]
+    },
+    {
+      "id": "c8ch8-u6-quiz-6",
+      "type": "quiz",
+      "section": "s.u6",
+      "title": "c8ch8.a.u6-quiz-6.title",
+      "minutes": 5,
+      "sourceRef": {
+        "page": 65,
+        "section": "8.9"
+      },
+      "breaks": [
+        "pressure-acts-one-way",
+        "still-fluid-no-pressure",
+        "depth-does-not-matter",
+        "air-presses-nothing"
+      ],
+      "config": {
+        "questions": [
+          {
+            "prompt": "c8ch8.u6-quiz-6.q0.prompt",
+            "askWhy": true,
+            "why": "c8ch8.u6-quiz-6.q0.why",
+            "group": "c8ch8.part.choose",
+            "options": [
+              {
+                "text": "c8ch8.u6-quiz-6.q0.o0",
+                "correct": true,
+                "feedback": "c8ch8.u6-quiz-6.q0.f0"
+              },
+              {
+                "text": "c8ch8.u6-quiz-6.q0.o1",
+                "correct": false,
+                "feedback": "c8ch8.u6-quiz-6.q0.f1",
+                "misconception": "pressure-acts-one-way"
+              },
+              {
+                "text": "c8ch8.u6-quiz-6.q0.o2",
+                "correct": false,
+                "feedback": "c8ch8.u6-quiz-6.q0.f2",
+                "misconception": "pressure-acts-one-way"
+              }
+            ]
+          },
+          {
+            "prompt": "c8ch8.u6-quiz-6.q1.prompt",
+            "askWhy": true,
+            "why": "c8ch8.u6-quiz-6.q1.why",
+            "group": "c8ch8.part.choose",
+            "options": [
+              {
+                "text": "c8ch8.u6-quiz-6.q1.o0",
+                "correct": true,
+                "feedback": "c8ch8.u6-quiz-6.q1.f0"
+              },
+              {
+                "text": "c8ch8.u6-quiz-6.q1.o1",
+                "correct": false,
+                "feedback": "c8ch8.u6-quiz-6.q1.f1",
+                "misconception": "still-fluid-no-pressure"
+              },
+              {
+                "text": "c8ch8.u6-quiz-6.q1.o2",
+                "correct": false,
+                "feedback": "c8ch8.u6-quiz-6.q1.f2",
+                "misconception": "depth-does-not-matter"
+              }
+            ]
+          },
+          {
+            "prompt": "c8ch8.u6-quiz-6.q2.prompt",
+            "group": "c8ch8.part.choose",
+            "options": [
+              {
+                "text": "c8ch8.u6-quiz-6.q2.o0",
+                "correct": true,
+                "feedback": "c8ch8.u6-quiz-6.q2.f0"
+              },
+              {
+                "text": "c8ch8.u6-quiz-6.q2.o1",
+                "correct": false,
+                "feedback": "c8ch8.u6-quiz-6.q2.f1",
+                "misconception": "air-presses-nothing"
+              },
+              {
+                "text": "c8ch8.u6-quiz-6.q2.o2",
+                "correct": false,
+                "feedback": "c8ch8.u6-quiz-6.q2.f2",
+                "misconception": "pressure-acts-one-way"
+              }
+            ]
+          },
+          {
+            "prompt": "c8ch8.u6-quiz-6.r0.prompt",
+            "answer": "c8ch8.u6-quiz-6.r0.answer",
+            "why": "c8ch8.u6-quiz-6.r0.why",
+            "group": "c8ch8.part.recall"
+          }
+        ],
+        "shuffleOptions": true,
+        "shuffleQuestions": true,
+        "pick": null
+      }
+    },
+    {
+      "id": "c8ch8-u7-read-1",
+      "type": "explainer",
+      "section": "s.u7",
+      "title": "c8ch8.a.u7-read-1.title",
+      "minutes": 4,
+      "sourceRef": {
+        "page": 66,
+        "section": "8.10",
+        "label": "Fig. 8.17"
+      },
+      "config": {
+        "text": "c8ch8.u7-read-1.text"
+      }
+    },
+    {
+      "id": "c8ch8-u7-do-2",
+      "type": "experiment",
+      "section": "s.u7",
+      "title": "c8ch8.a.u7-do-2.title",
+      "blurb": "c8ch8.a.u7-do-2.blurb",
+      "minutes": 6,
+      "sourceRef": {
+        "page": 66,
+        "section": "8.10",
+        "label": "Activity 8.11"
+      },
+      "wrap": {
+        "predict": {
+          "prompt": "c8ch8.u7-do-2.predict.prompt",
+          "options": [
+            "c8ch8.u7-do-2.predict.o0",
+            "c8ch8.u7-do-2.predict.o1",
+            "c8ch8.u7-do-2.predict.o2",
+            "c8ch8.u7-do-2.predict.o3"
+          ],
+          "correct": 1
+        },
+        "observe": "c8ch8.u7-do-2.observe",
+        "explain": "c8ch8.u7-do-2.explain"
+      },
+      "config": {
+        "equipment": [
+          "a good rubber sucker (suction cup)",
+          "a smooth flat surface: a tile, glass or a steel plate"
+        ],
+        "steps": "c8ch8.u7-do-2.steps",
+        "watchFor": "c8ch8.u7-do-2.watchFor",
+        "supervision": false,
+        "printable": true
+      },
+      "followUps": [
+        {
+          "question": "c8ch8.ask.u7-do-2.moon.q",
+          "answer": "c8ch8.ask.u7-do-2.moon.a"
+        }
+      ]
+    },
+    {
+      "id": "c8ch8-u7-do-3",
+      "type": "experiment",
+      "section": "s.u7",
+      "title": "c8ch8.a.u7-do-3.title",
+      "blurb": "c8ch8.a.u7-do-3.blurb",
+      "minutes": 6,
+      "sourceRef": {
+        "page": 70,
+        "label": "Extended Learning 2"
+      },
+      "wrap": {
+        "predict": {
+          "prompt": "c8ch8.u7-do-3.predict.prompt",
+          "options": [
+            "c8ch8.u7-do-3.predict.o0",
+            "c8ch8.u7-do-3.predict.o1",
+            "c8ch8.u7-do-3.predict.o2",
+            "c8ch8.u7-do-3.predict.o3"
+          ],
+          "correct": 1
+        },
+        "observe": "c8ch8.u7-do-3.observe",
+        "explain": "c8ch8.u7-do-3.explain"
+      },
+      "config": {
+        "equipment": [
+          "a steel or glass tumbler",
+          "water",
+          "a stiff card, like a postcard",
+          "a basin or bucket to work over"
+        ],
+        "steps": "c8ch8.u7-do-3.steps",
+        "watchFor": "c8ch8.u7-do-3.watchFor",
+        "supervision": false,
+        "printable": true
+      }
+    },
+    {
+      "id": "c8ch8-u7-calc-4",
+      "type": "calculate",
+      "section": "s.u7",
+      "title": "c8ch8.a.u7-calc-4.title",
+      "minutes": 10,
+      "sourceRef": {
+        "page": 67,
+        "section": "8.10",
+        "label": "Fig. 8.19"
+      },
+      "config": {
+        "items": [
+          {
+            "prompt": "c8ch8.u7-calc-4.c0.prompt",
+            "given": [
+              "c8ch8.u7-calc-4.c0.g0"
+            ],
+            "steps": [
+              "c8ch8.u7-calc-4.c0.s0",
+              "c8ch8.u7-calc-4.c0.s1"
+            ],
+            "answer": 0.0225,
+            "unit": "m²",
+            "tolerance": 0.0001,
+            "trap": "c8ch8.u7-calc-4.c0.trap"
+          },
+          {
+            "prompt": "c8ch8.u7-calc-4.c1.prompt",
+            "given": [
+              "c8ch8.u7-calc-4.c1.g0",
+              "c8ch8.u7-calc-4.c1.g1"
+            ],
+            "steps": [
+              "c8ch8.u7-calc-4.c1.s0",
+              "c8ch8.u7-calc-4.c1.s1"
+            ],
+            "answer": 100000,
+            "unit": "N/m²",
+            "tolerance": 1,
+            "trap": "c8ch8.u7-calc-4.c1.trap"
+          },
+          {
+            "prompt": "c8ch8.u7-calc-4.c2.prompt",
+            "given": [
+              "c8ch8.u7-calc-4.c2.g0",
+              "c8ch8.u7-calc-4.c2.g1"
+            ],
+            "steps": [
+              "c8ch8.u7-calc-4.c2.s0",
+              "c8ch8.u7-calc-4.c2.s1"
+            ],
+            "answer": 150000,
+            "unit": "N",
+            "tolerance": 1,
+            "trap": "c8ch8.u7-calc-4.c2.trap"
+          }
+        ]
+      },
+      "followUps": [
+        {
+          "question": "c8ch8.ask.u7-calc-4.crush.q",
+          "answer": "c8ch8.ask.u7-calc-4.crush.a"
+        }
+      ]
+    },
+    {
+      "id": "c8ch8-u7-read-5",
+      "type": "explainer",
+      "section": "s.u7",
+      "title": "c8ch8.a.u7-read-5.title",
+      "minutes": 3,
+      "sourceRef": {
+        "page": 67,
+        "section": "8.10",
+        "label": "Fig. 8.20"
+      },
+      "config": {
+        "text": "c8ch8.u7-read-5.text"
+      }
+    },
+    {
+      "id": "c8ch8-u7-quiz-6",
+      "type": "quiz",
+      "section": "s.u7",
+      "title": "c8ch8.a.u7-quiz-6.title",
+      "minutes": 5,
+      "sourceRef": {
+        "page": 69,
+        "label": "Exercise 10"
+      },
+      "breaks": [
+        "sucker-sucks",
+        "air-presses-nothing",
+        "pressure-acts-one-way",
+        "still-fluid-no-pressure"
+      ],
+      "config": {
+        "questions": [
+          {
+            "prompt": "c8ch8.u7-quiz-6.q0.prompt",
+            "askWhy": true,
+            "why": "c8ch8.u7-quiz-6.q0.why",
+            "group": "c8ch8.part.choose",
+            "options": [
+              {
+                "text": "c8ch8.u7-quiz-6.q0.o0",
+                "correct": true,
+                "feedback": "c8ch8.u7-quiz-6.q0.f0"
+              },
+              {
+                "text": "c8ch8.u7-quiz-6.q0.o1",
+                "correct": false,
+                "feedback": "c8ch8.u7-quiz-6.q0.f1",
+                "misconception": "sucker-sucks"
+              },
+              {
+                "text": "c8ch8.u7-quiz-6.q0.o2",
+                "correct": false,
+                "feedback": "c8ch8.u7-quiz-6.q0.f2",
+                "misconception": "sucker-sucks"
+              }
+            ]
+          },
+          {
+            "prompt": "c8ch8.u7-quiz-6.q1.prompt",
+            "askWhy": true,
+            "why": "c8ch8.u7-quiz-6.q1.why",
+            "group": "c8ch8.part.choose",
+            "options": [
+              {
+                "text": "c8ch8.u7-quiz-6.q1.o0",
+                "correct": true,
+                "feedback": "c8ch8.u7-quiz-6.q1.f0"
+              },
+              {
+                "text": "c8ch8.u7-quiz-6.q1.o1",
+                "correct": false,
+                "feedback": "c8ch8.u7-quiz-6.q1.f1",
+                "misconception": "air-presses-nothing"
+              },
+              {
+                "text": "c8ch8.u7-quiz-6.q1.o2",
+                "correct": false,
+                "feedback": "c8ch8.u7-quiz-6.q1.f2",
+                "misconception": "pressure-acts-one-way"
+              }
+            ]
+          },
+          {
+            "prompt": "c8ch8.u7-quiz-6.q2.prompt",
+            "group": "c8ch8.part.choose",
+            "options": [
+              {
+                "text": "c8ch8.u7-quiz-6.q2.o0",
+                "correct": true,
+                "feedback": "c8ch8.u7-quiz-6.q2.f0"
+              },
+              {
+                "text": "c8ch8.u7-quiz-6.q2.o1",
+                "correct": false,
+                "feedback": "c8ch8.u7-quiz-6.q2.f1",
+                "misconception": "still-fluid-no-pressure"
+              },
+              {
+                "text": "c8ch8.u7-quiz-6.q2.o2",
+                "correct": false,
+                "feedback": "c8ch8.u7-quiz-6.q2.f2",
+                "misconception": "air-presses-nothing"
+              }
+            ]
+          },
+          {
+            "prompt": "c8ch8.u7-quiz-6.r0.prompt",
+            "answer": "c8ch8.u7-quiz-6.r0.answer",
+            "why": "c8ch8.u7-quiz-6.r0.why",
+            "group": "c8ch8.part.recall"
+          },
+          {
+            "prompt": "c8ch8.u7-quiz-6.r1.prompt",
+            "answer": "c8ch8.u7-quiz-6.r1.answer",
+            "why": "c8ch8.u7-quiz-6.r1.why",
+            "group": "c8ch8.part.recall"
+          }
+        ],
+        "shuffleOptions": true,
+        "shuffleQuestions": true,
+        "pick": null
+      }
+    },
+    {
+      "id": "c8ch8-riddles",
+      "type": "riddle",
+      "section": "s.u7",
+      "title": "c8ch8.a.riddles.title",
+      "minutes": 6,
+      "sourceRef": {
+        "page": 68,
+        "label": "Keywords"
+      },
+      "config": {
+        "riddles": [
+          {
+            "clues": [
+              "c8ch8.riddle.r0.c0",
+              "c8ch8.riddle.r0.c1",
+              "c8ch8.riddle.r0.c2"
+            ],
+            "answer": "c8ch8.riddle.r0.answer",
+            "why": "c8ch8.riddle.r0.why"
+          },
+          {
+            "clues": [
+              "c8ch8.riddle.r1.c0",
+              "c8ch8.riddle.r1.c1",
+              "c8ch8.riddle.r1.c2"
+            ],
+            "answer": "c8ch8.riddle.r1.answer",
+            "why": "c8ch8.riddle.r1.why"
+          },
+          {
+            "clues": [
+              "c8ch8.riddle.r2.c0",
+              "c8ch8.riddle.r2.c1",
+              "c8ch8.riddle.r2.c2"
+            ],
+            "answer": "c8ch8.riddle.r2.answer",
+            "why": "c8ch8.riddle.r2.why"
+          },
+          {
+            "clues": [
+              "c8ch8.riddle.r3.c0",
+              "c8ch8.riddle.r3.c1",
+              "c8ch8.riddle.r3.c2"
+            ],
+            "answer": "c8ch8.riddle.r3.answer",
+            "why": "c8ch8.riddle.r3.why"
+          },
+          {
+            "clues": [
+              "c8ch8.riddle.r4.c0",
+              "c8ch8.riddle.r4.c1",
+              "c8ch8.riddle.r4.c2"
+            ],
+            "answer": "c8ch8.riddle.r4.answer",
+            "why": "c8ch8.riddle.r4.why"
+          },
+          {
+            "clues": [
+              "c8ch8.riddle.r5.c0",
+              "c8ch8.riddle.r5.c1",
+              "c8ch8.riddle.r5.c2"
+            ],
+            "answer": "c8ch8.riddle.r5.answer",
+            "why": "c8ch8.riddle.r5.why"
+          },
+          {
+            "clues": [
+              "c8ch8.riddle.r6.c0",
+              "c8ch8.riddle.r6.c1",
+              "c8ch8.riddle.r6.c2"
+            ],
+            "answer": "c8ch8.riddle.r6.answer",
+            "why": "c8ch8.riddle.r6.why"
+          }
+        ],
+        "pick": 4
+      }
+    },
+    {
+      "id": "c8ch8-make",
+      "type": "makeYourOwn",
+      "section": "s.u7",
+      "title": "c8ch8.a.make.title",
+      "minutes": 10,
+      "sourceRef": {
+        "page": 68
+      },
+      "config": {
+        "tasks": [
+          {
+            "kind": "riddle",
+            "prompt": "c8ch8.make.t0.prompt",
+            "example": "c8ch8.make.t0.example",
+            "checklist": [
+              "c8ch8.make.t0.c0",
+              "c8ch8.make.t0.c1",
+              "c8ch8.make.t0.c2"
+            ]
+          },
+          {
+            "kind": "question",
+            "prompt": "c8ch8.make.t1.prompt",
+            "example": "c8ch8.make.t1.example",
+            "checklist": [
+              "c8ch8.make.t1.c0",
+              "c8ch8.make.t1.c1",
+              "c8ch8.make.t1.c2"
+            ]
+          },
+          {
+            "kind": "explain",
+            "prompt": "c8ch8.make.t2.prompt",
+            "checklist": [
+              "c8ch8.make.t2.c0",
+              "c8ch8.make.t2.c1",
+              "c8ch8.make.t2.c2"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "paths": [
+    {
+      "id": "guided",
+      "title": "c8ch8.path.guided.title",
+      "blurb": "c8ch8.path.guided.blurb",
+      "artifacts": [
+        "c8ch8-u1-read-1",
+        "c8ch8-u1-sort-2",
+        "c8ch8-u1-read-3",
+        "c8ch8-u1-quiz-4",
+        "c8ch8-u2-read-1",
+        "c8ch8-u2-do-2",
+        "c8ch8-u2-calc-3",
+        "c8ch8-u2-quiz-4",
+        "c8ch8-u3-read-1",
+        "c8ch8-u3-lab-2",
+        "c8ch8-u3-do-3",
+        "c8ch8-u3-do-4",
+        "c8ch8-u3-sort-5",
+        "c8ch8-u3-quiz-6",
+        "c8ch8-u4-read-1",
+        "c8ch8-u4-do-2",
+        "c8ch8-u4-do-3",
+        "c8ch8-u4-read-4",
+        "c8ch8-u4-sort-5",
+        "c8ch8-u4-quiz-6",
+        "c8ch8-u5-read-1",
+        "c8ch8-u5-test-2",
+        "c8ch8-u5-sort-3",
+        "c8ch8-u5-calc-4",
+        "c8ch8-u5-quiz-5",
+        "c8ch8-u6-read-1",
+        "c8ch8-u6-do-2",
+        "c8ch8-u6-do-3",
+        "c8ch8-u6-do-4",
+        "c8ch8-u6-do-5",
+        "c8ch8-u6-quiz-6",
+        "c8ch8-u7-read-1",
+        "c8ch8-u7-do-2",
+        "c8ch8-u7-do-3",
+        "c8ch8-u7-calc-4",
+        "c8ch8-u7-read-5",
+        "c8ch8-u7-quiz-6",
+        "c8ch8-riddles",
+        "c8ch8-make"
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "id": "force",
+      "definition": "gloss.force",
+      "seeAlso": [
+        "push",
+        "pull",
+        "net-force"
+      ]
+    },
+    {
+      "id": "push",
+      "definition": "gloss.push",
+      "seeAlso": [
+        "force",
+        "pull"
+      ],
+      "hard": false
+    },
+    {
+      "id": "pull",
+      "definition": "gloss.pull",
+      "seeAlso": [
+        "force",
+        "push"
+      ],
+      "hard": false
+    },
+    {
+      "id": "interaction",
+      "definition": "gloss.interaction",
+      "seeAlso": [
+        "force"
+      ]
+    },
+    {
+      "id": "net-force",
+      "definition": "gloss.net-force",
+      "seeAlso": [
+        "force",
+        "magnitude"
+      ]
+    },
+    {
+      "id": "magnitude",
+      "definition": "gloss.magnitude",
+      "seeAlso": [
+        "force",
+        "net-force"
+      ]
+    },
+    {
+      "id": "state-of-motion",
+      "definition": "gloss.state-of-motion",
+      "seeAlso": [
+        "force"
+      ]
+    },
+    {
+      "id": "muscular-force",
+      "definition": "gloss.muscular-force",
+      "seeAlso": [
+        "contact-force"
+      ]
+    },
+    {
+      "id": "friction",
+      "definition": "gloss.friction",
+      "seeAlso": [
+        "contact-force"
+      ]
+    },
+    {
+      "id": "contact-force",
+      "definition": "gloss.contact-force",
+      "seeAlso": [
+        "non-contact-force",
+        "muscular-force",
+        "friction"
+      ]
+    },
+    {
+      "id": "non-contact-force",
+      "definition": "gloss.non-contact-force",
+      "seeAlso": [
+        "contact-force",
+        "magnetic-force",
+        "electrostatic-force",
+        "gravitational-force"
+      ]
+    },
+    {
+      "id": "magnetic-force",
+      "definition": "gloss.magnetic-force",
+      "seeAlso": [
+        "non-contact-force"
+      ]
+    },
+    {
+      "id": "electrostatic-force",
+      "definition": "gloss.electrostatic-force",
+      "seeAlso": [
+        "non-contact-force"
+      ]
+    },
+    {
+      "id": "gravity",
+      "definition": "gloss.gravity",
+      "seeAlso": [
+        "gravitational-force"
+      ]
+    },
+    {
+      "id": "gravitational-force",
+      "definition": "gloss.gravitational-force",
+      "seeAlso": [
+        "gravity",
+        "non-contact-force"
+      ]
+    },
+    {
+      "id": "pressure",
+      "definition": "gloss.pressure",
+      "seeAlso": [
+        "force",
+        "atmospheric-pressure"
+      ]
+    },
+    {
+      "id": "atmosphere",
+      "definition": "gloss.atmosphere",
+      "seeAlso": [
+        "atmospheric-pressure"
+      ]
+    },
+    {
+      "id": "atmospheric-pressure",
+      "definition": "gloss.atmospheric-pressure",
+      "seeAlso": [
+        "atmosphere",
+        "pressure"
+      ]
+    }
+  ]
+}

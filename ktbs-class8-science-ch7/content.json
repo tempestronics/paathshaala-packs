@@ -1,0 +1,2807 @@
+{
+  "sections": [
+    {
+      "id": "s.u1",
+      "title": "c8ch7.s.u1.title",
+      "blurb": "c8ch7.s.u1.blurb",
+      "recap": [
+        {
+          "ask": "c8ch7.recap.s.u1.q1.ask",
+          "answer": "c8ch7.recap.s.u1.q1.answer",
+          "listenFor": "c8ch7.recap.s.u1.q1.listenFor",
+          "sourceRef": {
+            "page": 38,
+            "label": "Exercise 2"
+          }
+        },
+        {
+          "ask": "c8ch7.recap.s.u1.q2.ask",
+          "answer": "c8ch7.recap.s.u1.q2.answer",
+          "listenFor": "c8ch7.recap.s.u1.q2.listenFor",
+          "sourceRef": {
+            "page": 27
+          }
+        }
+      ]
+    },
+    {
+      "id": "s.u2",
+      "title": "c8ch7.s.u2.title",
+      "blurb": "c8ch7.s.u2.blurb",
+      "recap": [
+        {
+          "ask": "c8ch7.recap.s.u2.q1.ask",
+          "answer": "c8ch7.recap.s.u2.q1.answer",
+          "listenFor": "c8ch7.recap.s.u2.q1.listenFor",
+          "sourceRef": {
+            "page": 28,
+            "label": "Activity 7.1"
+          }
+        },
+        {
+          "ask": "c8ch7.recap.s.u2.q2.ask",
+          "answer": "c8ch7.recap.s.u2.q2.answer",
+          "listenFor": "c8ch7.recap.s.u2.q2.listenFor",
+          "sourceRef": {
+            "page": 40,
+            "label": "Exercise 10"
+          }
+        },
+        {
+          "ask": "c8ch7.recap.s.u2.q3.ask",
+          "answer": "c8ch7.recap.s.u2.q3.answer",
+          "sourceRef": {
+            "page": 29
+          }
+        }
+      ]
+    },
+    {
+      "id": "s.u3",
+      "title": "c8ch7.s.u3.title",
+      "blurb": "c8ch7.s.u3.blurb",
+      "recap": [
+        {
+          "ask": "c8ch7.recap.s.u3.q1.ask",
+          "answer": "c8ch7.recap.s.u3.q1.answer",
+          "listenFor": "c8ch7.recap.s.u3.q1.listenFor",
+          "sourceRef": {
+            "page": 38,
+            "label": "Exercise 4"
+          }
+        },
+        {
+          "ask": "c8ch7.recap.s.u3.q2.ask",
+          "answer": "c8ch7.recap.s.u3.q2.answer",
+          "listenFor": "c8ch7.recap.s.u3.q2.listenFor",
+          "sourceRef": {
+            "page": 38,
+            "label": "Exercise 8(a)"
+          }
+        },
+        {
+          "ask": "c8ch7.recap.s.u3.q3.ask",
+          "answer": "c8ch7.recap.s.u3.q3.answer",
+          "sourceRef": {
+            "page": 38,
+            "label": "Exercise 8(b)"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s.u4",
+      "title": "c8ch7.s.u4.title",
+      "blurb": "c8ch7.s.u4.blurb",
+      "recap": [
+        {
+          "ask": "c8ch7.recap.s.u4.q1.ask",
+          "answer": "c8ch7.recap.s.u4.q1.answer",
+          "listenFor": "c8ch7.recap.s.u4.q1.listenFor",
+          "sourceRef": {
+            "page": 38,
+            "label": "Exercise 1"
+          }
+        },
+        {
+          "ask": "c8ch7.recap.s.u4.q2.ask",
+          "answer": "c8ch7.recap.s.u4.q2.answer",
+          "listenFor": "c8ch7.recap.s.u4.q2.listenFor",
+          "sourceRef": {
+            "page": 38,
+            "label": "Exercise 5"
+          }
+        },
+        {
+          "ask": "c8ch7.recap.s.u4.q3.ask",
+          "answer": "c8ch7.recap.s.u4.q3.answer",
+          "sourceRef": {
+            "page": 38,
+            "label": "Exercise 6"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s.u5",
+      "title": "c8ch7.s.u5.title",
+      "blurb": "c8ch7.s.u5.blurb",
+      "recap": [
+        {
+          "ask": "c8ch7.recap.s.u5.q1.ask",
+          "answer": "c8ch7.recap.s.u5.q1.answer",
+          "listenFor": "c8ch7.recap.s.u5.q1.listenFor",
+          "sourceRef": {
+            "page": 38,
+            "label": "Exercise 3"
+          }
+        },
+        {
+          "ask": "c8ch7.recap.s.u5.q2.ask",
+          "answer": "c8ch7.recap.s.u5.q2.answer",
+          "listenFor": "c8ch7.recap.s.u5.q2.listenFor",
+          "sourceRef": {
+            "page": 38,
+            "label": "Exercise 7(b)"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s.u6",
+      "title": "c8ch7.s.u6.title",
+      "blurb": "c8ch7.s.u6.blurb",
+      "recap": [
+        {
+          "ask": "c8ch7.recap.s.u6.q1.ask",
+          "answer": "c8ch7.recap.s.u6.q1.answer",
+          "listenFor": "c8ch7.recap.s.u6.q1.listenFor",
+          "sourceRef": {
+            "page": 38,
+            "label": "Exercise 8(c)"
+          }
+        },
+        {
+          "ask": "c8ch7.recap.s.u6.q2.ask",
+          "answer": "c8ch7.recap.s.u6.q2.answer",
+          "listenFor": "c8ch7.recap.s.u6.q2.listenFor",
+          "sourceRef": {
+            "page": 33
+          }
+        }
+      ]
+    },
+    {
+      "id": "s.u7",
+      "title": "c8ch7.s.u7.title",
+      "blurb": "c8ch7.s.u7.blurb",
+      "recap": [
+        {
+          "ask": "c8ch7.recap.s.u7.q1.ask",
+          "answer": "c8ch7.recap.s.u7.q1.answer",
+          "listenFor": "c8ch7.recap.s.u7.q1.listenFor",
+          "sourceRef": {
+            "page": 38,
+            "label": "Exercise 7(a)"
+          }
+        },
+        {
+          "ask": "c8ch7.recap.s.u7.q2.ask",
+          "answer": "c8ch7.recap.s.u7.q2.answer",
+          "listenFor": "c8ch7.recap.s.u7.q2.listenFor",
+          "sourceRef": {
+            "page": 36
+          }
+        },
+        {
+          "ask": "c8ch7.recap.s.u7.q3.ask",
+          "answer": "c8ch7.recap.s.u7.q3.answer",
+          "sourceRef": {
+            "page": 36
+          }
+        }
+      ]
+    }
+  ],
+  "misconceptions": [
+    {
+      "id": "changes-mean-something-wrong",
+      "statement": "c8ch7.mis.changes-mean-something-wrong.statement",
+      "correction": "c8ch7.mis.changes-mean-something-wrong.correction"
+    },
+    {
+      "id": "same-age-for-everyone",
+      "statement": "c8ch7.mis.same-age-for-everyone.statement",
+      "correction": "c8ch7.mis.same-age-for-everyone.correction"
+    },
+    {
+      "id": "growth-is-steady",
+      "statement": "c8ch7.mis.growth-is-steady.statement",
+      "correction": "c8ch7.mis.growth-is-steady.correction"
+    },
+    {
+      "id": "body-stays-out-of-proportion",
+      "statement": "c8ch7.mis.body-stays-out-of-proportion.statement",
+      "correction": "c8ch7.mis.body-stays-out-of-proportion.correction"
+    },
+    {
+      "id": "height-is-only-food",
+      "statement": "c8ch7.mis.height-is-only-food.statement",
+      "correction": "c8ch7.mis.height-is-only-food.correction"
+    },
+    {
+      "id": "ahead-now-means-taller-later",
+      "statement": "c8ch7.mis.ahead-now-means-taller-later.statement",
+      "correction": "c8ch7.mis.ahead-now-means-taller-later.correction"
+    },
+    {
+      "id": "hoarse-voice-is-illness",
+      "statement": "c8ch7.mis.hoarse-voice-is-illness.statement",
+      "correction": "c8ch7.mis.hoarse-voice-is-illness.correction"
+    },
+    {
+      "id": "pimples-mean-dirty",
+      "statement": "c8ch7.mis.pimples-mean-dirty.statement",
+      "correction": "c8ch7.mis.pimples-mean-dirty.correction"
+    },
+    {
+      "id": "secondary-characters-make-babies",
+      "statement": "c8ch7.mis.secondary-characters-make-babies.statement",
+      "correction": "c8ch7.mis.secondary-characters-make-babies.correction"
+    },
+    {
+      "id": "hormones-flow-through-ducts",
+      "statement": "c8ch7.mis.hormones-flow-through-ducts.statement",
+      "correction": "c8ch7.mis.hormones-flow-through-ducts.correction"
+    },
+    {
+      "id": "hormone-acts-where-made",
+      "statement": "c8ch7.mis.hormone-acts-where-made.statement",
+      "correction": "c8ch7.mis.hormone-acts-where-made.correction"
+    },
+    {
+      "id": "sex-glands-start-alone",
+      "statement": "c8ch7.mis.sex-glands-start-alone.statement",
+      "correction": "c8ch7.mis.sex-glands-start-alone.correction"
+    },
+    {
+      "id": "iodine-does-not-matter",
+      "statement": "c8ch7.mis.iodine-does-not-matter.statement",
+      "correction": "c8ch7.mis.iodine-does-not-matter.correction"
+    },
+    {
+      "id": "menstruation-is-illness",
+      "statement": "c8ch7.mis.menstruation-is-illness.statement",
+      "correction": "c8ch7.mis.menstruation-is-illness.correction"
+    },
+    {
+      "id": "reproduction-lasts-for-life",
+      "statement": "c8ch7.mis.reproduction-lasts-for-life.statement",
+      "correction": "c8ch7.mis.reproduction-lasts-for-life.correction"
+    },
+    {
+      "id": "mother-decides-sex",
+      "statement": "c8ch7.mis.mother-decides-sex.statement",
+      "correction": "c8ch7.mis.mother-decides-sex.correction"
+    },
+    {
+      "id": "period-myths-are-true",
+      "statement": "c8ch7.mis.period-myths-are-true.statement",
+      "correction": "c8ch7.mis.period-myths-are-true.correction"
+    },
+    {
+      "id": "junk-food-is-a-meal",
+      "statement": "c8ch7.mis.junk-food-is-a-meal.statement",
+      "correction": "c8ch7.mis.junk-food-is-a-meal.correction"
+    },
+    {
+      "id": "drugs-bring-relief",
+      "statement": "c8ch7.mis.drugs-bring-relief.statement",
+      "correction": "c8ch7.mis.drugs-bring-relief.correction"
+    },
+    {
+      "id": "early-marriage-is-fine",
+      "statement": "c8ch7.mis.early-marriage-is-fine.statement",
+      "correction": "c8ch7.mis.early-marriage-is-fine.correction"
+    }
+  ],
+  "artifacts": [
+    {
+      "id": "c8ch7-u1-read-1",
+      "type": "explainer",
+      "section": "s.u1",
+      "title": "c8ch7.a.c8ch7-u1-read-1.title",
+      "minutes": 4,
+      "sourceRef": {
+        "page": 27,
+        "section": "7.1"
+      },
+      "config": {
+        "text": "c8ch7.s.u1.read1.text"
+      },
+      "followUps": [
+        {
+          "question": "c8ch7.ask.c8ch7-u1-read-1.early.q",
+          "answer": "c8ch7.ask.c8ch7-u1-read-1.early.a"
+        },
+        {
+          "question": "c8ch7.ask.c8ch7-u1-read-1.words.q",
+          "answer": "c8ch7.ask.c8ch7-u1-read-1.words.a"
+        }
+      ]
+    },
+    {
+      "id": "c8ch7-u1-quiz-2",
+      "type": "quiz",
+      "section": "s.u1",
+      "title": "c8ch7.a.c8ch7-u1-quiz-2.title",
+      "minutes": 6,
+      "sourceRef": {
+        "page": 38,
+        "label": "Exercise 2"
+      },
+      "breaks": [
+        "changes-mean-something-wrong",
+        "height-is-only-food",
+        "growth-is-steady",
+        "same-age-for-everyone"
+      ],
+      "config": {
+        "questions": [
+          {
+            "prompt": "c8ch7.s.u1.quiz.q0.prompt",
+            "options": [
+              {
+                "text": "c8ch7.s.u1.quiz.q0.o0",
+                "correct": false,
+                "feedback": "c8ch7.s.u1.quiz.q0.f0",
+                "misconception": "changes-mean-something-wrong"
+              },
+              {
+                "text": "c8ch7.s.u1.quiz.q0.o1",
+                "correct": true,
+                "feedback": "c8ch7.s.u1.quiz.q0.f1"
+              },
+              {
+                "text": "c8ch7.s.u1.quiz.q0.o2",
+                "correct": false,
+                "feedback": "c8ch7.s.u1.quiz.q0.f2",
+                "misconception": "height-is-only-food"
+              },
+              {
+                "text": "c8ch7.s.u1.quiz.q0.o3",
+                "correct": false,
+                "feedback": "c8ch7.s.u1.quiz.q0.f3",
+                "misconception": "growth-is-steady"
+              }
+            ],
+            "askWhy": true,
+            "why": "c8ch7.s.u1.quiz.q0.why",
+            "group": "c8ch7.part.choose"
+          },
+          {
+            "prompt": "c8ch7.s.u1.quiz.q1.prompt",
+            "options": [
+              {
+                "text": "c8ch7.s.u1.quiz.q1.o0",
+                "correct": true,
+                "feedback": "c8ch7.s.u1.quiz.q1.f0"
+              },
+              {
+                "text": "c8ch7.s.u1.quiz.q1.o1",
+                "correct": false,
+                "feedback": "c8ch7.s.u1.quiz.q1.f1",
+                "misconception": "same-age-for-everyone"
+              },
+              {
+                "text": "c8ch7.s.u1.quiz.q1.o2",
+                "correct": false,
+                "feedback": "c8ch7.s.u1.quiz.q1.f2",
+                "misconception": "growth-is-steady"
+              },
+              {
+                "text": "c8ch7.s.u1.quiz.q1.o3",
+                "correct": false,
+                "feedback": "c8ch7.s.u1.quiz.q1.f3",
+                "misconception": "changes-mean-something-wrong"
+              }
+            ],
+            "group": "c8ch7.part.choose"
+          },
+          {
+            "prompt": "c8ch7.s.u1.more.q0.prompt",
+            "answer": "c8ch7.s.u1.more.q0.answer",
+            "why": "c8ch7.s.u1.more.q0.why",
+            "group": "c8ch7.part.recall"
+          },
+          {
+            "prompt": "c8ch7.s.u1.more.q1.prompt",
+            "answer": "c8ch7.s.u1.more.q1.answer",
+            "why": "c8ch7.s.u1.more.q1.why",
+            "group": "c8ch7.part.recall"
+          }
+        ],
+        "shuffleOptions": true,
+        "shuffleQuestions": true
+      }
+    },
+    {
+      "id": "c8ch7-u2-read-1",
+      "type": "explainer",
+      "section": "s.u2",
+      "title": "c8ch7.a.c8ch7-u2-read-1.title",
+      "minutes": 4,
+      "sourceRef": {
+        "page": 28,
+        "section": "7.2"
+      },
+      "config": {
+        "text": "c8ch7.s.u2.read1.text"
+      },
+      "followUps": [
+        {
+          "question": "c8ch7.ask.c8ch7-u2-read-1.genes.q",
+          "answer": "c8ch7.ask.c8ch7-u2-read-1.genes.a"
+        }
+      ]
+    },
+    {
+      "id": "c8ch7-u2-do-2",
+      "type": "experiment",
+      "section": "s.u2",
+      "title": "c8ch7.a.c8ch7-u2-do-2.title",
+      "blurb": "c8ch7.a.c8ch7-u2-do-2.blurb",
+      "minutes": 15,
+      "sourceRef": {
+        "page": 28,
+        "section": "7.2",
+        "label": "Activity 7.1"
+      },
+      "wrap": {
+        "predict": {
+          "prompt": "c8ch7.s.u2.do2.predict.prompt",
+          "options": [
+            "c8ch7.s.u2.do2.predict.o0",
+            "c8ch7.s.u2.do2.predict.o1",
+            "c8ch7.s.u2.do2.predict.o2",
+            "c8ch7.s.u2.do2.predict.o3"
+          ],
+          "correct": 2
+        },
+        "observe": "c8ch7.s.u2.do2.observe",
+        "explain": "c8ch7.s.u2.do2.explain"
+      },
+      "config": {
+        "equipment": [
+          "a measuring tape or a metre scale",
+          "a wall and a pencil, or a strip of paper stuck to the wall",
+          "the table of height percentages on page 28",
+          "a notebook"
+        ],
+        "steps": "c8ch7.s.u2.do2.steps",
+        "watchFor": "c8ch7.s.u2.do2.watch",
+        "supervision": false,
+        "printable": true
+      },
+      "followUps": [
+        {
+          "question": "c8ch7.ask.c8ch7-u2-do-2.exact.q",
+          "answer": "c8ch7.ask.c8ch7-u2-do-2.exact.a"
+        }
+      ]
+    },
+    {
+      "id": "c8ch7-u2-read-3",
+      "type": "explainer",
+      "section": "s.u2",
+      "title": "c8ch7.a.c8ch7-u2-read-3.title",
+      "minutes": 3,
+      "sourceRef": {
+        "page": 28,
+        "section": "7.2"
+      },
+      "config": {
+        "text": "c8ch7.s.u2.read3.text"
+      }
+    },
+    {
+      "id": "c8ch7-u2-calc-4",
+      "type": "calculate",
+      "section": "s.u2",
+      "title": "c8ch7.a.c8ch7-u2-calc-4.title",
+      "minutes": 14,
+      "sourceRef": {
+        "page": 28,
+        "section": "7.2",
+        "label": "Activity 7.1"
+      },
+      "config": {
+        "items": [
+          {
+            "prompt": "c8ch7.s.u2.calc.c0.prompt",
+            "given": [
+              "c8ch7.s.u2.calc.c0.g0",
+              "c8ch7.s.u2.calc.c0.g1"
+            ],
+            "steps": [
+              "c8ch7.s.u2.calc.c0.s0",
+              "c8ch7.s.u2.calc.c0.s1",
+              "c8ch7.s.u2.calc.c0.s2"
+            ],
+            "answer": 150,
+            "unit": "cm",
+            "tolerance": 0.6,
+            "trap": "c8ch7.s.u2.calc.c0.trap",
+            "sourceRef": "Activity 7.1"
+          },
+          {
+            "prompt": "c8ch7.s.u2.calc.c1.prompt",
+            "given": [
+              "c8ch7.s.u2.calc.c1.g0",
+              "c8ch7.s.u2.calc.c1.g1"
+            ],
+            "steps": [
+              "c8ch7.s.u2.calc.c1.s0",
+              "c8ch7.s.u2.calc.c1.s1",
+              "c8ch7.s.u2.calc.c1.s2"
+            ],
+            "answer": 175,
+            "unit": "cm",
+            "tolerance": 0.6,
+            "trap": "c8ch7.s.u2.calc.c1.trap",
+            "sourceRef": "Activity 7.1"
+          },
+          {
+            "prompt": "c8ch7.s.u2.calc.c2.prompt",
+            "given": [
+              "c8ch7.s.u2.calc.c2.g0",
+              "c8ch7.s.u2.calc.c2.g1"
+            ],
+            "steps": [
+              "c8ch7.s.u2.calc.c2.s0",
+              "c8ch7.s.u2.calc.c2.s1",
+              "c8ch7.s.u2.calc.c2.s2"
+            ],
+            "answer": 175,
+            "unit": "cm",
+            "tolerance": 0.6,
+            "trap": "c8ch7.s.u2.calc.c2.trap",
+            "sourceRef": "Activity 7.1"
+          },
+          {
+            "prompt": "c8ch7.s.u2.calc.c3.prompt",
+            "given": [
+              "c8ch7.s.u2.calc.c3.g0",
+              "c8ch7.s.u2.calc.c3.g1"
+            ],
+            "steps": [
+              "c8ch7.s.u2.calc.c3.s0",
+              "c8ch7.s.u2.calc.c3.s1",
+              "c8ch7.s.u2.calc.c3.s2"
+            ],
+            "answer": 160,
+            "unit": "cm",
+            "tolerance": 0.6,
+            "trap": "c8ch7.s.u2.calc.c3.trap",
+            "sourceRef": "Activity 7.1"
+          },
+          {
+            "prompt": "c8ch7.s.u2.calc.c4.prompt",
+            "given": [
+              "c8ch7.s.u2.calc.c4.g0",
+              "c8ch7.s.u2.calc.c4.g1"
+            ],
+            "steps": [
+              "c8ch7.s.u2.calc.c4.s0",
+              "c8ch7.s.u2.calc.c4.s1",
+              "c8ch7.s.u2.calc.c4.s2"
+            ],
+            "answer": 150,
+            "unit": "cm",
+            "tolerance": 0.6,
+            "trap": "c8ch7.s.u2.calc.c4.trap",
+            "sourceRef": "Activity 7.1"
+          },
+          {
+            "prompt": "c8ch7.s.u2.calc.c5.prompt",
+            "given": [
+              "c8ch7.s.u2.calc.c5.g0",
+              "c8ch7.s.u2.calc.c5.g1"
+            ],
+            "steps": [
+              "c8ch7.s.u2.calc.c5.s0",
+              "c8ch7.s.u2.calc.c5.s1",
+              "c8ch7.s.u2.calc.c5.s2"
+            ],
+            "answer": 170,
+            "unit": "cm",
+            "tolerance": 0.6,
+            "trap": "c8ch7.s.u2.calc.c5.trap",
+            "sourceRef": "Activity 7.1"
+          },
+          {
+            "prompt": "c8ch7.s.u2.calc.c6.prompt",
+            "given": [
+              "c8ch7.s.u2.calc.c6.g0",
+              "c8ch7.s.u2.calc.c6.g1"
+            ],
+            "steps": [
+              "c8ch7.s.u2.calc.c6.s0",
+              "c8ch7.s.u2.calc.c6.s1",
+              "c8ch7.s.u2.calc.c6.s2"
+            ],
+            "answer": 145.6,
+            "unit": "cm",
+            "tolerance": 0.6,
+            "trap": "c8ch7.s.u2.calc.c6.trap",
+            "sourceRef": "Activity 7.1"
+          },
+          {
+            "prompt": "c8ch7.s.u2.calc.c7.prompt",
+            "given": [
+              "c8ch7.s.u2.calc.c7.g0",
+              "c8ch7.s.u2.calc.c7.g1"
+            ],
+            "steps": [
+              "c8ch7.s.u2.calc.c7.s0",
+              "c8ch7.s.u2.calc.c7.s1",
+              "c8ch7.s.u2.calc.c7.s2"
+            ],
+            "answer": 21,
+            "unit": "cm",
+            "tolerance": 0.6,
+            "trap": "c8ch7.s.u2.calc.c7.trap",
+            "sourceRef": "Activity 7.1"
+          }
+        ]
+      },
+      "followUps": [
+        {
+          "question": "c8ch7.ask.c8ch7-u2-calc-4.divide.q",
+          "answer": "c8ch7.ask.c8ch7-u2-calc-4.divide.a"
+        }
+      ]
+    },
+    {
+      "id": "c8ch7-u2-do-5",
+      "type": "experiment",
+      "section": "s.u2",
+      "title": "c8ch7.a.c8ch7-u2-do-5.title",
+      "blurb": "c8ch7.a.c8ch7-u2-do-5.blurb",
+      "minutes": 20,
+      "sourceRef": {
+        "page": 29,
+        "section": "7.2",
+        "label": "Activity 7.2"
+      },
+      "config": {
+        "equipment": [
+          "graph paper",
+          "a pencil and a ruler",
+          "two colour pencils",
+          "the table of height percentages on page 28"
+        ],
+        "steps": "c8ch7.s.u2.do5.steps",
+        "watchFor": "c8ch7.s.u2.do5.watch",
+        "supervision": false,
+        "printable": true
+      },
+      "followUps": [
+        {
+          "question": "c8ch7.ask.c8ch7-u2-do-5.meet.q",
+          "answer": "c8ch7.ask.c8ch7-u2-do-5.meet.a"
+        }
+      ]
+    },
+    {
+      "id": "c8ch7-u2-quiz-6",
+      "type": "quiz",
+      "section": "s.u2",
+      "title": "c8ch7.a.c8ch7-u2-quiz-6.title",
+      "minutes": 6,
+      "sourceRef": {
+        "page": 40,
+        "label": "Exercise 10"
+      },
+      "breaks": [
+        "ahead-now-means-taller-later",
+        "height-is-only-food",
+        "growth-is-steady",
+        "body-stays-out-of-proportion",
+        "changes-mean-something-wrong"
+      ],
+      "config": {
+        "questions": [
+          {
+            "prompt": "c8ch7.s.u2.quiz.q0.prompt",
+            "options": [
+              {
+                "text": "c8ch7.s.u2.quiz.q0.o0",
+                "correct": true,
+                "feedback": "c8ch7.s.u2.quiz.q0.f0"
+              },
+              {
+                "text": "c8ch7.s.u2.quiz.q0.o1",
+                "correct": false,
+                "feedback": "c8ch7.s.u2.quiz.q0.f1",
+                "misconception": "ahead-now-means-taller-later"
+              },
+              {
+                "text": "c8ch7.s.u2.quiz.q0.o2",
+                "correct": false,
+                "feedback": "c8ch7.s.u2.quiz.q0.f2",
+                "misconception": "height-is-only-food"
+              },
+              {
+                "text": "c8ch7.s.u2.quiz.q0.o3",
+                "correct": false,
+                "feedback": "c8ch7.s.u2.quiz.q0.f3",
+                "misconception": "growth-is-steady"
+              }
+            ],
+            "askWhy": true,
+            "why": "c8ch7.s.u2.quiz.q0.why",
+            "group": "c8ch7.part.choose"
+          },
+          {
+            "prompt": "c8ch7.s.u2.quiz.q1.prompt",
+            "options": [
+              {
+                "text": "c8ch7.s.u2.quiz.q1.o0",
+                "correct": true,
+                "feedback": "c8ch7.s.u2.quiz.q1.f0"
+              },
+              {
+                "text": "c8ch7.s.u2.quiz.q1.o1",
+                "correct": false,
+                "feedback": "c8ch7.s.u2.quiz.q1.f1",
+                "misconception": "body-stays-out-of-proportion"
+              },
+              {
+                "text": "c8ch7.s.u2.quiz.q1.o2",
+                "correct": false,
+                "feedback": "c8ch7.s.u2.quiz.q1.f2",
+                "misconception": "changes-mean-something-wrong"
+              },
+              {
+                "text": "c8ch7.s.u2.quiz.q1.o3",
+                "correct": false,
+                "feedback": "c8ch7.s.u2.quiz.q1.f3",
+                "misconception": "height-is-only-food"
+              }
+            ],
+            "group": "c8ch7.part.choose"
+          },
+          {
+            "prompt": "c8ch7.s.u2.quiz.q2.prompt",
+            "options": [
+              {
+                "text": "c8ch7.s.u2.quiz.q2.o0",
+                "correct": true,
+                "feedback": "c8ch7.s.u2.quiz.q2.f0"
+              },
+              {
+                "text": "c8ch7.s.u2.quiz.q2.o1",
+                "correct": false,
+                "feedback": "c8ch7.s.u2.quiz.q2.f1",
+                "misconception": "height-is-only-food"
+              },
+              {
+                "text": "c8ch7.s.u2.quiz.q2.o2",
+                "correct": false,
+                "feedback": "c8ch7.s.u2.quiz.q2.f2",
+                "misconception": "growth-is-steady"
+              }
+            ],
+            "group": "c8ch7.part.choose"
+          },
+          {
+            "prompt": "c8ch7.s.u2.more.q0.prompt",
+            "answer": "c8ch7.s.u2.more.q0.answer",
+            "why": "c8ch7.s.u2.more.q0.why",
+            "group": "c8ch7.part.recall"
+          },
+          {
+            "prompt": "c8ch7.s.u2.more.q1.prompt",
+            "answer": "c8ch7.s.u2.more.q1.answer",
+            "why": "c8ch7.s.u2.more.q1.why",
+            "group": "c8ch7.part.recall"
+          }
+        ],
+        "shuffleOptions": true,
+        "shuffleQuestions": true
+      }
+    },
+    {
+      "id": "c8ch7-u3-read-1",
+      "type": "explainer",
+      "section": "s.u3",
+      "title": "c8ch7.a.c8ch7-u3-read-1.title",
+      "minutes": 5,
+      "sourceRef": {
+        "page": 29,
+        "section": "7.2"
+      },
+      "config": {
+        "text": "c8ch7.s.u3.read1.text"
+      },
+      "followUps": [
+        {
+          "question": "c8ch7.ask.c8ch7-u3-read-1.adams.q",
+          "answer": "c8ch7.ask.c8ch7-u3-read-1.adams.a"
+        },
+        {
+          "question": "c8ch7.ask.c8ch7-u3-read-1.crack.q",
+          "answer": "c8ch7.ask.c8ch7-u3-read-1.crack.a"
+        }
+      ]
+    },
+    {
+      "id": "c8ch7-u3-read-2",
+      "type": "explainer",
+      "section": "s.u3",
+      "title": "c8ch7.a.c8ch7-u3-read-2.title",
+      "minutes": 3,
+      "sourceRef": {
+        "page": 30,
+        "section": "7.3"
+      },
+      "config": {
+        "text": "c8ch7.s.u3.read2.text"
+      }
+    },
+    {
+      "id": "c8ch7-u3-sort-3",
+      "type": "sortBins",
+      "section": "s.u3",
+      "title": "c8ch7.a.c8ch7-u3-sort-3.title",
+      "blurb": "c8ch7.a.c8ch7-u3-sort-3.blurb",
+      "minutes": 8,
+      "sourceRef": {
+        "page": 30,
+        "section": "7.3"
+      },
+      "config": {
+        "bins": [
+          "c8ch7.s.u3.sort.bin.boys",
+          "c8ch7.s.u3.sort.bin.girls",
+          "c8ch7.s.u3.sort.bin.both"
+        ],
+        "items": [
+          {
+            "label": "c8ch7.s.u3.sort.i0.label",
+            "bin": "c8ch7.s.u3.sort.bin.boys",
+            "why": "c8ch7.s.u3.sort.i0.why"
+          },
+          {
+            "label": "c8ch7.s.u3.sort.i1.label",
+            "bin": "c8ch7.s.u3.sort.bin.boys",
+            "why": "c8ch7.s.u3.sort.i1.why"
+          },
+          {
+            "label": "c8ch7.s.u3.sort.i2.label",
+            "bin": "c8ch7.s.u3.sort.bin.girls",
+            "why": "c8ch7.s.u3.sort.i2.why"
+          },
+          {
+            "label": "c8ch7.s.u3.sort.i3.label",
+            "bin": "c8ch7.s.u3.sort.bin.boys",
+            "why": "c8ch7.s.u3.sort.i3.why"
+          },
+          {
+            "label": "c8ch7.s.u3.sort.i4.label",
+            "bin": "c8ch7.s.u3.sort.bin.girls",
+            "why": "c8ch7.s.u3.sort.i4.why"
+          },
+          {
+            "label": "c8ch7.s.u3.sort.i5.label",
+            "bin": "c8ch7.s.u3.sort.bin.both",
+            "why": "c8ch7.s.u3.sort.i5.why"
+          },
+          {
+            "label": "c8ch7.s.u3.sort.i6.label",
+            "bin": "c8ch7.s.u3.sort.bin.both",
+            "why": "c8ch7.s.u3.sort.i6.why"
+          },
+          {
+            "label": "c8ch7.s.u3.sort.i7.label",
+            "bin": "c8ch7.s.u3.sort.bin.both",
+            "why": "c8ch7.s.u3.sort.i7.why",
+            "tricky": true
+          },
+          {
+            "label": "c8ch7.s.u3.sort.i8.label",
+            "bin": "c8ch7.s.u3.sort.bin.both",
+            "why": "c8ch7.s.u3.sort.i8.why",
+            "tricky": true
+          },
+          {
+            "label": "c8ch7.s.u3.sort.i9.label",
+            "bin": "c8ch7.s.u3.sort.bin.girls",
+            "why": "c8ch7.s.u3.sort.i9.why"
+          },
+          {
+            "label": "c8ch7.s.u3.sort.i10.label",
+            "bin": "c8ch7.s.u3.sort.bin.boys",
+            "why": "c8ch7.s.u3.sort.i10.why"
+          },
+          {
+            "label": "c8ch7.s.u3.sort.i11.label",
+            "bin": "c8ch7.s.u3.sort.bin.boys",
+            "why": "c8ch7.s.u3.sort.i11.why"
+          },
+          {
+            "label": "c8ch7.s.u3.sort.i12.label",
+            "bin": "c8ch7.s.u3.sort.bin.boys",
+            "why": "c8ch7.s.u3.sort.i12.why",
+            "tricky": true
+          },
+          {
+            "label": "c8ch7.s.u3.sort.i13.label",
+            "bin": "c8ch7.s.u3.sort.bin.both",
+            "why": "c8ch7.s.u3.sort.i13.why"
+          }
+        ]
+      },
+      "followUps": [
+        {
+          "question": "c8ch7.ask.c8ch7-u3-sort-3.samemix.q",
+          "answer": "c8ch7.ask.c8ch7-u3-sort-3.samemix.a"
+        }
+      ]
+    },
+    {
+      "id": "c8ch7-u3-quiz-4",
+      "type": "quiz",
+      "section": "s.u3",
+      "title": "c8ch7.a.c8ch7-u3-quiz-4.title",
+      "minutes": 6,
+      "sourceRef": {
+        "page": 38,
+        "label": "Exercises 4 and 8"
+      },
+      "breaks": [
+        "hoarse-voice-is-illness",
+        "changes-mean-something-wrong",
+        "pimples-mean-dirty",
+        "secondary-characters-make-babies",
+        "same-age-for-everyone"
+      ],
+      "config": {
+        "questions": [
+          {
+            "prompt": "c8ch7.s.u3.quiz.q0.prompt",
+            "options": [
+              {
+                "text": "c8ch7.s.u3.quiz.q0.o0",
+                "correct": true,
+                "feedback": "c8ch7.s.u3.quiz.q0.f0"
+              },
+              {
+                "text": "c8ch7.s.u3.quiz.q0.o1",
+                "correct": false,
+                "feedback": "c8ch7.s.u3.quiz.q0.f1",
+                "misconception": "hoarse-voice-is-illness"
+              },
+              {
+                "text": "c8ch7.s.u3.quiz.q0.o2",
+                "correct": false,
+                "feedback": "c8ch7.s.u3.quiz.q0.f2",
+                "misconception": "changes-mean-something-wrong"
+              }
+            ],
+            "askWhy": true,
+            "why": "c8ch7.s.u3.quiz.q0.why",
+            "group": "c8ch7.part.choose"
+          },
+          {
+            "prompt": "c8ch7.s.u3.quiz.q1.prompt",
+            "options": [
+              {
+                "text": "c8ch7.s.u3.quiz.q1.o0",
+                "correct": true,
+                "feedback": "c8ch7.s.u3.quiz.q1.f0"
+              },
+              {
+                "text": "c8ch7.s.u3.quiz.q1.o1",
+                "correct": false,
+                "feedback": "c8ch7.s.u3.quiz.q1.f1",
+                "misconception": "pimples-mean-dirty"
+              },
+              {
+                "text": "c8ch7.s.u3.quiz.q1.o2",
+                "correct": false,
+                "feedback": "c8ch7.s.u3.quiz.q1.f2",
+                "misconception": "changes-mean-something-wrong"
+              }
+            ],
+            "group": "c8ch7.part.choose"
+          },
+          {
+            "prompt": "c8ch7.s.u3.quiz.q2.prompt",
+            "options": [
+              {
+                "text": "c8ch7.s.u3.quiz.q2.o0",
+                "correct": true,
+                "feedback": "c8ch7.s.u3.quiz.q2.f0"
+              },
+              {
+                "text": "c8ch7.s.u3.quiz.q2.o1",
+                "correct": false,
+                "feedback": "c8ch7.s.u3.quiz.q2.f1",
+                "misconception": "secondary-characters-make-babies"
+              },
+              {
+                "text": "c8ch7.s.u3.quiz.q2.o2",
+                "correct": false,
+                "feedback": "c8ch7.s.u3.quiz.q2.f2",
+                "misconception": "same-age-for-everyone"
+              }
+            ],
+            "askWhy": true,
+            "why": "c8ch7.s.u3.quiz.q2.why",
+            "group": "c8ch7.part.choose"
+          },
+          {
+            "prompt": "c8ch7.s.u3.more.q0.prompt",
+            "answer": "c8ch7.s.u3.more.q0.answer",
+            "why": "c8ch7.s.u3.more.q0.why",
+            "group": "c8ch7.part.recall"
+          },
+          {
+            "prompt": "c8ch7.s.u3.more.q1.prompt",
+            "answer": "c8ch7.s.u3.more.q1.answer",
+            "why": "c8ch7.s.u3.more.q1.why",
+            "group": "c8ch7.part.recall"
+          }
+        ],
+        "shuffleOptions": true,
+        "shuffleQuestions": true
+      }
+    },
+    {
+      "id": "c8ch7-u4-read-1",
+      "type": "explainer",
+      "section": "s.u4",
+      "title": "c8ch7.a.c8ch7-u4-read-1.title",
+      "minutes": 4,
+      "sourceRef": {
+        "page": 31,
+        "section": "7.4"
+      },
+      "config": {
+        "text": "c8ch7.s.u4.read1.text"
+      },
+      "followUps": [
+        {
+          "question": "c8ch7.ask.c8ch7-u4-read-1.target.q",
+          "answer": "c8ch7.ask.c8ch7-u4-read-1.target.a"
+        },
+        {
+          "question": "c8ch7.ask.c8ch7-u4-read-1.pituitary.q",
+          "answer": "c8ch7.ask.c8ch7-u4-read-1.pituitary.a"
+        }
+      ]
+    },
+    {
+      "id": "c8ch7-u4-read-2",
+      "type": "explainer",
+      "section": "s.u4",
+      "title": "c8ch7.a.c8ch7-u4-read-2.title",
+      "minutes": 4,
+      "sourceRef": {
+        "page": 33,
+        "section": "7.7"
+      },
+      "config": {
+        "text": "c8ch7.s.u4.read2.text"
+      },
+      "followUps": [
+        {
+          "question": "c8ch7.ask.c8ch7-u4-read-2.iodine.q",
+          "answer": "c8ch7.ask.c8ch7-u4-read-2.iodine.a"
+        }
+      ]
+    },
+    {
+      "id": "c8ch7-u4-draw-3",
+      "type": "drawAlong",
+      "section": "s.u4",
+      "title": "c8ch7.a.c8ch7-u4-draw-3.title",
+      "blurb": "c8ch7.a.c8ch7-u4-draw-3.blurb",
+      "minutes": 12,
+      "sourceRef": {
+        "page": 33,
+        "section": "7.7",
+        "label": "Fig. 7.5"
+      },
+      "config": {
+        "caption": "c8ch7.s.u4.draw.caption",
+        "ratio": 0.556,
+        "viewBox": "0 0 400 720",
+        "steps": [
+          {
+            "id": "outline",
+            "label": "c8ch7.s.u4.draw.outline.label",
+            "instruction": "c8ch7.s.u4.draw.outline.do",
+            "does": "c8ch7.s.u4.draw.outline.does",
+            "shapes": [
+              {
+                "kind": "ellipse",
+                "x": 150,
+                "y": 20,
+                "w": 100,
+                "h": 120,
+                "tone": "outline",
+                "strokeWidth": 3.0
+              },
+              {
+                "kind": "ellipse",
+                "x": 165,
+                "y": 35,
+                "w": 70,
+                "h": 50,
+                "tone": "muted",
+                "strokeWidth": 2.0
+              },
+              {
+                "kind": "rect",
+                "x": 180,
+                "y": 138,
+                "w": 40,
+                "h": 38,
+                "tone": "outline",
+                "strokeWidth": 3.0
+              },
+              {
+                "kind": "rect",
+                "x": 110,
+                "y": 176,
+                "w": 180,
+                "h": 330,
+                "tone": "outline",
+                "strokeWidth": 3.0
+              },
+              {
+                "kind": "rect",
+                "x": 125,
+                "y": 506,
+                "w": 60,
+                "h": 200,
+                "tone": "outline",
+                "strokeWidth": 3.0
+              },
+              {
+                "kind": "rect",
+                "x": 215,
+                "y": 506,
+                "w": 60,
+                "h": 200,
+                "tone": "outline",
+                "strokeWidth": 3.0
+              }
+            ]
+          },
+          {
+            "id": "pituitary",
+            "label": "c8ch7.s.u4.draw.pituitary.label",
+            "instruction": "c8ch7.s.u4.draw.pituitary.do",
+            "does": "c8ch7.s.u4.draw.pituitary.does",
+            "shapes": [
+              {
+                "kind": "ellipse",
+                "x": 192,
+                "y": 86,
+                "w": 16,
+                "h": 14,
+                "tone": "accent1",
+                "filled": true
+              }
+            ]
+          },
+          {
+            "id": "thyroid",
+            "label": "c8ch7.s.u4.draw.thyroid.label",
+            "instruction": "c8ch7.s.u4.draw.thyroid.do",
+            "does": "c8ch7.s.u4.draw.thyroid.does",
+            "shapes": [
+              {
+                "kind": "ellipse",
+                "x": 183,
+                "y": 148,
+                "w": 16,
+                "h": 26,
+                "tone": "accent2",
+                "filled": true
+              },
+              {
+                "kind": "ellipse",
+                "x": 201,
+                "y": 148,
+                "w": 16,
+                "h": 26,
+                "tone": "accent2",
+                "filled": true
+              },
+              {
+                "kind": "rect",
+                "x": 195,
+                "y": 160,
+                "w": 10,
+                "h": 6,
+                "tone": "accent2",
+                "filled": true
+              }
+            ]
+          },
+          {
+            "id": "pancreas",
+            "label": "c8ch7.s.u4.draw.pancreas.label",
+            "instruction": "c8ch7.s.u4.draw.pancreas.do",
+            "does": "c8ch7.s.u4.draw.pancreas.does",
+            "shapes": [
+              {
+                "kind": "blob",
+                "x": 160,
+                "y": 300,
+                "w": 95,
+                "h": 26,
+                "tone": "accent1",
+                "filled": true,
+                "n": 4
+              }
+            ]
+          },
+          {
+            "id": "adrenals",
+            "label": "c8ch7.s.u4.draw.adrenals.label",
+            "instruction": "c8ch7.s.u4.draw.adrenals.do",
+            "does": "c8ch7.s.u4.draw.adrenals.does",
+            "shapes": [
+              {
+                "kind": "ellipse",
+                "x": 140,
+                "y": 345,
+                "w": 34,
+                "h": 55,
+                "tone": "muted",
+                "strokeWidth": 2.0
+              },
+              {
+                "kind": "ellipse",
+                "x": 226,
+                "y": 345,
+                "w": 34,
+                "h": 55,
+                "tone": "muted",
+                "strokeWidth": 2.0
+              },
+              {
+                "kind": "ellipse",
+                "x": 143,
+                "y": 333,
+                "w": 28,
+                "h": 16,
+                "tone": "accent3",
+                "filled": true
+              },
+              {
+                "kind": "ellipse",
+                "x": 229,
+                "y": 333,
+                "w": 28,
+                "h": 16,
+                "tone": "accent3",
+                "filled": true
+              }
+            ]
+          },
+          {
+            "id": "ovaries",
+            "label": "c8ch7.s.u4.draw.ovaries.label",
+            "instruction": "c8ch7.s.u4.draw.ovaries.do",
+            "does": "c8ch7.s.u4.draw.ovaries.does",
+            "onlyIn": "c8ch7.s.u4.draw.ovaries.only",
+            "shapes": [
+              {
+                "kind": "ellipse",
+                "x": 158,
+                "y": 440,
+                "w": 24,
+                "h": 16,
+                "tone": "accent2",
+                "filled": true
+              },
+              {
+                "kind": "ellipse",
+                "x": 218,
+                "y": 440,
+                "w": 24,
+                "h": 16,
+                "tone": "accent2",
+                "filled": true
+              }
+            ]
+          },
+          {
+            "id": "testes",
+            "label": "c8ch7.s.u4.draw.testes.label",
+            "instruction": "c8ch7.s.u4.draw.testes.do",
+            "does": "c8ch7.s.u4.draw.testes.does",
+            "onlyIn": "c8ch7.s.u4.draw.testes.only",
+            "shapes": [
+              {
+                "kind": "ellipse",
+                "x": 186,
+                "y": 508,
+                "w": 14,
+                "h": 22,
+                "tone": "accent3",
+                "filled": true
+              },
+              {
+                "kind": "ellipse",
+                "x": 200,
+                "y": 508,
+                "w": 14,
+                "h": 22,
+                "tone": "accent3",
+                "filled": true
+              }
+            ]
+          }
+        ]
+      },
+      "followUps": [
+        {
+          "question": "c8ch7.ask.c8ch7-u4-draw-3.small.q",
+          "answer": "c8ch7.ask.c8ch7-u4-draw-3.small.a"
+        }
+      ]
+    },
+    {
+      "id": "c8ch7-u4-sort-4",
+      "type": "sortBins",
+      "section": "s.u4",
+      "title": "c8ch7.a.c8ch7-u4-sort-4.title",
+      "blurb": "c8ch7.a.c8ch7-u4-sort-4.blurb",
+      "minutes": 8,
+      "sourceRef": {
+        "page": 34,
+        "section": "7.7"
+      },
+      "config": {
+        "bins": [
+          "c8ch7.s.u4.sort.bin.pituitary",
+          "c8ch7.s.u4.sort.bin.thyroid",
+          "c8ch7.s.u4.sort.bin.pancreas",
+          "c8ch7.s.u4.sort.bin.adrenals"
+        ],
+        "items": [
+          {
+            "label": "c8ch7.s.u4.sort.i0.label",
+            "bin": "c8ch7.s.u4.sort.bin.pituitary",
+            "why": "c8ch7.s.u4.sort.i0.why"
+          },
+          {
+            "label": "c8ch7.s.u4.sort.i1.label",
+            "bin": "c8ch7.s.u4.sort.bin.pituitary",
+            "why": "c8ch7.s.u4.sort.i1.why"
+          },
+          {
+            "label": "c8ch7.s.u4.sort.i2.label",
+            "bin": "c8ch7.s.u4.sort.bin.pituitary",
+            "why": "c8ch7.s.u4.sort.i2.why"
+          },
+          {
+            "label": "c8ch7.s.u4.sort.i3.label",
+            "bin": "c8ch7.s.u4.sort.bin.pituitary",
+            "why": "c8ch7.s.u4.sort.i3.why",
+            "tricky": true
+          },
+          {
+            "label": "c8ch7.s.u4.sort.i4.label",
+            "bin": "c8ch7.s.u4.sort.bin.thyroid",
+            "why": "c8ch7.s.u4.sort.i4.why"
+          },
+          {
+            "label": "c8ch7.s.u4.sort.i5.label",
+            "bin": "c8ch7.s.u4.sort.bin.thyroid",
+            "why": "c8ch7.s.u4.sort.i5.why"
+          },
+          {
+            "label": "c8ch7.s.u4.sort.i6.label",
+            "bin": "c8ch7.s.u4.sort.bin.thyroid",
+            "why": "c8ch7.s.u4.sort.i6.why"
+          },
+          {
+            "label": "c8ch7.s.u4.sort.i7.label",
+            "bin": "c8ch7.s.u4.sort.bin.thyroid",
+            "why": "c8ch7.s.u4.sort.i7.why",
+            "tricky": true
+          },
+          {
+            "label": "c8ch7.s.u4.sort.i8.label",
+            "bin": "c8ch7.s.u4.sort.bin.pancreas",
+            "why": "c8ch7.s.u4.sort.i8.why"
+          },
+          {
+            "label": "c8ch7.s.u4.sort.i9.label",
+            "bin": "c8ch7.s.u4.sort.bin.pancreas",
+            "why": "c8ch7.s.u4.sort.i9.why"
+          },
+          {
+            "label": "c8ch7.s.u4.sort.i10.label",
+            "bin": "c8ch7.s.u4.sort.bin.adrenals",
+            "why": "c8ch7.s.u4.sort.i10.why"
+          },
+          {
+            "label": "c8ch7.s.u4.sort.i11.label",
+            "bin": "c8ch7.s.u4.sort.bin.adrenals",
+            "why": "c8ch7.s.u4.sort.i11.why",
+            "tricky": true
+          },
+          {
+            "label": "c8ch7.s.u4.sort.i12.label",
+            "bin": "c8ch7.s.u4.sort.bin.adrenals",
+            "why": "c8ch7.s.u4.sort.i12.why"
+          }
+        ]
+      }
+    },
+    {
+      "id": "c8ch7-u4-do-5",
+      "type": "experiment",
+      "section": "s.u4",
+      "title": "c8ch7.a.c8ch7-u4-do-5.title",
+      "blurb": "c8ch7.a.c8ch7-u4-do-5.blurb",
+      "minutes": 20,
+      "sourceRef": {
+        "page": 34,
+        "section": "7.8",
+        "label": "Activity 7.3"
+      },
+      "config": {
+        "equipment": [
+          "a packet of salt from home, or a photo of its label",
+          "a notebook",
+          "a doctor, nurse, health worker or older relative to ask"
+        ],
+        "steps": "c8ch7.s.u4.do5.steps",
+        "watchFor": "c8ch7.s.u4.do5.watch",
+        "supervision": false,
+        "printable": true
+      }
+    },
+    {
+      "id": "c8ch7-u4-quiz-6",
+      "type": "quiz",
+      "section": "s.u4",
+      "title": "c8ch7.a.c8ch7-u4-quiz-6.title",
+      "minutes": 6,
+      "sourceRef": {
+        "page": 38,
+        "label": "Exercises 1, 5 and 6"
+      },
+      "breaks": [
+        "hormones-flow-through-ducts",
+        "hormone-acts-where-made",
+        "sex-glands-start-alone",
+        "same-age-for-everyone",
+        "iodine-does-not-matter"
+      ],
+      "config": {
+        "questions": [
+          {
+            "prompt": "c8ch7.s.u4.quiz.q0.prompt",
+            "options": [
+              {
+                "text": "c8ch7.s.u4.quiz.q0.o0",
+                "correct": true,
+                "feedback": "c8ch7.s.u4.quiz.q0.f0"
+              },
+              {
+                "text": "c8ch7.s.u4.quiz.q0.o1",
+                "correct": false,
+                "feedback": "c8ch7.s.u4.quiz.q0.f1",
+                "misconception": "hormones-flow-through-ducts"
+              },
+              {
+                "text": "c8ch7.s.u4.quiz.q0.o2",
+                "correct": false,
+                "feedback": "c8ch7.s.u4.quiz.q0.f2",
+                "misconception": "hormone-acts-where-made"
+              }
+            ],
+            "askWhy": true,
+            "why": "c8ch7.s.u4.quiz.q0.why",
+            "group": "c8ch7.part.choose"
+          },
+          {
+            "prompt": "c8ch7.s.u4.quiz.q1.prompt",
+            "options": [
+              {
+                "text": "c8ch7.s.u4.quiz.q1.o0",
+                "correct": true,
+                "feedback": "c8ch7.s.u4.quiz.q1.f0"
+              },
+              {
+                "text": "c8ch7.s.u4.quiz.q1.o1",
+                "correct": false,
+                "feedback": "c8ch7.s.u4.quiz.q1.f1",
+                "misconception": "sex-glands-start-alone"
+              },
+              {
+                "text": "c8ch7.s.u4.quiz.q1.o2",
+                "correct": false,
+                "feedback": "c8ch7.s.u4.quiz.q1.f2",
+                "misconception": "same-age-for-everyone"
+              }
+            ],
+            "group": "c8ch7.part.choose"
+          },
+          {
+            "prompt": "c8ch7.s.u4.quiz.q2.prompt",
+            "options": [
+              {
+                "text": "c8ch7.s.u4.quiz.q2.o0",
+                "correct": true,
+                "feedback": "c8ch7.s.u4.quiz.q2.f0"
+              },
+              {
+                "text": "c8ch7.s.u4.quiz.q2.o1",
+                "correct": false,
+                "feedback": "c8ch7.s.u4.quiz.q2.f1",
+                "misconception": "iodine-does-not-matter"
+              },
+              {
+                "text": "c8ch7.s.u4.quiz.q2.o2",
+                "correct": false,
+                "feedback": "c8ch7.s.u4.quiz.q2.f2",
+                "misconception": "iodine-does-not-matter"
+              }
+            ],
+            "group": "c8ch7.part.choose"
+          },
+          {
+            "prompt": "c8ch7.s.u4.quiz.q3.prompt",
+            "options": [
+              {
+                "text": "c8ch7.s.u4.quiz.q3.o0",
+                "correct": true,
+                "feedback": "c8ch7.s.u4.quiz.q3.f0"
+              },
+              {
+                "text": "c8ch7.s.u4.quiz.q3.o1",
+                "correct": false,
+                "feedback": "c8ch7.s.u4.quiz.q3.f1",
+                "misconception": "iodine-does-not-matter"
+              },
+              {
+                "text": "c8ch7.s.u4.quiz.q3.o2",
+                "correct": false,
+                "feedback": "c8ch7.s.u4.quiz.q3.f2",
+                "misconception": "hormone-acts-where-made"
+              }
+            ],
+            "askWhy": true,
+            "why": "c8ch7.s.u4.quiz.q3.why",
+            "group": "c8ch7.part.choose"
+          },
+          {
+            "prompt": "c8ch7.s.u4.more.q0.prompt",
+            "answer": "c8ch7.s.u4.more.q0.answer",
+            "why": "c8ch7.s.u4.more.q0.why",
+            "group": "c8ch7.part.recall"
+          },
+          {
+            "prompt": "c8ch7.s.u4.more.q1.prompt",
+            "answer": "c8ch7.s.u4.more.q1.answer",
+            "why": "c8ch7.s.u4.more.q1.why",
+            "group": "c8ch7.part.recall"
+          },
+          {
+            "prompt": "c8ch7.s.u4.more.q2.prompt",
+            "answer": "c8ch7.s.u4.more.q2.answer",
+            "why": "c8ch7.s.u4.more.q2.why",
+            "group": "c8ch7.part.recall"
+          },
+          {
+            "prompt": "c8ch7.s.u4.more.q3.prompt",
+            "answer": "c8ch7.s.u4.more.q3.answer",
+            "why": "c8ch7.s.u4.more.q3.why",
+            "group": "c8ch7.part.recall"
+          }
+        ],
+        "shuffleOptions": true,
+        "shuffleQuestions": true
+      }
+    },
+    {
+      "id": "c8ch7-riddles",
+      "type": "riddle",
+      "section": "s.u4",
+      "title": "c8ch7.a.c8ch7-riddles.title",
+      "minutes": 6,
+      "sourceRef": {
+        "page": 33,
+        "section": "7.7"
+      },
+      "config": {
+        "riddles": [
+          {
+            "clues": [
+              "c8ch7.riddle.r0.c0",
+              "c8ch7.riddle.r0.c1",
+              "c8ch7.riddle.r0.c2"
+            ],
+            "answer": "c8ch7.riddle.r0.answer",
+            "why": "c8ch7.riddle.r0.why"
+          },
+          {
+            "clues": [
+              "c8ch7.riddle.r1.c0",
+              "c8ch7.riddle.r1.c1",
+              "c8ch7.riddle.r1.c2"
+            ],
+            "answer": "c8ch7.riddle.r1.answer",
+            "why": "c8ch7.riddle.r1.why"
+          },
+          {
+            "clues": [
+              "c8ch7.riddle.r2.c0",
+              "c8ch7.riddle.r2.c1",
+              "c8ch7.riddle.r2.c2"
+            ],
+            "answer": "c8ch7.riddle.r2.answer",
+            "why": "c8ch7.riddle.r2.why"
+          },
+          {
+            "clues": [
+              "c8ch7.riddle.r3.c0",
+              "c8ch7.riddle.r3.c1",
+              "c8ch7.riddle.r3.c2"
+            ],
+            "answer": "c8ch7.riddle.r3.answer",
+            "why": "c8ch7.riddle.r3.why"
+          },
+          {
+            "clues": [
+              "c8ch7.riddle.r4.c0",
+              "c8ch7.riddle.r4.c1",
+              "c8ch7.riddle.r4.c2"
+            ],
+            "answer": "c8ch7.riddle.r4.answer",
+            "why": "c8ch7.riddle.r4.why"
+          },
+          {
+            "clues": [
+              "c8ch7.riddle.r5.c0",
+              "c8ch7.riddle.r5.c1",
+              "c8ch7.riddle.r5.c2"
+            ],
+            "answer": "c8ch7.riddle.r5.answer",
+            "why": "c8ch7.riddle.r5.why"
+          },
+          {
+            "clues": [
+              "c8ch7.riddle.r6.c0",
+              "c8ch7.riddle.r6.c1",
+              "c8ch7.riddle.r6.c2"
+            ],
+            "answer": "c8ch7.riddle.r6.answer",
+            "why": "c8ch7.riddle.r6.why"
+          }
+        ],
+        "pick": 3
+      }
+    },
+    {
+      "id": "c8ch7-u5-read-1",
+      "type": "explainer",
+      "section": "s.u5",
+      "title": "c8ch7.a.c8ch7-u5-read-1.title",
+      "minutes": 4,
+      "sourceRef": {
+        "page": 32,
+        "section": "7.5"
+      },
+      "config": {
+        "text": "c8ch7.s.u5.read1.text"
+      },
+      "followUps": [
+        {
+          "question": "c8ch7.ask.c8ch7-u5-read-1.irregular.q",
+          "answer": "c8ch7.ask.c8ch7-u5-read-1.irregular.a"
+        }
+      ]
+    },
+    {
+      "id": "c8ch7-u5-sort-2",
+      "type": "sortBins",
+      "section": "s.u5",
+      "title": "c8ch7.a.c8ch7-u5-sort-2.title",
+      "blurb": "c8ch7.a.c8ch7-u5-sort-2.blurb",
+      "minutes": 8,
+      "sourceRef": {
+        "page": 32,
+        "section": "7.5"
+      },
+      "config": {
+        "bins": [
+          "c8ch7.s.u5.sort.bin.every",
+          "c8ch7.s.u5.sort.bin.fert",
+          "c8ch7.s.u5.sort.bin.notfert"
+        ],
+        "items": [
+          {
+            "label": "c8ch7.s.u5.sort.i0.label",
+            "bin": "c8ch7.s.u5.sort.bin.every",
+            "why": "c8ch7.s.u5.sort.i0.why"
+          },
+          {
+            "label": "c8ch7.s.u5.sort.i1.label",
+            "bin": "c8ch7.s.u5.sort.bin.every",
+            "why": "c8ch7.s.u5.sort.i1.why"
+          },
+          {
+            "label": "c8ch7.s.u5.sort.i2.label",
+            "bin": "c8ch7.s.u5.sort.bin.every",
+            "why": "c8ch7.s.u5.sort.i2.why",
+            "tricky": true
+          },
+          {
+            "label": "c8ch7.s.u5.sort.i3.label",
+            "bin": "c8ch7.s.u5.sort.bin.fert",
+            "why": "c8ch7.s.u5.sort.i3.why"
+          },
+          {
+            "label": "c8ch7.s.u5.sort.i4.label",
+            "bin": "c8ch7.s.u5.sort.bin.fert",
+            "why": "c8ch7.s.u5.sort.i4.why"
+          },
+          {
+            "label": "c8ch7.s.u5.sort.i5.label",
+            "bin": "c8ch7.s.u5.sort.bin.fert",
+            "why": "c8ch7.s.u5.sort.i5.why"
+          },
+          {
+            "label": "c8ch7.s.u5.sort.i6.label",
+            "bin": "c8ch7.s.u5.sort.bin.fert",
+            "why": "c8ch7.s.u5.sort.i6.why",
+            "tricky": true
+          },
+          {
+            "label": "c8ch7.s.u5.sort.i7.label",
+            "bin": "c8ch7.s.u5.sort.bin.notfert",
+            "why": "c8ch7.s.u5.sort.i7.why"
+          },
+          {
+            "label": "c8ch7.s.u5.sort.i8.label",
+            "bin": "c8ch7.s.u5.sort.bin.notfert",
+            "why": "c8ch7.s.u5.sort.i8.why"
+          },
+          {
+            "label": "c8ch7.s.u5.sort.i9.label",
+            "bin": "c8ch7.s.u5.sort.bin.notfert",
+            "why": "c8ch7.s.u5.sort.i9.why"
+          },
+          {
+            "label": "c8ch7.s.u5.sort.i10.label",
+            "bin": "c8ch7.s.u5.sort.bin.notfert",
+            "why": "c8ch7.s.u5.sort.i10.why"
+          },
+          {
+            "label": "c8ch7.s.u5.sort.i11.label",
+            "bin": "c8ch7.s.u5.sort.bin.notfert",
+            "why": "c8ch7.s.u5.sort.i11.why",
+            "tricky": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "c8ch7-u5-quiz-3",
+      "type": "quiz",
+      "section": "s.u5",
+      "title": "c8ch7.a.c8ch7-u5-quiz-3.title",
+      "minutes": 6,
+      "sourceRef": {
+        "page": 38,
+        "label": "Exercises 3 and 7(b)"
+      },
+      "breaks": [
+        "menstruation-is-illness",
+        "changes-mean-something-wrong",
+        "reproduction-lasts-for-life",
+        "same-age-for-everyone"
+      ],
+      "config": {
+        "questions": [
+          {
+            "prompt": "c8ch7.s.u5.quiz.q0.prompt",
+            "options": [
+              {
+                "text": "c8ch7.s.u5.quiz.q0.o0",
+                "correct": true,
+                "feedback": "c8ch7.s.u5.quiz.q0.f0"
+              },
+              {
+                "text": "c8ch7.s.u5.quiz.q0.o1",
+                "correct": false,
+                "feedback": "c8ch7.s.u5.quiz.q0.f1",
+                "misconception": "menstruation-is-illness"
+              },
+              {
+                "text": "c8ch7.s.u5.quiz.q0.o2",
+                "correct": false,
+                "feedback": "c8ch7.s.u5.quiz.q0.f2",
+                "misconception": "changes-mean-something-wrong"
+              },
+              {
+                "text": "c8ch7.s.u5.quiz.q0.o3",
+                "correct": false,
+                "feedback": "c8ch7.s.u5.quiz.q0.f3",
+                "misconception": "reproduction-lasts-for-life"
+              }
+            ],
+            "askWhy": true,
+            "why": "c8ch7.s.u5.quiz.q0.why",
+            "group": "c8ch7.part.choose"
+          },
+          {
+            "prompt": "c8ch7.s.u5.quiz.q1.prompt",
+            "options": [
+              {
+                "text": "c8ch7.s.u5.quiz.q1.o0",
+                "correct": true,
+                "feedback": "c8ch7.s.u5.quiz.q1.f0"
+              },
+              {
+                "text": "c8ch7.s.u5.quiz.q1.o1",
+                "correct": false,
+                "feedback": "c8ch7.s.u5.quiz.q1.f1",
+                "misconception": "reproduction-lasts-for-life"
+              },
+              {
+                "text": "c8ch7.s.u5.quiz.q1.o2",
+                "correct": false,
+                "feedback": "c8ch7.s.u5.quiz.q1.f2",
+                "misconception": "same-age-for-everyone"
+              }
+            ],
+            "askWhy": true,
+            "why": "c8ch7.s.u5.quiz.q1.why",
+            "group": "c8ch7.part.choose"
+          },
+          {
+            "prompt": "c8ch7.s.u5.quiz.q2.prompt",
+            "options": [
+              {
+                "text": "c8ch7.s.u5.quiz.q2.o0",
+                "correct": true,
+                "feedback": "c8ch7.s.u5.quiz.q2.f0"
+              },
+              {
+                "text": "c8ch7.s.u5.quiz.q2.o1",
+                "correct": false,
+                "feedback": "c8ch7.s.u5.quiz.q2.f1",
+                "misconception": "menstruation-is-illness"
+              },
+              {
+                "text": "c8ch7.s.u5.quiz.q2.o2",
+                "correct": false,
+                "feedback": "c8ch7.s.u5.quiz.q2.f2",
+                "misconception": "changes-mean-something-wrong"
+              }
+            ],
+            "group": "c8ch7.part.choose"
+          },
+          {
+            "prompt": "c8ch7.s.u5.more.q0.prompt",
+            "answer": "c8ch7.s.u5.more.q0.answer",
+            "why": "c8ch7.s.u5.more.q0.why",
+            "group": "c8ch7.part.recall"
+          },
+          {
+            "prompt": "c8ch7.s.u5.more.q1.prompt",
+            "answer": "c8ch7.s.u5.more.q1.answer",
+            "why": "c8ch7.s.u5.more.q1.why",
+            "group": "c8ch7.part.recall"
+          },
+          {
+            "prompt": "c8ch7.s.u5.more.q2.prompt",
+            "answer": "c8ch7.s.u5.more.q2.answer",
+            "why": "c8ch7.s.u5.more.q2.why",
+            "group": "c8ch7.part.recall"
+          }
+        ],
+        "shuffleOptions": true,
+        "shuffleQuestions": true
+      }
+    },
+    {
+      "id": "c8ch7-u6-read-1",
+      "type": "explainer",
+      "section": "s.u6",
+      "title": "c8ch7.a.c8ch7-u6-read-1.title",
+      "minutes": 4,
+      "sourceRef": {
+        "page": 32,
+        "section": "7.6"
+      },
+      "config": {
+        "text": "c8ch7.s.u6.read1.text"
+      },
+      "followUps": [
+        {
+          "question": "c8ch7.ask.c8ch7-u6-read-1.chance.q",
+          "answer": "c8ch7.ask.c8ch7-u6-read-1.chance.a"
+        }
+      ]
+    },
+    {
+      "id": "c8ch7-u6-sort-2",
+      "type": "sortBins",
+      "section": "s.u6",
+      "title": "c8ch7.a.c8ch7-u6-sort-2.title",
+      "blurb": "c8ch7.a.c8ch7-u6-sort-2.blurb",
+      "minutes": 7,
+      "sourceRef": {
+        "page": 33,
+        "section": "7.6"
+      },
+      "config": {
+        "bins": [
+          "c8ch7.s.u6.sort.bin.xx",
+          "c8ch7.s.u6.sort.bin.xy",
+          "c8ch7.s.u6.sort.bin.one"
+        ],
+        "items": [
+          {
+            "label": "c8ch7.s.u6.sort.i0.label",
+            "bin": "c8ch7.s.u6.sort.bin.xx",
+            "why": "c8ch7.s.u6.sort.i0.why"
+          },
+          {
+            "label": "c8ch7.s.u6.sort.i1.label",
+            "bin": "c8ch7.s.u6.sort.bin.xx",
+            "why": "c8ch7.s.u6.sort.i1.why"
+          },
+          {
+            "label": "c8ch7.s.u6.sort.i2.label",
+            "bin": "c8ch7.s.u6.sort.bin.xx",
+            "why": "c8ch7.s.u6.sort.i2.why"
+          },
+          {
+            "label": "c8ch7.s.u6.sort.i3.label",
+            "bin": "c8ch7.s.u6.sort.bin.xx",
+            "why": "c8ch7.s.u6.sort.i3.why"
+          },
+          {
+            "label": "c8ch7.s.u6.sort.i4.label",
+            "bin": "c8ch7.s.u6.sort.bin.xx",
+            "why": "c8ch7.s.u6.sort.i4.why"
+          },
+          {
+            "label": "c8ch7.s.u6.sort.i5.label",
+            "bin": "c8ch7.s.u6.sort.bin.xy",
+            "why": "c8ch7.s.u6.sort.i5.why"
+          },
+          {
+            "label": "c8ch7.s.u6.sort.i6.label",
+            "bin": "c8ch7.s.u6.sort.bin.xy",
+            "why": "c8ch7.s.u6.sort.i6.why"
+          },
+          {
+            "label": "c8ch7.s.u6.sort.i7.label",
+            "bin": "c8ch7.s.u6.sort.bin.xy",
+            "why": "c8ch7.s.u6.sort.i7.why"
+          },
+          {
+            "label": "c8ch7.s.u6.sort.i8.label",
+            "bin": "c8ch7.s.u6.sort.bin.xy",
+            "why": "c8ch7.s.u6.sort.i8.why"
+          },
+          {
+            "label": "c8ch7.s.u6.sort.i9.label",
+            "bin": "c8ch7.s.u6.sort.bin.xy",
+            "why": "c8ch7.s.u6.sort.i9.why"
+          },
+          {
+            "label": "c8ch7.s.u6.sort.i10.label",
+            "bin": "c8ch7.s.u6.sort.bin.one",
+            "why": "c8ch7.s.u6.sort.i10.why",
+            "tricky": true
+          },
+          {
+            "label": "c8ch7.s.u6.sort.i11.label",
+            "bin": "c8ch7.s.u6.sort.bin.one",
+            "why": "c8ch7.s.u6.sort.i11.why",
+            "tricky": true
+          },
+          {
+            "label": "c8ch7.s.u6.sort.i12.label",
+            "bin": "c8ch7.s.u6.sort.bin.one",
+            "why": "c8ch7.s.u6.sort.i12.why"
+          }
+        ]
+      }
+    },
+    {
+      "id": "c8ch7-u6-quiz-3",
+      "type": "quiz",
+      "section": "s.u6",
+      "title": "c8ch7.a.c8ch7-u6-quiz-3.title",
+      "minutes": 6,
+      "sourceRef": {
+        "page": 38,
+        "label": "Exercise 8(c)"
+      },
+      "breaks": [
+        "mother-decides-sex"
+      ],
+      "config": {
+        "questions": [
+          {
+            "prompt": "c8ch7.s.u6.quiz.q0.prompt",
+            "options": [
+              {
+                "text": "c8ch7.s.u6.quiz.q0.o0",
+                "correct": true,
+                "feedback": "c8ch7.s.u6.quiz.q0.f0"
+              },
+              {
+                "text": "c8ch7.s.u6.quiz.q0.o1",
+                "correct": false,
+                "feedback": "c8ch7.s.u6.quiz.q0.f1",
+                "misconception": "mother-decides-sex"
+              },
+              {
+                "text": "c8ch7.s.u6.quiz.q0.o2",
+                "correct": false,
+                "feedback": "c8ch7.s.u6.quiz.q0.f2",
+                "misconception": "mother-decides-sex"
+              },
+              {
+                "text": "c8ch7.s.u6.quiz.q0.o3",
+                "correct": false,
+                "feedback": "c8ch7.s.u6.quiz.q0.f3",
+                "misconception": "mother-decides-sex"
+              }
+            ],
+            "askWhy": true,
+            "why": "c8ch7.s.u6.quiz.q0.why",
+            "group": "c8ch7.part.choose"
+          },
+          {
+            "prompt": "c8ch7.s.u6.quiz.q1.prompt",
+            "options": [
+              {
+                "text": "c8ch7.s.u6.quiz.q1.o0",
+                "correct": true,
+                "feedback": "c8ch7.s.u6.quiz.q1.f0"
+              },
+              {
+                "text": "c8ch7.s.u6.quiz.q1.o1",
+                "correct": false,
+                "feedback": "c8ch7.s.u6.quiz.q1.f1",
+                "misconception": "mother-decides-sex"
+              },
+              {
+                "text": "c8ch7.s.u6.quiz.q1.o2",
+                "correct": false,
+                "feedback": "c8ch7.s.u6.quiz.q1.f2",
+                "misconception": "mother-decides-sex"
+              }
+            ],
+            "group": "c8ch7.part.choose"
+          },
+          {
+            "prompt": "c8ch7.s.u6.more.q0.prompt",
+            "answer": "c8ch7.s.u6.more.q0.answer",
+            "why": "c8ch7.s.u6.more.q0.why",
+            "group": "c8ch7.part.recall"
+          },
+          {
+            "prompt": "c8ch7.s.u6.more.q1.prompt",
+            "answer": "c8ch7.s.u6.more.q1.answer",
+            "why": "c8ch7.s.u6.more.q1.why",
+            "group": "c8ch7.part.recall"
+          }
+        ],
+        "shuffleOptions": true,
+        "shuffleQuestions": true
+      }
+    },
+    {
+      "id": "c8ch7-u7-read-1",
+      "type": "explainer",
+      "section": "s.u7",
+      "title": "c8ch7.a.c8ch7-u7-read-1.title",
+      "minutes": 3,
+      "sourceRef": {
+        "page": 34,
+        "section": "7.9"
+      },
+      "config": {
+        "text": "c8ch7.s.u7.read1.text"
+      },
+      "followUps": [
+        {
+          "question": "c8ch7.ask.c8ch7-u7-read-1.fat.q",
+          "answer": "c8ch7.ask.c8ch7-u7-read-1.fat.a"
+        }
+      ]
+    },
+    {
+      "id": "c8ch7-u7-do-2",
+      "type": "experiment",
+      "section": "s.u7",
+      "title": "c8ch7.a.c8ch7-u7-do-2.title",
+      "blurb": "c8ch7.a.c8ch7-u7-do-2.blurb",
+      "minutes": 25,
+      "sourceRef": {
+        "page": 35,
+        "section": "7.9",
+        "label": "Activities 7.4 and 7.5"
+      },
+      "config": {
+        "equipment": [
+          "a notebook and pencil",
+          "chart paper and colour pencils or sketch pens",
+          "old magazines or drawings of food, if you have them"
+        ],
+        "steps": "c8ch7.s.u7.do2.steps",
+        "watchFor": "c8ch7.s.u7.do2.watch",
+        "supervision": false,
+        "printable": true
+      }
+    },
+    {
+      "id": "c8ch7-u7-challenge-3",
+      "type": "challenge",
+      "section": "s.u7",
+      "title": "c8ch7.a.c8ch7-u7-challenge-3.title",
+      "blurb": "c8ch7.a.c8ch7-u7-challenge-3.blurb",
+      "minutes": 10,
+      "sourceRef": {
+        "page": 35,
+        "section": "7.9"
+      },
+      "config": {
+        "mode": "build",
+        "goal": "c8ch7.chal.c8ch7-u7-challenge-3.goal",
+        "target": 30,
+        "unitLabel": "c8ch7.chal.c8ch7-u7-challenge-3.unit",
+        "lowerIsBetter": false,
+        "start": 10,
+        "justify": true,
+        "options": [
+          {
+            "id": "dal",
+            "label": "c8ch7.chal.c8ch7-u7-challenge-3.dal.label",
+            "effect": 5,
+            "because": "c8ch7.chal.c8ch7-u7-challenge-3.dal.because",
+            "wrongBecause": "c8ch7.chal.c8ch7-u7-challenge-3.dal.wrong"
+          },
+          {
+            "id": "roti",
+            "label": "c8ch7.chal.c8ch7-u7-challenge-3.roti.label",
+            "effect": 4,
+            "because": "c8ch7.chal.c8ch7-u7-challenge-3.roti.because",
+            "wrongBecause": "c8ch7.chal.c8ch7-u7-challenge-3.roti.wrong"
+          },
+          {
+            "id": "greens",
+            "label": "c8ch7.chal.c8ch7-u7-challenge-3.greens.label",
+            "effect": 5,
+            "because": "c8ch7.chal.c8ch7-u7-challenge-3.greens.because",
+            "wrongBecause": "c8ch7.chal.c8ch7-u7-challenge-3.greens.wrong"
+          },
+          {
+            "id": "milk",
+            "label": "c8ch7.chal.c8ch7-u7-challenge-3.milk.label",
+            "effect": 4,
+            "because": "c8ch7.chal.c8ch7-u7-challenge-3.milk.because",
+            "wrongBecause": "c8ch7.chal.c8ch7-u7-challenge-3.milk.wrong"
+          },
+          {
+            "id": "fruit",
+            "label": "c8ch7.chal.c8ch7-u7-challenge-3.fruit.label",
+            "effect": 3,
+            "because": "c8ch7.chal.c8ch7-u7-challenge-3.fruit.because",
+            "wrongBecause": "c8ch7.chal.c8ch7-u7-challenge-3.fruit.wrong"
+          },
+          {
+            "id": "chips",
+            "label": "c8ch7.chal.c8ch7-u7-challenge-3.chips.label",
+            "effect": -6,
+            "because": "c8ch7.chal.c8ch7-u7-challenge-3.chips.because",
+            "wrongBecause": "c8ch7.chal.c8ch7-u7-challenge-3.chips.wrong"
+          },
+          {
+            "id": "cola",
+            "label": "c8ch7.chal.c8ch7-u7-challenge-3.cola.label",
+            "effect": -4,
+            "because": "c8ch7.chal.c8ch7-u7-challenge-3.cola.because",
+            "wrongBecause": "c8ch7.chal.c8ch7-u7-challenge-3.cola.wrong"
+          }
+        ],
+        "debrief": "c8ch7.s.u7.challenge.debrief"
+      },
+      "followUps": [
+        {
+          "question": "c8ch7.ask.c8ch7-u7-challenge-3.points.q",
+          "answer": "c8ch7.ask.c8ch7-u7-challenge-3.points.a"
+        }
+      ]
+    },
+    {
+      "id": "c8ch7-u7-read-4",
+      "type": "explainer",
+      "section": "s.u7",
+      "title": "c8ch7.a.c8ch7-u7-read-4.title",
+      "minutes": 3,
+      "sourceRef": {
+        "page": 35,
+        "section": "7.9"
+      },
+      "config": {
+        "text": "c8ch7.s.u7.read4.text"
+      }
+    },
+    {
+      "id": "c8ch7-u7-do-5",
+      "type": "experiment",
+      "section": "s.u7",
+      "title": "c8ch7.a.c8ch7-u7-do-5.title",
+      "blurb": "c8ch7.a.c8ch7-u7-do-5.blurb",
+      "minutes": 20,
+      "sourceRef": {
+        "page": 36,
+        "section": "7.9",
+        "label": "Activity 7.6"
+      },
+      "config": {
+        "equipment": [
+          "a notebook and pencil",
+          "a simple tally table"
+        ],
+        "steps": "c8ch7.s.u7.do5.steps",
+        "watchFor": "c8ch7.s.u7.do5.watch",
+        "supervision": false,
+        "printable": true
+      }
+    },
+    {
+      "id": "c8ch7-u7-read-6",
+      "type": "explainer",
+      "section": "s.u7",
+      "title": "c8ch7.a.c8ch7-u7-read-6.title",
+      "minutes": 4,
+      "sourceRef": {
+        "page": 36,
+        "section": "7.9"
+      },
+      "config": {
+        "text": "c8ch7.s.u7.read6.text"
+      },
+      "followUps": [
+        {
+          "question": "c8ch7.ask.c8ch7-u7-read-6.once.q",
+          "answer": "c8ch7.ask.c8ch7-u7-read-6.once.a"
+        }
+      ]
+    },
+    {
+      "id": "c8ch7-u7-sort-7",
+      "type": "sortBins",
+      "section": "s.u7",
+      "title": "c8ch7.a.c8ch7-u7-sort-7.title",
+      "blurb": "c8ch7.a.c8ch7-u7-sort-7.blurb",
+      "minutes": 8,
+      "sourceRef": {
+        "page": 36,
+        "section": "7.9"
+      },
+      "config": {
+        "bins": [
+          "c8ch7.s.u7.sort.bin.fact",
+          "c8ch7.s.u7.sort.bin.myth"
+        ],
+        "items": [
+          {
+            "label": "c8ch7.s.u7.sort.i0.label",
+            "bin": "c8ch7.s.u7.sort.bin.myth",
+            "why": "c8ch7.s.u7.sort.i0.why"
+          },
+          {
+            "label": "c8ch7.s.u7.sort.i1.label",
+            "bin": "c8ch7.s.u7.sort.bin.myth",
+            "why": "c8ch7.s.u7.sort.i1.why"
+          },
+          {
+            "label": "c8ch7.s.u7.sort.i2.label",
+            "bin": "c8ch7.s.u7.sort.bin.myth",
+            "why": "c8ch7.s.u7.sort.i2.why"
+          },
+          {
+            "label": "c8ch7.s.u7.sort.i3.label",
+            "bin": "c8ch7.s.u7.sort.bin.myth",
+            "why": "c8ch7.s.u7.sort.i3.why",
+            "tricky": true
+          },
+          {
+            "label": "c8ch7.s.u7.sort.i4.label",
+            "bin": "c8ch7.s.u7.sort.bin.myth",
+            "why": "c8ch7.s.u7.sort.i4.why",
+            "tricky": true
+          },
+          {
+            "label": "c8ch7.s.u7.sort.i5.label",
+            "bin": "c8ch7.s.u7.sort.bin.myth",
+            "why": "c8ch7.s.u7.sort.i5.why"
+          },
+          {
+            "label": "c8ch7.s.u7.sort.i6.label",
+            "bin": "c8ch7.s.u7.sort.bin.myth",
+            "why": "c8ch7.s.u7.sort.i6.why",
+            "tricky": true
+          },
+          {
+            "label": "c8ch7.s.u7.sort.i7.label",
+            "bin": "c8ch7.s.u7.sort.bin.fact",
+            "why": "c8ch7.s.u7.sort.i7.why"
+          },
+          {
+            "label": "c8ch7.s.u7.sort.i8.label",
+            "bin": "c8ch7.s.u7.sort.bin.fact",
+            "why": "c8ch7.s.u7.sort.i8.why"
+          },
+          {
+            "label": "c8ch7.s.u7.sort.i9.label",
+            "bin": "c8ch7.s.u7.sort.bin.fact",
+            "why": "c8ch7.s.u7.sort.i9.why"
+          },
+          {
+            "label": "c8ch7.s.u7.sort.i10.label",
+            "bin": "c8ch7.s.u7.sort.bin.fact",
+            "why": "c8ch7.s.u7.sort.i10.why"
+          },
+          {
+            "label": "c8ch7.s.u7.sort.i11.label",
+            "bin": "c8ch7.s.u7.sort.bin.fact",
+            "why": "c8ch7.s.u7.sort.i11.why"
+          },
+          {
+            "label": "c8ch7.s.u7.sort.i12.label",
+            "bin": "c8ch7.s.u7.sort.bin.fact",
+            "why": "c8ch7.s.u7.sort.i12.why"
+          },
+          {
+            "label": "c8ch7.s.u7.sort.i13.label",
+            "bin": "c8ch7.s.u7.sort.bin.fact",
+            "why": "c8ch7.s.u7.sort.i13.why"
+          }
+        ]
+      },
+      "followUps": [
+        {
+          "question": "c8ch7.ask.c8ch7-u7-sort-7.where.q",
+          "answer": "c8ch7.ask.c8ch7-u7-sort-7.where.a"
+        }
+      ]
+    },
+    {
+      "id": "c8ch7-u7-quiz-8",
+      "type": "quiz",
+      "section": "s.u7",
+      "title": "c8ch7.a.c8ch7-u7-quiz-8.title",
+      "minutes": 6,
+      "sourceRef": {
+        "page": 38,
+        "label": "Exercise 7"
+      },
+      "breaks": [
+        "junk-food-is-a-meal",
+        "height-is-only-food",
+        "drugs-bring-relief",
+        "menstruation-is-illness",
+        "period-myths-are-true",
+        "early-marriage-is-fine"
+      ],
+      "config": {
+        "questions": [
+          {
+            "prompt": "c8ch7.s.u7.quiz.q0.prompt",
+            "options": [
+              {
+                "text": "c8ch7.s.u7.quiz.q0.o0",
+                "correct": true,
+                "feedback": "c8ch7.s.u7.quiz.q0.f0"
+              },
+              {
+                "text": "c8ch7.s.u7.quiz.q0.o1",
+                "correct": false,
+                "feedback": "c8ch7.s.u7.quiz.q0.f1",
+                "misconception": "junk-food-is-a-meal"
+              },
+              {
+                "text": "c8ch7.s.u7.quiz.q0.o2",
+                "correct": false,
+                "feedback": "c8ch7.s.u7.quiz.q0.f2",
+                "misconception": "junk-food-is-a-meal"
+              }
+            ],
+            "group": "c8ch7.part.choose"
+          },
+          {
+            "prompt": "c8ch7.s.u7.quiz.q1.prompt",
+            "options": [
+              {
+                "text": "c8ch7.s.u7.quiz.q1.o0",
+                "correct": true,
+                "feedback": "c8ch7.s.u7.quiz.q1.f0"
+              },
+              {
+                "text": "c8ch7.s.u7.quiz.q1.o1",
+                "correct": false,
+                "feedback": "c8ch7.s.u7.quiz.q1.f1",
+                "misconception": "height-is-only-food"
+              },
+              {
+                "text": "c8ch7.s.u7.quiz.q1.o2",
+                "correct": false,
+                "feedback": "c8ch7.s.u7.quiz.q1.f2",
+                "misconception": "junk-food-is-a-meal"
+              }
+            ],
+            "group": "c8ch7.part.choose"
+          },
+          {
+            "prompt": "c8ch7.s.u7.quiz.q2.prompt",
+            "options": [
+              {
+                "text": "c8ch7.s.u7.quiz.q2.o0",
+                "correct": true,
+                "feedback": "c8ch7.s.u7.quiz.q2.f0"
+              },
+              {
+                "text": "c8ch7.s.u7.quiz.q2.o1",
+                "correct": false,
+                "feedback": "c8ch7.s.u7.quiz.q2.f1",
+                "misconception": "drugs-bring-relief"
+              },
+              {
+                "text": "c8ch7.s.u7.quiz.q2.o2",
+                "correct": false,
+                "feedback": "c8ch7.s.u7.quiz.q2.f2",
+                "misconception": "drugs-bring-relief"
+              }
+            ],
+            "askWhy": true,
+            "why": "c8ch7.s.u7.quiz.q2.why",
+            "group": "c8ch7.part.choose"
+          },
+          {
+            "prompt": "c8ch7.s.u7.quiz.q3.prompt",
+            "options": [
+              {
+                "text": "c8ch7.s.u7.quiz.q3.o0",
+                "correct": true,
+                "feedback": "c8ch7.s.u7.quiz.q3.f0"
+              },
+              {
+                "text": "c8ch7.s.u7.quiz.q3.o1",
+                "correct": false,
+                "feedback": "c8ch7.s.u7.quiz.q3.f1",
+                "misconception": "menstruation-is-illness"
+              },
+              {
+                "text": "c8ch7.s.u7.quiz.q3.o2",
+                "correct": false,
+                "feedback": "c8ch7.s.u7.quiz.q3.f2",
+                "misconception": "period-myths-are-true"
+              }
+            ],
+            "group": "c8ch7.part.choose"
+          },
+          {
+            "prompt": "c8ch7.s.u7.quiz.q4.prompt",
+            "options": [
+              {
+                "text": "c8ch7.s.u7.quiz.q4.o0",
+                "correct": true,
+                "feedback": "c8ch7.s.u7.quiz.q4.f0"
+              },
+              {
+                "text": "c8ch7.s.u7.quiz.q4.o1",
+                "correct": false,
+                "feedback": "c8ch7.s.u7.quiz.q4.f1",
+                "misconception": "early-marriage-is-fine"
+              },
+              {
+                "text": "c8ch7.s.u7.quiz.q4.o2",
+                "correct": false,
+                "feedback": "c8ch7.s.u7.quiz.q4.f2",
+                "misconception": "early-marriage-is-fine"
+              }
+            ],
+            "askWhy": true,
+            "why": "c8ch7.s.u7.quiz.q4.why",
+            "group": "c8ch7.part.choose"
+          },
+          {
+            "prompt": "c8ch7.s.u7.more.q0.prompt",
+            "answer": "c8ch7.s.u7.more.q0.answer",
+            "why": "c8ch7.s.u7.more.q0.why",
+            "group": "c8ch7.part.recall"
+          },
+          {
+            "prompt": "c8ch7.s.u7.more.q1.prompt",
+            "answer": "c8ch7.s.u7.more.q1.answer",
+            "why": "c8ch7.s.u7.more.q1.why",
+            "group": "c8ch7.part.recall"
+          },
+          {
+            "prompt": "c8ch7.s.u7.more.q2.prompt",
+            "answer": "c8ch7.s.u7.more.q2.answer",
+            "why": "c8ch7.s.u7.more.q2.why",
+            "group": "c8ch7.part.recall"
+          }
+        ],
+        "shuffleOptions": true,
+        "shuffleQuestions": true
+      }
+    },
+    {
+      "id": "c8ch7-make",
+      "type": "makeYourOwn",
+      "section": "s.u7",
+      "title": "c8ch7.a.c8ch7-make.title",
+      "minutes": 10,
+      "sourceRef": {
+        "page": 36,
+        "section": "7.9"
+      },
+      "config": {
+        "tasks": [
+          {
+            "kind": "riddle",
+            "prompt": "c8ch7.make.t0.prompt",
+            "example": "c8ch7.make.t0.example",
+            "checklist": [
+              "c8ch7.make.t0.c0",
+              "c8ch7.make.t0.c1",
+              "c8ch7.make.t0.c2"
+            ]
+          },
+          {
+            "kind": "question",
+            "prompt": "c8ch7.make.t1.prompt",
+            "example": "c8ch7.make.t1.example",
+            "checklist": [
+              "c8ch7.make.t1.c0",
+              "c8ch7.make.t1.c1",
+              "c8ch7.make.t1.c2"
+            ]
+          },
+          {
+            "kind": "explain",
+            "prompt": "c8ch7.make.t2.prompt",
+            "checklist": [
+              "c8ch7.make.t2.c0",
+              "c8ch7.make.t2.c1",
+              "c8ch7.make.t2.c2"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "paths": [
+    {
+      "id": "guided",
+      "title": "c8ch7.path.guided.title",
+      "blurb": "c8ch7.path.guided.blurb",
+      "artifacts": [
+        "c8ch7-u1-read-1",
+        "c8ch7-u1-quiz-2",
+        "c8ch7-u2-read-1",
+        "c8ch7-u2-do-2",
+        "c8ch7-u2-read-3",
+        "c8ch7-u2-calc-4",
+        "c8ch7-u2-do-5",
+        "c8ch7-u2-quiz-6",
+        "c8ch7-u3-read-1",
+        "c8ch7-u3-read-2",
+        "c8ch7-u3-sort-3",
+        "c8ch7-u3-quiz-4",
+        "c8ch7-u4-read-1",
+        "c8ch7-u4-read-2",
+        "c8ch7-u4-draw-3",
+        "c8ch7-u4-sort-4",
+        "c8ch7-u4-do-5",
+        "c8ch7-u4-quiz-6",
+        "c8ch7-riddles",
+        "c8ch7-u5-read-1",
+        "c8ch7-u5-sort-2",
+        "c8ch7-u5-quiz-3",
+        "c8ch7-u6-read-1",
+        "c8ch7-u6-sort-2",
+        "c8ch7-u6-quiz-3",
+        "c8ch7-u7-read-1",
+        "c8ch7-u7-do-2",
+        "c8ch7-u7-challenge-3",
+        "c8ch7-u7-read-4",
+        "c8ch7-u7-do-5",
+        "c8ch7-u7-read-6",
+        "c8ch7-u7-sort-7",
+        "c8ch7-u7-quiz-8",
+        "c8ch7-make"
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "id": "adolescence",
+      "definition": "c8ch7.gloss.adolescence",
+      "seeAlso": [
+        "puberty"
+      ]
+    },
+    {
+      "id": "puberty",
+      "definition": "c8ch7.gloss.puberty",
+      "seeAlso": [
+        "adolescence"
+      ]
+    },
+    {
+      "id": "larynx",
+      "definition": "c8ch7.gloss.larynx",
+      "seeAlso": [
+        "adams-apple"
+      ]
+    },
+    {
+      "id": "adams-apple",
+      "definition": "c8ch7.gloss.adams-apple",
+      "seeAlso": [
+        "larynx"
+      ]
+    },
+    {
+      "id": "sebaceous-gland",
+      "definition": "c8ch7.gloss.sebaceous-gland"
+    },
+    {
+      "id": "secondary-sexual-characters",
+      "definition": "c8ch7.gloss.secondary-sexual-characters"
+    },
+    {
+      "id": "hormone",
+      "definition": "c8ch7.gloss.hormone",
+      "seeAlso": [
+        "endocrine-gland",
+        "target-site"
+      ]
+    },
+    {
+      "id": "endocrine-gland",
+      "definition": "c8ch7.gloss.endocrine-gland",
+      "seeAlso": [
+        "hormone"
+      ]
+    },
+    {
+      "id": "duct",
+      "definition": "c8ch7.gloss.duct",
+      "hard": false
+    },
+    {
+      "id": "target-site",
+      "definition": "c8ch7.gloss.target-site",
+      "seeAlso": [
+        "hormone"
+      ]
+    },
+    {
+      "id": "pituitary-gland",
+      "definition": "c8ch7.gloss.pituitary-gland",
+      "seeAlso": [
+        "endocrine-gland"
+      ]
+    },
+    {
+      "id": "testosterone",
+      "definition": "c8ch7.gloss.testosterone",
+      "seeAlso": [
+        "estrogen"
+      ]
+    },
+    {
+      "id": "estrogen",
+      "definition": "c8ch7.gloss.estrogen",
+      "seeAlso": [
+        "testosterone"
+      ]
+    },
+    {
+      "id": "thyroxine",
+      "definition": "c8ch7.gloss.thyroxine",
+      "seeAlso": [
+        "goitre"
+      ]
+    },
+    {
+      "id": "goitre",
+      "definition": "c8ch7.gloss.goitre",
+      "seeAlso": [
+        "thyroxine"
+      ]
+    },
+    {
+      "id": "insulin",
+      "definition": "c8ch7.gloss.insulin"
+    },
+    {
+      "id": "adrenalin",
+      "definition": "c8ch7.gloss.adrenalin"
+    },
+    {
+      "id": "metamorphosis",
+      "definition": "c8ch7.gloss.metamorphosis"
+    },
+    {
+      "id": "menstruation",
+      "definition": "c8ch7.gloss.menstruation",
+      "seeAlso": [
+        "menarche",
+        "menopause"
+      ]
+    },
+    {
+      "id": "menarche",
+      "definition": "c8ch7.gloss.menarche",
+      "seeAlso": [
+        "menstruation"
+      ]
+    },
+    {
+      "id": "menopause",
+      "definition": "c8ch7.gloss.menopause",
+      "seeAlso": [
+        "menstruation"
+      ]
+    },
+    {
+      "id": "chromosome",
+      "definition": "c8ch7.gloss.chromosome",
+      "seeAlso": [
+        "sex-chromosomes"
+      ]
+    },
+    {
+      "id": "sex-chromosomes",
+      "definition": "c8ch7.gloss.sex-chromosomes",
+      "seeAlso": [
+        "chromosome"
+      ]
+    },
+    {
+      "id": "zygote",
+      "definition": "c8ch7.gloss.zygote"
+    },
+    {
+      "id": "balanced-diet",
+      "definition": "c8ch7.gloss.balanced-diet"
+    },
+    {
+      "id": "addictive",
+      "definition": "c8ch7.gloss.addictive",
+      "hard": false
+    }
+  ]
+}

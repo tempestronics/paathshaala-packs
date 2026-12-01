@@ -1,0 +1,2649 @@
+{
+  "sections": [
+    {
+      "id": "s.u1",
+      "title": "c8ch1.s.u1.title",
+      "blurb": "c8ch1.s.u1.blurb",
+      "recap": [
+        {
+          "ask": "c8ch1.recap.u1.q1.ask",
+          "answer": "c8ch1.recap.u1.q1.answer",
+          "listenFor": "c8ch1.recap.u1.q1.listenFor",
+          "sourceRef": {
+            "page": 14,
+            "label": "Exercise 3"
+          }
+        },
+        {
+          "ask": "c8ch1.recap.u1.q2.ask",
+          "answer": "c8ch1.recap.u1.q2.answer",
+          "listenFor": "c8ch1.recap.u1.q2.listenFor",
+          "sourceRef": {
+            "page": 2,
+            "section": "1.2"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s.u2",
+      "title": "c8ch1.s.u2.title",
+      "blurb": "c8ch1.s.u2.blurb",
+      "memoryAid": {
+        "technique": "acrostic",
+        "word": "PSMIWHS",
+        "sentence": "c8ch1.aid.u2.sentence",
+        "meaning": "c8ch1.aid.u2.meaning",
+        "letters": [
+          {
+            "letter": "P",
+            "property": "c8ch1.aid.u2.P0.property",
+            "cue": "c8ch1.aid.u2.P0.cue",
+            "note": "c8ch1.aid.u2.P0.note"
+          },
+          {
+            "letter": "S",
+            "property": "c8ch1.aid.u2.S1.property",
+            "cue": "c8ch1.aid.u2.S1.cue",
+            "note": "c8ch1.aid.u2.S1.note"
+          },
+          {
+            "letter": "M",
+            "property": "c8ch1.aid.u2.M2.property",
+            "cue": "c8ch1.aid.u2.M2.cue",
+            "note": "c8ch1.aid.u2.M2.note"
+          },
+          {
+            "letter": "I",
+            "property": "c8ch1.aid.u2.I3.property",
+            "cue": "c8ch1.aid.u2.I3.cue",
+            "note": "c8ch1.aid.u2.I3.note"
+          },
+          {
+            "letter": "W",
+            "property": "c8ch1.aid.u2.W4.property",
+            "cue": "c8ch1.aid.u2.W4.cue",
+            "note": "c8ch1.aid.u2.W4.note"
+          },
+          {
+            "letter": "H",
+            "property": "c8ch1.aid.u2.H5.property",
+            "cue": "c8ch1.aid.u2.H5.cue",
+            "note": "c8ch1.aid.u2.H5.note"
+          },
+          {
+            "letter": "S",
+            "property": "c8ch1.aid.u2.S6.property",
+            "cue": "c8ch1.aid.u2.S6.cue",
+            "note": "c8ch1.aid.u2.S6.note"
+          }
+        ]
+      },
+      "recap": [
+        {
+          "ask": "c8ch1.recap.u2.q1.ask",
+          "answer": "c8ch1.recap.u2.q1.answer",
+          "listenFor": "c8ch1.recap.u2.q1.listenFor",
+          "sourceRef": {
+            "page": 14,
+            "label": "Exercise 4 (a)"
+          }
+        },
+        {
+          "ask": "c8ch1.recap.u2.q2.ask",
+          "answer": "c8ch1.recap.u2.q2.answer",
+          "sourceRef": {
+            "page": 13,
+            "label": "Exercise 1 (b)"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s.u3",
+      "title": "c8ch1.s.u3.title",
+      "blurb": "c8ch1.s.u3.blurb",
+      "recap": [
+        {
+          "ask": "c8ch1.recap.u3.q1.ask",
+          "answer": "c8ch1.recap.u3.q1.answer",
+          "listenFor": "c8ch1.recap.u3.q1.listenFor",
+          "sourceRef": {
+            "page": 14,
+            "label": "Exercise 4 (b)"
+          }
+        },
+        {
+          "ask": "c8ch1.recap.u3.q2.ask",
+          "answer": "c8ch1.recap.u3.q2.answer",
+          "listenFor": "c8ch1.recap.u3.q2.listenFor",
+          "sourceRef": {
+            "page": 13,
+            "label": "Exercise 1 (c)"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s.u4",
+      "title": "c8ch1.s.u4.title",
+      "blurb": "c8ch1.s.u4.blurb",
+      "recap": [
+        {
+          "ask": "c8ch1.recap.u4.q1.ask",
+          "answer": "c8ch1.recap.u4.q1.answer",
+          "listenFor": "c8ch1.recap.u4.q1.listenFor",
+          "sourceRef": {
+            "page": 14,
+            "label": "Exercise 5"
+          }
+        },
+        {
+          "ask": "c8ch1.recap.u4.q2.ask",
+          "answer": "c8ch1.recap.u4.q2.answer",
+          "listenFor": "c8ch1.recap.u4.q2.listenFor",
+          "sourceRef": {
+            "page": 14,
+            "label": "Exercise 8"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s.u5",
+      "title": "c8ch1.s.u5.title",
+      "blurb": "c8ch1.s.u5.blurb",
+      "recap": [
+        {
+          "ask": "c8ch1.recap.u5.q1.ask",
+          "answer": "c8ch1.recap.u5.q1.answer",
+          "listenFor": "c8ch1.recap.u5.q1.listenFor",
+          "sourceRef": {
+            "page": 14,
+            "label": "Exercise 6"
+          }
+        },
+        {
+          "ask": "c8ch1.recap.u5.q2.ask",
+          "answer": "c8ch1.recap.u5.q2.answer",
+          "listenFor": "c8ch1.recap.u5.q2.listenFor",
+          "sourceRef": {
+            "page": 7,
+            "section": "1.6"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s.u6",
+      "title": "c8ch1.s.u6.title",
+      "blurb": "c8ch1.s.u6.blurb",
+      "recap": [
+        {
+          "ask": "c8ch1.recap.u6.q1.ask",
+          "answer": "c8ch1.recap.u6.q1.answer",
+          "listenFor": "c8ch1.recap.u6.q1.listenFor",
+          "sourceRef": {
+            "page": 14,
+            "label": "Exercise 9"
+          }
+        },
+        {
+          "ask": "c8ch1.recap.u6.q2.ask",
+          "answer": "c8ch1.recap.u6.q2.answer",
+          "listenFor": "c8ch1.recap.u6.q2.listenFor",
+          "sourceRef": {
+            "page": 14,
+            "label": "Exercise 4 (d)"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s.u7",
+      "title": "c8ch1.s.u7.title",
+      "blurb": "c8ch1.s.u7.blurb",
+      "recap": [
+        {
+          "ask": "c8ch1.recap.u7.q1.ask",
+          "answer": "c8ch1.recap.u7.q1.answer",
+          "listenFor": "c8ch1.recap.u7.q1.listenFor",
+          "sourceRef": {
+            "page": 14,
+            "label": "Exercise 10"
+          }
+        },
+        {
+          "ask": "c8ch1.recap.u7.q2.ask",
+          "answer": "c8ch1.recap.u7.q2.answer",
+          "listenFor": "c8ch1.recap.u7.q2.listenFor",
+          "sourceRef": {
+            "page": 11,
+            "section": "1.9"
+          }
+        }
+      ]
+    }
+  ],
+  "misconceptions": [
+    {
+      "id": "crop-is-any-plant",
+      "statement": "c8ch1.mis.crop-is-any-plant.statement",
+      "correction": "c8ch1.mis.crop-is-any-plant.correction"
+    },
+    {
+      "id": "crop-means-food",
+      "statement": "c8ch1.mis.crop-means-food.statement",
+      "correction": "c8ch1.mis.crop-means-food.correction"
+    },
+    {
+      "id": "rabi-is-rainy",
+      "statement": "c8ch1.mis.rabi-is-rainy.statement",
+      "correction": "c8ch1.mis.rabi-is-rainy.correction"
+    },
+    {
+      "id": "kharif-is-winter",
+      "statement": "c8ch1.mis.kharif-is-winter.statement",
+      "correction": "c8ch1.mis.kharif-is-winter.correction"
+    },
+    {
+      "id": "season-does-not-matter",
+      "statement": "c8ch1.mis.season-does-not-matter.statement",
+      "correction": "c8ch1.mis.season-does-not-matter.correction"
+    },
+    {
+      "id": "more-water-always-better",
+      "statement": "c8ch1.mis.more-water-always-better.statement",
+      "correction": "c8ch1.mis.more-water-always-better.correction"
+    },
+    {
+      "id": "tilling-buries-nutrients",
+      "statement": "c8ch1.mis.tilling-buries-nutrients.statement",
+      "correction": "c8ch1.mis.tilling-buries-nutrients.correction"
+    },
+    {
+      "id": "tilling-only-for-weeds",
+      "statement": "c8ch1.mis.tilling-only-for-weeds.statement",
+      "correction": "c8ch1.mis.tilling-only-for-weeds.correction"
+    },
+    {
+      "id": "roots-need-no-air",
+      "statement": "c8ch1.mis.roots-need-no-air.statement",
+      "correction": "c8ch1.mis.roots-need-no-air.correction"
+    },
+    {
+      "id": "soil-life-harms",
+      "statement": "c8ch1.mis.soil-life-harms.statement",
+      "correction": "c8ch1.mis.soil-life-harms.correction"
+    },
+    {
+      "id": "floating-seeds-best",
+      "statement": "c8ch1.mis.floating-seeds-best.statement",
+      "correction": "c8ch1.mis.floating-seeds-best.correction"
+    },
+    {
+      "id": "any-seed-will-do",
+      "statement": "c8ch1.mis.any-seed-will-do.statement",
+      "correction": "c8ch1.mis.any-seed-will-do.correction"
+    },
+    {
+      "id": "closer-sowing-more-crop",
+      "statement": "c8ch1.mis.closer-sowing-more-crop.statement",
+      "correction": "c8ch1.mis.closer-sowing-more-crop.correction"
+    },
+    {
+      "id": "manure-and-fertiliser-same",
+      "statement": "c8ch1.mis.manure-and-fertiliser-same.statement",
+      "correction": "c8ch1.mis.manure-and-fertiliser-same.correction"
+    },
+    {
+      "id": "more-fertiliser-better",
+      "statement": "c8ch1.mis.more-fertiliser-better.statement",
+      "correction": "c8ch1.mis.more-fertiliser-better.correction"
+    },
+    {
+      "id": "fertiliser-adds-humus",
+      "statement": "c8ch1.mis.fertiliser-adds-humus.statement",
+      "correction": "c8ch1.mis.fertiliser-adds-humus.correction"
+    },
+    {
+      "id": "soil-never-runs-out",
+      "statement": "c8ch1.mis.soil-never-runs-out.statement",
+      "correction": "c8ch1.mis.soil-never-runs-out.correction"
+    },
+    {
+      "id": "rotation-is-only-variety",
+      "statement": "c8ch1.mis.rotation-is-only-variety.statement",
+      "correction": "c8ch1.mis.rotation-is-only-variety.correction"
+    },
+    {
+      "id": "legumes-use-nitrogen",
+      "statement": "c8ch1.mis.legumes-use-nitrogen.statement",
+      "correction": "c8ch1.mis.legumes-use-nitrogen.correction"
+    },
+    {
+      "id": "same-water-all-year",
+      "statement": "c8ch1.mis.same-water-all-year.statement",
+      "correction": "c8ch1.mis.same-water-all-year.correction"
+    },
+    {
+      "id": "sprinkler-is-drip",
+      "statement": "c8ch1.mis.sprinkler-is-drip.statement",
+      "correction": "c8ch1.mis.sprinkler-is-drip.correction"
+    },
+    {
+      "id": "flooding-is-best",
+      "statement": "c8ch1.mis.flooding-is-best.statement",
+      "correction": "c8ch1.mis.flooding-is-best.correction"
+    },
+    {
+      "id": "traditional-is-efficient",
+      "statement": "c8ch1.mis.traditional-is-efficient.statement",
+      "correction": "c8ch1.mis.traditional-is-efficient.correction"
+    },
+    {
+      "id": "weeds-are-harmless",
+      "statement": "c8ch1.mis.weeds-are-harmless.statement",
+      "correction": "c8ch1.mis.weeds-are-harmless.correction"
+    },
+    {
+      "id": "weed-after-flowering",
+      "statement": "c8ch1.mis.weed-after-flowering.statement",
+      "correction": "c8ch1.mis.weed-after-flowering.correction"
+    },
+    {
+      "id": "weedicide-is-safe",
+      "statement": "c8ch1.mis.weedicide-is-safe.statement",
+      "correction": "c8ch1.mis.weedicide-is-safe.correction"
+    },
+    {
+      "id": "stronger-spray-better",
+      "statement": "c8ch1.mis.stronger-spray-better.statement",
+      "correction": "c8ch1.mis.stronger-spray-better.correction"
+    },
+    {
+      "id": "threshing-is-cutting",
+      "statement": "c8ch1.mis.threshing-is-cutting.statement",
+      "correction": "c8ch1.mis.threshing-is-cutting.correction"
+    },
+    {
+      "id": "stubble-burning-harmless",
+      "statement": "c8ch1.mis.stubble-burning-harmless.statement",
+      "correction": "c8ch1.mis.stubble-burning-harmless.correction"
+    },
+    {
+      "id": "fresh-grain-stores-best",
+      "statement": "c8ch1.mis.fresh-grain-stores-best.statement",
+      "correction": "c8ch1.mis.fresh-grain-stores-best.correction"
+    },
+    {
+      "id": "drying-kills-grain",
+      "statement": "c8ch1.mis.drying-kills-grain.statement",
+      "correction": "c8ch1.mis.drying-kills-grain.correction"
+    },
+    {
+      "id": "pests-only-rotten",
+      "statement": "c8ch1.mis.pests-only-rotten.statement",
+      "correction": "c8ch1.mis.pests-only-rotten.correction"
+    },
+    {
+      "id": "honey-is-plant-food",
+      "statement": "c8ch1.mis.honey-is-plant-food.statement",
+      "correction": "c8ch1.mis.honey-is-plant-food.correction"
+    },
+    {
+      "id": "curd-not-animal",
+      "statement": "c8ch1.mis.curd-not-animal.statement",
+      "correction": "c8ch1.mis.curd-not-animal.correction"
+    },
+    {
+      "id": "food-only-plants",
+      "statement": "c8ch1.mis.food-only-plants.statement",
+      "correction": "c8ch1.mis.food-only-plants.correction"
+    }
+  ],
+  "artifacts": [
+    {
+      "id": "c8ch1-u1-read-1",
+      "type": "explainer",
+      "section": "s.u1",
+      "title": "c8ch1.a.u1-read-1.title",
+      "minutes": 3,
+      "sourceRef": {
+        "page": 1,
+        "section": "1.1"
+      },
+      "config": {
+        "text": "c8ch1.u1.read-1.text"
+      }
+    },
+    {
+      "id": "c8ch1-u1-read-2",
+      "type": "explainer",
+      "section": "s.u1",
+      "title": "c8ch1.a.u1-read-2.title",
+      "minutes": 3,
+      "sourceRef": {
+        "page": 2,
+        "section": "1.1"
+      },
+      "config": {
+        "text": "c8ch1.u1.read-2.text"
+      }
+    },
+    {
+      "id": "c8ch1-u1-sort-3",
+      "type": "sortBins",
+      "section": "s.u1",
+      "title": "c8ch1.a.u1-sort-3.title",
+      "blurb": "c8ch1.a.u1-sort-3.blurb",
+      "minutes": 8,
+      "sourceRef": {
+        "page": 2,
+        "section": "1.1"
+      },
+      "config": {
+        "bins": [
+          "c8ch1.u1.sort-3.bin.0",
+          "c8ch1.u1.sort-3.bin.1"
+        ],
+        "items": [
+          {
+            "label": "c8ch1.u1.sort-3.i0.label",
+            "bin": "c8ch1.u1.sort-3.bin.0",
+            "why": "c8ch1.u1.sort-3.i0.why"
+          },
+          {
+            "label": "c8ch1.u1.sort-3.i1.label",
+            "bin": "c8ch1.u1.sort-3.bin.0",
+            "why": "c8ch1.u1.sort-3.i1.why"
+          },
+          {
+            "label": "c8ch1.u1.sort-3.i2.label",
+            "bin": "c8ch1.u1.sort-3.bin.0",
+            "why": "c8ch1.u1.sort-3.i2.why"
+          },
+          {
+            "label": "c8ch1.u1.sort-3.i3.label",
+            "bin": "c8ch1.u1.sort-3.bin.0",
+            "why": "c8ch1.u1.sort-3.i3.why",
+            "tricky": true
+          },
+          {
+            "label": "c8ch1.u1.sort-3.i4.label",
+            "bin": "c8ch1.u1.sort-3.bin.0",
+            "why": "c8ch1.u1.sort-3.i4.why",
+            "tricky": true
+          },
+          {
+            "label": "c8ch1.u1.sort-3.i5.label",
+            "bin": "c8ch1.u1.sort-3.bin.1",
+            "why": "c8ch1.u1.sort-3.i5.why"
+          },
+          {
+            "label": "c8ch1.u1.sort-3.i6.label",
+            "bin": "c8ch1.u1.sort-3.bin.1",
+            "why": "c8ch1.u1.sort-3.i6.why"
+          },
+          {
+            "label": "c8ch1.u1.sort-3.i7.label",
+            "bin": "c8ch1.u1.sort-3.bin.1",
+            "why": "c8ch1.u1.sort-3.i7.why"
+          },
+          {
+            "label": "c8ch1.u1.sort-3.i8.label",
+            "bin": "c8ch1.u1.sort-3.bin.1",
+            "why": "c8ch1.u1.sort-3.i8.why"
+          },
+          {
+            "label": "c8ch1.u1.sort-3.i9.label",
+            "bin": "c8ch1.u1.sort-3.bin.1",
+            "why": "c8ch1.u1.sort-3.i9.why",
+            "tricky": true
+          },
+          {
+            "label": "c8ch1.u1.sort-3.i10.label",
+            "bin": "c8ch1.u1.sort-3.bin.0",
+            "why": "c8ch1.u1.sort-3.i10.why"
+          },
+          {
+            "label": "c8ch1.u1.sort-3.i11.label",
+            "bin": "c8ch1.u1.sort-3.bin.1",
+            "why": "c8ch1.u1.sort-3.i11.why"
+          },
+          {
+            "label": "c8ch1.u1.sort-3.i12.label",
+            "bin": "c8ch1.u1.sort-3.bin.0",
+            "why": "c8ch1.u1.sort-3.i12.why",
+            "tricky": true
+          },
+          {
+            "label": "c8ch1.u1.sort-3.i13.label",
+            "bin": "c8ch1.u1.sort-3.bin.1",
+            "why": "c8ch1.u1.sort-3.i13.why"
+          }
+        ]
+      },
+      "followUps": [
+        {
+          "question": "c8ch1.ask.u1-sort-3.summer.q",
+          "answer": "c8ch1.ask.u1-sort-3.summer.a"
+        }
+      ]
+    },
+    {
+      "id": "c8ch1-u1-quiz-4",
+      "type": "quiz",
+      "section": "s.u1",
+      "title": "c8ch1.a.u1-quiz-4.title",
+      "minutes": 6,
+      "sourceRef": {
+        "page": 14,
+        "label": "Exercises 2, 3 and 7"
+      },
+      "breaks": [
+        "crop-is-any-plant",
+        "crop-means-food",
+        "rabi-is-rainy",
+        "kharif-is-winter",
+        "more-water-always-better",
+        "season-does-not-matter"
+      ],
+      "config": {
+        "questions": [
+          {
+            "prompt": "c8ch1.u1.quiz.q0.prompt",
+            "options": [
+              {
+                "text": "c8ch1.u1.quiz.q0.o0",
+                "correct": true,
+                "feedback": "c8ch1.u1.quiz.q0.f0"
+              },
+              {
+                "text": "c8ch1.u1.quiz.q0.o1",
+                "correct": false,
+                "feedback": "c8ch1.u1.quiz.q0.f1",
+                "misconception": "crop-is-any-plant"
+              },
+              {
+                "text": "c8ch1.u1.quiz.q0.o2",
+                "correct": false,
+                "feedback": "c8ch1.u1.quiz.q0.f2",
+                "misconception": "crop-means-food"
+              }
+            ],
+            "group": "c8ch1.part.choose"
+          },
+          {
+            "prompt": "c8ch1.u1.quiz.q1.prompt",
+            "options": [
+              {
+                "text": "c8ch1.u1.quiz.q1.o0",
+                "correct": true,
+                "feedback": "c8ch1.u1.quiz.q1.f0"
+              },
+              {
+                "text": "c8ch1.u1.quiz.q1.o1",
+                "correct": false,
+                "feedback": "c8ch1.u1.quiz.q1.f1",
+                "misconception": "rabi-is-rainy"
+              },
+              {
+                "text": "c8ch1.u1.quiz.q1.o2",
+                "correct": false,
+                "feedback": "c8ch1.u1.quiz.q1.f2",
+                "misconception": "rabi-is-rainy"
+              },
+              {
+                "text": "c8ch1.u1.quiz.q1.o3",
+                "correct": false,
+                "feedback": "c8ch1.u1.quiz.q1.f3",
+                "misconception": "kharif-is-winter"
+              }
+            ],
+            "group": "c8ch1.part.choose"
+          },
+          {
+            "prompt": "c8ch1.u1.quiz.q2.prompt",
+            "options": [
+              {
+                "text": "c8ch1.u1.quiz.q2.o0",
+                "correct": true,
+                "feedback": "c8ch1.u1.quiz.q2.f0"
+              },
+              {
+                "text": "c8ch1.u1.quiz.q2.o1",
+                "correct": false,
+                "feedback": "c8ch1.u1.quiz.q2.f1",
+                "misconception": "more-water-always-better"
+              },
+              {
+                "text": "c8ch1.u1.quiz.q2.o2",
+                "correct": false,
+                "feedback": "c8ch1.u1.quiz.q2.f2",
+                "misconception": "season-does-not-matter"
+              }
+            ],
+            "askWhy": true,
+            "why": "c8ch1.u1.quiz.q2.why",
+            "group": "c8ch1.part.choose"
+          },
+          {
+            "prompt": "c8ch1.u1.more.q0.prompt",
+            "answer": "c8ch1.u1.more.q0.answer",
+            "why": "c8ch1.u1.more.q0.why",
+            "group": "c8ch1.part.recall"
+          },
+          {
+            "prompt": "c8ch1.u1.more.q1.prompt",
+            "answer": "c8ch1.u1.more.q1.answer",
+            "why": "c8ch1.u1.more.q1.why",
+            "group": "c8ch1.part.recall"
+          }
+        ]
+      }
+    },
+    {
+      "id": "c8ch1-u2-read-1",
+      "type": "explainer",
+      "section": "s.u2",
+      "title": "c8ch1.a.u2-read-1.title",
+      "minutes": 4,
+      "sourceRef": {
+        "page": 2,
+        "section": "1.3"
+      },
+      "config": {
+        "text": "c8ch1.u2.read-1.text"
+      }
+    },
+    {
+      "id": "c8ch1-u2-read-2",
+      "type": "explainer",
+      "section": "s.u2",
+      "title": "c8ch1.a.u2-read-2.title",
+      "minutes": 4,
+      "sourceRef": {
+        "page": 3,
+        "section": "1.3"
+      },
+      "config": {
+        "text": "c8ch1.u2.read-2.text"
+      },
+      "followUps": [
+        {
+          "question": "c8ch1.ask.u2-read-2.drysoil.q",
+          "answer": "c8ch1.ask.u2-read-2.drysoil.a"
+        }
+      ]
+    },
+    {
+      "id": "c8ch1-u2-draw-3",
+      "type": "drawAlong",
+      "section": "s.u2",
+      "title": "c8ch1.a.u2-draw-3.title",
+      "blurb": "c8ch1.a.u2-draw-3.blurb",
+      "minutes": 10,
+      "sourceRef": {
+        "page": 3,
+        "section": "1.3",
+        "label": "Fig. 1.1 (a)"
+      },
+      "config": {
+        "caption": "c8ch1.u2.plough.caption",
+        "ratio": 2.0,
+        "viewBox": "0 0 1000 500",
+        "steps": [
+          {
+            "id": "soil",
+            "label": "c8ch1.u2.plough.soil.label",
+            "instruction": "c8ch1.u2.plough.soil.do",
+            "does": "c8ch1.u2.plough.soil.does",
+            "shapes": [
+              {
+                "kind": "rect",
+                "x": 0,
+                "y": 410,
+                "w": 1000,
+                "h": 60,
+                "tone": "muted",
+                "filled": true
+              }
+            ]
+          },
+          {
+            "id": "shaft",
+            "label": "c8ch1.u2.plough.shaft.label",
+            "instruction": "c8ch1.u2.plough.shaft.do",
+            "does": "c8ch1.u2.plough.shaft.does",
+            "shapes": [
+              {
+                "kind": "path",
+                "d": "M 170 110 L 200 95 L 475 395 L 445 410 Z",
+                "tone": "accent1",
+                "filled": true
+              }
+            ]
+          },
+          {
+            "id": "share",
+            "label": "c8ch1.u2.plough.share.label",
+            "instruction": "c8ch1.u2.plough.share.do",
+            "does": "c8ch1.u2.plough.share.does",
+            "shapes": [
+              {
+                "kind": "path",
+                "d": "M 440 395 L 590 440 L 470 440 Z",
+                "tone": "accent3",
+                "filled": true
+              }
+            ]
+          },
+          {
+            "id": "handle",
+            "label": "c8ch1.u2.plough.handle.label",
+            "instruction": "c8ch1.u2.plough.handle.do",
+            "does": "c8ch1.u2.plough.handle.does",
+            "shapes": [
+              {
+                "kind": "line",
+                "x": 110,
+                "y": 70,
+                "w": 85,
+                "h": 40,
+                "tone": "outline",
+                "strokeWidth": 3.0
+              },
+              {
+                "kind": "line",
+                "x": 110,
+                "y": 70,
+                "w": -25,
+                "h": 25,
+                "tone": "outline",
+                "strokeWidth": 3.0
+              }
+            ]
+          },
+          {
+            "id": "beam",
+            "label": "c8ch1.u2.plough.beam.label",
+            "instruction": "c8ch1.u2.plough.beam.do",
+            "does": "c8ch1.u2.plough.beam.does",
+            "shapes": [
+              {
+                "kind": "line",
+                "x": 340,
+                "y": 280,
+                "w": 560,
+                "h": -100,
+                "tone": "outline",
+                "strokeWidth": 3.0
+              },
+              {
+                "kind": "line",
+                "x": 900,
+                "y": 130,
+                "w": 0,
+                "h": 100,
+                "tone": "outline",
+                "strokeWidth": 3.0
+              }
+            ]
+          }
+        ]
+      },
+      "followUps": [
+        {
+          "question": "c8ch1.ask.u2-draw-3.iron.q",
+          "answer": "c8ch1.ask.u2-draw-3.iron.a"
+        }
+      ]
+    },
+    {
+      "id": "c8ch1-u2-sort-4",
+      "type": "sortBins",
+      "section": "s.u2",
+      "title": "c8ch1.a.u2-sort-4.title",
+      "blurb": "c8ch1.a.u2-sort-4.blurb",
+      "minutes": 8,
+      "sourceRef": {
+        "page": 3,
+        "section": "1.3",
+        "label": "Fig. 1.1"
+      },
+      "config": {
+        "bins": [
+          "c8ch1.u2.sort-4.bin.0",
+          "c8ch1.u2.sort-4.bin.1",
+          "c8ch1.u2.sort-4.bin.2",
+          "c8ch1.u2.sort-4.bin.3"
+        ],
+        "items": [
+          {
+            "label": "c8ch1.u2.sort-4.i0.label",
+            "bin": "c8ch1.u2.sort-4.bin.0",
+            "why": "c8ch1.u2.sort-4.i0.why"
+          },
+          {
+            "label": "c8ch1.u2.sort-4.i1.label",
+            "bin": "c8ch1.u2.sort-4.bin.0",
+            "why": "c8ch1.u2.sort-4.i1.why"
+          },
+          {
+            "label": "c8ch1.u2.sort-4.i2.label",
+            "bin": "c8ch1.u2.sort-4.bin.0",
+            "why": "c8ch1.u2.sort-4.i2.why"
+          },
+          {
+            "label": "c8ch1.u2.sort-4.i3.label",
+            "bin": "c8ch1.u2.sort-4.bin.0",
+            "why": "c8ch1.u2.sort-4.i3.why",
+            "tricky": true
+          },
+          {
+            "label": "c8ch1.u2.sort-4.i4.label",
+            "bin": "c8ch1.u2.sort-4.bin.1",
+            "why": "c8ch1.u2.sort-4.i4.why"
+          },
+          {
+            "label": "c8ch1.u2.sort-4.i5.label",
+            "bin": "c8ch1.u2.sort-4.bin.1",
+            "why": "c8ch1.u2.sort-4.i5.why",
+            "tricky": true
+          },
+          {
+            "label": "c8ch1.u2.sort-4.i6.label",
+            "bin": "c8ch1.u2.sort-4.bin.2",
+            "why": "c8ch1.u2.sort-4.i6.why"
+          },
+          {
+            "label": "c8ch1.u2.sort-4.i7.label",
+            "bin": "c8ch1.u2.sort-4.bin.2",
+            "why": "c8ch1.u2.sort-4.i7.why"
+          },
+          {
+            "label": "c8ch1.u2.sort-4.i8.label",
+            "bin": "c8ch1.u2.sort-4.bin.3",
+            "why": "c8ch1.u2.sort-4.i8.why"
+          },
+          {
+            "label": "c8ch1.u2.sort-4.i9.label",
+            "bin": "c8ch1.u2.sort-4.bin.3",
+            "why": "c8ch1.u2.sort-4.i9.why",
+            "tricky": true
+          },
+          {
+            "label": "c8ch1.u2.sort-4.i10.label",
+            "bin": "c8ch1.u2.sort-4.bin.3",
+            "why": "c8ch1.u2.sort-4.i10.why"
+          }
+        ]
+      }
+    },
+    {
+      "id": "c8ch1-u2-quiz-5",
+      "type": "quiz",
+      "section": "s.u2",
+      "title": "c8ch1.a.u2-quiz-5.title",
+      "minutes": 6,
+      "sourceRef": {
+        "page": 2,
+        "section": "1.3"
+      },
+      "breaks": [
+        "tilling-buries-nutrients",
+        "tilling-only-for-weeds",
+        "roots-need-no-air",
+        "soil-life-harms"
+      ],
+      "config": {
+        "questions": [
+          {
+            "prompt": "c8ch1.u2.quiz.q0.prompt",
+            "options": [
+              {
+                "text": "c8ch1.u2.quiz.q0.o0",
+                "correct": true,
+                "feedback": "c8ch1.u2.quiz.q0.f0"
+              },
+              {
+                "text": "c8ch1.u2.quiz.q0.o1",
+                "correct": false,
+                "feedback": "c8ch1.u2.quiz.q0.f1",
+                "misconception": "tilling-buries-nutrients"
+              },
+              {
+                "text": "c8ch1.u2.quiz.q0.o2",
+                "correct": false,
+                "feedback": "c8ch1.u2.quiz.q0.f2",
+                "misconception": "tilling-only-for-weeds"
+              }
+            ],
+            "askWhy": true,
+            "why": "c8ch1.u2.quiz.q0.why",
+            "group": "c8ch1.part.choose"
+          },
+          {
+            "prompt": "c8ch1.u2.quiz.q1.prompt",
+            "options": [
+              {
+                "text": "c8ch1.u2.quiz.q1.o0",
+                "correct": true,
+                "feedback": "c8ch1.u2.quiz.q1.f0"
+              },
+              {
+                "text": "c8ch1.u2.quiz.q1.o1",
+                "correct": false,
+                "feedback": "c8ch1.u2.quiz.q1.f1",
+                "misconception": "roots-need-no-air"
+              },
+              {
+                "text": "c8ch1.u2.quiz.q1.o2",
+                "correct": false,
+                "feedback": "c8ch1.u2.quiz.q1.f2",
+                "misconception": "soil-life-harms"
+              }
+            ],
+            "group": "c8ch1.part.choose"
+          },
+          {
+            "prompt": "c8ch1.u2.quiz.q2.prompt",
+            "options": [
+              {
+                "text": "c8ch1.u2.quiz.q2.o0",
+                "correct": true,
+                "feedback": "c8ch1.u2.quiz.q2.f0"
+              },
+              {
+                "text": "c8ch1.u2.quiz.q2.o1",
+                "correct": false,
+                "feedback": "c8ch1.u2.quiz.q2.f1",
+                "misconception": "soil-life-harms"
+              },
+              {
+                "text": "c8ch1.u2.quiz.q2.o2",
+                "correct": false,
+                "feedback": "c8ch1.u2.quiz.q2.f2",
+                "misconception": "soil-life-harms"
+              }
+            ],
+            "group": "c8ch1.part.choose"
+          },
+          {
+            "prompt": "c8ch1.u2.more.q0.prompt",
+            "answer": "c8ch1.u2.more.q0.answer",
+            "why": "c8ch1.u2.more.q0.why",
+            "group": "c8ch1.part.recall"
+          },
+          {
+            "prompt": "c8ch1.u2.more.q1.prompt",
+            "answer": "c8ch1.u2.more.q1.answer",
+            "why": "c8ch1.u2.more.q1.why",
+            "group": "c8ch1.part.recall"
+          }
+        ]
+      }
+    },
+    {
+      "id": "c8ch1-u3-do-1",
+      "type": "experiment",
+      "section": "s.u3",
+      "title": "c8ch1.a.u3-do-1.title",
+      "blurb": "c8ch1.a.u3-do-1.blurb",
+      "minutes": 10,
+      "sourceRef": {
+        "page": 4,
+        "section": "1.4",
+        "label": "Activity 1.1"
+      },
+      "wrap": {
+        "predict": {
+          "prompt": "c8ch1.u3.do-1.predict.prompt",
+          "options": [
+            "c8ch1.u3.do-1.predict.o0",
+            "c8ch1.u3.do-1.predict.o1",
+            "c8ch1.u3.do-1.predict.o2",
+            "c8ch1.u3.do-1.predict.o3"
+          ],
+          "correct": 1
+        },
+        "observe": "c8ch1.u3.do-1.observe",
+        "explain": "c8ch1.u3.do-1.explain"
+      },
+      "config": {
+        "equipment": [
+          "a beaker, a steel tumbler or a glass",
+          "water, to fill it halfway",
+          "a handful of wheat seeds (gram or moong also work)",
+          "a spoon to stir"
+        ],
+        "steps": "c8ch1.u3.do-1.steps",
+        "watchFor": "c8ch1.u3.do-1.watch",
+        "supervision": false,
+        "printable": true
+      },
+      "followUps": [
+        {
+          "question": "c8ch1.ask.u3-do-1.sinkers.q",
+          "answer": "c8ch1.ask.u3-do-1.sinkers.a"
+        }
+      ]
+    },
+    {
+      "id": "c8ch1-u3-read-2",
+      "type": "explainer",
+      "section": "s.u3",
+      "title": "c8ch1.a.u3-read-2.title",
+      "minutes": 4,
+      "sourceRef": {
+        "page": 5,
+        "section": "1.4"
+      },
+      "config": {
+        "text": "c8ch1.u3.read-2.text"
+      }
+    },
+    {
+      "id": "c8ch1-u3-sort-3",
+      "type": "sortBins",
+      "section": "s.u3",
+      "title": "c8ch1.a.u3-sort-3.title",
+      "blurb": "c8ch1.a.u3-sort-3.blurb",
+      "minutes": 7,
+      "sourceRef": {
+        "page": 5,
+        "section": "1.4",
+        "label": "Fig. 1.2"
+      },
+      "config": {
+        "bins": [
+          "c8ch1.u3.sort-3.bin.0",
+          "c8ch1.u3.sort-3.bin.1"
+        ],
+        "items": [
+          {
+            "label": "c8ch1.u3.sort-3.i0.label",
+            "bin": "c8ch1.u3.sort-3.bin.0",
+            "why": "c8ch1.u3.sort-3.i0.why"
+          },
+          {
+            "label": "c8ch1.u3.sort-3.i1.label",
+            "bin": "c8ch1.u3.sort-3.bin.0",
+            "why": "c8ch1.u3.sort-3.i1.why"
+          },
+          {
+            "label": "c8ch1.u3.sort-3.i2.label",
+            "bin": "c8ch1.u3.sort-3.bin.0",
+            "why": "c8ch1.u3.sort-3.i2.why",
+            "tricky": true
+          },
+          {
+            "label": "c8ch1.u3.sort-3.i3.label",
+            "bin": "c8ch1.u3.sort-3.bin.0",
+            "why": "c8ch1.u3.sort-3.i3.why"
+          },
+          {
+            "label": "c8ch1.u3.sort-3.i4.label",
+            "bin": "c8ch1.u3.sort-3.bin.1",
+            "why": "c8ch1.u3.sort-3.i4.why"
+          },
+          {
+            "label": "c8ch1.u3.sort-3.i5.label",
+            "bin": "c8ch1.u3.sort-3.bin.1",
+            "why": "c8ch1.u3.sort-3.i5.why"
+          },
+          {
+            "label": "c8ch1.u3.sort-3.i6.label",
+            "bin": "c8ch1.u3.sort-3.bin.1",
+            "why": "c8ch1.u3.sort-3.i6.why"
+          },
+          {
+            "label": "c8ch1.u3.sort-3.i7.label",
+            "bin": "c8ch1.u3.sort-3.bin.1",
+            "why": "c8ch1.u3.sort-3.i7.why"
+          },
+          {
+            "label": "c8ch1.u3.sort-3.i8.label",
+            "bin": "c8ch1.u3.sort-3.bin.1",
+            "why": "c8ch1.u3.sort-3.i8.why",
+            "tricky": true
+          },
+          {
+            "label": "c8ch1.u3.sort-3.i9.label",
+            "bin": "c8ch1.u3.sort-3.bin.1",
+            "why": "c8ch1.u3.sort-3.i9.why"
+          }
+        ]
+      }
+    },
+    {
+      "id": "c8ch1-u3-quiz-4",
+      "type": "quiz",
+      "section": "s.u3",
+      "title": "c8ch1.a.u3-quiz-4.title",
+      "minutes": 6,
+      "sourceRef": {
+        "page": 4,
+        "section": "1.4"
+      },
+      "breaks": [
+        "floating-seeds-best",
+        "any-seed-will-do",
+        "closer-sowing-more-crop",
+        "more-fertiliser-better"
+      ],
+      "config": {
+        "questions": [
+          {
+            "prompt": "c8ch1.u3.quiz.q0.prompt",
+            "options": [
+              {
+                "text": "c8ch1.u3.quiz.q0.o0",
+                "correct": true,
+                "feedback": "c8ch1.u3.quiz.q0.f0"
+              },
+              {
+                "text": "c8ch1.u3.quiz.q0.o1",
+                "correct": false,
+                "feedback": "c8ch1.u3.quiz.q0.f1",
+                "misconception": "floating-seeds-best"
+              },
+              {
+                "text": "c8ch1.u3.quiz.q0.o2",
+                "correct": false,
+                "feedback": "c8ch1.u3.quiz.q0.f2",
+                "misconception": "any-seed-will-do"
+              }
+            ],
+            "group": "c8ch1.part.choose"
+          },
+          {
+            "prompt": "c8ch1.u3.quiz.q1.prompt",
+            "options": [
+              {
+                "text": "c8ch1.u3.quiz.q1.o0",
+                "correct": true,
+                "feedback": "c8ch1.u3.quiz.q1.f0"
+              },
+              {
+                "text": "c8ch1.u3.quiz.q1.o1",
+                "correct": false,
+                "feedback": "c8ch1.u3.quiz.q1.f1",
+                "misconception": "closer-sowing-more-crop"
+              },
+              {
+                "text": "c8ch1.u3.quiz.q1.o2",
+                "correct": false,
+                "feedback": "c8ch1.u3.quiz.q1.f2",
+                "misconception": "more-fertiliser-better"
+              }
+            ],
+            "askWhy": true,
+            "why": "c8ch1.u3.quiz.q1.why",
+            "group": "c8ch1.part.choose"
+          },
+          {
+            "prompt": "c8ch1.u3.quiz.q2.prompt",
+            "options": [
+              {
+                "text": "c8ch1.u3.quiz.q2.o0",
+                "correct": true,
+                "feedback": "c8ch1.u3.quiz.q2.f0"
+              },
+              {
+                "text": "c8ch1.u3.quiz.q2.o1",
+                "correct": false,
+                "feedback": "c8ch1.u3.quiz.q2.f1",
+                "misconception": "closer-sowing-more-crop"
+              },
+              {
+                "text": "c8ch1.u3.quiz.q2.o2",
+                "correct": false,
+                "feedback": "c8ch1.u3.quiz.q2.f2",
+                "misconception": "any-seed-will-do"
+              }
+            ],
+            "group": "c8ch1.part.choose"
+          },
+          {
+            "prompt": "c8ch1.u3.more.q0.prompt",
+            "answer": "c8ch1.u3.more.q0.answer",
+            "why": "c8ch1.u3.more.q0.why",
+            "group": "c8ch1.part.recall"
+          },
+          {
+            "prompt": "c8ch1.u3.more.q1.prompt",
+            "answer": "c8ch1.u3.more.q1.answer",
+            "why": "c8ch1.u3.more.q1.why",
+            "group": "c8ch1.part.recall"
+          }
+        ]
+      }
+    },
+    {
+      "id": "c8ch1-u4-read-1",
+      "type": "explainer",
+      "section": "s.u4",
+      "title": "c8ch1.a.u4-read-1.title",
+      "minutes": 3,
+      "sourceRef": {
+        "page": 5,
+        "section": "1.5"
+      },
+      "config": {
+        "text": "c8ch1.u4.read-1.text"
+      }
+    },
+    {
+      "id": "c8ch1-u4-do-2",
+      "type": "experiment",
+      "section": "s.u4",
+      "title": "c8ch1.a.u4-do-2.title",
+      "blurb": "c8ch1.a.u4-do-2.blurb",
+      "minutes": 12,
+      "sourceRef": {
+        "page": 6,
+        "section": "1.5",
+        "label": "Activity 1.2"
+      },
+      "wrap": {
+        "predict": {
+          "prompt": "c8ch1.u4.do-2.predict.prompt",
+          "options": [
+            "c8ch1.u4.do-2.predict.o0",
+            "c8ch1.u4.do-2.predict.o1",
+            "c8ch1.u4.do-2.predict.o2",
+            "c8ch1.u4.do-2.predict.o3"
+          ],
+          "correct": 2
+        },
+        "observe": "c8ch1.u4.do-2.observe",
+        "explain": "c8ch1.u4.do-2.explain"
+      },
+      "config": {
+        "equipment": [
+          "three equal-sized seedlings of moong or gram (soak seeds for a day or two to sprout them)",
+          "three plastic glasses or old tumblers, marked A, B and C",
+          "soil, the same amount for each glass",
+          "a little dried cow dung manure",
+          "a pinch of urea",
+          "water"
+        ],
+        "steps": "c8ch1.u4.do-2.steps",
+        "watchFor": "c8ch1.u4.do-2.watch",
+        "supervision": true,
+        "printable": true
+      },
+      "followUps": [
+        {
+          "question": "c8ch1.ask.u4-do-2.winner.q",
+          "answer": "c8ch1.ask.u4-do-2.winner.a"
+        }
+      ]
+    },
+    {
+      "id": "c8ch1-u4-read-3",
+      "type": "explainer",
+      "section": "s.u4",
+      "title": "c8ch1.a.u4-read-3.title",
+      "minutes": 4,
+      "sourceRef": {
+        "page": 6,
+        "section": "1.5"
+      },
+      "config": {
+        "text": "c8ch1.u4.read-3.text"
+      },
+      "followUps": [
+        {
+          "question": "c8ch1.ask.u4-read-3.whyuse.q",
+          "answer": "c8ch1.ask.u4-read-3.whyuse.a"
+        }
+      ]
+    },
+    {
+      "id": "c8ch1-u4-sort-4",
+      "type": "sortBins",
+      "section": "s.u4",
+      "title": "c8ch1.a.u4-sort-4.title",
+      "blurb": "c8ch1.a.u4-sort-4.blurb",
+      "minutes": 9,
+      "sourceRef": {
+        "page": 7,
+        "section": "1.5",
+        "label": "Table 1.1"
+      },
+      "config": {
+        "bins": [
+          "c8ch1.u4.sort-4.bin.0",
+          "c8ch1.u4.sort-4.bin.1"
+        ],
+        "items": [
+          {
+            "label": "c8ch1.u4.sort-4.i0.label",
+            "bin": "c8ch1.u4.sort-4.bin.1",
+            "why": "c8ch1.u4.sort-4.i0.why"
+          },
+          {
+            "label": "c8ch1.u4.sort-4.i1.label",
+            "bin": "c8ch1.u4.sort-4.bin.0",
+            "why": "c8ch1.u4.sort-4.i1.why"
+          },
+          {
+            "label": "c8ch1.u4.sort-4.i2.label",
+            "bin": "c8ch1.u4.sort-4.bin.0",
+            "why": "c8ch1.u4.sort-4.i2.why"
+          },
+          {
+            "label": "c8ch1.u4.sort-4.i3.label",
+            "bin": "c8ch1.u4.sort-4.bin.1",
+            "why": "c8ch1.u4.sort-4.i3.why"
+          },
+          {
+            "label": "c8ch1.u4.sort-4.i4.label",
+            "bin": "c8ch1.u4.sort-4.bin.1",
+            "why": "c8ch1.u4.sort-4.i4.why"
+          },
+          {
+            "label": "c8ch1.u4.sort-4.i5.label",
+            "bin": "c8ch1.u4.sort-4.bin.0",
+            "why": "c8ch1.u4.sort-4.i5.why"
+          },
+          {
+            "label": "c8ch1.u4.sort-4.i6.label",
+            "bin": "c8ch1.u4.sort-4.bin.0",
+            "why": "c8ch1.u4.sort-4.i6.why"
+          },
+          {
+            "label": "c8ch1.u4.sort-4.i7.label",
+            "bin": "c8ch1.u4.sort-4.bin.1",
+            "why": "c8ch1.u4.sort-4.i7.why",
+            "tricky": true
+          },
+          {
+            "label": "c8ch1.u4.sort-4.i8.label",
+            "bin": "c8ch1.u4.sort-4.bin.0",
+            "why": "c8ch1.u4.sort-4.i8.why"
+          },
+          {
+            "label": "c8ch1.u4.sort-4.i9.label",
+            "bin": "c8ch1.u4.sort-4.bin.1",
+            "why": "c8ch1.u4.sort-4.i9.why"
+          },
+          {
+            "label": "c8ch1.u4.sort-4.i10.label",
+            "bin": "c8ch1.u4.sort-4.bin.1",
+            "why": "c8ch1.u4.sort-4.i10.why"
+          },
+          {
+            "label": "c8ch1.u4.sort-4.i11.label",
+            "bin": "c8ch1.u4.sort-4.bin.1",
+            "why": "c8ch1.u4.sort-4.i11.why"
+          },
+          {
+            "label": "c8ch1.u4.sort-4.i12.label",
+            "bin": "c8ch1.u4.sort-4.bin.1",
+            "why": "c8ch1.u4.sort-4.i12.why",
+            "tricky": true
+          },
+          {
+            "label": "c8ch1.u4.sort-4.i13.label",
+            "bin": "c8ch1.u4.sort-4.bin.0",
+            "why": "c8ch1.u4.sort-4.i13.why"
+          },
+          {
+            "label": "c8ch1.u4.sort-4.i14.label",
+            "bin": "c8ch1.u4.sort-4.bin.0",
+            "why": "c8ch1.u4.sort-4.i14.why",
+            "tricky": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "c8ch1-u4-quiz-5",
+      "type": "quiz",
+      "section": "s.u4",
+      "title": "c8ch1.a.u4-quiz-5.title",
+      "minutes": 7,
+      "sourceRef": {
+        "page": 14,
+        "label": "Exercises 5 and 8"
+      },
+      "breaks": [
+        "more-fertiliser-better",
+        "manure-and-fertiliser-same",
+        "soil-never-runs-out",
+        "fertiliser-adds-humus",
+        "rotation-is-only-variety",
+        "legumes-use-nitrogen"
+      ],
+      "config": {
+        "questions": [
+          {
+            "prompt": "c8ch1.u4.quiz.q0.prompt",
+            "options": [
+              {
+                "text": "c8ch1.u4.quiz.q0.o0",
+                "correct": true,
+                "feedback": "c8ch1.u4.quiz.q0.f0"
+              },
+              {
+                "text": "c8ch1.u4.quiz.q0.o1",
+                "correct": false,
+                "feedback": "c8ch1.u4.quiz.q0.f1",
+                "misconception": "more-fertiliser-better"
+              },
+              {
+                "text": "c8ch1.u4.quiz.q0.o2",
+                "correct": false,
+                "feedback": "c8ch1.u4.quiz.q0.f2",
+                "misconception": "manure-and-fertiliser-same"
+              }
+            ],
+            "askWhy": true,
+            "why": "c8ch1.u4.quiz.q0.why",
+            "group": "c8ch1.part.choose"
+          },
+          {
+            "prompt": "c8ch1.u4.quiz.q1.prompt",
+            "options": [
+              {
+                "text": "c8ch1.u4.quiz.q1.o0",
+                "correct": true,
+                "feedback": "c8ch1.u4.quiz.q1.f0"
+              },
+              {
+                "text": "c8ch1.u4.quiz.q1.o1",
+                "correct": false,
+                "feedback": "c8ch1.u4.quiz.q1.f1",
+                "misconception": "soil-never-runs-out"
+              },
+              {
+                "text": "c8ch1.u4.quiz.q1.o2",
+                "correct": false,
+                "feedback": "c8ch1.u4.quiz.q1.f2",
+                "misconception": "soil-never-runs-out"
+              }
+            ],
+            "group": "c8ch1.part.choose"
+          },
+          {
+            "prompt": "c8ch1.u4.quiz.q2.prompt",
+            "options": [
+              {
+                "text": "c8ch1.u4.quiz.q2.o0",
+                "correct": true,
+                "feedback": "c8ch1.u4.quiz.q2.f0"
+              },
+              {
+                "text": "c8ch1.u4.quiz.q2.o1",
+                "correct": false,
+                "feedback": "c8ch1.u4.quiz.q2.f1",
+                "misconception": "fertiliser-adds-humus"
+              },
+              {
+                "text": "c8ch1.u4.quiz.q2.o2",
+                "correct": false,
+                "feedback": "c8ch1.u4.quiz.q2.f2",
+                "misconception": "fertiliser-adds-humus"
+              },
+              {
+                "text": "c8ch1.u4.quiz.q2.o3",
+                "correct": false,
+                "feedback": "c8ch1.u4.quiz.q2.f3",
+                "misconception": "fertiliser-adds-humus"
+              }
+            ],
+            "group": "c8ch1.part.choose"
+          },
+          {
+            "prompt": "c8ch1.u4.quiz.q3.prompt",
+            "options": [
+              {
+                "text": "c8ch1.u4.quiz.q3.o0",
+                "correct": true,
+                "feedback": "c8ch1.u4.quiz.q3.f0"
+              },
+              {
+                "text": "c8ch1.u4.quiz.q3.o1",
+                "correct": false,
+                "feedback": "c8ch1.u4.quiz.q3.f1",
+                "misconception": "rotation-is-only-variety"
+              },
+              {
+                "text": "c8ch1.u4.quiz.q3.o2",
+                "correct": false,
+                "feedback": "c8ch1.u4.quiz.q3.f2",
+                "misconception": "legumes-use-nitrogen"
+              }
+            ],
+            "askWhy": true,
+            "why": "c8ch1.u4.quiz.q3.why",
+            "group": "c8ch1.part.choose"
+          },
+          {
+            "prompt": "c8ch1.u4.more.q0.prompt",
+            "answer": "c8ch1.u4.more.q0.answer",
+            "why": "c8ch1.u4.more.q0.why",
+            "group": "c8ch1.part.recall"
+          },
+          {
+            "prompt": "c8ch1.u4.more.q1.prompt",
+            "answer": "c8ch1.u4.more.q1.answer",
+            "why": "c8ch1.u4.more.q1.why",
+            "group": "c8ch1.part.recall"
+          }
+        ]
+      }
+    },
+    {
+      "id": "c8ch1-u5-read-1",
+      "type": "explainer",
+      "section": "s.u5",
+      "title": "c8ch1.a.u5-read-1.title",
+      "minutes": 3,
+      "sourceRef": {
+        "page": 7,
+        "section": "1.6"
+      },
+      "config": {
+        "text": "c8ch1.u5.read-1.text"
+      }
+    },
+    {
+      "id": "c8ch1-u5-read-2",
+      "type": "explainer",
+      "section": "s.u5",
+      "title": "c8ch1.a.u5-read-2.title",
+      "minutes": 4,
+      "sourceRef": {
+        "page": 8,
+        "section": "1.6"
+      },
+      "config": {
+        "text": "c8ch1.u5.read-2.text"
+      },
+      "followUps": [
+        {
+          "question": "c8ch1.ask.u5-read-2.whynotdrip.q",
+          "answer": "c8ch1.ask.u5-read-2.whynotdrip.a"
+        }
+      ]
+    },
+    {
+      "id": "c8ch1-u5-sort-3",
+      "type": "sortBins",
+      "section": "s.u5",
+      "title": "c8ch1.a.u5-sort-3.title",
+      "blurb": "c8ch1.a.u5-sort-3.blurb",
+      "minutes": 8,
+      "sourceRef": {
+        "page": 8,
+        "section": "1.6",
+        "label": "Figs. 1.4 and 1.5"
+      },
+      "config": {
+        "bins": [
+          "c8ch1.u5.sort-3.bin.0",
+          "c8ch1.u5.sort-3.bin.1",
+          "c8ch1.u5.sort-3.bin.2"
+        ],
+        "items": [
+          {
+            "label": "c8ch1.u5.sort-3.i0.label",
+            "bin": "c8ch1.u5.sort-3.bin.0",
+            "why": "c8ch1.u5.sort-3.i0.why"
+          },
+          {
+            "label": "c8ch1.u5.sort-3.i1.label",
+            "bin": "c8ch1.u5.sort-3.bin.0",
+            "why": "c8ch1.u5.sort-3.i1.why"
+          },
+          {
+            "label": "c8ch1.u5.sort-3.i2.label",
+            "bin": "c8ch1.u5.sort-3.bin.0",
+            "why": "c8ch1.u5.sort-3.i2.why"
+          },
+          {
+            "label": "c8ch1.u5.sort-3.i3.label",
+            "bin": "c8ch1.u5.sort-3.bin.0",
+            "why": "c8ch1.u5.sort-3.i3.why"
+          },
+          {
+            "label": "c8ch1.u5.sort-3.i4.label",
+            "bin": "c8ch1.u5.sort-3.bin.0",
+            "why": "c8ch1.u5.sort-3.i4.why"
+          },
+          {
+            "label": "c8ch1.u5.sort-3.i5.label",
+            "bin": "c8ch1.u5.sort-3.bin.0",
+            "why": "c8ch1.u5.sort-3.i5.why",
+            "tricky": true
+          },
+          {
+            "label": "c8ch1.u5.sort-3.i6.label",
+            "bin": "c8ch1.u5.sort-3.bin.1",
+            "why": "c8ch1.u5.sort-3.i6.why"
+          },
+          {
+            "label": "c8ch1.u5.sort-3.i7.label",
+            "bin": "c8ch1.u5.sort-3.bin.1",
+            "why": "c8ch1.u5.sort-3.i7.why",
+            "tricky": true
+          },
+          {
+            "label": "c8ch1.u5.sort-3.i8.label",
+            "bin": "c8ch1.u5.sort-3.bin.1",
+            "why": "c8ch1.u5.sort-3.i8.why"
+          },
+          {
+            "label": "c8ch1.u5.sort-3.i9.label",
+            "bin": "c8ch1.u5.sort-3.bin.2",
+            "why": "c8ch1.u5.sort-3.i9.why"
+          },
+          {
+            "label": "c8ch1.u5.sort-3.i10.label",
+            "bin": "c8ch1.u5.sort-3.bin.2",
+            "why": "c8ch1.u5.sort-3.i10.why"
+          },
+          {
+            "label": "c8ch1.u5.sort-3.i11.label",
+            "bin": "c8ch1.u5.sort-3.bin.2",
+            "why": "c8ch1.u5.sort-3.i11.why"
+          }
+        ]
+      }
+    },
+    {
+      "id": "c8ch1-u5-challenge-4",
+      "type": "challenge",
+      "section": "s.u5",
+      "title": "c8ch1.a.u5-challenge-4.title",
+      "blurb": "c8ch1.a.u5-challenge-4.blurb",
+      "minutes": 10,
+      "sourceRef": {
+        "page": 9,
+        "section": "1.6"
+      },
+      "config": {
+        "mode": "pick",
+        "goal": "c8ch1.chal.u5.goal",
+        "target": 10,
+        "unitLabel": "c8ch1.chal.u5.unit",
+        "lowerIsBetter": true,
+        "start": 20,
+        "justify": true,
+        "options": [
+          {
+            "id": "drip",
+            "label": "c8ch1.chal.u5.drip.label",
+            "effect": -8,
+            "because": "c8ch1.chal.u5.drip.because",
+            "wrongBecause": "c8ch1.chal.u5.drip.wrong"
+          },
+          {
+            "id": "cool",
+            "label": "c8ch1.chal.u5.cool.label",
+            "effect": -3,
+            "because": "c8ch1.chal.u5.cool.because",
+            "wrongBecause": "c8ch1.chal.u5.cool.wrong"
+          },
+          {
+            "id": "manure",
+            "label": "c8ch1.chal.u5.manure.label",
+            "effect": -2,
+            "because": "c8ch1.chal.u5.manure.because",
+            "wrongBecause": "c8ch1.chal.u5.manure.wrong"
+          },
+          {
+            "id": "weeds",
+            "label": "c8ch1.chal.u5.weeds.label",
+            "effect": -2,
+            "because": "c8ch1.chal.u5.weeds.because",
+            "wrongBecause": "c8ch1.chal.u5.weeds.wrong"
+          },
+          {
+            "id": "noon",
+            "label": "c8ch1.chal.u5.noon.label",
+            "effect": 3,
+            "because": "c8ch1.chal.u5.noon.because",
+            "wrongBecause": "c8ch1.chal.u5.noon.wrong"
+          }
+        ],
+        "debrief": "c8ch1.chal.u5.debrief"
+      },
+      "followUps": [
+        {
+          "question": "c8ch1.ask.u5-challenge-4.sprinkler.q",
+          "answer": "c8ch1.ask.u5-challenge-4.sprinkler.a"
+        }
+      ]
+    },
+    {
+      "id": "c8ch1-u5-quiz-5",
+      "type": "quiz",
+      "section": "s.u5",
+      "title": "c8ch1.a.u5-quiz-5.title",
+      "minutes": 6,
+      "sourceRef": {
+        "page": 14,
+        "label": "Exercise 6"
+      },
+      "breaks": [
+        "same-water-all-year",
+        "more-water-always-better",
+        "sprinkler-is-drip",
+        "flooding-is-best",
+        "traditional-is-efficient"
+      ],
+      "config": {
+        "questions": [
+          {
+            "prompt": "c8ch1.u5.quiz.q0.prompt",
+            "options": [
+              {
+                "text": "c8ch1.u5.quiz.q0.o0",
+                "correct": true,
+                "feedback": "c8ch1.u5.quiz.q0.f0"
+              },
+              {
+                "text": "c8ch1.u5.quiz.q0.o1",
+                "correct": false,
+                "feedback": "c8ch1.u5.quiz.q0.f1",
+                "misconception": "same-water-all-year"
+              },
+              {
+                "text": "c8ch1.u5.quiz.q0.o2",
+                "correct": false,
+                "feedback": "c8ch1.u5.quiz.q0.f2",
+                "misconception": "more-water-always-better"
+              }
+            ],
+            "askWhy": true,
+            "why": "c8ch1.u5.quiz.q0.why",
+            "group": "c8ch1.part.choose"
+          },
+          {
+            "prompt": "c8ch1.u5.quiz.q1.prompt",
+            "options": [
+              {
+                "text": "c8ch1.u5.quiz.q1.o0",
+                "correct": true,
+                "feedback": "c8ch1.u5.quiz.q1.f0"
+              },
+              {
+                "text": "c8ch1.u5.quiz.q1.o1",
+                "correct": false,
+                "feedback": "c8ch1.u5.quiz.q1.f1",
+                "misconception": "sprinkler-is-drip"
+              },
+              {
+                "text": "c8ch1.u5.quiz.q1.o2",
+                "correct": false,
+                "feedback": "c8ch1.u5.quiz.q1.f2",
+                "misconception": "flooding-is-best"
+              }
+            ],
+            "group": "c8ch1.part.choose"
+          },
+          {
+            "prompt": "c8ch1.u5.quiz.q2.prompt",
+            "options": [
+              {
+                "text": "c8ch1.u5.quiz.q2.o0",
+                "correct": true,
+                "feedback": "c8ch1.u5.quiz.q2.f0"
+              },
+              {
+                "text": "c8ch1.u5.quiz.q2.o1",
+                "correct": false,
+                "feedback": "c8ch1.u5.quiz.q2.f1",
+                "misconception": "traditional-is-efficient"
+              },
+              {
+                "text": "c8ch1.u5.quiz.q2.o2",
+                "correct": false,
+                "feedback": "c8ch1.u5.quiz.q2.f2",
+                "misconception": "flooding-is-best"
+              }
+            ],
+            "group": "c8ch1.part.choose"
+          },
+          {
+            "prompt": "c8ch1.u5.more.q0.prompt",
+            "answer": "c8ch1.u5.more.q0.answer",
+            "why": "c8ch1.u5.more.q0.why",
+            "group": "c8ch1.part.recall"
+          },
+          {
+            "prompt": "c8ch1.u5.more.q1.prompt",
+            "answer": "c8ch1.u5.more.q1.answer",
+            "why": "c8ch1.u5.more.q1.why",
+            "group": "c8ch1.part.recall"
+          }
+        ]
+      }
+    },
+    {
+      "id": "c8ch1-u6-read-1",
+      "type": "explainer",
+      "section": "s.u6",
+      "title": "c8ch1.a.u6-read-1.title",
+      "minutes": 4,
+      "sourceRef": {
+        "page": 10,
+        "section": "1.7"
+      },
+      "config": {
+        "text": "c8ch1.u6.read-1.text"
+      },
+      "followUps": [
+        {
+          "question": "c8ch1.ask.u6-read-1.selective.q",
+          "answer": "c8ch1.ask.u6-read-1.selective.a"
+        }
+      ]
+    },
+    {
+      "id": "c8ch1-u6-read-2",
+      "type": "explainer",
+      "section": "s.u6",
+      "title": "c8ch1.a.u6-read-2.title",
+      "minutes": 3,
+      "sourceRef": {
+        "page": 10,
+        "section": "1.8"
+      },
+      "config": {
+        "text": "c8ch1.u6.read-2.text"
+      }
+    },
+    {
+      "id": "c8ch1-u6-sort-3",
+      "type": "sortBins",
+      "section": "s.u6",
+      "title": "c8ch1.a.u6-sort-3.title",
+      "blurb": "c8ch1.a.u6-sort-3.blurb",
+      "minutes": 8,
+      "sourceRef": {
+        "page": 11,
+        "section": "1.8"
+      },
+      "config": {
+        "bins": [
+          "c8ch1.u6.sort-3.bin.0",
+          "c8ch1.u6.sort-3.bin.1",
+          "c8ch1.u6.sort-3.bin.2",
+          "c8ch1.u6.sort-3.bin.3"
+        ],
+        "items": [
+          {
+            "label": "c8ch1.u6.sort-3.i0.label",
+            "bin": "c8ch1.u6.sort-3.bin.0",
+            "why": "c8ch1.u6.sort-3.i0.why"
+          },
+          {
+            "label": "c8ch1.u6.sort-3.i1.label",
+            "bin": "c8ch1.u6.sort-3.bin.0",
+            "why": "c8ch1.u6.sort-3.i1.why"
+          },
+          {
+            "label": "c8ch1.u6.sort-3.i2.label",
+            "bin": "c8ch1.u6.sort-3.bin.0",
+            "why": "c8ch1.u6.sort-3.i2.why"
+          },
+          {
+            "label": "c8ch1.u6.sort-3.i3.label",
+            "bin": "c8ch1.u6.sort-3.bin.1",
+            "why": "c8ch1.u6.sort-3.i3.why"
+          },
+          {
+            "label": "c8ch1.u6.sort-3.i4.label",
+            "bin": "c8ch1.u6.sort-3.bin.1",
+            "why": "c8ch1.u6.sort-3.i4.why",
+            "tricky": true
+          },
+          {
+            "label": "c8ch1.u6.sort-3.i5.label",
+            "bin": "c8ch1.u6.sort-3.bin.2",
+            "why": "c8ch1.u6.sort-3.i5.why"
+          },
+          {
+            "label": "c8ch1.u6.sort-3.i6.label",
+            "bin": "c8ch1.u6.sort-3.bin.2",
+            "why": "c8ch1.u6.sort-3.i6.why"
+          },
+          {
+            "label": "c8ch1.u6.sort-3.i7.label",
+            "bin": "c8ch1.u6.sort-3.bin.3",
+            "why": "c8ch1.u6.sort-3.i7.why"
+          },
+          {
+            "label": "c8ch1.u6.sort-3.i8.label",
+            "bin": "c8ch1.u6.sort-3.bin.3",
+            "why": "c8ch1.u6.sort-3.i8.why"
+          },
+          {
+            "label": "c8ch1.u6.sort-3.i9.label",
+            "bin": "c8ch1.u6.sort-3.bin.3",
+            "why": "c8ch1.u6.sort-3.i9.why"
+          },
+          {
+            "label": "c8ch1.u6.sort-3.i10.label",
+            "bin": "c8ch1.u6.sort-3.bin.3",
+            "why": "c8ch1.u6.sort-3.i10.why",
+            "tricky": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "c8ch1-u6-quiz-4",
+      "type": "quiz",
+      "section": "s.u6",
+      "title": "c8ch1.a.u6-quiz-4.title",
+      "minutes": 8,
+      "sourceRef": {
+        "page": 14,
+        "label": "Exercises 4 (d) and 9"
+      },
+      "breaks": [
+        "weeds-are-harmless",
+        "weed-after-flowering",
+        "weedicide-is-safe",
+        "stronger-spray-better",
+        "threshing-is-cutting",
+        "stubble-burning-harmless"
+      ],
+      "config": {
+        "questions": [
+          {
+            "prompt": "c8ch1.u6.quiz.q0.prompt",
+            "options": [
+              {
+                "text": "c8ch1.u6.quiz.q0.o0",
+                "correct": true,
+                "feedback": "c8ch1.u6.quiz.q0.f0"
+              },
+              {
+                "text": "c8ch1.u6.quiz.q0.o1",
+                "correct": false,
+                "feedback": "c8ch1.u6.quiz.q0.f1",
+                "misconception": "weeds-are-harmless"
+              },
+              {
+                "text": "c8ch1.u6.quiz.q0.o2",
+                "correct": false,
+                "feedback": "c8ch1.u6.quiz.q0.f2",
+                "misconception": "weeds-are-harmless"
+              }
+            ],
+            "group": "c8ch1.part.choose"
+          },
+          {
+            "prompt": "c8ch1.u6.quiz.q1.prompt",
+            "options": [
+              {
+                "text": "c8ch1.u6.quiz.q1.o0",
+                "correct": true,
+                "feedback": "c8ch1.u6.quiz.q1.f0"
+              },
+              {
+                "text": "c8ch1.u6.quiz.q1.o1",
+                "correct": false,
+                "feedback": "c8ch1.u6.quiz.q1.f1",
+                "misconception": "weed-after-flowering"
+              },
+              {
+                "text": "c8ch1.u6.quiz.q1.o2",
+                "correct": false,
+                "feedback": "c8ch1.u6.quiz.q1.f2",
+                "misconception": "weed-after-flowering"
+              }
+            ],
+            "askWhy": true,
+            "why": "c8ch1.u6.quiz.q1.why",
+            "group": "c8ch1.part.choose"
+          },
+          {
+            "prompt": "c8ch1.u6.quiz.q2.prompt",
+            "options": [
+              {
+                "text": "c8ch1.u6.quiz.q2.o0",
+                "correct": true,
+                "feedback": "c8ch1.u6.quiz.q2.f0"
+              },
+              {
+                "text": "c8ch1.u6.quiz.q2.o1",
+                "correct": false,
+                "feedback": "c8ch1.u6.quiz.q2.f1",
+                "misconception": "weedicide-is-safe"
+              },
+              {
+                "text": "c8ch1.u6.quiz.q2.o2",
+                "correct": false,
+                "feedback": "c8ch1.u6.quiz.q2.f2",
+                "misconception": "stronger-spray-better"
+              }
+            ],
+            "group": "c8ch1.part.choose"
+          },
+          {
+            "prompt": "c8ch1.u6.quiz.q3.prompt",
+            "options": [
+              {
+                "text": "c8ch1.u6.quiz.q3.o0",
+                "correct": true,
+                "feedback": "c8ch1.u6.quiz.q3.f0"
+              },
+              {
+                "text": "c8ch1.u6.quiz.q3.o1",
+                "correct": false,
+                "feedback": "c8ch1.u6.quiz.q3.f1",
+                "misconception": "threshing-is-cutting"
+              },
+              {
+                "text": "c8ch1.u6.quiz.q3.o2",
+                "correct": false,
+                "feedback": "c8ch1.u6.quiz.q3.f2",
+                "misconception": "threshing-is-cutting"
+              }
+            ],
+            "group": "c8ch1.part.choose"
+          },
+          {
+            "prompt": "c8ch1.u6.quiz.q4.prompt",
+            "options": [
+              {
+                "text": "c8ch1.u6.quiz.q4.o0",
+                "correct": true,
+                "feedback": "c8ch1.u6.quiz.q4.f0"
+              },
+              {
+                "text": "c8ch1.u6.quiz.q4.o1",
+                "correct": false,
+                "feedback": "c8ch1.u6.quiz.q4.f1",
+                "misconception": "stubble-burning-harmless"
+              }
+            ],
+            "askWhy": true,
+            "why": "c8ch1.u6.quiz.q4.why",
+            "group": "c8ch1.part.choose"
+          },
+          {
+            "prompt": "c8ch1.u6.more.q0.prompt",
+            "answer": "c8ch1.u6.more.q0.answer",
+            "why": "c8ch1.u6.more.q0.why",
+            "group": "c8ch1.part.recall"
+          },
+          {
+            "prompt": "c8ch1.u6.more.q1.prompt",
+            "answer": "c8ch1.u6.more.q1.answer",
+            "why": "c8ch1.u6.more.q1.why",
+            "group": "c8ch1.part.recall"
+          },
+          {
+            "prompt": "c8ch1.u6.more.q2.prompt",
+            "answer": "c8ch1.u6.more.q2.answer",
+            "why": "c8ch1.u6.more.q2.why",
+            "group": "c8ch1.part.recall"
+          }
+        ]
+      }
+    },
+    {
+      "id": "c8ch1-u7-read-1",
+      "type": "explainer",
+      "section": "s.u7",
+      "title": "c8ch1.a.u7-read-1.title",
+      "minutes": 3,
+      "sourceRef": {
+        "page": 11,
+        "section": "1.9"
+      },
+      "config": {
+        "text": "c8ch1.u7.read-1.text"
+      },
+      "followUps": [
+        {
+          "question": "c8ch1.ask.u7-read-1.seed.q",
+          "answer": "c8ch1.ask.u7-read-1.seed.a"
+        }
+      ]
+    },
+    {
+      "id": "c8ch1-u7-read-2",
+      "type": "explainer",
+      "section": "s.u7",
+      "title": "c8ch1.a.u7-read-2.title",
+      "minutes": 3,
+      "sourceRef": {
+        "page": 12,
+        "section": "1.10"
+      },
+      "config": {
+        "text": "c8ch1.u7.read-2.text"
+      },
+      "followUps": [
+        {
+          "question": "c8ch1.ask.u7-read-2.fish.q",
+          "answer": "c8ch1.ask.u7-read-2.fish.a"
+        }
+      ]
+    },
+    {
+      "id": "c8ch1-u7-sort-3",
+      "type": "sortBins",
+      "section": "s.u7",
+      "title": "c8ch1.a.u7-sort-3.title",
+      "blurb": "c8ch1.a.u7-sort-3.blurb",
+      "minutes": 7,
+      "sourceRef": {
+        "page": 12,
+        "section": "1.10",
+        "label": "Activity 1.3"
+      },
+      "config": {
+        "bins": [
+          "c8ch1.u7.sort-3.bin.0",
+          "c8ch1.u7.sort-3.bin.1"
+        ],
+        "items": [
+          {
+            "label": "c8ch1.u7.sort-3.i0.label",
+            "bin": "c8ch1.u7.sort-3.bin.1",
+            "why": "c8ch1.u7.sort-3.i0.why"
+          },
+          {
+            "label": "c8ch1.u7.sort-3.i1.label",
+            "bin": "c8ch1.u7.sort-3.bin.1",
+            "why": "c8ch1.u7.sort-3.i1.why"
+          },
+          {
+            "label": "c8ch1.u7.sort-3.i2.label",
+            "bin": "c8ch1.u7.sort-3.bin.1",
+            "why": "c8ch1.u7.sort-3.i2.why",
+            "tricky": true
+          },
+          {
+            "label": "c8ch1.u7.sort-3.i3.label",
+            "bin": "c8ch1.u7.sort-3.bin.1",
+            "why": "c8ch1.u7.sort-3.i3.why",
+            "tricky": true
+          },
+          {
+            "label": "c8ch1.u7.sort-3.i4.label",
+            "bin": "c8ch1.u7.sort-3.bin.1",
+            "why": "c8ch1.u7.sort-3.i4.why"
+          },
+          {
+            "label": "c8ch1.u7.sort-3.i5.label",
+            "bin": "c8ch1.u7.sort-3.bin.1",
+            "why": "c8ch1.u7.sort-3.i5.why"
+          },
+          {
+            "label": "c8ch1.u7.sort-3.i6.label",
+            "bin": "c8ch1.u7.sort-3.bin.1",
+            "why": "c8ch1.u7.sort-3.i6.why"
+          },
+          {
+            "label": "c8ch1.u7.sort-3.i7.label",
+            "bin": "c8ch1.u7.sort-3.bin.1",
+            "why": "c8ch1.u7.sort-3.i7.why"
+          },
+          {
+            "label": "c8ch1.u7.sort-3.i8.label",
+            "bin": "c8ch1.u7.sort-3.bin.0",
+            "why": "c8ch1.u7.sort-3.i8.why"
+          },
+          {
+            "label": "c8ch1.u7.sort-3.i9.label",
+            "bin": "c8ch1.u7.sort-3.bin.0",
+            "why": "c8ch1.u7.sort-3.i9.why"
+          },
+          {
+            "label": "c8ch1.u7.sort-3.i10.label",
+            "bin": "c8ch1.u7.sort-3.bin.0",
+            "why": "c8ch1.u7.sort-3.i10.why",
+            "tricky": true
+          },
+          {
+            "label": "c8ch1.u7.sort-3.i11.label",
+            "bin": "c8ch1.u7.sort-3.bin.0",
+            "why": "c8ch1.u7.sort-3.i11.why",
+            "tricky": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "c8ch1-u7-quiz-4",
+      "type": "quiz",
+      "section": "s.u7",
+      "title": "c8ch1.a.u7-quiz-4.title",
+      "minutes": 6,
+      "sourceRef": {
+        "page": 11,
+        "section": "1.9"
+      },
+      "breaks": [
+        "fresh-grain-stores-best",
+        "drying-kills-grain",
+        "pests-only-rotten",
+        "honey-is-plant-food",
+        "curd-not-animal",
+        "food-only-plants"
+      ],
+      "config": {
+        "questions": [
+          {
+            "prompt": "c8ch1.u7.quiz.q0.prompt",
+            "options": [
+              {
+                "text": "c8ch1.u7.quiz.q0.o0",
+                "correct": true,
+                "feedback": "c8ch1.u7.quiz.q0.f0"
+              },
+              {
+                "text": "c8ch1.u7.quiz.q0.o1",
+                "correct": false,
+                "feedback": "c8ch1.u7.quiz.q0.f1",
+                "misconception": "fresh-grain-stores-best"
+              },
+              {
+                "text": "c8ch1.u7.quiz.q0.o2",
+                "correct": false,
+                "feedback": "c8ch1.u7.quiz.q0.f2",
+                "misconception": "drying-kills-grain"
+              }
+            ],
+            "askWhy": true,
+            "why": "c8ch1.u7.quiz.q0.why",
+            "group": "c8ch1.part.choose"
+          },
+          {
+            "prompt": "c8ch1.u7.quiz.q1.prompt",
+            "options": [
+              {
+                "text": "c8ch1.u7.quiz.q1.o0",
+                "correct": true,
+                "feedback": "c8ch1.u7.quiz.q1.f0"
+              },
+              {
+                "text": "c8ch1.u7.quiz.q1.o1",
+                "correct": false,
+                "feedback": "c8ch1.u7.quiz.q1.f1",
+                "misconception": "pests-only-rotten"
+              },
+              {
+                "text": "c8ch1.u7.quiz.q1.o2",
+                "correct": false,
+                "feedback": "c8ch1.u7.quiz.q1.f2",
+                "misconception": "fresh-grain-stores-best"
+              }
+            ],
+            "group": "c8ch1.part.choose"
+          },
+          {
+            "prompt": "c8ch1.u7.quiz.q2.prompt",
+            "options": [
+              {
+                "text": "c8ch1.u7.quiz.q2.o0",
+                "correct": true,
+                "feedback": "c8ch1.u7.quiz.q2.f0"
+              },
+              {
+                "text": "c8ch1.u7.quiz.q2.o1",
+                "correct": false,
+                "feedback": "c8ch1.u7.quiz.q2.f1",
+                "misconception": "honey-is-plant-food"
+              },
+              {
+                "text": "c8ch1.u7.quiz.q2.o2",
+                "correct": false,
+                "feedback": "c8ch1.u7.quiz.q2.f2",
+                "misconception": "curd-not-animal"
+              },
+              {
+                "text": "c8ch1.u7.quiz.q2.o3",
+                "correct": false,
+                "feedback": "c8ch1.u7.quiz.q2.f3",
+                "misconception": "food-only-plants"
+              }
+            ],
+            "group": "c8ch1.part.choose"
+          },
+          {
+            "prompt": "c8ch1.u7.more.q0.prompt",
+            "answer": "c8ch1.u7.more.q0.answer",
+            "why": "c8ch1.u7.more.q0.why",
+            "group": "c8ch1.part.recall"
+          },
+          {
+            "prompt": "c8ch1.u7.more.q1.prompt",
+            "answer": "c8ch1.u7.more.q1.answer",
+            "why": "c8ch1.u7.more.q1.why",
+            "group": "c8ch1.part.recall"
+          }
+        ]
+      }
+    },
+    {
+      "id": "c8ch1-riddles",
+      "type": "riddle",
+      "section": "s.u7",
+      "title": "c8ch1.a.riddles.title",
+      "minutes": 6,
+      "sourceRef": {
+        "page": 13,
+        "label": "What you have learnt"
+      },
+      "config": {
+        "riddles": [
+          {
+            "clues": [
+              "c8ch1.riddle.r0.c0",
+              "c8ch1.riddle.r0.c1",
+              "c8ch1.riddle.r0.c2"
+            ],
+            "answer": "c8ch1.riddle.r0.answer",
+            "why": "c8ch1.riddle.r0.why"
+          },
+          {
+            "clues": [
+              "c8ch1.riddle.r1.c0",
+              "c8ch1.riddle.r1.c1",
+              "c8ch1.riddle.r1.c2"
+            ],
+            "answer": "c8ch1.riddle.r1.answer",
+            "why": "c8ch1.riddle.r1.why"
+          },
+          {
+            "clues": [
+              "c8ch1.riddle.r2.c0",
+              "c8ch1.riddle.r2.c1",
+              "c8ch1.riddle.r2.c2"
+            ],
+            "answer": "c8ch1.riddle.r2.answer",
+            "why": "c8ch1.riddle.r2.why"
+          },
+          {
+            "clues": [
+              "c8ch1.riddle.r3.c0",
+              "c8ch1.riddle.r3.c1",
+              "c8ch1.riddle.r3.c2"
+            ],
+            "answer": "c8ch1.riddle.r3.answer",
+            "why": "c8ch1.riddle.r3.why"
+          },
+          {
+            "clues": [
+              "c8ch1.riddle.r4.c0",
+              "c8ch1.riddle.r4.c1",
+              "c8ch1.riddle.r4.c2"
+            ],
+            "answer": "c8ch1.riddle.r4.answer",
+            "why": "c8ch1.riddle.r4.why"
+          },
+          {
+            "clues": [
+              "c8ch1.riddle.r5.c0",
+              "c8ch1.riddle.r5.c1",
+              "c8ch1.riddle.r5.c2"
+            ],
+            "answer": "c8ch1.riddle.r5.answer",
+            "why": "c8ch1.riddle.r5.why"
+          },
+          {
+            "clues": [
+              "c8ch1.riddle.r6.c0",
+              "c8ch1.riddle.r6.c1",
+              "c8ch1.riddle.r6.c2"
+            ],
+            "answer": "c8ch1.riddle.r6.answer",
+            "why": "c8ch1.riddle.r6.why"
+          },
+          {
+            "clues": [
+              "c8ch1.riddle.r7.c0",
+              "c8ch1.riddle.r7.c1",
+              "c8ch1.riddle.r7.c2"
+            ],
+            "answer": "c8ch1.riddle.r7.answer",
+            "why": "c8ch1.riddle.r7.why"
+          }
+        ],
+        "pick": 4
+      }
+    },
+    {
+      "id": "c8ch1-make",
+      "type": "makeYourOwn",
+      "section": "s.u7",
+      "title": "c8ch1.a.make.title",
+      "minutes": 10,
+      "sourceRef": {
+        "page": 14,
+        "label": "Exercises"
+      },
+      "config": {
+        "tasks": [
+          {
+            "kind": "riddle",
+            "prompt": "c8ch1.make.t0.prompt",
+            "example": "c8ch1.make.t0.example",
+            "checklist": [
+              "c8ch1.make.t0.c0",
+              "c8ch1.make.t0.c1",
+              "c8ch1.make.t0.c2"
+            ]
+          },
+          {
+            "kind": "question",
+            "prompt": "c8ch1.make.t1.prompt",
+            "example": "c8ch1.make.t1.example",
+            "checklist": [
+              "c8ch1.make.t1.c0",
+              "c8ch1.make.t1.c1",
+              "c8ch1.make.t1.c2"
+            ]
+          },
+          {
+            "kind": "explain",
+            "prompt": "c8ch1.make.t2.prompt",
+            "checklist": [
+              "c8ch1.make.t2.c0",
+              "c8ch1.make.t2.c1",
+              "c8ch1.make.t2.c2"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "paths": [
+    {
+      "id": "guided",
+      "title": "c8ch1.path.guided.title",
+      "blurb": "c8ch1.path.guided.blurb",
+      "artifacts": [
+        "c8ch1-u1-read-1",
+        "c8ch1-u1-read-2",
+        "c8ch1-u1-sort-3",
+        "c8ch1-u1-quiz-4",
+        "c8ch1-u2-read-1",
+        "c8ch1-u2-read-2",
+        "c8ch1-u2-draw-3",
+        "c8ch1-u2-sort-4",
+        "c8ch1-u2-quiz-5",
+        "c8ch1-u3-do-1",
+        "c8ch1-u3-read-2",
+        "c8ch1-u3-sort-3",
+        "c8ch1-u3-quiz-4",
+        "c8ch1-u4-read-1",
+        "c8ch1-u4-do-2",
+        "c8ch1-u4-read-3",
+        "c8ch1-u4-sort-4",
+        "c8ch1-u4-quiz-5",
+        "c8ch1-u5-read-1",
+        "c8ch1-u5-read-2",
+        "c8ch1-u5-sort-3",
+        "c8ch1-u5-challenge-4",
+        "c8ch1-u5-quiz-5",
+        "c8ch1-u6-read-1",
+        "c8ch1-u6-read-2",
+        "c8ch1-u6-sort-3",
+        "c8ch1-u6-quiz-4",
+        "c8ch1-u7-read-1",
+        "c8ch1-u7-read-2",
+        "c8ch1-u7-sort-3",
+        "c8ch1-u7-quiz-4",
+        "c8ch1-riddles",
+        "c8ch1-make"
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "id": "crop",
+      "definition": "gloss.crop",
+      "seeAlso": [
+        "kharif",
+        "rabi"
+      ]
+    },
+    {
+      "id": "kharif",
+      "definition": "gloss.kharif",
+      "seeAlso": [
+        "rabi",
+        "crop"
+      ]
+    },
+    {
+      "id": "rabi",
+      "definition": "gloss.rabi",
+      "seeAlso": [
+        "kharif",
+        "crop"
+      ]
+    },
+    {
+      "id": "tilling",
+      "definition": "gloss.tilling",
+      "seeAlso": [
+        "crop"
+      ]
+    },
+    {
+      "id": "seed-drill",
+      "definition": "gloss.seed-drill",
+      "seeAlso": [
+        "transplanting"
+      ]
+    },
+    {
+      "id": "transplanting",
+      "definition": "gloss.transplanting",
+      "seeAlso": [
+        "seed-drill"
+      ]
+    },
+    {
+      "id": "manure",
+      "definition": "gloss.manure",
+      "seeAlso": [
+        "fertiliser",
+        "humus"
+      ]
+    },
+    {
+      "id": "fertiliser",
+      "definition": "gloss.fertiliser",
+      "seeAlso": [
+        "manure"
+      ]
+    },
+    {
+      "id": "humus",
+      "definition": "gloss.humus",
+      "seeAlso": [
+        "manure"
+      ]
+    },
+    {
+      "id": "crop-rotation",
+      "definition": "gloss.crop-rotation",
+      "seeAlso": [
+        "fallow",
+        "manure"
+      ]
+    },
+    {
+      "id": "fallow",
+      "definition": "gloss.fallow",
+      "seeAlso": [
+        "crop-rotation"
+      ]
+    },
+    {
+      "id": "irrigation",
+      "definition": "gloss.irrigation",
+      "seeAlso": [
+        "crop"
+      ]
+    },
+    {
+      "id": "weed",
+      "definition": "gloss.weed",
+      "seeAlso": [
+        "weedicide"
+      ]
+    },
+    {
+      "id": "weedicide",
+      "definition": "gloss.weedicide",
+      "seeAlso": [
+        "weed"
+      ]
+    },
+    {
+      "id": "harvesting",
+      "definition": "gloss.harvesting",
+      "seeAlso": [
+        "threshing"
+      ]
+    },
+    {
+      "id": "threshing",
+      "definition": "gloss.threshing",
+      "seeAlso": [
+        "harvesting",
+        "winnowing"
+      ]
+    },
+    {
+      "id": "winnowing",
+      "definition": "gloss.winnowing",
+      "seeAlso": [
+        "threshing"
+      ]
+    },
+    {
+      "id": "silo",
+      "definition": "gloss.silo",
+      "seeAlso": [
+        "harvesting"
+      ]
+    },
+    {
+      "id": "animal-husbandry",
+      "definition": "gloss.animal-husbandry",
+      "seeAlso": [
+        "crop"
+      ]
+    }
+  ]
+}

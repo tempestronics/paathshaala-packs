@@ -1,6 +1,6 @@
 # Paathshaala learning packs
 
-Twelve chapters of Class 9 science, written for students who are reading in a second
+Twenty-five chapters of school science, Class 8 and Class 9, written for students who are reading in a second
 language and may not own the textbook. Free to translate, print, correct and teach from.
 
 These are the open half of [Paathshaala](https://paathshaala.mohsin92.workers.dev). The
@@ -8,7 +8,8 @@ player that reads them is not open source; this content always will be.
 
 | | |
 |---|---|
-| Chapters | 12, Karnataka Textbook Society Class 9 Science, 2026-27 |
+| Chapters | 13, Karnataka Textbook Society Class 8 Science, revised 2022 edition |
+| | 12, Karnataka Textbook Society Class 9 Science, 2026-27 |
 | Languages | English, ಕನ್ನಡ, हिन्दी complete; தமிழ் for chapter 1 |
 | Licence | [CC BY 4.0](LICENSE) |
 | Format | [paath/1](https://paathshaala.mohsin92.workers.dev/authoring/) |

@@ -1,0 +1,2520 @@
+{
+  "sections": [
+    {
+      "id": "s.u1",
+      "title": "s.u1.title",
+      "blurb": "s.u1.blurb",
+      "recap": [
+        {
+          "ask": "recap.s.u1.q1.ask",
+          "answer": "recap.s.u1.q1.answer",
+          "listenFor": "recap.s.u1.q1.listenFor",
+          "sourceRef": {
+            "page": 38,
+            "label": "Exercise 6"
+          }
+        },
+        {
+          "ask": "recap.s.u1.q2.ask",
+          "answer": "recap.s.u1.q2.answer",
+          "listenFor": "recap.s.u1.q2.listenFor",
+          "sourceRef": {
+            "page": 32
+          }
+        }
+      ]
+    },
+    {
+      "id": "s.u2",
+      "title": "s.u2.title",
+      "blurb": "s.u2.blurb",
+      "recap": [
+        {
+          "ask": "recap.s.u2.q1.ask",
+          "answer": "recap.s.u2.q1.answer",
+          "listenFor": "recap.s.u2.q1.listenFor",
+          "sourceRef": {
+            "page": 38,
+            "label": "Exercise 3"
+          }
+        },
+        {
+          "ask": "recap.s.u2.q2.ask",
+          "answer": "recap.s.u2.q2.answer",
+          "listenFor": "recap.s.u2.q2.listenFor",
+          "sourceRef": {
+            "page": 38,
+            "label": "Exercise 5(a)"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s.u3",
+      "title": "s.u3.title",
+      "blurb": "s.u3.blurb",
+      "recap": [
+        {
+          "ask": "recap.s.u3.q1.ask",
+          "answer": "recap.s.u3.q1.answer",
+          "listenFor": "recap.s.u3.q1.listenFor",
+          "sourceRef": {
+            "page": 39,
+            "label": "Exercise 7"
+          }
+        },
+        {
+          "ask": "recap.s.u3.q2.ask",
+          "answer": "recap.s.u3.q2.answer",
+          "listenFor": "recap.s.u3.q2.listenFor",
+          "sourceRef": {
+            "page": 38,
+            "label": "Exercise 5(d)"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s.u4",
+      "title": "s.u4.title",
+      "blurb": "s.u4.blurb",
+      "recap": [
+        {
+          "ask": "recap.s.u4.q1.ask",
+          "answer": "recap.s.u4.q1.answer",
+          "listenFor": "recap.s.u4.q1.listenFor",
+          "sourceRef": {
+            "page": 39,
+            "label": "Exercise 8"
+          }
+        },
+        {
+          "ask": "recap.s.u4.q2.ask",
+          "answer": "recap.s.u4.q2.answer",
+          "listenFor": "recap.s.u4.q2.listenFor",
+          "sourceRef": {
+            "page": 35,
+            "section": "3.2",
+            "label": "Fig. 3.4"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s.u5",
+      "title": "s.u5.title",
+      "blurb": "s.u5.blurb",
+      "recap": [
+        {
+          "ask": "recap.s.u5.q1.ask",
+          "answer": "recap.s.u5.q1.answer",
+          "listenFor": "recap.s.u5.q1.listenFor",
+          "sourceRef": {
+            "page": 38,
+            "label": "Exercise 2"
+          }
+        },
+        {
+          "ask": "recap.s.u5.q2.ask",
+          "answer": "recap.s.u5.q2.answer",
+          "listenFor": "recap.s.u5.q2.listenFor",
+          "sourceRef": {
+            "page": 38,
+            "label": "Exercise 4"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s.u6",
+      "title": "s.u6.title",
+      "blurb": "s.u6.blurb",
+      "recap": [
+        {
+          "ask": "recap.s.u6.q1.ask",
+          "answer": "recap.s.u6.q1.answer",
+          "listenFor": "recap.s.u6.q1.listenFor",
+          "sourceRef": {
+            "page": 38,
+            "label": "Exercise 1"
+          }
+        },
+        {
+          "ask": "recap.s.u6.q2.ask",
+          "answer": "recap.s.u6.q2.answer",
+          "listenFor": "recap.s.u6.q2.listenFor",
+          "sourceRef": {
+            "page": 38,
+            "label": "Exercise 5(b)"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s.u7",
+      "title": "s.u7.title",
+      "blurb": "s.u7.blurb",
+      "recap": [
+        {
+          "ask": "recap.s.u7.q1.ask",
+          "answer": "recap.s.u7.q1.answer",
+          "listenFor": "recap.s.u7.q1.listenFor",
+          "sourceRef": {
+            "page": 37,
+            "section": "3.4"
+          }
+        },
+        {
+          "ask": "recap.s.u7.q2.ask",
+          "answer": "recap.s.u7.q2.answer",
+          "listenFor": "recap.s.u7.q2.listenFor",
+          "sourceRef": {
+            "page": 39,
+            "label": "Exercise 9"
+          }
+        }
+      ],
+      "memoryAid": {
+        "technique": "acronym",
+        "word": "STOP",
+        "meaning": "aid.s.u7.meaning",
+        "letters": [
+          {
+            "letter": "S",
+            "property": "aid.s.u7.S.property"
+          },
+          {
+            "letter": "T",
+            "property": "aid.s.u7.T.property"
+          },
+          {
+            "letter": "O",
+            "property": "aid.s.u7.O.property"
+          },
+          {
+            "letter": "P",
+            "property": "aid.s.u7.P.property"
+          }
+        ]
+      }
+    }
+  ],
+  "misconceptions": [
+    {
+      "id": "natural-never-runs-out",
+      "statement": "mis.natural-never-runs-out.statement",
+      "correction": "mis.natural-never-runs-out.correction"
+    },
+    {
+      "id": "man-made-needs-no-nature",
+      "statement": "mis.man-made-needs-no-nature.statement",
+      "correction": "mis.man-made-needs-no-nature.correction"
+    },
+    {
+      "id": "forests-cannot-run-out",
+      "statement": "mis.forests-cannot-run-out.statement",
+      "correction": "mis.forests-cannot-run-out.correction"
+    },
+    {
+      "id": "fossil-fuels-form-quickly",
+      "statement": "mis.fossil-fuels-form-quickly.statement",
+      "correction": "mis.fossil-fuels-form-quickly.correction"
+    },
+    {
+      "id": "lab-can-make-fossil-fuels",
+      "statement": "mis.lab-can-make-fossil-fuels.statement",
+      "correction": "mis.lab-can-make-fossil-fuels.correction"
+    },
+    {
+      "id": "fossil-fuels-from-dinosaurs",
+      "statement": "mis.fossil-fuels-from-dinosaurs.statement",
+      "correction": "mis.fossil-fuels-from-dinosaurs.correction"
+    },
+    {
+      "id": "coal-and-oil-same-origin",
+      "statement": "mis.coal-and-oil-same-origin.statement",
+      "correction": "mis.coal-and-oil-same-origin.correction"
+    },
+    {
+      "id": "coal-is-burnt-wood",
+      "statement": "mis.coal-is-burnt-wood.statement",
+      "correction": "mis.coal-is-burnt-wood.correction"
+    },
+    {
+      "id": "coke-is-impure",
+      "statement": "mis.coke-is-impure.statement",
+      "correction": "mis.coke-is-impure.correction"
+    },
+    {
+      "id": "coal-tar-is-one-substance",
+      "statement": "mis.coal-tar-is-one-substance.statement",
+      "correction": "mis.coal-tar-is-one-substance.correction"
+    },
+    {
+      "id": "coal-is-only-a-fuel",
+      "statement": "mis.coal-is-only-a-fuel.statement",
+      "correction": "mis.coal-is-only-a-fuel.correction"
+    },
+    {
+      "id": "road-tar-is-coal-tar",
+      "statement": "mis.road-tar-is-coal-tar.statement",
+      "correction": "mis.road-tar-is-coal-tar.correction"
+    },
+    {
+      "id": "oil-is-heavier-than-water",
+      "statement": "mis.oil-is-heavier-than-water.statement",
+      "correction": "mis.oil-is-heavier-than-water.correction"
+    },
+    {
+      "id": "petroleum-is-ready-to-use",
+      "statement": "mis.petroleum-is-ready-to-use.statement",
+      "correction": "mis.petroleum-is-ready-to-use.correction"
+    },
+    {
+      "id": "refining-is-just-cleaning",
+      "statement": "mis.refining-is-just-cleaning.statement",
+      "correction": "mis.refining-is-just-cleaning.correction"
+    },
+    {
+      "id": "every-petroleum-product-is-burnt",
+      "statement": "mis.every-petroleum-product-is-burnt.statement",
+      "correction": "mis.every-petroleum-product-is-burnt.correction"
+    },
+    {
+      "id": "kerosene-is-not-fossil",
+      "statement": "mis.kerosene-is-not-fossil.statement",
+      "correction": "mis.kerosene-is-not-fossil.correction"
+    },
+    {
+      "id": "lpg-is-cng",
+      "statement": "mis.lpg-is-cng.statement",
+      "correction": "mis.lpg-is-cng.correction"
+    },
+    {
+      "id": "gas-fuel-pollutes-more",
+      "statement": "mis.gas-fuel-pollutes-more.statement",
+      "correction": "mis.gas-fuel-pollutes-more.correction"
+    },
+    {
+      "id": "running-out-is-the-only-problem",
+      "statement": "mis.running-out-is-the-only-problem.statement",
+      "correction": "mis.running-out-is-the-only-problem.correction"
+    },
+    {
+      "id": "idling-uses-no-fuel",
+      "statement": "mis.idling-uses-no-fuel.statement",
+      "correction": "mis.idling-uses-no-fuel.correction"
+    },
+    {
+      "id": "faster-saves-fuel",
+      "statement": "mis.faster-saves-fuel.statement",
+      "correction": "mis.faster-saves-fuel.correction"
+    }
+  ],
+  "artifacts": [
+    {
+      "id": "c8ch3-u1-read-1",
+      "type": "explainer",
+      "section": "s.u1",
+      "title": "a.c8ch3-u1-read-1.title",
+      "minutes": 4,
+      "sourceRef": {
+        "page": 32
+      },
+      "config": {
+        "text": "c8ch3.u1.intro"
+      },
+      "followUps": [
+        {
+          "question": "ask.c8ch3-u1-read-1.sun.q",
+          "answer": "ask.c8ch3-u1-read-1.sun.a"
+        }
+      ]
+    },
+    {
+      "id": "c8ch3-u1-sort-2",
+      "type": "sortBins",
+      "section": "s.u1",
+      "title": "a.c8ch3-u1-sort-2.title",
+      "blurb": "a.c8ch3-u1-sort-2.blurb",
+      "minutes": 7,
+      "sourceRef": {
+        "page": 32,
+        "label": "Activity 3.1"
+      },
+      "config": {
+        "bins": [
+          "c8ch3.u1.sort1.bin.0",
+          "c8ch3.u1.sort1.bin.1"
+        ],
+        "items": [
+          {
+            "label": "c8ch3.u1.sort1.i0.label",
+            "bin": "c8ch3.u1.sort1.bin.0",
+            "why": "c8ch3.u1.sort1.i0.why"
+          },
+          {
+            "label": "c8ch3.u1.sort1.i1.label",
+            "bin": "c8ch3.u1.sort1.bin.0",
+            "why": "c8ch3.u1.sort1.i1.why"
+          },
+          {
+            "label": "c8ch3.u1.sort1.i2.label",
+            "bin": "c8ch3.u1.sort1.bin.0",
+            "why": "c8ch3.u1.sort1.i2.why"
+          },
+          {
+            "label": "c8ch3.u1.sort1.i3.label",
+            "bin": "c8ch3.u1.sort1.bin.0",
+            "why": "c8ch3.u1.sort1.i3.why"
+          },
+          {
+            "label": "c8ch3.u1.sort1.i4.label",
+            "bin": "c8ch3.u1.sort1.bin.0",
+            "why": "c8ch3.u1.sort1.i4.why"
+          },
+          {
+            "label": "c8ch3.u1.sort1.i5.label",
+            "bin": "c8ch3.u1.sort1.bin.0",
+            "why": "c8ch3.u1.sort1.i5.why",
+            "tricky": true
+          },
+          {
+            "label": "c8ch3.u1.sort1.i6.label",
+            "bin": "c8ch3.u1.sort1.bin.0",
+            "why": "c8ch3.u1.sort1.i6.why"
+          },
+          {
+            "label": "c8ch3.u1.sort1.i7.label",
+            "bin": "c8ch3.u1.sort1.bin.1",
+            "why": "c8ch3.u1.sort1.i7.why"
+          },
+          {
+            "label": "c8ch3.u1.sort1.i8.label",
+            "bin": "c8ch3.u1.sort1.bin.1",
+            "why": "c8ch3.u1.sort1.i8.why"
+          },
+          {
+            "label": "c8ch3.u1.sort1.i9.label",
+            "bin": "c8ch3.u1.sort1.bin.1",
+            "why": "c8ch3.u1.sort1.i9.why",
+            "tricky": true
+          },
+          {
+            "label": "c8ch3.u1.sort1.i10.label",
+            "bin": "c8ch3.u1.sort1.bin.1",
+            "why": "c8ch3.u1.sort1.i10.why"
+          },
+          {
+            "label": "c8ch3.u1.sort1.i11.label",
+            "bin": "c8ch3.u1.sort1.bin.1",
+            "why": "c8ch3.u1.sort1.i11.why",
+            "tricky": true
+          },
+          {
+            "label": "c8ch3.u1.sort1.i12.label",
+            "bin": "c8ch3.u1.sort1.bin.1",
+            "why": "c8ch3.u1.sort1.i12.why"
+          }
+        ]
+      },
+      "followUps": [
+        {
+          "question": "ask.c8ch3-u1-sort-2.fromnature.q",
+          "answer": "ask.c8ch3-u1-sort-2.fromnature.a"
+        }
+      ]
+    },
+    {
+      "id": "c8ch3-u1-sort-3",
+      "type": "sortBins",
+      "section": "s.u1",
+      "title": "a.c8ch3-u1-sort-3.title",
+      "blurb": "a.c8ch3-u1-sort-3.blurb",
+      "minutes": 7,
+      "sourceRef": {
+        "page": 32
+      },
+      "config": {
+        "bins": [
+          "c8ch3.u1.sort2.bin.0",
+          "c8ch3.u1.sort2.bin.1"
+        ],
+        "items": [
+          {
+            "label": "c8ch3.u1.sort2.i0.label",
+            "bin": "c8ch3.u1.sort2.bin.0",
+            "why": "c8ch3.u1.sort2.i0.why"
+          },
+          {
+            "label": "c8ch3.u1.sort2.i1.label",
+            "bin": "c8ch3.u1.sort2.bin.0",
+            "why": "c8ch3.u1.sort2.i1.why"
+          },
+          {
+            "label": "c8ch3.u1.sort2.i2.label",
+            "bin": "c8ch3.u1.sort2.bin.1",
+            "why": "c8ch3.u1.sort2.i2.why"
+          },
+          {
+            "label": "c8ch3.u1.sort2.i3.label",
+            "bin": "c8ch3.u1.sort2.bin.1",
+            "why": "c8ch3.u1.sort2.i3.why"
+          },
+          {
+            "label": "c8ch3.u1.sort2.i4.label",
+            "bin": "c8ch3.u1.sort2.bin.1",
+            "why": "c8ch3.u1.sort2.i4.why"
+          },
+          {
+            "label": "c8ch3.u1.sort2.i5.label",
+            "bin": "c8ch3.u1.sort2.bin.1",
+            "why": "c8ch3.u1.sort2.i5.why",
+            "tricky": true
+          },
+          {
+            "label": "c8ch3.u1.sort2.i6.label",
+            "bin": "c8ch3.u1.sort2.bin.1",
+            "why": "c8ch3.u1.sort2.i6.why",
+            "tricky": true
+          },
+          {
+            "label": "c8ch3.u1.sort2.i7.label",
+            "bin": "c8ch3.u1.sort2.bin.1",
+            "why": "c8ch3.u1.sort2.i7.why"
+          },
+          {
+            "label": "c8ch3.u1.sort2.i8.label",
+            "bin": "c8ch3.u1.sort2.bin.1",
+            "why": "c8ch3.u1.sort2.i8.why"
+          },
+          {
+            "label": "c8ch3.u1.sort2.i9.label",
+            "bin": "c8ch3.u1.sort2.bin.1",
+            "why": "c8ch3.u1.sort2.i9.why",
+            "tricky": true
+          },
+          {
+            "label": "c8ch3.u1.sort2.i10.label",
+            "bin": "c8ch3.u1.sort2.bin.0",
+            "why": "c8ch3.u1.sort2.i10.why"
+          },
+          {
+            "label": "c8ch3.u1.sort2.i11.label",
+            "bin": "c8ch3.u1.sort2.bin.1",
+            "why": "c8ch3.u1.sort2.i11.why",
+            "tricky": true
+          }
+        ]
+      },
+      "followUps": [
+        {
+          "question": "ask.c8ch3-u1-sort-3.forests.q",
+          "answer": "ask.c8ch3-u1-sort-3.forests.a"
+        }
+      ]
+    },
+    {
+      "id": "c8ch3-u1-do-4",
+      "type": "experiment",
+      "section": "s.u1",
+      "title": "a.c8ch3-u1-do-4.title",
+      "blurb": "a.c8ch3-u1-do-4.blurb",
+      "minutes": 15,
+      "sourceRef": {
+        "page": 32,
+        "label": "Activity 3.2"
+      },
+      "breaks": [
+        "natural-never-runs-out"
+      ],
+      "wrap": {
+        "predict": {
+          "prompt": "c8ch3.u1.gen.predict.prompt",
+          "options": [
+            "c8ch3.u1.gen.predict.o0",
+            "c8ch3.u1.gen.predict.o1",
+            "c8ch3.u1.gen.predict.o2",
+            "c8ch3.u1.gen.predict.o3"
+          ],
+          "correct": 2
+        },
+        "observe": "c8ch3.u1.gen.observe",
+        "explain": "c8ch3.u1.gen.explain"
+      },
+      "config": {
+        "equipment": [
+          "one container per group",
+          "popcorn, peanuts, roasted gram or toffees",
+          "groups of seven students"
+        ],
+        "steps": "c8ch3.u1.do.steps",
+        "watchFor": "c8ch3.u1.do.watch",
+        "supervision": false,
+        "printable": true
+      }
+    },
+    {
+      "id": "c8ch3-u1-calc-5",
+      "type": "calculate",
+      "section": "s.u1",
+      "title": "a.c8ch3-u1-calc-5.title",
+      "minutes": 8,
+      "sourceRef": {
+        "page": 33,
+        "label": "Activity 3.2"
+      },
+      "config": {
+        "items": [
+          {
+            "prompt": "c8ch3.u1.calc.c0.prompt",
+            "given": [
+              "c8ch3.u1.calc.c0.g0",
+              "c8ch3.u1.calc.c0.g1",
+              "c8ch3.u1.calc.c0.g2"
+            ],
+            "steps": [
+              "c8ch3.u1.calc.c0.s0",
+              "c8ch3.u1.calc.c0.s1"
+            ],
+            "answer": 16,
+            "tolerance": 0,
+            "trap": "c8ch3.u1.calc.c0.trap",
+            "sourceRef": "Activity 3.2"
+          },
+          {
+            "prompt": "c8ch3.u1.calc.c1.prompt",
+            "given": [
+              "c8ch3.u1.calc.c1.g0",
+              "c8ch3.u1.calc.c1.g1",
+              "c8ch3.u1.calc.c1.g2"
+            ],
+            "steps": [
+              "c8ch3.u1.calc.c1.s0",
+              "c8ch3.u1.calc.c1.s1",
+              "c8ch3.u1.calc.c1.s2"
+            ],
+            "answer": 2,
+            "tolerance": 0,
+            "trap": "c8ch3.u1.calc.c1.trap",
+            "sourceRef": "Activity 3.2"
+          },
+          {
+            "prompt": "c8ch3.u1.calc.c2.prompt",
+            "given": [
+              "c8ch3.u1.calc.c2.g0",
+              "c8ch3.u1.calc.c2.g1"
+            ],
+            "steps": [
+              "c8ch3.u1.calc.c2.s0",
+              "c8ch3.u1.calc.c2.s1"
+            ],
+            "answer": 5,
+            "tolerance": 0,
+            "trap": "c8ch3.u1.calc.c2.trap",
+            "sourceRef": "Activity 3.2"
+          }
+        ]
+      }
+    },
+    {
+      "id": "c8ch3-u1-quiz-6",
+      "type": "quiz",
+      "section": "s.u1",
+      "title": "a.c8ch3-u1-quiz-6.title",
+      "minutes": 6,
+      "sourceRef": {
+        "page": 32
+      },
+      "config": {
+        "questions": [
+          {
+            "prompt": "c8ch3.u1.quiz.q0.prompt",
+            "options": [
+              {
+                "text": "c8ch3.u1.quiz.q0.o0",
+                "correct": true,
+                "feedback": "c8ch3.u1.quiz.q0.f0"
+              },
+              {
+                "text": "c8ch3.u1.quiz.q0.o1",
+                "correct": false,
+                "feedback": "c8ch3.u1.quiz.q0.f1",
+                "misconception": "natural-never-runs-out"
+              },
+              {
+                "text": "c8ch3.u1.quiz.q0.o2",
+                "correct": false,
+                "feedback": "c8ch3.u1.quiz.q0.f2",
+                "misconception": "forests-cannot-run-out"
+              },
+              {
+                "text": "c8ch3.u1.quiz.q0.o3",
+                "correct": false,
+                "feedback": "c8ch3.u1.quiz.q0.f3",
+                "misconception": "natural-never-runs-out"
+              }
+            ],
+            "group": "c8ch3.part.choose"
+          },
+          {
+            "prompt": "c8ch3.u1.quiz.q1.prompt",
+            "options": [
+              {
+                "text": "c8ch3.u1.quiz.q1.o0",
+                "correct": true,
+                "feedback": "c8ch3.u1.quiz.q1.f0"
+              },
+              {
+                "text": "c8ch3.u1.quiz.q1.o1",
+                "correct": false,
+                "feedback": "c8ch3.u1.quiz.q1.f1",
+                "misconception": "natural-never-runs-out"
+              },
+              {
+                "text": "c8ch3.u1.quiz.q1.o2",
+                "correct": false,
+                "feedback": "c8ch3.u1.quiz.q1.f2",
+                "misconception": "forests-cannot-run-out"
+              }
+            ],
+            "askWhy": true,
+            "why": "c8ch3.u1.quiz.q1.why",
+            "group": "c8ch3.part.choose"
+          },
+          {
+            "prompt": "c8ch3.u1.quiz.q2.prompt",
+            "options": [
+              {
+                "text": "c8ch3.u1.quiz.q2.o0",
+                "correct": true,
+                "feedback": "c8ch3.u1.quiz.q2.f0"
+              },
+              {
+                "text": "c8ch3.u1.quiz.q2.o1",
+                "correct": false,
+                "feedback": "c8ch3.u1.quiz.q2.f1",
+                "misconception": "man-made-needs-no-nature"
+              },
+              {
+                "text": "c8ch3.u1.quiz.q2.o2",
+                "correct": false,
+                "feedback": "c8ch3.u1.quiz.q2.f2",
+                "misconception": "man-made-needs-no-nature"
+              }
+            ],
+            "group": "c8ch3.part.choose"
+          },
+          {
+            "prompt": "c8ch3.u1.quiz.r0.prompt",
+            "answer": "c8ch3.u1.quiz.r0.answer",
+            "why": "c8ch3.u1.quiz.r0.why",
+            "group": "c8ch3.part.recall"
+          },
+          {
+            "prompt": "c8ch3.u1.quiz.r1.prompt",
+            "answer": "c8ch3.u1.quiz.r1.answer",
+            "why": "c8ch3.u1.quiz.r1.why",
+            "group": "c8ch3.part.recall"
+          }
+        ],
+        "shuffleOptions": true,
+        "shuffleQuestions": true,
+        "pick": null
+      },
+      "breaks": [
+        "natural-never-runs-out",
+        "forests-cannot-run-out",
+        "man-made-needs-no-nature"
+      ]
+    },
+    {
+      "id": "c8ch3-u2-read-1",
+      "type": "explainer",
+      "section": "s.u2",
+      "title": "a.c8ch3-u2-read-1.title",
+      "minutes": 4,
+      "sourceRef": {
+        "page": 33,
+        "section": "3.1",
+        "label": "Story of Coal"
+      },
+      "config": {
+        "text": "c8ch3.u2.story"
+      },
+      "followUps": [
+        {
+          "question": "ask.c8ch3-u2-read-1.today.q",
+          "answer": "ask.c8ch3-u2-read-1.today.a"
+        }
+      ]
+    },
+    {
+      "id": "c8ch3-u2-read-2",
+      "type": "explainer",
+      "section": "s.u2",
+      "title": "a.c8ch3-u2-read-2.title",
+      "minutes": 3,
+      "sourceRef": {
+        "page": 33,
+        "section": "3.1"
+      },
+      "config": {
+        "text": "c8ch3.u2.uses"
+      }
+    },
+    {
+      "id": "c8ch3-u2-quiz-3",
+      "type": "quiz",
+      "section": "s.u2",
+      "title": "a.c8ch3-u2-quiz-3.title",
+      "minutes": 6,
+      "sourceRef": {
+        "page": 38,
+        "label": "Exercise 3"
+      },
+      "config": {
+        "questions": [
+          {
+            "prompt": "c8ch3.u2.quiz.q0.prompt",
+            "options": [
+              {
+                "text": "c8ch3.u2.quiz.q0.o0",
+                "correct": true,
+                "feedback": "c8ch3.u2.quiz.q0.f0"
+              },
+              {
+                "text": "c8ch3.u2.quiz.q0.o1",
+                "correct": false,
+                "feedback": "c8ch3.u2.quiz.q0.f1",
+                "misconception": "fossil-fuels-from-dinosaurs"
+              },
+              {
+                "text": "c8ch3.u2.quiz.q0.o2",
+                "correct": false,
+                "feedback": "c8ch3.u2.quiz.q0.f2",
+                "misconception": "coal-and-oil-same-origin"
+              }
+            ],
+            "group": "c8ch3.part.choose"
+          },
+          {
+            "prompt": "c8ch3.u2.quiz.q1.prompt",
+            "options": [
+              {
+                "text": "c8ch3.u2.quiz.q1.o0",
+                "correct": true,
+                "feedback": "c8ch3.u2.quiz.q1.f0"
+              },
+              {
+                "text": "c8ch3.u2.quiz.q1.o1",
+                "correct": false,
+                "feedback": "c8ch3.u2.quiz.q1.f1",
+                "misconception": "coal-is-burnt-wood"
+              }
+            ],
+            "askWhy": true,
+            "why": "c8ch3.u2.quiz.q1.why",
+            "group": "c8ch3.part.choose"
+          },
+          {
+            "prompt": "c8ch3.u2.quiz.q2.prompt",
+            "options": [
+              {
+                "text": "c8ch3.u2.quiz.q2.o0",
+                "correct": true,
+                "feedback": "c8ch3.u2.quiz.q2.f0"
+              },
+              {
+                "text": "c8ch3.u2.quiz.q2.o1",
+                "correct": false,
+                "feedback": "c8ch3.u2.quiz.q2.f1",
+                "misconception": "lab-can-make-fossil-fuels"
+              },
+              {
+                "text": "c8ch3.u2.quiz.q2.o2",
+                "correct": false,
+                "feedback": "c8ch3.u2.quiz.q2.f2",
+                "misconception": "fossil-fuels-form-quickly"
+              }
+            ],
+            "group": "c8ch3.part.choose"
+          },
+          {
+            "prompt": "c8ch3.u2.quiz.r0.prompt",
+            "answer": "c8ch3.u2.quiz.r0.answer",
+            "why": "c8ch3.u2.quiz.r0.why",
+            "group": "c8ch3.part.recall"
+          },
+          {
+            "prompt": "c8ch3.u2.quiz.r1.prompt",
+            "answer": "c8ch3.u2.quiz.r1.answer",
+            "why": "c8ch3.u2.quiz.r1.why",
+            "group": "c8ch3.part.recall"
+          }
+        ],
+        "shuffleOptions": true,
+        "shuffleQuestions": true,
+        "pick": null
+      },
+      "breaks": [
+        "fossil-fuels-from-dinosaurs",
+        "coal-and-oil-same-origin",
+        "coal-is-burnt-wood",
+        "lab-can-make-fossil-fuels",
+        "fossil-fuels-form-quickly"
+      ]
+    },
+    {
+      "id": "c8ch3-u3-read-1",
+      "type": "explainer",
+      "section": "s.u3",
+      "title": "a.c8ch3-u3-read-1.title",
+      "minutes": 4,
+      "sourceRef": {
+        "page": 34,
+        "section": "3.1"
+      },
+      "config": {
+        "text": "c8ch3.u3.products"
+      }
+    },
+    {
+      "id": "c8ch3-u3-sort-2",
+      "type": "sortBins",
+      "section": "s.u3",
+      "title": "a.c8ch3-u3-sort-2.title",
+      "blurb": "a.c8ch3-u3-sort-2.blurb",
+      "minutes": 8,
+      "sourceRef": {
+        "page": 34,
+        "section": "3.1"
+      },
+      "config": {
+        "bins": [
+          "c8ch3.u3.sort.bin.0",
+          "c8ch3.u3.sort.bin.1",
+          "c8ch3.u3.sort.bin.2"
+        ],
+        "items": [
+          {
+            "label": "c8ch3.u3.sort.i0.label",
+            "bin": "c8ch3.u3.sort.bin.0",
+            "why": "c8ch3.u3.sort.i0.why"
+          },
+          {
+            "label": "c8ch3.u3.sort.i1.label",
+            "bin": "c8ch3.u3.sort.bin.0",
+            "why": "c8ch3.u3.sort.i1.why"
+          },
+          {
+            "label": "c8ch3.u3.sort.i2.label",
+            "bin": "c8ch3.u3.sort.bin.0",
+            "why": "c8ch3.u3.sort.i2.why"
+          },
+          {
+            "label": "c8ch3.u3.sort.i3.label",
+            "bin": "c8ch3.u3.sort.bin.0",
+            "why": "c8ch3.u3.sort.i3.why"
+          },
+          {
+            "label": "c8ch3.u3.sort.i4.label",
+            "bin": "c8ch3.u3.sort.bin.1",
+            "why": "c8ch3.u3.sort.i4.why"
+          },
+          {
+            "label": "c8ch3.u3.sort.i5.label",
+            "bin": "c8ch3.u3.sort.bin.1",
+            "why": "c8ch3.u3.sort.i5.why"
+          },
+          {
+            "label": "c8ch3.u3.sort.i6.label",
+            "bin": "c8ch3.u3.sort.bin.1",
+            "why": "c8ch3.u3.sort.i6.why",
+            "tricky": true
+          },
+          {
+            "label": "c8ch3.u3.sort.i7.label",
+            "bin": "c8ch3.u3.sort.bin.1",
+            "why": "c8ch3.u3.sort.i7.why"
+          },
+          {
+            "label": "c8ch3.u3.sort.i8.label",
+            "bin": "c8ch3.u3.sort.bin.1",
+            "why": "c8ch3.u3.sort.i8.why",
+            "tricky": true
+          },
+          {
+            "label": "c8ch3.u3.sort.i9.label",
+            "bin": "c8ch3.u3.sort.bin.1",
+            "why": "c8ch3.u3.sort.i9.why"
+          },
+          {
+            "label": "c8ch3.u3.sort.i10.label",
+            "bin": "c8ch3.u3.sort.bin.2",
+            "why": "c8ch3.u3.sort.i10.why",
+            "tricky": true
+          },
+          {
+            "label": "c8ch3.u3.sort.i11.label",
+            "bin": "c8ch3.u3.sort.bin.2",
+            "why": "c8ch3.u3.sort.i11.why"
+          },
+          {
+            "label": "c8ch3.u3.sort.i12.label",
+            "bin": "c8ch3.u3.sort.bin.2",
+            "why": "c8ch3.u3.sort.i12.why"
+          }
+        ]
+      },
+      "followUps": [
+        {
+          "question": "ask.c8ch3-u3-sort-2.roads.q",
+          "answer": "ask.c8ch3-u3-sort-2.roads.a"
+        }
+      ]
+    },
+    {
+      "id": "c8ch3-u3-quiz-3",
+      "type": "quiz",
+      "section": "s.u3",
+      "title": "a.c8ch3-u3-quiz-3.title",
+      "minutes": 6,
+      "sourceRef": {
+        "page": 39,
+        "label": "Exercise 7"
+      },
+      "config": {
+        "questions": [
+          {
+            "prompt": "c8ch3.u3.quiz.q0.prompt",
+            "options": [
+              {
+                "text": "c8ch3.u3.quiz.q0.o0",
+                "correct": true,
+                "feedback": "c8ch3.u3.quiz.q0.f0"
+              },
+              {
+                "text": "c8ch3.u3.quiz.q0.o1",
+                "correct": false,
+                "feedback": "c8ch3.u3.quiz.q0.f1",
+                "misconception": "coal-tar-is-one-substance"
+              },
+              {
+                "text": "c8ch3.u3.quiz.q0.o2",
+                "correct": false,
+                "feedback": "c8ch3.u3.quiz.q0.f2",
+                "misconception": "coke-is-impure"
+              },
+              {
+                "text": "c8ch3.u3.quiz.q0.o3",
+                "correct": false,
+                "feedback": "c8ch3.u3.quiz.q0.f3",
+                "misconception": "coal-is-only-a-fuel"
+              }
+            ],
+            "group": "c8ch3.part.choose"
+          },
+          {
+            "prompt": "c8ch3.u3.quiz.q1.prompt",
+            "options": [
+              {
+                "text": "c8ch3.u3.quiz.q1.o0",
+                "correct": true,
+                "feedback": "c8ch3.u3.quiz.q1.f0"
+              },
+              {
+                "text": "c8ch3.u3.quiz.q1.o1",
+                "correct": false,
+                "feedback": "c8ch3.u3.quiz.q1.f1",
+                "misconception": "coal-is-only-a-fuel"
+              },
+              {
+                "text": "c8ch3.u3.quiz.q1.o2",
+                "correct": false,
+                "feedback": "c8ch3.u3.quiz.q1.f2",
+                "misconception": "coke-is-impure"
+              }
+            ],
+            "askWhy": true,
+            "why": "c8ch3.u3.quiz.q1.why",
+            "group": "c8ch3.part.choose"
+          },
+          {
+            "prompt": "c8ch3.u3.quiz.q2.prompt",
+            "options": [
+              {
+                "text": "c8ch3.u3.quiz.q2.o0",
+                "correct": true,
+                "feedback": "c8ch3.u3.quiz.q2.f0"
+              },
+              {
+                "text": "c8ch3.u3.quiz.q2.o1",
+                "correct": false,
+                "feedback": "c8ch3.u3.quiz.q2.f1",
+                "misconception": "coal-tar-is-one-substance"
+              },
+              {
+                "text": "c8ch3.u3.quiz.q2.o2",
+                "correct": false,
+                "feedback": "c8ch3.u3.quiz.q2.f2",
+                "misconception": "coke-is-impure"
+              },
+              {
+                "text": "c8ch3.u3.quiz.q2.o3",
+                "correct": false,
+                "feedback": "c8ch3.u3.quiz.q2.f3",
+                "misconception": "road-tar-is-coal-tar"
+              }
+            ],
+            "group": "c8ch3.part.choose"
+          },
+          {
+            "prompt": "c8ch3.u3.quiz.r0.prompt",
+            "answer": "c8ch3.u3.quiz.r0.answer",
+            "why": "c8ch3.u3.quiz.r0.why",
+            "group": "c8ch3.part.recall"
+          },
+          {
+            "prompt": "c8ch3.u3.quiz.r1.prompt",
+            "answer": "c8ch3.u3.quiz.r1.answer",
+            "why": "c8ch3.u3.quiz.r1.why",
+            "group": "c8ch3.part.recall"
+          }
+        ],
+        "shuffleOptions": true,
+        "shuffleQuestions": true,
+        "pick": null
+      },
+      "breaks": [
+        "coal-tar-is-one-substance",
+        "coke-is-impure",
+        "coal-is-only-a-fuel",
+        "road-tar-is-coal-tar"
+      ]
+    },
+    {
+      "id": "c8ch3-u4-read-1",
+      "type": "explainer",
+      "section": "s.u4",
+      "title": "a.c8ch3-u4-read-1.title",
+      "minutes": 4,
+      "sourceRef": {
+        "page": 35,
+        "section": "3.2"
+      },
+      "config": {
+        "text": "c8ch3.u4.form"
+      },
+      "followUps": [
+        {
+          "question": "ask.c8ch3-u4-read-1.sea.q",
+          "answer": "ask.c8ch3-u4-read-1.sea.a"
+        }
+      ]
+    },
+    {
+      "id": "c8ch3-u4-do-2",
+      "type": "experiment",
+      "section": "s.u4",
+      "title": "a.c8ch3-u4-do-2.title",
+      "blurb": "a.c8ch3-u4-do-2.blurb",
+      "minutes": 8,
+      "sourceRef": {
+        "page": 35,
+        "section": "3.2",
+        "label": "Fig. 3.4"
+      },
+      "breaks": [
+        "oil-is-heavier-than-water"
+      ],
+      "wrap": {
+        "predict": {
+          "prompt": "c8ch3.u4.bottle.predict.prompt",
+          "options": [
+            "c8ch3.u4.bottle.predict.o0",
+            "c8ch3.u4.bottle.predict.o1",
+            "c8ch3.u4.bottle.predict.o2"
+          ],
+          "correct": 2
+        },
+        "observe": "c8ch3.u4.bottle.observe",
+        "explain": "c8ch3.u4.bottle.explain"
+      },
+      "config": {
+        "equipment": [
+          "a clear plastic bottle with a cap",
+          "water",
+          "two spoons of cooking oil",
+          "a drop of ink or turmeric to colour the water (optional)"
+        ],
+        "steps": "c8ch3.u4.do.steps",
+        "watchFor": "c8ch3.u4.do.watch",
+        "supervision": false,
+        "printable": true
+      }
+    },
+    {
+      "id": "c8ch3-u4-draw-3",
+      "type": "drawAlong",
+      "section": "s.u4",
+      "title": "a.c8ch3-u4-draw-3.title",
+      "blurb": "a.c8ch3-u4-draw-3.blurb",
+      "minutes": 10,
+      "sourceRef": {
+        "page": 35,
+        "section": "3.2",
+        "label": "Fig. 3.4"
+      },
+      "config": {
+        "caption": "c8ch3.u4.draw.caption",
+        "ratio": 1.61,
+        "viewBox": "0 0 1000 620",
+        "steps": [
+          {
+            "id": "ground",
+            "label": "c8ch3.u4.draw.ground.label",
+            "instruction": "c8ch3.u4.draw.ground.do",
+            "does": "c8ch3.u4.draw.ground.does",
+            "shapes": [
+              {
+                "kind": "rect",
+                "x": 20.0,
+                "y": 90.0,
+                "w": 960.0,
+                "h": 510.0,
+                "tone": "muted",
+                "filled": true
+              },
+              {
+                "kind": "line",
+                "x": 0.0,
+                "y": 90.0,
+                "w": 1000.0,
+                "h": 0.0,
+                "tone": "outline",
+                "strokeWidth": 4.0
+              }
+            ]
+          },
+          {
+            "id": "cap",
+            "label": "c8ch3.u4.draw.cap.label",
+            "instruction": "c8ch3.u4.draw.cap.do",
+            "does": "c8ch3.u4.draw.cap.does",
+            "shapes": [
+              {
+                "kind": "path",
+                "d": "M 60 600 Q 500 40 940 600 L 860 600 Q 500 160 140 600 Z",
+                "tone": "outline",
+                "filled": true
+              }
+            ]
+          },
+          {
+            "id": "water",
+            "label": "c8ch3.u4.draw.water.label",
+            "instruction": "c8ch3.u4.draw.water.do",
+            "does": "c8ch3.u4.draw.water.does",
+            "shapes": [
+              {
+                "kind": "path",
+                "d": "M 140.0 600.0 L 151.8 585.9 L 163.5 572.2 L 175.3 559.0 L 187.1 546.2 L 198.8 534.0 L 210.6 522.2 L 222.4 510.9 L 234.1 500.0 L 765.9 500.0 L 777.6 510.9 L 789.4 522.2 L 801.2 534.0 L 812.9 546.2 L 824.7 559.0 L 836.5 572.2 L 848.2 585.9 L 860.0 600.0 Z",
+                "tone": "accent3",
+                "filled": true
+              }
+            ]
+          },
+          {
+            "id": "oil",
+            "label": "c8ch3.u4.draw.oil.label",
+            "instruction": "c8ch3.u4.draw.oil.do",
+            "does": "c8ch3.u4.draw.oil.does",
+            "shapes": [
+              {
+                "kind": "path",
+                "d": "M 234.1 500.0 L 245.9 489.6 L 257.7 479.7 L 269.5 470.2 L 281.2 461.2 L 293.0 452.7 L 304.8 444.7 L 316.6 437.1 L 328.4 430.0 L 671.6 430.0 L 683.4 437.1 L 695.2 444.7 L 707.0 452.7 L 718.8 461.2 L 730.5 470.2 L 742.3 479.7 L 754.1 489.6 L 765.9 500.0 Z",
+                "tone": "accent1",
+                "filled": true
+              }
+            ]
+          },
+          {
+            "id": "gas",
+            "label": "c8ch3.u4.draw.gas.label",
+            "instruction": "c8ch3.u4.draw.gas.do",
+            "does": "c8ch3.u4.draw.gas.does",
+            "shapes": [
+              {
+                "kind": "path",
+                "d": "M 328.4 430.0 L 349.8 418.3 L 371.3 408.1 L 392.7 399.5 L 414.2 392.5 L 435.6 387.0 L 457.1 383.1 L 478.5 380.8 L 500.0 380.0 L 521.5 380.8 L 542.9 383.1 L 564.4 387.0 L 585.8 392.5 L 607.3 399.5 L 628.7 408.1 L 650.2 418.3 L 671.6 430.0 Z",
+                "tone": "accent2",
+                "filled": true
+              }
+            ]
+          },
+          {
+            "id": "well",
+            "label": "c8ch3.u4.draw.well.label",
+            "instruction": "c8ch3.u4.draw.well.do",
+            "does": "c8ch3.u4.draw.well.does",
+            "shapes": [
+              {
+                "kind": "line",
+                "x": 500.0,
+                "y": 40.0,
+                "w": 0.0,
+                "h": 420.0,
+                "tone": "outline",
+                "strokeWidth": 6.0
+              },
+              {
+                "kind": "line",
+                "x": 470.0,
+                "y": 90.0,
+                "w": 30.0,
+                "h": -60.0,
+                "tone": "outline",
+                "strokeWidth": 4.0
+              },
+              {
+                "kind": "line",
+                "x": 530.0,
+                "y": 90.0,
+                "w": -30.0,
+                "h": -60.0,
+                "tone": "outline",
+                "strokeWidth": 4.0
+              }
+            ]
+          }
+        ]
+      },
+      "followUps": [
+        {
+          "question": "ask.c8ch3-u4-draw-3.trapped.q",
+          "answer": "ask.c8ch3-u4-draw-3.trapped.a"
+        }
+      ]
+    },
+    {
+      "id": "c8ch3-u4-sort-4",
+      "type": "sortBins",
+      "section": "s.u4",
+      "title": "a.c8ch3-u4-sort-4.title",
+      "blurb": "a.c8ch3-u4-sort-4.blurb",
+      "minutes": 8,
+      "sourceRef": {
+        "page": 35,
+        "section": "3.2"
+      },
+      "config": {
+        "bins": [
+          "c8ch3.u4.sort.bin.0",
+          "c8ch3.u4.sort.bin.1",
+          "c8ch3.u4.sort.bin.2"
+        ],
+        "items": [
+          {
+            "label": "c8ch3.u4.sort.i0.label",
+            "bin": "c8ch3.u4.sort.bin.0",
+            "why": "c8ch3.u4.sort.i0.why"
+          },
+          {
+            "label": "c8ch3.u4.sort.i1.label",
+            "bin": "c8ch3.u4.sort.bin.0",
+            "why": "c8ch3.u4.sort.i1.why",
+            "tricky": true
+          },
+          {
+            "label": "c8ch3.u4.sort.i2.label",
+            "bin": "c8ch3.u4.sort.bin.0",
+            "why": "c8ch3.u4.sort.i2.why",
+            "tricky": true
+          },
+          {
+            "label": "c8ch3.u4.sort.i3.label",
+            "bin": "c8ch3.u4.sort.bin.1",
+            "why": "c8ch3.u4.sort.i3.why"
+          },
+          {
+            "label": "c8ch3.u4.sort.i4.label",
+            "bin": "c8ch3.u4.sort.bin.1",
+            "why": "c8ch3.u4.sort.i4.why"
+          },
+          {
+            "label": "c8ch3.u4.sort.i5.label",
+            "bin": "c8ch3.u4.sort.bin.1",
+            "why": "c8ch3.u4.sort.i5.why"
+          },
+          {
+            "label": "c8ch3.u4.sort.i6.label",
+            "bin": "c8ch3.u4.sort.bin.1",
+            "why": "c8ch3.u4.sort.i6.why",
+            "tricky": true
+          },
+          {
+            "label": "c8ch3.u4.sort.i7.label",
+            "bin": "c8ch3.u4.sort.bin.1",
+            "why": "c8ch3.u4.sort.i7.why"
+          },
+          {
+            "label": "c8ch3.u4.sort.i8.label",
+            "bin": "c8ch3.u4.sort.bin.1",
+            "why": "c8ch3.u4.sort.i8.why"
+          },
+          {
+            "label": "c8ch3.u4.sort.i9.label",
+            "bin": "c8ch3.u4.sort.bin.1",
+            "why": "c8ch3.u4.sort.i9.why",
+            "tricky": true
+          },
+          {
+            "label": "c8ch3.u4.sort.i10.label",
+            "bin": "c8ch3.u4.sort.bin.2",
+            "why": "c8ch3.u4.sort.i10.why",
+            "tricky": true
+          },
+          {
+            "label": "c8ch3.u4.sort.i11.label",
+            "bin": "c8ch3.u4.sort.bin.2",
+            "why": "c8ch3.u4.sort.i11.why",
+            "tricky": true
+          },
+          {
+            "label": "c8ch3.u4.sort.i12.label",
+            "bin": "c8ch3.u4.sort.bin.2",
+            "why": "c8ch3.u4.sort.i12.why"
+          }
+        ]
+      }
+    },
+    {
+      "id": "c8ch3-u4-quiz-5",
+      "type": "quiz",
+      "section": "s.u4",
+      "title": "a.c8ch3-u4-quiz-5.title",
+      "minutes": 5,
+      "sourceRef": {
+        "page": 39,
+        "label": "Exercise 8"
+      },
+      "config": {
+        "questions": [
+          {
+            "prompt": "c8ch3.u4.quiz.q0.prompt",
+            "options": [
+              {
+                "text": "c8ch3.u4.quiz.q0.o0",
+                "correct": true,
+                "feedback": "c8ch3.u4.quiz.q0.f0"
+              },
+              {
+                "text": "c8ch3.u4.quiz.q0.o1",
+                "correct": false,
+                "feedback": "c8ch3.u4.quiz.q0.f1",
+                "misconception": "coal-and-oil-same-origin"
+              },
+              {
+                "text": "c8ch3.u4.quiz.q0.o2",
+                "correct": false,
+                "feedback": "c8ch3.u4.quiz.q0.f2",
+                "misconception": "fossil-fuels-form-quickly"
+              },
+              {
+                "text": "c8ch3.u4.quiz.q0.o3",
+                "correct": false,
+                "feedback": "c8ch3.u4.quiz.q0.f3",
+                "misconception": "fossil-fuels-from-dinosaurs"
+              }
+            ],
+            "askWhy": true,
+            "why": "c8ch3.u4.quiz.q0.why",
+            "group": "c8ch3.part.choose"
+          },
+          {
+            "prompt": "c8ch3.u4.quiz.q1.prompt",
+            "options": [
+              {
+                "text": "c8ch3.u4.quiz.q1.o0",
+                "correct": true,
+                "feedback": "c8ch3.u4.quiz.q1.f0"
+              },
+              {
+                "text": "c8ch3.u4.quiz.q1.o1",
+                "correct": false,
+                "feedback": "c8ch3.u4.quiz.q1.f1",
+                "misconception": "oil-is-heavier-than-water"
+              },
+              {
+                "text": "c8ch3.u4.quiz.q1.o2",
+                "correct": false,
+                "feedback": "c8ch3.u4.quiz.q1.f2",
+                "misconception": "oil-is-heavier-than-water"
+              }
+            ],
+            "group": "c8ch3.part.choose"
+          },
+          {
+            "prompt": "c8ch3.u4.quiz.r0.prompt",
+            "answer": "c8ch3.u4.quiz.r0.answer",
+            "why": "c8ch3.u4.quiz.r0.why",
+            "group": "c8ch3.part.recall"
+          }
+        ],
+        "shuffleOptions": true,
+        "shuffleQuestions": true,
+        "pick": null
+      },
+      "breaks": [
+        "coal-and-oil-same-origin",
+        "fossil-fuels-form-quickly",
+        "fossil-fuels-from-dinosaurs",
+        "oil-is-heavier-than-water"
+      ]
+    },
+    {
+      "id": "c8ch3-u5-read-1",
+      "type": "explainer",
+      "section": "s.u5",
+      "title": "a.c8ch3-u5-read-1.title",
+      "minutes": 4,
+      "sourceRef": {
+        "page": 36,
+        "section": "3.2",
+        "label": "Table 3.1"
+      },
+      "config": {
+        "text": "c8ch3.u5.refine"
+      },
+      "followUps": [
+        {
+          "question": "ask.c8ch3-u5-read-1.how.q",
+          "answer": "ask.c8ch3-u5-read-1.how.a"
+        }
+      ]
+    },
+    {
+      "id": "c8ch3-u5-sort-2",
+      "type": "sortBins",
+      "section": "s.u5",
+      "title": "a.c8ch3-u5-sort-2.title",
+      "blurb": "a.c8ch3-u5-sort-2.blurb",
+      "minutes": 8,
+      "sourceRef": {
+        "page": 36,
+        "section": "3.2",
+        "label": "Table 3.1"
+      },
+      "config": {
+        "bins": [
+          "c8ch3.u5.sort.bin.0",
+          "c8ch3.u5.sort.bin.1"
+        ],
+        "items": [
+          {
+            "label": "c8ch3.u5.sort.i0.label",
+            "bin": "c8ch3.u5.sort.bin.0",
+            "why": "c8ch3.u5.sort.i0.why"
+          },
+          {
+            "label": "c8ch3.u5.sort.i1.label",
+            "bin": "c8ch3.u5.sort.bin.0",
+            "why": "c8ch3.u5.sort.i1.why"
+          },
+          {
+            "label": "c8ch3.u5.sort.i2.label",
+            "bin": "c8ch3.u5.sort.bin.0",
+            "why": "c8ch3.u5.sort.i2.why"
+          },
+          {
+            "label": "c8ch3.u5.sort.i3.label",
+            "bin": "c8ch3.u5.sort.bin.0",
+            "why": "c8ch3.u5.sort.i3.why"
+          },
+          {
+            "label": "c8ch3.u5.sort.i4.label",
+            "bin": "c8ch3.u5.sort.bin.0",
+            "why": "c8ch3.u5.sort.i4.why"
+          },
+          {
+            "label": "c8ch3.u5.sort.i5.label",
+            "bin": "c8ch3.u5.sort.bin.0",
+            "why": "c8ch3.u5.sort.i5.why",
+            "tricky": true
+          },
+          {
+            "label": "c8ch3.u5.sort.i6.label",
+            "bin": "c8ch3.u5.sort.bin.1",
+            "why": "c8ch3.u5.sort.i6.why",
+            "tricky": true
+          },
+          {
+            "label": "c8ch3.u5.sort.i7.label",
+            "bin": "c8ch3.u5.sort.bin.1",
+            "why": "c8ch3.u5.sort.i7.why"
+          },
+          {
+            "label": "c8ch3.u5.sort.i8.label",
+            "bin": "c8ch3.u5.sort.bin.1",
+            "why": "c8ch3.u5.sort.i8.why"
+          },
+          {
+            "label": "c8ch3.u5.sort.i9.label",
+            "bin": "c8ch3.u5.sort.bin.1",
+            "why": "c8ch3.u5.sort.i9.why"
+          },
+          {
+            "label": "c8ch3.u5.sort.i10.label",
+            "bin": "c8ch3.u5.sort.bin.1",
+            "why": "c8ch3.u5.sort.i10.why"
+          },
+          {
+            "label": "c8ch3.u5.sort.i11.label",
+            "bin": "c8ch3.u5.sort.bin.1",
+            "why": "c8ch3.u5.sort.i11.why"
+          },
+          {
+            "label": "c8ch3.u5.sort.i12.label",
+            "bin": "c8ch3.u5.sort.bin.1",
+            "why": "c8ch3.u5.sort.i12.why"
+          },
+          {
+            "label": "c8ch3.u5.sort.i13.label",
+            "bin": "c8ch3.u5.sort.bin.1",
+            "why": "c8ch3.u5.sort.i13.why",
+            "tricky": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "c8ch3-u5-quiz-3",
+      "type": "quiz",
+      "section": "s.u5",
+      "title": "a.c8ch3-u5-quiz-3.title",
+      "minutes": 6,
+      "sourceRef": {
+        "page": 36,
+        "section": "3.2",
+        "label": "Table 3.1"
+      },
+      "config": {
+        "questions": [
+          {
+            "prompt": "c8ch3.u5.quiz.q0.prompt",
+            "options": [
+              {
+                "text": "c8ch3.u5.quiz.q0.o0",
+                "correct": true,
+                "feedback": "c8ch3.u5.quiz.q0.f0"
+              },
+              {
+                "text": "c8ch3.u5.quiz.q0.o1",
+                "correct": false,
+                "feedback": "c8ch3.u5.quiz.q0.f1",
+                "misconception": "refining-is-just-cleaning"
+              },
+              {
+                "text": "c8ch3.u5.quiz.q0.o2",
+                "correct": false,
+                "feedback": "c8ch3.u5.quiz.q0.f2",
+                "misconception": "petroleum-is-ready-to-use"
+              },
+              {
+                "text": "c8ch3.u5.quiz.q0.o3",
+                "correct": false,
+                "feedback": "c8ch3.u5.quiz.q0.f3",
+                "misconception": "road-tar-is-coal-tar"
+              }
+            ],
+            "askWhy": true,
+            "why": "c8ch3.u5.quiz.q0.why",
+            "group": "c8ch3.part.choose"
+          },
+          {
+            "prompt": "c8ch3.u5.quiz.q1.prompt",
+            "options": [
+              {
+                "text": "c8ch3.u5.quiz.q1.o0",
+                "correct": true,
+                "feedback": "c8ch3.u5.quiz.q1.f0"
+              },
+              {
+                "text": "c8ch3.u5.quiz.q1.o1",
+                "correct": false,
+                "feedback": "c8ch3.u5.quiz.q1.f1",
+                "misconception": "road-tar-is-coal-tar"
+              },
+              {
+                "text": "c8ch3.u5.quiz.q1.o2",
+                "correct": false,
+                "feedback": "c8ch3.u5.quiz.q1.f2",
+                "misconception": "every-petroleum-product-is-burnt"
+              },
+              {
+                "text": "c8ch3.u5.quiz.q1.o3",
+                "correct": false,
+                "feedback": "c8ch3.u5.quiz.q1.f3",
+                "misconception": "every-petroleum-product-is-burnt"
+              }
+            ],
+            "group": "c8ch3.part.choose"
+          },
+          {
+            "prompt": "c8ch3.u5.quiz.q2.prompt",
+            "options": [
+              {
+                "text": "c8ch3.u5.quiz.q2.o0",
+                "correct": true,
+                "feedback": "c8ch3.u5.quiz.q2.f0"
+              },
+              {
+                "text": "c8ch3.u5.quiz.q2.o1",
+                "correct": false,
+                "feedback": "c8ch3.u5.quiz.q2.f1",
+                "misconception": "every-petroleum-product-is-burnt"
+              },
+              {
+                "text": "c8ch3.u5.quiz.q2.o2",
+                "correct": false,
+                "feedback": "c8ch3.u5.quiz.q2.f2",
+                "misconception": "every-petroleum-product-is-burnt"
+              }
+            ],
+            "askWhy": true,
+            "why": "c8ch3.u5.quiz.q2.why",
+            "group": "c8ch3.part.choose"
+          },
+          {
+            "prompt": "c8ch3.u5.quiz.r0.prompt",
+            "answer": "c8ch3.u5.quiz.r0.answer",
+            "why": "c8ch3.u5.quiz.r0.why",
+            "group": "c8ch3.part.recall"
+          },
+          {
+            "prompt": "c8ch3.u5.quiz.r1.prompt",
+            "answer": "c8ch3.u5.quiz.r1.answer",
+            "why": "c8ch3.u5.quiz.r1.why",
+            "group": "c8ch3.part.recall"
+          }
+        ],
+        "shuffleOptions": true,
+        "shuffleQuestions": true,
+        "pick": null
+      },
+      "breaks": [
+        "refining-is-just-cleaning",
+        "petroleum-is-ready-to-use",
+        "road-tar-is-coal-tar",
+        "every-petroleum-product-is-burnt"
+      ]
+    },
+    {
+      "id": "c8ch3-riddles",
+      "type": "riddle",
+      "section": "s.u5",
+      "title": "a.c8ch3-riddles.title",
+      "minutes": 6,
+      "sourceRef": {
+        "page": 36,
+        "section": "3.2"
+      },
+      "config": {
+        "riddles": [
+          {
+            "clues": [
+              "c8ch3.riddle.r0.c0",
+              "c8ch3.riddle.r0.c1",
+              "c8ch3.riddle.r0.c2"
+            ],
+            "answer": "c8ch3.riddle.r0.answer",
+            "why": "c8ch3.riddle.r0.why"
+          },
+          {
+            "clues": [
+              "c8ch3.riddle.r1.c0",
+              "c8ch3.riddle.r1.c1",
+              "c8ch3.riddle.r1.c2"
+            ],
+            "answer": "c8ch3.riddle.r1.answer",
+            "why": "c8ch3.riddle.r1.why"
+          },
+          {
+            "clues": [
+              "c8ch3.riddle.r2.c0",
+              "c8ch3.riddle.r2.c1",
+              "c8ch3.riddle.r2.c2"
+            ],
+            "answer": "c8ch3.riddle.r2.answer",
+            "why": "c8ch3.riddle.r2.why"
+          },
+          {
+            "clues": [
+              "c8ch3.riddle.r3.c0",
+              "c8ch3.riddle.r3.c1",
+              "c8ch3.riddle.r3.c2"
+            ],
+            "answer": "c8ch3.riddle.r3.answer",
+            "why": "c8ch3.riddle.r3.why"
+          },
+          {
+            "clues": [
+              "c8ch3.riddle.r4.c0",
+              "c8ch3.riddle.r4.c1",
+              "c8ch3.riddle.r4.c2"
+            ],
+            "answer": "c8ch3.riddle.r4.answer",
+            "why": "c8ch3.riddle.r4.why"
+          },
+          {
+            "clues": [
+              "c8ch3.riddle.r5.c0",
+              "c8ch3.riddle.r5.c1",
+              "c8ch3.riddle.r5.c2"
+            ],
+            "answer": "c8ch3.riddle.r5.answer",
+            "why": "c8ch3.riddle.r5.why"
+          },
+          {
+            "clues": [
+              "c8ch3.riddle.r6.c0",
+              "c8ch3.riddle.r6.c1",
+              "c8ch3.riddle.r6.c2"
+            ],
+            "answer": "c8ch3.riddle.r6.answer",
+            "why": "c8ch3.riddle.r6.why"
+          }
+        ],
+        "pick": 3
+      }
+    },
+    {
+      "id": "c8ch3-u6-read-1",
+      "type": "explainer",
+      "section": "s.u6",
+      "title": "a.c8ch3-u6-read-1.title",
+      "minutes": 4,
+      "sourceRef": {
+        "page": 36,
+        "section": "3.3"
+      },
+      "config": {
+        "text": "c8ch3.u6.gas"
+      },
+      "followUps": [
+        {
+          "question": "ask.c8ch3-u6-read-1.why-not-all.q",
+          "answer": "ask.c8ch3-u6-read-1.why-not-all.a"
+        }
+      ]
+    },
+    {
+      "id": "c8ch3-u6-sort-2",
+      "type": "sortBins",
+      "section": "s.u6",
+      "title": "a.c8ch3-u6-sort-2.title",
+      "blurb": "a.c8ch3-u6-sort-2.blurb",
+      "minutes": 7,
+      "sourceRef": {
+        "page": 37,
+        "section": "3.3"
+      },
+      "config": {
+        "bins": [
+          "c8ch3.u6.sort.bin.0",
+          "c8ch3.u6.sort.bin.1"
+        ],
+        "items": [
+          {
+            "label": "c8ch3.u6.sort.i0.label",
+            "bin": "c8ch3.u6.sort.bin.0",
+            "why": "c8ch3.u6.sort.i0.why"
+          },
+          {
+            "label": "c8ch3.u6.sort.i1.label",
+            "bin": "c8ch3.u6.sort.bin.0",
+            "why": "c8ch3.u6.sort.i1.why"
+          },
+          {
+            "label": "c8ch3.u6.sort.i2.label",
+            "bin": "c8ch3.u6.sort.bin.0",
+            "why": "c8ch3.u6.sort.i2.why"
+          },
+          {
+            "label": "c8ch3.u6.sort.i3.label",
+            "bin": "c8ch3.u6.sort.bin.0",
+            "why": "c8ch3.u6.sort.i3.why",
+            "tricky": true
+          },
+          {
+            "label": "c8ch3.u6.sort.i4.label",
+            "bin": "c8ch3.u6.sort.bin.1",
+            "why": "c8ch3.u6.sort.i4.why",
+            "tricky": true
+          },
+          {
+            "label": "c8ch3.u6.sort.i5.label",
+            "bin": "c8ch3.u6.sort.bin.1",
+            "why": "c8ch3.u6.sort.i5.why"
+          },
+          {
+            "label": "c8ch3.u6.sort.i6.label",
+            "bin": "c8ch3.u6.sort.bin.1",
+            "why": "c8ch3.u6.sort.i6.why",
+            "tricky": true
+          },
+          {
+            "label": "c8ch3.u6.sort.i7.label",
+            "bin": "c8ch3.u6.sort.bin.1",
+            "why": "c8ch3.u6.sort.i7.why"
+          },
+          {
+            "label": "c8ch3.u6.sort.i8.label",
+            "bin": "c8ch3.u6.sort.bin.1",
+            "why": "c8ch3.u6.sort.i8.why"
+          },
+          {
+            "label": "c8ch3.u6.sort.i9.label",
+            "bin": "c8ch3.u6.sort.bin.1",
+            "why": "c8ch3.u6.sort.i9.why"
+          }
+        ]
+      }
+    },
+    {
+      "id": "c8ch3-u6-quiz-3",
+      "type": "quiz",
+      "section": "s.u6",
+      "title": "a.c8ch3-u6-quiz-3.title",
+      "minutes": 5,
+      "sourceRef": {
+        "page": 38,
+        "label": "Exercise 1"
+      },
+      "config": {
+        "questions": [
+          {
+            "prompt": "c8ch3.u6.quiz.q0.prompt",
+            "options": [
+              {
+                "text": "c8ch3.u6.quiz.q0.o0",
+                "correct": true,
+                "feedback": "c8ch3.u6.quiz.q0.f0"
+              },
+              {
+                "text": "c8ch3.u6.quiz.q0.o1",
+                "correct": false,
+                "feedback": "c8ch3.u6.quiz.q0.f1",
+                "misconception": "gas-fuel-pollutes-more"
+              },
+              {
+                "text": "c8ch3.u6.quiz.q0.o2",
+                "correct": false,
+                "feedback": "c8ch3.u6.quiz.q0.f2",
+                "misconception": "gas-fuel-pollutes-more"
+              },
+              {
+                "text": "c8ch3.u6.quiz.q0.o3",
+                "correct": false,
+                "feedback": "c8ch3.u6.quiz.q0.f3",
+                "misconception": "kerosene-is-not-fossil"
+              }
+            ],
+            "askWhy": true,
+            "why": "c8ch3.u6.quiz.q0.why",
+            "group": "c8ch3.part.choose"
+          },
+          {
+            "prompt": "c8ch3.u6.quiz.q1.prompt",
+            "options": [
+              {
+                "text": "c8ch3.u6.quiz.q1.o0",
+                "correct": true,
+                "feedback": "c8ch3.u6.quiz.q1.f0"
+              },
+              {
+                "text": "c8ch3.u6.quiz.q1.o1",
+                "correct": false,
+                "feedback": "c8ch3.u6.quiz.q1.f1",
+                "misconception": "lpg-is-cng"
+              },
+              {
+                "text": "c8ch3.u6.quiz.q1.o2",
+                "correct": false,
+                "feedback": "c8ch3.u6.quiz.q1.f2",
+                "misconception": "lpg-is-cng"
+              }
+            ],
+            "group": "c8ch3.part.choose"
+          },
+          {
+            "prompt": "c8ch3.u6.quiz.q2.prompt",
+            "options": [
+              {
+                "text": "c8ch3.u6.quiz.q2.o0",
+                "correct": true,
+                "feedback": "c8ch3.u6.quiz.q2.f0"
+              },
+              {
+                "text": "c8ch3.u6.quiz.q2.o1",
+                "correct": false,
+                "feedback": "c8ch3.u6.quiz.q2.f1",
+                "misconception": "natural-never-runs-out"
+              },
+              {
+                "text": "c8ch3.u6.quiz.q2.o2",
+                "correct": false,
+                "feedback": "c8ch3.u6.quiz.q2.f2",
+                "misconception": "lab-can-make-fossil-fuels"
+              }
+            ],
+            "group": "c8ch3.part.choose"
+          },
+          {
+            "prompt": "c8ch3.u6.quiz.r0.prompt",
+            "answer": "c8ch3.u6.quiz.r0.answer",
+            "why": "c8ch3.u6.quiz.r0.why",
+            "group": "c8ch3.part.recall"
+          }
+        ],
+        "shuffleOptions": true,
+        "shuffleQuestions": true,
+        "pick": null
+      },
+      "breaks": [
+        "gas-fuel-pollutes-more",
+        "kerosene-is-not-fossil",
+        "lpg-is-cng",
+        "natural-never-runs-out",
+        "lab-can-make-fossil-fuels"
+      ]
+    },
+    {
+      "id": "c8ch3-u7-read-1",
+      "type": "explainer",
+      "section": "s.u7",
+      "title": "a.c8ch3-u7-read-1.title",
+      "minutes": 4,
+      "sourceRef": {
+        "page": 37,
+        "section": "3.4"
+      },
+      "config": {
+        "text": "c8ch3.u7.limited"
+      },
+      "followUps": [
+        {
+          "question": "ask.c8ch3-u7-read-1.reserves.q",
+          "answer": "ask.c8ch3-u7-read-1.reserves.a"
+        }
+      ]
+    },
+    {
+      "id": "c8ch3-u7-challenge-2",
+      "type": "challenge",
+      "section": "s.u7",
+      "title": "a.c8ch3-u7-challenge-2.title",
+      "blurb": "a.c8ch3-u7-challenge-2.blurb",
+      "minutes": 10,
+      "sourceRef": {
+        "page": 37,
+        "section": "3.4"
+      },
+      "config": {
+        "mode": "race",
+        "goal": "chal.c8ch3-u7-challenge-2.goal",
+        "target": 22,
+        "unitLabel": "chal.c8ch3-u7-challenge-2.unit",
+        "lowerIsBetter": true,
+        "start": 30,
+        "justify": true,
+        "options": [
+          {
+            "id": "steady",
+            "label": "chal.c8ch3-u7-challenge-2.steady.label",
+            "effect": -4,
+            "because": "chal.c8ch3-u7-challenge-2.steady.because",
+            "wrongBecause": "chal.c8ch3-u7-challenge-2.steady.wrong"
+          },
+          {
+            "id": "off",
+            "label": "chal.c8ch3-u7-challenge-2.off.label",
+            "effect": -3,
+            "because": "chal.c8ch3-u7-challenge-2.off.because",
+            "wrongBecause": "chal.c8ch3-u7-challenge-2.off.wrong"
+          },
+          {
+            "id": "tyres",
+            "label": "chal.c8ch3-u7-challenge-2.tyres.label",
+            "effect": -2,
+            "because": "chal.c8ch3-u7-challenge-2.tyres.because",
+            "wrongBecause": "chal.c8ch3-u7-challenge-2.tyres.wrong"
+          },
+          {
+            "id": "service",
+            "label": "chal.c8ch3-u7-challenge-2.service.label",
+            "effect": -2,
+            "because": "chal.c8ch3-u7-challenge-2.service.because",
+            "wrongBecause": "chal.c8ch3-u7-challenge-2.service.wrong"
+          },
+          {
+            "id": "walk",
+            "label": "chal.c8ch3-u7-challenge-2.walk.label",
+            "effect": -3,
+            "because": "chal.c8ch3-u7-challenge-2.walk.because",
+            "wrongBecause": "chal.c8ch3-u7-challenge-2.walk.wrong"
+          },
+          {
+            "id": "race",
+            "label": "chal.c8ch3-u7-challenge-2.race.label",
+            "effect": 4,
+            "because": "chal.c8ch3-u7-challenge-2.race.because",
+            "wrongBecause": "chal.c8ch3-u7-challenge-2.race.wrong"
+          }
+        ],
+        "debrief": "c8ch3.u7.challenge.debrief"
+      }
+    },
+    {
+      "id": "c8ch3-u7-calc-3",
+      "type": "calculate",
+      "section": "s.u7",
+      "title": "a.c8ch3-u7-calc-3.title",
+      "minutes": 10,
+      "sourceRef": {
+        "page": 39,
+        "label": "Exercise 9"
+      },
+      "config": {
+        "items": [
+          {
+            "prompt": "c8ch3.u7.calc.c0.prompt",
+            "given": [
+              "c8ch3.u7.calc.c0.g0"
+            ],
+            "steps": [
+              "c8ch3.u7.calc.c0.s0",
+              "c8ch3.u7.calc.c0.s1"
+            ],
+            "answer": 4.4,
+            "unit": "%",
+            "tolerance": 0.05,
+            "trap": "c8ch3.u7.calc.c0.trap",
+            "sourceRef": "Exercise 9"
+          },
+          {
+            "prompt": "c8ch3.u7.calc.c1.prompt",
+            "given": [
+              "c8ch3.u7.calc.c1.g0"
+            ],
+            "steps": [
+              "c8ch3.u7.calc.c1.s0",
+              "c8ch3.u7.calc.c1.s1"
+            ],
+            "answer": 1995,
+            "tolerance": 0,
+            "trap": "c8ch3.u7.calc.c1.trap",
+            "sourceRef": "Exercise 9"
+          },
+          {
+            "prompt": "c8ch3.u7.calc.c2.prompt",
+            "given": [
+              "c8ch3.u7.calc.c2.g0"
+            ],
+            "steps": [
+              "c8ch3.u7.calc.c2.s0",
+              "c8ch3.u7.calc.c2.s1"
+            ],
+            "answer": 8.0,
+            "unit": "%",
+            "tolerance": 0.05,
+            "trap": "c8ch3.u7.calc.c2.trap",
+            "sourceRef": "Exercise 9"
+          }
+        ]
+      },
+      "followUps": [
+        {
+          "question": "ask.c8ch3-u7-calc-3.why.q",
+          "answer": "ask.c8ch3-u7-calc-3.why.a"
+        }
+      ]
+    },
+    {
+      "id": "c8ch3-u7-quiz-4",
+      "type": "quiz",
+      "section": "s.u7",
+      "title": "a.c8ch3-u7-quiz-4.title",
+      "minutes": 7,
+      "sourceRef": {
+        "page": 38,
+        "label": "Exercise 6"
+      },
+      "config": {
+        "questions": [
+          {
+            "prompt": "c8ch3.u7.quiz.q0.prompt",
+            "options": [
+              {
+                "text": "c8ch3.u7.quiz.q0.o0",
+                "correct": true,
+                "feedback": "c8ch3.u7.quiz.q0.f0"
+              },
+              {
+                "text": "c8ch3.u7.quiz.q0.o1",
+                "correct": false,
+                "feedback": "c8ch3.u7.quiz.q0.f1",
+                "misconception": "fossil-fuels-form-quickly"
+              },
+              {
+                "text": "c8ch3.u7.quiz.q0.o2",
+                "correct": false,
+                "feedback": "c8ch3.u7.quiz.q0.f2",
+                "misconception": "natural-never-runs-out"
+              },
+              {
+                "text": "c8ch3.u7.quiz.q0.o3",
+                "correct": false,
+                "feedback": "c8ch3.u7.quiz.q0.f3",
+                "misconception": "lab-can-make-fossil-fuels"
+              }
+            ],
+            "askWhy": true,
+            "why": "c8ch3.u7.quiz.q0.why",
+            "group": "c8ch3.part.choose"
+          },
+          {
+            "prompt": "c8ch3.u7.quiz.q1.prompt",
+            "options": [
+              {
+                "text": "c8ch3.u7.quiz.q1.o0",
+                "correct": true,
+                "feedback": "c8ch3.u7.quiz.q1.f0"
+              },
+              {
+                "text": "c8ch3.u7.quiz.q1.o1",
+                "correct": false,
+                "feedback": "c8ch3.u7.quiz.q1.f1",
+                "misconception": "running-out-is-the-only-problem"
+              },
+              {
+                "text": "c8ch3.u7.quiz.q1.o2",
+                "correct": false,
+                "feedback": "c8ch3.u7.quiz.q1.f2",
+                "misconception": "running-out-is-the-only-problem"
+              }
+            ],
+            "group": "c8ch3.part.choose"
+          },
+          {
+            "prompt": "c8ch3.u7.quiz.q2.prompt",
+            "options": [
+              {
+                "text": "c8ch3.u7.quiz.q2.o0",
+                "correct": true,
+                "feedback": "c8ch3.u7.quiz.q2.f0"
+              },
+              {
+                "text": "c8ch3.u7.quiz.q2.o1",
+                "correct": false,
+                "feedback": "c8ch3.u7.quiz.q2.f1",
+                "misconception": "idling-uses-no-fuel"
+              },
+              {
+                "text": "c8ch3.u7.quiz.q2.o2",
+                "correct": false,
+                "feedback": "c8ch3.u7.quiz.q2.f2",
+                "misconception": "faster-saves-fuel"
+              }
+            ],
+            "group": "c8ch3.part.choose"
+          },
+          {
+            "prompt": "c8ch3.u7.quiz.q3.prompt",
+            "options": [
+              {
+                "text": "c8ch3.u7.quiz.q3.o0",
+                "correct": true,
+                "feedback": "c8ch3.u7.quiz.q3.f0"
+              },
+              {
+                "text": "c8ch3.u7.quiz.q3.o1",
+                "correct": false,
+                "feedback": "c8ch3.u7.quiz.q3.f1",
+                "misconception": "faster-saves-fuel"
+              },
+              {
+                "text": "c8ch3.u7.quiz.q3.o2",
+                "correct": false,
+                "feedback": "c8ch3.u7.quiz.q3.f2",
+                "misconception": "faster-saves-fuel"
+              }
+            ],
+            "group": "c8ch3.part.choose"
+          },
+          {
+            "prompt": "c8ch3.u7.quiz.r0.prompt",
+            "answer": "c8ch3.u7.quiz.r0.answer",
+            "why": "c8ch3.u7.quiz.r0.why",
+            "group": "c8ch3.part.recall"
+          },
+          {
+            "prompt": "c8ch3.u7.quiz.r1.prompt",
+            "answer": "c8ch3.u7.quiz.r1.answer",
+            "why": "c8ch3.u7.quiz.r1.why",
+            "group": "c8ch3.part.recall"
+          }
+        ],
+        "shuffleOptions": true,
+        "shuffleQuestions": true,
+        "pick": null
+      },
+      "breaks": [
+        "fossil-fuels-form-quickly",
+        "natural-never-runs-out",
+        "lab-can-make-fossil-fuels",
+        "running-out-is-the-only-problem",
+        "idling-uses-no-fuel",
+        "faster-saves-fuel"
+      ]
+    },
+    {
+      "id": "c8ch3-make",
+      "type": "makeYourOwn",
+      "section": "s.u7",
+      "title": "a.c8ch3-make.title",
+      "minutes": 10,
+      "sourceRef": {
+        "page": 38
+      },
+      "config": {
+        "tasks": [
+          {
+            "kind": "riddle",
+            "prompt": "c8ch3.make.t0.prompt",
+            "example": "c8ch3.make.t0.example",
+            "checklist": [
+              "c8ch3.make.t0.c0",
+              "c8ch3.make.t0.c1",
+              "c8ch3.make.t0.c2"
+            ]
+          },
+          {
+            "kind": "question",
+            "prompt": "c8ch3.make.t1.prompt",
+            "example": "c8ch3.make.t1.example",
+            "checklist": [
+              "c8ch3.make.t1.c0",
+              "c8ch3.make.t1.c1",
+              "c8ch3.make.t1.c2"
+            ]
+          },
+          {
+            "kind": "explain",
+            "prompt": "c8ch3.make.t2.prompt",
+            "checklist": [
+              "c8ch3.make.t2.c0",
+              "c8ch3.make.t2.c1",
+              "c8ch3.make.t2.c2"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "paths": [
+    {
+      "id": "guided",
+      "title": "path.guided.title",
+      "blurb": "path.guided.blurb",
+      "artifacts": [
+        "c8ch3-u1-read-1",
+        "c8ch3-u1-sort-2",
+        "c8ch3-u1-sort-3",
+        "c8ch3-u1-do-4",
+        "c8ch3-u1-calc-5",
+        "c8ch3-u1-quiz-6",
+        "c8ch3-u2-read-1",
+        "c8ch3-u2-read-2",
+        "c8ch3-u2-quiz-3",
+        "c8ch3-u3-read-1",
+        "c8ch3-u3-sort-2",
+        "c8ch3-u3-quiz-3",
+        "c8ch3-u4-read-1",
+        "c8ch3-u4-do-2",
+        "c8ch3-u4-draw-3",
+        "c8ch3-u4-sort-4",
+        "c8ch3-u4-quiz-5",
+        "c8ch3-u5-read-1",
+        "c8ch3-u5-sort-2",
+        "c8ch3-u5-quiz-3",
+        "c8ch3-riddles",
+        "c8ch3-u6-read-1",
+        "c8ch3-u6-sort-2",
+        "c8ch3-u6-quiz-3",
+        "c8ch3-u7-read-1",
+        "c8ch3-u7-challenge-2",
+        "c8ch3-u7-calc-3",
+        "c8ch3-u7-quiz-4",
+        "c8ch3-make"
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "id": "natural-resource",
+      "definition": "gloss.natural-resource",
+      "seeAlso": [
+        "inexhaustible",
+        "exhaustible"
+      ]
+    },
+    {
+      "id": "inexhaustible",
+      "definition": "gloss.inexhaustible",
+      "seeAlso": [
+        "exhaustible"
+      ]
+    },
+    {
+      "id": "exhaustible",
+      "definition": "gloss.exhaustible",
+      "seeAlso": [
+        "inexhaustible",
+        "fossil-fuel"
+      ]
+    },
+    {
+      "id": "fossil-fuel",
+      "definition": "gloss.fossil-fuel",
+      "seeAlso": [
+        "carbonisation",
+        "petroleum",
+        "natural-gas"
+      ]
+    },
+    {
+      "id": "carbonisation",
+      "definition": "gloss.carbonisation",
+      "seeAlso": [
+        "fossil-fuel"
+      ]
+    },
+    {
+      "id": "coke",
+      "definition": "gloss.coke",
+      "seeAlso": [
+        "coal-tar",
+        "coal-gas",
+        "porous"
+      ]
+    },
+    {
+      "id": "coal-tar",
+      "definition": "gloss.coal-tar",
+      "seeAlso": [
+        "coke",
+        "naphthalene",
+        "bitumen"
+      ]
+    },
+    {
+      "id": "coal-gas",
+      "definition": "gloss.coal-gas",
+      "seeAlso": [
+        "coke"
+      ]
+    },
+    {
+      "id": "porous",
+      "definition": "gloss.porous",
+      "seeAlso": [
+        "coke"
+      ]
+    },
+    {
+      "id": "naphthalene",
+      "definition": "gloss.naphthalene",
+      "seeAlso": [
+        "coal-tar"
+      ]
+    },
+    {
+      "id": "petroleum",
+      "definition": "gloss.petroleum",
+      "seeAlso": [
+        "refining",
+        "fossil-fuel"
+      ]
+    },
+    {
+      "id": "refining",
+      "definition": "gloss.refining",
+      "seeAlso": [
+        "refinery",
+        "petroleum"
+      ]
+    },
+    {
+      "id": "refinery",
+      "definition": "gloss.refinery",
+      "seeAlso": [
+        "refining"
+      ]
+    },
+    {
+      "id": "petrochemical",
+      "definition": "gloss.petrochemical",
+      "seeAlso": [
+        "petroleum"
+      ]
+    },
+    {
+      "id": "bitumen",
+      "definition": "gloss.bitumen",
+      "seeAlso": [
+        "coal-tar"
+      ]
+    },
+    {
+      "id": "natural-gas",
+      "definition": "gloss.natural-gas",
+      "seeAlso": [
+        "cng",
+        "fossil-fuel"
+      ]
+    },
+    {
+      "id": "cng",
+      "definition": "gloss.cng",
+      "seeAlso": [
+        "natural-gas",
+        "lpg"
+      ]
+    },
+    {
+      "id": "lpg",
+      "definition": "gloss.lpg",
+      "seeAlso": [
+        "cng",
+        "refining"
+      ]
+    },
+    {
+      "id": "pollution",
+      "definition": "gloss.pollution",
+      "seeAlso": [
+        "global-warming"
+      ]
+    },
+    {
+      "id": "global-warming",
+      "definition": "gloss.global-warming",
+      "seeAlso": [
+        "pollution",
+        "fossil-fuel"
+      ]
+    }
+  ]
+}
