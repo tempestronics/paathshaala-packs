@@ -1,0 +1,1786 @@
+{
+  "sections": [
+    {
+      "id": "s.u1",
+      "title": "c9ma2.s.s.u1.title",
+      "blurb": "c9ma2.s.s.u1.blurb",
+      "recap": [
+        {
+          "ask": "c9ma2.recap.s.u1.q1.ask",
+          "answer": "c9ma2.recap.s.u1.q1.answer",
+          "listenFor": "c9ma2.recap.s.u1.q1.listenFor",
+          "sourceRef": {
+            "page": 90,
+            "label": "A2.2, Exercise A2.1, Q1"
+          }
+        },
+        {
+          "ask": "c9ma2.recap.s.u1.q2.ask",
+          "answer": "c9ma2.recap.s.u1.q2.answer",
+          "sourceRef": {
+            "page": 90,
+            "label": "A2.2, Exercise A2.1, Q2"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s.u2",
+      "title": "c9ma2.s.s.u2.title",
+      "blurb": "c9ma2.s.s.u2.blurb",
+      "recap": [
+        {
+          "ask": "c9ma2.recap.s.u2.q1.ask",
+          "answer": "c9ma2.recap.s.u2.q1.answer",
+          "listenFor": "c9ma2.recap.s.u2.q1.listenFor",
+          "sourceRef": {
+            "page": 98,
+            "label": "A2.3, Exercise A2.2, Q1"
+          }
+        },
+        {
+          "ask": "c9ma2.recap.s.u2.q2.ask",
+          "answer": "c9ma2.recap.s.u2.q2.answer",
+          "sourceRef": {
+            "page": 92,
+            "label": "A2.3, Example 4"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s.u3",
+      "title": "c9ma2.s.s.u3.title",
+      "blurb": "c9ma2.s.s.u3.blurb",
+      "recap": [
+        {
+          "ask": "c9ma2.recap.s.u3.q1.ask",
+          "answer": "c9ma2.recap.s.u3.q1.answer",
+          "listenFor": "c9ma2.recap.s.u3.q1.listenFor",
+          "sourceRef": {
+            "page": 101,
+            "label": "A2.4, Exercise A2.3, Q1"
+          }
+        },
+        {
+          "ask": "c9ma2.recap.s.u3.q2.ask",
+          "answer": "c9ma2.recap.s.u3.q2.answer",
+          "sourceRef": {
+            "page": 101,
+            "label": "A2.4, Exercise A2.3, Q2"
+          }
+        }
+      ],
+      "memoryAid": {
+        "technique": "acronym",
+        "word": "DART",
+        "meaning": "c9ma2.aid.s.u3.meaning",
+        "letters": [
+          {
+            "letter": "D",
+            "property": "c9ma2.aid.s.u3.D.property",
+            "note": "c9ma2.aid.s.u3.D.note"
+          },
+          {
+            "letter": "A",
+            "property": "c9ma2.aid.s.u3.A.property",
+            "note": "c9ma2.aid.s.u3.A.note"
+          },
+          {
+            "letter": "R",
+            "property": "c9ma2.aid.s.u3.R.property",
+            "note": "c9ma2.aid.s.u3.R.note"
+          },
+          {
+            "letter": "T",
+            "property": "c9ma2.aid.s.u3.T.property",
+            "note": "c9ma2.aid.s.u3.T.note"
+          }
+        ]
+      }
+    }
+  ],
+  "misconceptions": [
+    {
+      "id": "model-is-a-small-copy",
+      "statement": "c9ma2.mis.model-is-a-small-copy.statement",
+      "correction": "c9ma2.mis.model-is-a-small-copy.correction"
+    },
+    {
+      "id": "proportion-by-adding",
+      "statement": "c9ma2.mis.proportion-by-adding.statement",
+      "correction": "c9ma2.mis.proportion-by-adding.correction"
+    },
+    {
+      "id": "upstream-adds-stream",
+      "statement": "c9ma2.mis.upstream-adds-stream.statement",
+      "correction": "c9ma2.mis.upstream-adds-stream.correction"
+    },
+    {
+      "id": "fraction-of-year-as-decimal",
+      "statement": "c9ma2.mis.fraction-of-year-as-decimal.statement",
+      "correction": "c9ma2.mis.fraction-of-year-as-decimal.correction"
+    },
+    {
+      "id": "round-down-the-years",
+      "statement": "c9ma2.mis.round-down-the-years.statement",
+      "correction": "c9ma2.mis.round-down-the-years.correction"
+    },
+    {
+      "id": "tiles-by-area-alone",
+      "statement": "c9ma2.mis.tiles-by-area-alone.statement",
+      "correction": "c9ma2.mis.tiles-by-area-alone.correction"
+    },
+    {
+      "id": "solved-means-done",
+      "statement": "c9ma2.mis.solved-means-done.statement",
+      "correction": "c9ma2.mis.solved-means-done.correction"
+    },
+    {
+      "id": "word-problem-is-modelling",
+      "statement": "c9ma2.mis.word-problem-is-modelling.statement",
+      "correction": "c9ma2.mis.word-problem-is-modelling.correction"
+    },
+    {
+      "id": "include-every-factor",
+      "statement": "c9ma2.mis.include-every-factor.statement",
+      "correction": "c9ma2.mis.include-every-factor.correction"
+    },
+    {
+      "id": "misfit-means-wrong-maths",
+      "statement": "c9ma2.mis.misfit-means-wrong-maths.statement",
+      "correction": "c9ma2.mis.misfit-means-wrong-maths.correction"
+    },
+    {
+      "id": "model-works-everywhere",
+      "statement": "c9ma2.mis.model-works-everywhere.statement",
+      "correction": "c9ma2.mis.model-works-everywhere.correction"
+    }
+  ],
+  "artifacts": [
+    {
+      "id": "c9ma2-u1-read-1",
+      "type": "explainer",
+      "section": "s.u1",
+      "title": "c9ma2.a.c9ma2-u1-read-1.title",
+      "minutes": 4,
+      "sourceRef": {
+        "page": 85,
+        "label": "A2.1, Introduction"
+      },
+      "breaks": [
+        "model-is-a-small-copy"
+      ],
+      "config": {
+        "text": "c9ma2.c9ma2-u1-read-1.text"
+      },
+      "followUps": [
+        {
+          "question": "c9ma2.ask.c9ma2-u1-read-1.map.q",
+          "answer": "c9ma2.ask.c9ma2-u1-read-1.map.a"
+        }
+      ]
+    },
+    {
+      "id": "c9ma2-u1-read-2",
+      "type": "explainer",
+      "section": "s.u1",
+      "title": "c9ma2.a.c9ma2-u1-read-2.title",
+      "minutes": 6,
+      "sourceRef": {
+        "page": 86,
+        "label": "A2.2, Example 1"
+      },
+      "breaks": [
+        "proportion-by-adding",
+        "solved-means-done",
+        "model-works-everywhere"
+      ],
+      "config": {
+        "text": "c9ma2.c9ma2-u1-read-2.text"
+      },
+      "followUps": [
+        {
+          "question": "c9ma2.ask.c9ma2-u1-read-2.hills.q",
+          "answer": "c9ma2.ask.c9ma2-u1-read-2.hills.a"
+        }
+      ]
+    },
+    {
+      "id": "c9ma2-u1-read-3",
+      "type": "explainer",
+      "section": "s.u1",
+      "title": "c9ma2.a.c9ma2-u1-read-3.title",
+      "minutes": 5,
+      "sourceRef": {
+        "page": 89,
+        "label": "A2.2, Example 3 and the three steps"
+      },
+      "breaks": [
+        "include-every-factor",
+        "upstream-adds-stream"
+      ],
+      "config": {
+        "text": "c9ma2.c9ma2-u1-read-3.text"
+      },
+      "followUps": [
+        {
+          "question": "c9ma2.ask.c9ma2-u1-read-3.drag.q",
+          "answer": "c9ma2.ask.c9ma2-u1-read-3.drag.a"
+        }
+      ]
+    },
+    {
+      "id": "c9ma2-u1-sort-4",
+      "type": "sortBins",
+      "section": "s.u1",
+      "title": "c9ma2.a.c9ma2-u1-sort-4.title",
+      "blurb": "c9ma2.a.c9ma2-u1-sort-4.blurb",
+      "minutes": 8,
+      "sourceRef": {
+        "page": 89,
+        "label": "A2.2, Relevant and irrelevant factors"
+      },
+      "breaks": [
+        "include-every-factor"
+      ],
+      "config": {
+        "bins": [
+          "c9ma2.c9ma2-u1-sort-4.bin.0",
+          "c9ma2.c9ma2-u1-sort-4.bin.1"
+        ],
+        "items": [
+          {
+            "label": "c9ma2.c9ma2-u1-sort-4.i0.label",
+            "bin": "c9ma2.c9ma2-u1-sort-4.bin.0",
+            "why": "c9ma2.c9ma2-u1-sort-4.i0.why"
+          },
+          {
+            "label": "c9ma2.c9ma2-u1-sort-4.i1.label",
+            "bin": "c9ma2.c9ma2-u1-sort-4.bin.1",
+            "why": "c9ma2.c9ma2-u1-sort-4.i1.why"
+          },
+          {
+            "label": "c9ma2.c9ma2-u1-sort-4.i2.label",
+            "bin": "c9ma2.c9ma2-u1-sort-4.bin.0",
+            "why": "c9ma2.c9ma2-u1-sort-4.i2.why"
+          },
+          {
+            "label": "c9ma2.c9ma2-u1-sort-4.i3.label",
+            "bin": "c9ma2.c9ma2-u1-sort-4.bin.1",
+            "why": "c9ma2.c9ma2-u1-sort-4.i3.why",
+            "tricky": true
+          },
+          {
+            "label": "c9ma2.c9ma2-u1-sort-4.i4.label",
+            "bin": "c9ma2.c9ma2-u1-sort-4.bin.0",
+            "why": "c9ma2.c9ma2-u1-sort-4.i4.why"
+          },
+          {
+            "label": "c9ma2.c9ma2-u1-sort-4.i5.label",
+            "bin": "c9ma2.c9ma2-u1-sort-4.bin.1",
+            "why": "c9ma2.c9ma2-u1-sort-4.i5.why"
+          },
+          {
+            "label": "c9ma2.c9ma2-u1-sort-4.i6.label",
+            "bin": "c9ma2.c9ma2-u1-sort-4.bin.0",
+            "why": "c9ma2.c9ma2-u1-sort-4.i6.why",
+            "tricky": true
+          },
+          {
+            "label": "c9ma2.c9ma2-u1-sort-4.i7.label",
+            "bin": "c9ma2.c9ma2-u1-sort-4.bin.1",
+            "why": "c9ma2.c9ma2-u1-sort-4.i7.why"
+          },
+          {
+            "label": "c9ma2.c9ma2-u1-sort-4.i8.label",
+            "bin": "c9ma2.c9ma2-u1-sort-4.bin.0",
+            "why": "c9ma2.c9ma2-u1-sort-4.i8.why"
+          },
+          {
+            "label": "c9ma2.c9ma2-u1-sort-4.i9.label",
+            "bin": "c9ma2.c9ma2-u1-sort-4.bin.0",
+            "why": "c9ma2.c9ma2-u1-sort-4.i9.why",
+            "tricky": true
+          },
+          {
+            "label": "c9ma2.c9ma2-u1-sort-4.i10.label",
+            "bin": "c9ma2.c9ma2-u1-sort-4.bin.1",
+            "why": "c9ma2.c9ma2-u1-sort-4.i10.why",
+            "tricky": true
+          },
+          {
+            "label": "c9ma2.c9ma2-u1-sort-4.i11.label",
+            "bin": "c9ma2.c9ma2-u1-sort-4.bin.0",
+            "why": "c9ma2.c9ma2-u1-sort-4.i11.why"
+          },
+          {
+            "label": "c9ma2.c9ma2-u1-sort-4.i12.label",
+            "bin": "c9ma2.c9ma2-u1-sort-4.bin.1",
+            "why": "c9ma2.c9ma2-u1-sort-4.i12.why"
+          }
+        ]
+      }
+    },
+    {
+      "id": "c9ma2-u1-calc-5",
+      "type": "calculate",
+      "section": "s.u1",
+      "title": "c9ma2.a.c9ma2-u1-calc-5.title",
+      "minutes": 16,
+      "sourceRef": {
+        "page": 87,
+        "label": "A2.2, Examples 1 to 3, Exercise A2.1"
+      },
+      "breaks": [
+        "proportion-by-adding",
+        "upstream-adds-stream",
+        "fraction-of-year-as-decimal"
+      ],
+      "config": {
+        "items": [
+          {
+            "prompt": "c9ma2.c9ma2-u1-calc-5.c0.prompt",
+            "given": [
+              "c9ma2.c9ma2-u1-calc-5.c0.g0",
+              "c9ma2.c9ma2-u1-calc-5.c0.g1"
+            ],
+            "steps": [
+              "c9ma2.c9ma2-u1-calc-5.c0.s0",
+              "c9ma2.c9ma2-u1-calc-5.c0.s1",
+              "c9ma2.c9ma2-u1-calc-5.c0.s2"
+            ],
+            "answer": 25,
+            "unit": "L",
+            "tolerance": 0.01,
+            "trap": "c9ma2.c9ma2-u1-calc-5.c0.trap",
+            "sourceRef": "Example 1"
+          },
+          {
+            "prompt": "c9ma2.c9ma2-u1-calc-5.c1.prompt",
+            "given": [
+              "c9ma2.c9ma2-u1-calc-5.c1.g0",
+              "c9ma2.c9ma2-u1-calc-5.c1.g1",
+              "c9ma2.c9ma2-u1-calc-5.c1.g2"
+            ],
+            "steps": [
+              "c9ma2.c9ma2-u1-calc-5.c1.s0",
+              "c9ma2.c9ma2-u1-calc-5.c1.s1",
+              "c9ma2.c9ma2-u1-calc-5.c1.s2"
+            ],
+            "answer": 5,
+            "unit": "years",
+            "tolerance": 0.01,
+            "trap": "c9ma2.c9ma2-u1-calc-5.c1.trap",
+            "sourceRef": "Example 2"
+          },
+          {
+            "prompt": "c9ma2.c9ma2-u1-calc-5.c2.prompt",
+            "given": [
+              "c9ma2.c9ma2-u1-calc-5.c2.g0",
+              "c9ma2.c9ma2-u1-calc-5.c2.g1",
+              "c9ma2.c9ma2-u1-calc-5.c2.g2"
+            ],
+            "steps": [
+              "c9ma2.c9ma2-u1-calc-5.c2.s0",
+              "c9ma2.c9ma2-u1-calc-5.c2.s1",
+              "c9ma2.c9ma2-u1-calc-5.c2.s2"
+            ],
+            "answer": 40,
+            "unit": "months",
+            "tolerance": 0.01,
+            "trap": "c9ma2.c9ma2-u1-calc-5.c2.trap",
+            "sourceRef": "Example 2"
+          },
+          {
+            "prompt": "c9ma2.c9ma2-u1-calc-5.c3.prompt",
+            "given": [
+              "c9ma2.c9ma2-u1-calc-5.c3.g0",
+              "c9ma2.c9ma2-u1-calc-5.c3.g1",
+              "c9ma2.c9ma2-u1-calc-5.c3.g2"
+            ],
+            "steps": [
+              "c9ma2.c9ma2-u1-calc-5.c3.s0",
+              "c9ma2.c9ma2-u1-calc-5.c3.s1",
+              "c9ma2.c9ma2-u1-calc-5.c3.s2"
+            ],
+            "answer": 21,
+            "unit": "km/h",
+            "tolerance": 0.01,
+            "trap": "c9ma2.c9ma2-u1-calc-5.c3.trap",
+            "sourceRef": "Example 3"
+          },
+          {
+            "prompt": "c9ma2.c9ma2-u1-calc-5.c4.prompt",
+            "given": [
+              "c9ma2.c9ma2-u1-calc-5.c4.g0",
+              "c9ma2.c9ma2-u1-calc-5.c4.g1",
+              "c9ma2.c9ma2-u1-calc-5.c4.g2"
+            ],
+            "steps": [
+              "c9ma2.c9ma2-u1-calc-5.c4.s0",
+              "c9ma2.c9ma2-u1-calc-5.c4.s1",
+              "c9ma2.c9ma2-u1-calc-5.c4.s2"
+            ],
+            "answer": 72,
+            "unit": "km",
+            "tolerance": 0.01,
+            "trap": "c9ma2.c9ma2-u1-calc-5.c4.trap",
+            "sourceRef": "Example 3"
+          },
+          {
+            "prompt": "c9ma2.c9ma2-u1-calc-5.c5.prompt",
+            "given": [
+              "c9ma2.c9ma2-u1-calc-5.c5.g0",
+              "c9ma2.c9ma2-u1-calc-5.c5.g1"
+            ],
+            "steps": [
+              "c9ma2.c9ma2-u1-calc-5.c5.s0",
+              "c9ma2.c9ma2-u1-calc-5.c5.s1",
+              "c9ma2.c9ma2-u1-calc-5.c5.s2"
+            ],
+            "answer": 12,
+            "unit": "months",
+            "tolerance": 0.01,
+            "trap": "c9ma2.c9ma2-u1-calc-5.c5.trap",
+            "sourceRef": "Exercise A2.1, Q1"
+          },
+          {
+            "prompt": "c9ma2.c9ma2-u1-calc-5.c6.prompt",
+            "given": [
+              "c9ma2.c9ma2-u1-calc-5.c6.g0",
+              "c9ma2.c9ma2-u1-calc-5.c6.g1"
+            ],
+            "steps": [
+              "c9ma2.c9ma2-u1-calc-5.c6.s0",
+              "c9ma2.c9ma2-u1-calc-5.c6.s1"
+            ],
+            "answer": 3,
+            "unit": "h",
+            "tolerance": 0.01,
+            "trap": "c9ma2.c9ma2-u1-calc-5.c6.trap",
+            "sourceRef": "Exercise A2.1, Q2"
+          },
+          {
+            "prompt": "c9ma2.c9ma2-u1-calc-5.c7.prompt",
+            "given": [
+              "c9ma2.c9ma2-u1-calc-5.c7.g0",
+              "c9ma2.c9ma2-u1-calc-5.c7.g1"
+            ],
+            "steps": [
+              "c9ma2.c9ma2-u1-calc-5.c7.s0",
+              "c9ma2.c9ma2-u1-calc-5.c7.s1"
+            ],
+            "answer": 22000,
+            "unit": "km/h",
+            "tolerance": 0.01,
+            "trap": "c9ma2.c9ma2-u1-calc-5.c7.trap",
+            "sourceRef": "Exercise A2.1, Q3"
+          },
+          {
+            "prompt": "c9ma2.c9ma2-u1-calc-5.c8.prompt",
+            "given": [
+              "c9ma2.c9ma2-u1-calc-5.c8.g0",
+              "c9ma2.c9ma2-u1-calc-5.c8.g1",
+              "c9ma2.c9ma2-u1-calc-5.c8.g2"
+            ],
+            "steps": [
+              "c9ma2.c9ma2-u1-calc-5.c8.s0",
+              "c9ma2.c9ma2-u1-calc-5.c8.s1",
+              "c9ma2.c9ma2-u1-calc-5.c8.s2"
+            ],
+            "answer": 2,
+            "unit": "h",
+            "tolerance": 0.01,
+            "trap": "c9ma2.c9ma2-u1-calc-5.c8.trap",
+            "sourceRef": "Exercise A2.1, Q4"
+          }
+        ]
+      }
+    },
+    {
+      "id": "c9ma2-u1-quiz-6",
+      "type": "quiz",
+      "section": "s.u1",
+      "title": "c9ma2.a.c9ma2-u1-quiz-6.title",
+      "minutes": 9,
+      "sourceRef": {
+        "page": 89,
+        "label": "A2.2, Examples 1 to 3"
+      },
+      "breaks": [
+        "fraction-of-year-as-decimal",
+        "include-every-factor",
+        "model-is-a-small-copy",
+        "model-works-everywhere",
+        "proportion-by-adding",
+        "solved-means-done",
+        "upstream-adds-stream"
+      ],
+      "config": {
+        "questions": [
+          {
+            "prompt": "c9ma2.c9ma2-u1-quiz-6.q0.prompt",
+            "options": [
+              {
+                "text": "c9ma2.c9ma2-u1-quiz-6.q0.o0",
+                "correct": true,
+                "feedback": "c9ma2.c9ma2-u1-quiz-6.q0.f0"
+              },
+              {
+                "text": "c9ma2.c9ma2-u1-quiz-6.q0.o1",
+                "correct": false,
+                "feedback": "c9ma2.c9ma2-u1-quiz-6.q0.f1",
+                "misconception": "model-is-a-small-copy"
+              },
+              {
+                "text": "c9ma2.c9ma2-u1-quiz-6.q0.o2",
+                "correct": false,
+                "feedback": "c9ma2.c9ma2-u1-quiz-6.q0.f2",
+                "misconception": "model-is-a-small-copy"
+              }
+            ],
+            "group": "c9ma2.part.choose"
+          },
+          {
+            "prompt": "c9ma2.c9ma2-u1-quiz-6.q1.prompt",
+            "options": [
+              {
+                "text": "c9ma2.c9ma2-u1-quiz-6.q1.o0",
+                "correct": true,
+                "feedback": "c9ma2.c9ma2-u1-quiz-6.q1.f0"
+              },
+              {
+                "text": "c9ma2.c9ma2-u1-quiz-6.q1.o1",
+                "correct": false,
+                "feedback": "c9ma2.c9ma2-u1-quiz-6.q1.f1",
+                "misconception": "proportion-by-adding"
+              },
+              {
+                "text": "c9ma2.c9ma2-u1-quiz-6.q1.o2",
+                "correct": false,
+                "feedback": "c9ma2.c9ma2-u1-quiz-6.q1.f2",
+                "misconception": "proportion-by-adding"
+              }
+            ],
+            "askWhy": true,
+            "why": "c9ma2.c9ma2-u1-quiz-6.q1.why",
+            "group": "c9ma2.part.choose"
+          },
+          {
+            "prompt": "c9ma2.c9ma2-u1-quiz-6.q2.prompt",
+            "options": [
+              {
+                "text": "c9ma2.c9ma2-u1-quiz-6.q2.o0",
+                "correct": true,
+                "feedback": "c9ma2.c9ma2-u1-quiz-6.q2.f0"
+              },
+              {
+                "text": "c9ma2.c9ma2-u1-quiz-6.q2.o1",
+                "correct": false,
+                "feedback": "c9ma2.c9ma2-u1-quiz-6.q2.f1",
+                "misconception": "upstream-adds-stream"
+              },
+              {
+                "text": "c9ma2.c9ma2-u1-quiz-6.q2.o2",
+                "correct": false,
+                "feedback": "c9ma2.c9ma2-u1-quiz-6.q2.f2",
+                "misconception": "upstream-adds-stream"
+              }
+            ],
+            "group": "c9ma2.part.choose"
+          },
+          {
+            "prompt": "c9ma2.c9ma2-u1-quiz-6.q3.prompt",
+            "options": [
+              {
+                "text": "c9ma2.c9ma2-u1-quiz-6.q3.o0",
+                "correct": true,
+                "feedback": "c9ma2.c9ma2-u1-quiz-6.q3.f0"
+              },
+              {
+                "text": "c9ma2.c9ma2-u1-quiz-6.q3.o1",
+                "correct": false,
+                "feedback": "c9ma2.c9ma2-u1-quiz-6.q3.f1",
+                "misconception": "fraction-of-year-as-decimal"
+              },
+              {
+                "text": "c9ma2.c9ma2-u1-quiz-6.q3.o2",
+                "correct": false,
+                "feedback": "c9ma2.c9ma2-u1-quiz-6.q3.f2",
+                "misconception": "fraction-of-year-as-decimal"
+              }
+            ],
+            "askWhy": true,
+            "why": "c9ma2.c9ma2-u1-quiz-6.q3.why",
+            "group": "c9ma2.part.choose"
+          },
+          {
+            "prompt": "c9ma2.c9ma2-u1-quiz-6.q4.prompt",
+            "options": [
+              {
+                "text": "c9ma2.c9ma2-u1-quiz-6.q4.o0",
+                "correct": true,
+                "feedback": "c9ma2.c9ma2-u1-quiz-6.q4.f0"
+              },
+              {
+                "text": "c9ma2.c9ma2-u1-quiz-6.q4.o1",
+                "correct": false,
+                "feedback": "c9ma2.c9ma2-u1-quiz-6.q4.f1",
+                "misconception": "solved-means-done"
+              },
+              {
+                "text": "c9ma2.c9ma2-u1-quiz-6.q4.o2",
+                "correct": false,
+                "feedback": "c9ma2.c9ma2-u1-quiz-6.q4.f2",
+                "misconception": "solved-means-done"
+              }
+            ],
+            "group": "c9ma2.part.choose"
+          },
+          {
+            "prompt": "c9ma2.c9ma2-u1-quiz-6.q5.prompt",
+            "options": [
+              {
+                "text": "c9ma2.c9ma2-u1-quiz-6.q5.o0",
+                "correct": true,
+                "feedback": "c9ma2.c9ma2-u1-quiz-6.q5.f0"
+              },
+              {
+                "text": "c9ma2.c9ma2-u1-quiz-6.q5.o1",
+                "correct": false,
+                "feedback": "c9ma2.c9ma2-u1-quiz-6.q5.f1",
+                "misconception": "include-every-factor"
+              },
+              {
+                "text": "c9ma2.c9ma2-u1-quiz-6.q5.o2",
+                "correct": false,
+                "feedback": "c9ma2.c9ma2-u1-quiz-6.q5.f2",
+                "misconception": "include-every-factor"
+              }
+            ],
+            "askWhy": true,
+            "why": "c9ma2.c9ma2-u1-quiz-6.q5.why",
+            "group": "c9ma2.part.choose"
+          },
+          {
+            "prompt": "c9ma2.c9ma2-u1-quiz-6.q6.prompt",
+            "options": [
+              {
+                "text": "c9ma2.c9ma2-u1-quiz-6.q6.o0",
+                "correct": true,
+                "feedback": "c9ma2.c9ma2-u1-quiz-6.q6.f0"
+              },
+              {
+                "text": "c9ma2.c9ma2-u1-quiz-6.q6.o1",
+                "correct": false,
+                "feedback": "c9ma2.c9ma2-u1-quiz-6.q6.f1",
+                "misconception": "model-works-everywhere"
+              },
+              {
+                "text": "c9ma2.c9ma2-u1-quiz-6.q6.o2",
+                "correct": false,
+                "feedback": "c9ma2.c9ma2-u1-quiz-6.q6.f2",
+                "misconception": "model-works-everywhere"
+              }
+            ],
+            "group": "c9ma2.part.choose"
+          },
+          {
+            "prompt": "c9ma2.c9ma2-u1-quiz-6.r0.prompt",
+            "answer": "c9ma2.c9ma2-u1-quiz-6.r0.answer",
+            "why": "c9ma2.c9ma2-u1-quiz-6.r0.why",
+            "group": "c9ma2.part.recall"
+          },
+          {
+            "prompt": "c9ma2.c9ma2-u1-quiz-6.r1.prompt",
+            "answer": "c9ma2.c9ma2-u1-quiz-6.r1.answer",
+            "why": "c9ma2.c9ma2-u1-quiz-6.r1.why",
+            "group": "c9ma2.part.recall"
+          },
+          {
+            "prompt": "c9ma2.c9ma2-u1-quiz-6.r2.prompt",
+            "answer": "c9ma2.c9ma2-u1-quiz-6.r2.answer",
+            "why": "c9ma2.c9ma2-u1-quiz-6.r2.why",
+            "group": "c9ma2.part.recall"
+          }
+        ],
+        "shuffleOptions": true,
+        "shuffleQuestions": true
+      }
+    },
+    {
+      "id": "c9ma2-u2-read-1",
+      "type": "explainer",
+      "section": "s.u2",
+      "title": "c9ma2.a.c9ma2-u2-read-1.title",
+      "minutes": 6,
+      "sourceRef": {
+        "page": 91,
+        "label": "A2.3, Example 4, Fig. A2.1"
+      },
+      "breaks": [
+        "tiles-by-area-alone",
+        "word-problem-is-modelling"
+      ],
+      "config": {
+        "text": "c9ma2.c9ma2-u2-read-1.text"
+      },
+      "followUps": [
+        {
+          "question": "c9ma2.ask.c9ma2-u2-read-1.spare.q",
+          "answer": "c9ma2.ask.c9ma2-u2-read-1.spare.a"
+        }
+      ]
+    },
+    {
+      "id": "c9ma2-u2-read-2",
+      "type": "explainer",
+      "section": "s.u2",
+      "title": "c9ma2.a.c9ma2-u2-read-2.title",
+      "minutes": 7,
+      "sourceRef": {
+        "page": 93,
+        "label": "A2.3, Example 5, Tables A2.1 to A2.5"
+      },
+      "breaks": [
+        "misfit-means-wrong-maths",
+        "round-down-the-years",
+        "solved-means-done"
+      ],
+      "config": {
+        "text": "c9ma2.c9ma2-u2-read-2.text"
+      },
+      "followUps": [
+        {
+          "question": "c9ma2.ask.c9ma2-u2-read-2.tools.q",
+          "answer": "c9ma2.ask.c9ma2-u2-read-2.tools.a"
+        }
+      ]
+    },
+    {
+      "id": "c9ma2-u2-graph-3",
+      "type": "graphBuilder",
+      "section": "s.u2",
+      "title": "c9ma2.a.c9ma2-u2-graph-3.title",
+      "blurb": "c9ma2.a.c9ma2-u2-graph-3.blurb",
+      "minutes": 9,
+      "sourceRef": {
+        "page": 93,
+        "label": "A2.3, Table A2.2"
+      },
+      "wrap": {
+        "predict": {
+          "prompt": "c9ma2.c9ma2-u2-graph-3.predict.prompt",
+          "options": [
+            "c9ma2.c9ma2-u2-graph-3.predict.o0",
+            "c9ma2.c9ma2-u2-graph-3.predict.o1",
+            "c9ma2.c9ma2-u2-graph-3.predict.o2"
+          ],
+          "correct": 1
+        },
+        "observe": "c9ma2.c9ma2-u2-graph-3.observe",
+        "explain": "c9ma2.c9ma2-u2-graph-3.explain"
+      },
+      "breaks": [
+        "misfit-means-wrong-maths"
+      ],
+      "config": {
+        "kind": "bar",
+        "frequencies": [
+          30,
+          34,
+          36,
+          38,
+          42,
+          44,
+          48
+        ],
+        "step": 2,
+        "labels": [
+          "c9ma2.c9ma2-u2-graph-3.l0",
+          "c9ma2.c9ma2-u2-graph-3.l1",
+          "c9ma2.c9ma2-u2-graph-3.l2",
+          "c9ma2.c9ma2-u2-graph-3.l3",
+          "c9ma2.c9ma2-u2-graph-3.l4",
+          "c9ma2.c9ma2-u2-graph-3.l5",
+          "c9ma2.c9ma2-u2-graph-3.l6"
+        ],
+        "xTitle": "c9ma2.c9ma2-u2-graph-3.x",
+        "yTitle": "c9ma2.c9ma2-u2-graph-3.y",
+        "closing": "c9ma2.c9ma2-u2-graph-3.closing"
+      },
+      "followUps": [
+        {
+          "question": "c9ma2.ask.c9ma2-u2-graph-3.forever.q",
+          "answer": "c9ma2.ask.c9ma2-u2-graph-3.forever.a"
+        }
+      ]
+    },
+    {
+      "id": "c9ma2-u2-calc-4",
+      "type": "calculate",
+      "section": "s.u2",
+      "title": "c9ma2.a.c9ma2-u2-calc-4.title",
+      "minutes": 15,
+      "sourceRef": {
+        "page": 95,
+        "label": "A2.3, Examples 4 and 5"
+      },
+      "breaks": [
+        "tiles-by-area-alone",
+        "round-down-the-years",
+        "misfit-means-wrong-maths"
+      ],
+      "config": {
+        "items": [
+          {
+            "prompt": "c9ma2.c9ma2-u2-calc-4.c0.prompt",
+            "given": [
+              "c9ma2.c9ma2-u2-calc-4.c0.g0",
+              "c9ma2.c9ma2-u2-calc-4.c0.g1"
+            ],
+            "steps": [
+              "c9ma2.c9ma2-u2-calc-4.c0.s0",
+              "c9ma2.c9ma2-u2-calc-4.c0.s1",
+              "c9ma2.c9ma2-u2-calc-4.c0.s2",
+              "c9ma2.c9ma2-u2-calc-4.c0.s3"
+            ],
+            "answer": 59,
+            "tolerance": 0.01,
+            "trap": "c9ma2.c9ma2-u2-calc-4.c0.trap",
+            "sourceRef": "Example 4"
+          },
+          {
+            "prompt": "c9ma2.c9ma2-u2-calc-4.c1.prompt",
+            "given": [
+              "c9ma2.c9ma2-u2-calc-4.c1.g0",
+              "c9ma2.c9ma2-u2-calc-4.c1.g1"
+            ],
+            "steps": [
+              "c9ma2.c9ma2-u2-calc-4.c1.s0",
+              "c9ma2.c9ma2-u2-calc-4.c1.s1",
+              "c9ma2.c9ma2-u2-calc-4.c1.s2"
+            ],
+            "answer": 108,
+            "tolerance": 0.01,
+            "trap": "c9ma2.c9ma2-u2-calc-4.c1.trap",
+            "sourceRef": "Example 4"
+          },
+          {
+            "prompt": "c9ma2.c9ma2-u2-calc-4.c2.prompt",
+            "given": [
+              "c9ma2.c9ma2-u2-calc-4.c2.g0"
+            ],
+            "steps": [
+              "c9ma2.c9ma2-u2-calc-4.c2.s0",
+              "c9ma2.c9ma2-u2-calc-4.c2.s1",
+              "c9ma2.c9ma2-u2-calc-4.c2.s2"
+            ],
+            "answer": 2.4,
+            "tolerance": 0.01,
+            "trap": "c9ma2.c9ma2-u2-calc-4.c2.trap",
+            "sourceRef": "Table A2.3"
+          },
+          {
+            "prompt": "c9ma2.c9ma2-u2-calc-4.c3.prompt",
+            "given": [
+              "c9ma2.c9ma2-u2-calc-4.c3.g0",
+              "c9ma2.c9ma2-u2-calc-4.c3.g1"
+            ],
+            "steps": [
+              "c9ma2.c9ma2-u2-calc-4.c3.s0",
+              "c9ma2.c9ma2-u2-calc-4.c3.s1",
+              "c9ma2.c9ma2-u2-calc-4.c3.s2"
+            ],
+            "answer": 18,
+            "unit": "years",
+            "tolerance": 0.01,
+            "trap": "c9ma2.c9ma2-u2-calc-4.c3.trap",
+            "sourceRef": "Example 5"
+          },
+          {
+            "prompt": "c9ma2.c9ma2-u2-calc-4.c4.prompt",
+            "given": [
+              "c9ma2.c9ma2-u2-calc-4.c4.g0"
+            ],
+            "steps": [
+              "c9ma2.c9ma2-u2-calc-4.c4.s0",
+              "c9ma2.c9ma2-u2-calc-4.c4.s1",
+              "c9ma2.c9ma2-u2-calc-4.c4.s2"
+            ],
+            "answer": 0.3,
+            "unit": "%",
+            "tolerance": 0.01,
+            "trap": "c9ma2.c9ma2-u2-calc-4.c4.trap",
+            "sourceRef": "Table A2.4"
+          },
+          {
+            "prompt": "c9ma2.c9ma2-u2-calc-4.c5.prompt",
+            "given": [
+              "c9ma2.c9ma2-u2-calc-4.c5.g0",
+              "c9ma2.c9ma2-u2-calc-4.c5.g1"
+            ],
+            "steps": [
+              "c9ma2.c9ma2-u2-calc-4.c5.s0",
+              "c9ma2.c9ma2-u2-calc-4.c5.s1",
+              "c9ma2.c9ma2-u2-calc-4.c5.s2"
+            ],
+            "answer": 17,
+            "unit": "years",
+            "tolerance": 0.01,
+            "trap": "c9ma2.c9ma2-u2-calc-4.c5.trap",
+            "sourceRef": "Example 5, reformulation"
+          },
+          {
+            "prompt": "c9ma2.c9ma2-u2-calc-4.c6.prompt",
+            "given": [
+              "c9ma2.c9ma2-u2-calc-4.c6.g0",
+              "c9ma2.c9ma2-u2-calc-4.c6.g1"
+            ],
+            "steps": [
+              "c9ma2.c9ma2-u2-calc-4.c6.s0",
+              "c9ma2.c9ma2-u2-calc-4.c6.s1"
+            ],
+            "answer": 60,
+            "tolerance": 0.01,
+            "trap": "c9ma2.c9ma2-u2-calc-4.c6.trap",
+            "sourceRef": "Table A2.4"
+          }
+        ]
+      }
+    },
+    {
+      "id": "c9ma2-u2-quiz-5",
+      "type": "quiz",
+      "section": "s.u2",
+      "title": "c9ma2.a.c9ma2-u2-quiz-5.title",
+      "minutes": 8,
+      "sourceRef": {
+        "page": 96,
+        "label": "A2.3, Validation, Tables A2.4 and A2.5"
+      },
+      "breaks": [
+        "include-every-factor",
+        "misfit-means-wrong-maths",
+        "round-down-the-years",
+        "solved-means-done",
+        "tiles-by-area-alone"
+      ],
+      "config": {
+        "questions": [
+          {
+            "prompt": "c9ma2.c9ma2-u2-quiz-5.q0.prompt",
+            "options": [
+              {
+                "text": "c9ma2.c9ma2-u2-quiz-5.q0.o0",
+                "correct": true,
+                "feedback": "c9ma2.c9ma2-u2-quiz-5.q0.f0"
+              },
+              {
+                "text": "c9ma2.c9ma2-u2-quiz-5.q0.o1",
+                "correct": false,
+                "feedback": "c9ma2.c9ma2-u2-quiz-5.q0.f1",
+                "misconception": "misfit-means-wrong-maths"
+              },
+              {
+                "text": "c9ma2.c9ma2-u2-quiz-5.q0.o2",
+                "correct": false,
+                "feedback": "c9ma2.c9ma2-u2-quiz-5.q0.f2",
+                "misconception": "solved-means-done"
+              }
+            ],
+            "group": "c9ma2.part.choose"
+          },
+          {
+            "prompt": "c9ma2.c9ma2-u2-quiz-5.q1.prompt",
+            "options": [
+              {
+                "text": "c9ma2.c9ma2-u2-quiz-5.q1.o0",
+                "correct": true,
+                "feedback": "c9ma2.c9ma2-u2-quiz-5.q1.f0"
+              },
+              {
+                "text": "c9ma2.c9ma2-u2-quiz-5.q1.o1",
+                "correct": false,
+                "feedback": "c9ma2.c9ma2-u2-quiz-5.q1.f1",
+                "misconception": "tiles-by-area-alone"
+              },
+              {
+                "text": "c9ma2.c9ma2-u2-quiz-5.q1.o2",
+                "correct": false,
+                "feedback": "c9ma2.c9ma2-u2-quiz-5.q1.f2",
+                "misconception": "tiles-by-area-alone"
+              }
+            ],
+            "askWhy": true,
+            "why": "c9ma2.c9ma2-u2-quiz-5.q1.why",
+            "group": "c9ma2.part.choose"
+          },
+          {
+            "prompt": "c9ma2.c9ma2-u2-quiz-5.q2.prompt",
+            "options": [
+              {
+                "text": "c9ma2.c9ma2-u2-quiz-5.q2.o0",
+                "correct": true,
+                "feedback": "c9ma2.c9ma2-u2-quiz-5.q2.f0"
+              },
+              {
+                "text": "c9ma2.c9ma2-u2-quiz-5.q2.o1",
+                "correct": false,
+                "feedback": "c9ma2.c9ma2-u2-quiz-5.q2.f1",
+                "misconception": "misfit-means-wrong-maths"
+              },
+              {
+                "text": "c9ma2.c9ma2-u2-quiz-5.q2.o2",
+                "correct": false,
+                "feedback": "c9ma2.c9ma2-u2-quiz-5.q2.f2",
+                "misconception": "misfit-means-wrong-maths"
+              }
+            ],
+            "askWhy": true,
+            "why": "c9ma2.c9ma2-u2-quiz-5.q2.why",
+            "group": "c9ma2.part.choose"
+          },
+          {
+            "prompt": "c9ma2.c9ma2-u2-quiz-5.q3.prompt",
+            "options": [
+              {
+                "text": "c9ma2.c9ma2-u2-quiz-5.q3.o0",
+                "correct": true,
+                "feedback": "c9ma2.c9ma2-u2-quiz-5.q3.f0"
+              },
+              {
+                "text": "c9ma2.c9ma2-u2-quiz-5.q3.o1",
+                "correct": false,
+                "feedback": "c9ma2.c9ma2-u2-quiz-5.q3.f1",
+                "misconception": "round-down-the-years"
+              },
+              {
+                "text": "c9ma2.c9ma2-u2-quiz-5.q3.o2",
+                "correct": false,
+                "feedback": "c9ma2.c9ma2-u2-quiz-5.q3.f2",
+                "misconception": "round-down-the-years"
+              }
+            ],
+            "askWhy": true,
+            "why": "c9ma2.c9ma2-u2-quiz-5.q3.why",
+            "group": "c9ma2.part.choose"
+          },
+          {
+            "prompt": "c9ma2.c9ma2-u2-quiz-5.q4.prompt",
+            "options": [
+              {
+                "text": "c9ma2.c9ma2-u2-quiz-5.q4.o0",
+                "correct": true,
+                "feedback": "c9ma2.c9ma2-u2-quiz-5.q4.f0"
+              },
+              {
+                "text": "c9ma2.c9ma2-u2-quiz-5.q4.o1",
+                "correct": false,
+                "feedback": "c9ma2.c9ma2-u2-quiz-5.q4.f1",
+                "misconception": "include-every-factor"
+              },
+              {
+                "text": "c9ma2.c9ma2-u2-quiz-5.q4.o2",
+                "correct": false,
+                "feedback": "c9ma2.c9ma2-u2-quiz-5.q4.f2",
+                "misconception": "misfit-means-wrong-maths"
+              }
+            ],
+            "group": "c9ma2.part.choose"
+          },
+          {
+            "prompt": "c9ma2.c9ma2-u2-quiz-5.q5.prompt",
+            "options": [
+              {
+                "text": "c9ma2.c9ma2-u2-quiz-5.q5.o0",
+                "correct": true,
+                "feedback": "c9ma2.c9ma2-u2-quiz-5.q5.f0"
+              },
+              {
+                "text": "c9ma2.c9ma2-u2-quiz-5.q5.o1",
+                "correct": false,
+                "feedback": "c9ma2.c9ma2-u2-quiz-5.q5.f1",
+                "misconception": "misfit-means-wrong-maths"
+              },
+              {
+                "text": "c9ma2.c9ma2-u2-quiz-5.q5.o2",
+                "correct": false,
+                "feedback": "c9ma2.c9ma2-u2-quiz-5.q5.f2",
+                "misconception": "misfit-means-wrong-maths"
+              }
+            ],
+            "askWhy": true,
+            "why": "c9ma2.c9ma2-u2-quiz-5.q5.why",
+            "group": "c9ma2.part.choose"
+          },
+          {
+            "prompt": "c9ma2.c9ma2-u2-quiz-5.r0.prompt",
+            "answer": "c9ma2.c9ma2-u2-quiz-5.r0.answer",
+            "why": "c9ma2.c9ma2-u2-quiz-5.r0.why",
+            "group": "c9ma2.part.recall"
+          },
+          {
+            "prompt": "c9ma2.c9ma2-u2-quiz-5.r1.prompt",
+            "answer": "c9ma2.c9ma2-u2-quiz-5.r1.answer",
+            "why": "c9ma2.c9ma2-u2-quiz-5.r1.why",
+            "group": "c9ma2.part.recall"
+          },
+          {
+            "prompt": "c9ma2.c9ma2-u2-quiz-5.r2.prompt",
+            "answer": "c9ma2.c9ma2-u2-quiz-5.r2.answer",
+            "why": "c9ma2.c9ma2-u2-quiz-5.r2.why",
+            "group": "c9ma2.part.recall"
+          }
+        ],
+        "shuffleOptions": true,
+        "shuffleQuestions": true
+      }
+    },
+    {
+      "id": "c9ma2-u3-read-1",
+      "type": "explainer",
+      "section": "s.u3",
+      "title": "c9ma2.a.c9ma2-u3-read-1.title",
+      "minutes": 6,
+      "sourceRef": {
+        "page": 99,
+        "label": "A2.4, Steps 1 to 4, Fig. A2.2"
+      },
+      "breaks": [
+        "word-problem-is-modelling",
+        "misfit-means-wrong-maths"
+      ],
+      "config": {
+        "text": "c9ma2.c9ma2-u3-read-1.text"
+      },
+      "followUps": [
+        {
+          "question": "c9ma2.ask.c9ma2-u3-read-1.vague.q",
+          "answer": "c9ma2.ask.c9ma2-u3-read-1.vague.a"
+        }
+      ]
+    },
+    {
+      "id": "c9ma2-u3-sort-2",
+      "type": "sortBins",
+      "section": "s.u3",
+      "title": "c9ma2.a.c9ma2-u3-sort-2.title",
+      "blurb": "c9ma2.a.c9ma2-u3-sort-2.blurb",
+      "minutes": 9,
+      "sourceRef": {
+        "page": 99,
+        "label": "A2.4, Steps 1 to 4"
+      },
+      "breaks": [
+        "word-problem-is-modelling",
+        "solved-means-done"
+      ],
+      "config": {
+        "bins": [
+          "c9ma2.c9ma2-u3-sort-2.bin.0",
+          "c9ma2.c9ma2-u3-sort-2.bin.1",
+          "c9ma2.c9ma2-u3-sort-2.bin.2",
+          "c9ma2.c9ma2-u3-sort-2.bin.3"
+        ],
+        "items": [
+          {
+            "label": "c9ma2.c9ma2-u3-sort-2.i0.label",
+            "bin": "c9ma2.c9ma2-u3-sort-2.bin.0",
+            "why": "c9ma2.c9ma2-u3-sort-2.i0.why"
+          },
+          {
+            "label": "c9ma2.c9ma2-u3-sort-2.i1.label",
+            "bin": "c9ma2.c9ma2-u3-sort-2.bin.0",
+            "why": "c9ma2.c9ma2-u3-sort-2.i1.why"
+          },
+          {
+            "label": "c9ma2.c9ma2-u3-sort-2.i2.label",
+            "bin": "c9ma2.c9ma2-u3-sort-2.bin.0",
+            "why": "c9ma2.c9ma2-u3-sort-2.i2.why",
+            "tricky": true
+          },
+          {
+            "label": "c9ma2.c9ma2-u3-sort-2.i3.label",
+            "bin": "c9ma2.c9ma2-u3-sort-2.bin.0",
+            "why": "c9ma2.c9ma2-u3-sort-2.i3.why"
+          },
+          {
+            "label": "c9ma2.c9ma2-u3-sort-2.i4.label",
+            "bin": "c9ma2.c9ma2-u3-sort-2.bin.1",
+            "why": "c9ma2.c9ma2-u3-sort-2.i4.why"
+          },
+          {
+            "label": "c9ma2.c9ma2-u3-sort-2.i5.label",
+            "bin": "c9ma2.c9ma2-u3-sort-2.bin.1",
+            "why": "c9ma2.c9ma2-u3-sort-2.i5.why"
+          },
+          {
+            "label": "c9ma2.c9ma2-u3-sort-2.i6.label",
+            "bin": "c9ma2.c9ma2-u3-sort-2.bin.1",
+            "why": "c9ma2.c9ma2-u3-sort-2.i6.why"
+          },
+          {
+            "label": "c9ma2.c9ma2-u3-sort-2.i7.label",
+            "bin": "c9ma2.c9ma2-u3-sort-2.bin.2",
+            "why": "c9ma2.c9ma2-u3-sort-2.i7.why"
+          },
+          {
+            "label": "c9ma2.c9ma2-u3-sort-2.i8.label",
+            "bin": "c9ma2.c9ma2-u3-sort-2.bin.2",
+            "why": "c9ma2.c9ma2-u3-sort-2.i8.why",
+            "tricky": true
+          },
+          {
+            "label": "c9ma2.c9ma2-u3-sort-2.i9.label",
+            "bin": "c9ma2.c9ma2-u3-sort-2.bin.2",
+            "why": "c9ma2.c9ma2-u3-sort-2.i9.why"
+          },
+          {
+            "label": "c9ma2.c9ma2-u3-sort-2.i10.label",
+            "bin": "c9ma2.c9ma2-u3-sort-2.bin.3",
+            "why": "c9ma2.c9ma2-u3-sort-2.i10.why"
+          },
+          {
+            "label": "c9ma2.c9ma2-u3-sort-2.i11.label",
+            "bin": "c9ma2.c9ma2-u3-sort-2.bin.3",
+            "why": "c9ma2.c9ma2-u3-sort-2.i11.why",
+            "tricky": true
+          },
+          {
+            "label": "c9ma2.c9ma2-u3-sort-2.i12.label",
+            "bin": "c9ma2.c9ma2-u3-sort-2.bin.3",
+            "why": "c9ma2.c9ma2-u3-sort-2.i12.why"
+          }
+        ]
+      }
+    },
+    {
+      "id": "c9ma2-u3-read-3",
+      "type": "explainer",
+      "section": "s.u3",
+      "title": "c9ma2.a.c9ma2-u3-read-3.title",
+      "minutes": 6,
+      "sourceRef": {
+        "page": 100,
+        "label": "A2.4, Advantages and limitations"
+      },
+      "breaks": [
+        "model-works-everywhere",
+        "include-every-factor"
+      ],
+      "config": {
+        "text": "c9ma2.c9ma2-u3-read-3.text"
+      },
+      "followUps": [
+        {
+          "question": "c9ma2.ask.c9ma2-u3-read-3.best.q",
+          "answer": "c9ma2.ask.c9ma2-u3-read-3.best.a"
+        }
+      ]
+    },
+    {
+      "id": "c9ma2-u3-challenge-4",
+      "type": "challenge",
+      "section": "s.u3",
+      "title": "c9ma2.a.c9ma2-u3-challenge-4.title",
+      "blurb": "c9ma2.a.c9ma2-u3-challenge-4.blurb",
+      "minutes": 10,
+      "sourceRef": {
+        "page": 101,
+        "label": "A2.4, Accuracy and ease of use"
+      },
+      "breaks": [
+        "include-every-factor"
+      ],
+      "config": {
+        "mode": "build",
+        "goal": "c9ma2.chal.c9ma2-u3-challenge-4.goal",
+        "target": 10,
+        "unitLabel": "c9ma2.chal.c9ma2-u3-challenge-4.unit",
+        "lowerIsBetter": false,
+        "start": 0,
+        "justify": true,
+        "options": [
+          {
+            "id": "count",
+            "label": "c9ma2.chal.c9ma2-u3-challenge-4.count.label",
+            "effect": 5,
+            "because": "c9ma2.chal.c9ma2-u3-challenge-4.count.because",
+            "wrongBecause": "c9ma2.chal.c9ma2-u3-challenge-4.count.wrong"
+          },
+          {
+            "id": "glass",
+            "label": "c9ma2.chal.c9ma2-u3-challenge-4.glass.label",
+            "effect": 4,
+            "because": "c9ma2.chal.c9ma2-u3-challenge-4.glass.because",
+            "wrongBecause": "c9ma2.chal.c9ma2-u3-challenge-4.glass.wrong"
+          },
+          {
+            "id": "exam",
+            "label": "c9ma2.chal.c9ma2-u3-challenge-4.exam.label",
+            "effect": 2,
+            "because": "c9ma2.chal.c9ma2-u3-challenge-4.exam.because",
+            "wrongBecause": "c9ma2.chal.c9ma2-u3-challenge-4.exam.wrong"
+          },
+          {
+            "id": "van",
+            "label": "c9ma2.chal.c9ma2-u3-challenge-4.van.label",
+            "effect": -3,
+            "because": "c9ma2.chal.c9ma2-u3-challenge-4.van.because",
+            "wrongBecause": "c9ma2.chal.c9ma2-u3-challenge-4.van.wrong"
+          },
+          {
+            "id": "weight",
+            "label": "c9ma2.chal.c9ma2-u3-challenge-4.weight.label",
+            "effect": -2,
+            "because": "c9ma2.chal.c9ma2-u3-challenge-4.weight.because",
+            "wrongBecause": "c9ma2.chal.c9ma2-u3-challenge-4.weight.wrong"
+          },
+          {
+            "id": "petrol",
+            "label": "c9ma2.chal.c9ma2-u3-challenge-4.petrol.label",
+            "effect": -2,
+            "because": "c9ma2.chal.c9ma2-u3-challenge-4.petrol.because",
+            "wrongBecause": "c9ma2.chal.c9ma2-u3-challenge-4.petrol.wrong"
+          }
+        ],
+        "debrief": "c9ma2.chal.c9ma2-u3-challenge-4.debrief"
+      },
+      "followUps": [
+        {
+          "question": "c9ma2.ask.c9ma2-u3-challenge-4.sick.q",
+          "answer": "c9ma2.ask.c9ma2-u3-challenge-4.sick.a"
+        }
+      ]
+    },
+    {
+      "id": "c9ma2-u3-quiz-5",
+      "type": "quiz",
+      "section": "s.u3",
+      "title": "c9ma2.a.c9ma2-u3-quiz-5.title",
+      "minutes": 8,
+      "sourceRef": {
+        "page": 100,
+        "label": "A2.4, Fig. A2.2, advantages and limitations"
+      },
+      "breaks": [
+        "include-every-factor",
+        "misfit-means-wrong-maths",
+        "model-is-a-small-copy",
+        "model-works-everywhere",
+        "solved-means-done",
+        "word-problem-is-modelling"
+      ],
+      "config": {
+        "questions": [
+          {
+            "prompt": "c9ma2.c9ma2-u3-quiz-5.q0.prompt",
+            "options": [
+              {
+                "text": "c9ma2.c9ma2-u3-quiz-5.q0.o0",
+                "correct": true,
+                "feedback": "c9ma2.c9ma2-u3-quiz-5.q0.f0"
+              },
+              {
+                "text": "c9ma2.c9ma2-u3-quiz-5.q0.o1",
+                "correct": false,
+                "feedback": "c9ma2.c9ma2-u3-quiz-5.q0.f1",
+                "misconception": "solved-means-done"
+              },
+              {
+                "text": "c9ma2.c9ma2-u3-quiz-5.q0.o2",
+                "correct": false,
+                "feedback": "c9ma2.c9ma2-u3-quiz-5.q0.f2",
+                "misconception": "word-problem-is-modelling"
+              }
+            ],
+            "group": "c9ma2.part.choose"
+          },
+          {
+            "prompt": "c9ma2.c9ma2-u3-quiz-5.q1.prompt",
+            "options": [
+              {
+                "text": "c9ma2.c9ma2-u3-quiz-5.q1.o0",
+                "correct": true,
+                "feedback": "c9ma2.c9ma2-u3-quiz-5.q1.f0"
+              },
+              {
+                "text": "c9ma2.c9ma2-u3-quiz-5.q1.o1",
+                "correct": false,
+                "feedback": "c9ma2.c9ma2-u3-quiz-5.q1.f1",
+                "misconception": "misfit-means-wrong-maths"
+              },
+              {
+                "text": "c9ma2.c9ma2-u3-quiz-5.q1.o2",
+                "correct": false,
+                "feedback": "c9ma2.c9ma2-u3-quiz-5.q1.f2",
+                "misconception": "word-problem-is-modelling"
+              }
+            ],
+            "askWhy": true,
+            "why": "c9ma2.c9ma2-u3-quiz-5.q1.why",
+            "group": "c9ma2.part.choose"
+          },
+          {
+            "prompt": "c9ma2.c9ma2-u3-quiz-5.q2.prompt",
+            "options": [
+              {
+                "text": "c9ma2.c9ma2-u3-quiz-5.q2.o0",
+                "correct": true,
+                "feedback": "c9ma2.c9ma2-u3-quiz-5.q2.f0"
+              },
+              {
+                "text": "c9ma2.c9ma2-u3-quiz-5.q2.o1",
+                "correct": false,
+                "feedback": "c9ma2.c9ma2-u3-quiz-5.q2.f1",
+                "misconception": "model-works-everywhere"
+              },
+              {
+                "text": "c9ma2.c9ma2-u3-quiz-5.q2.o2",
+                "correct": false,
+                "feedback": "c9ma2.c9ma2-u3-quiz-5.q2.f2",
+                "misconception": "model-is-a-small-copy"
+              }
+            ],
+            "group": "c9ma2.part.choose"
+          },
+          {
+            "prompt": "c9ma2.c9ma2-u3-quiz-5.q3.prompt",
+            "options": [
+              {
+                "text": "c9ma2.c9ma2-u3-quiz-5.q3.o0",
+                "correct": true,
+                "feedback": "c9ma2.c9ma2-u3-quiz-5.q3.f0"
+              },
+              {
+                "text": "c9ma2.c9ma2-u3-quiz-5.q3.o1",
+                "correct": false,
+                "feedback": "c9ma2.c9ma2-u3-quiz-5.q3.f1",
+                "misconception": "include-every-factor"
+              },
+              {
+                "text": "c9ma2.c9ma2-u3-quiz-5.q3.o2",
+                "correct": false,
+                "feedback": "c9ma2.c9ma2-u3-quiz-5.q3.f2",
+                "misconception": "misfit-means-wrong-maths"
+              }
+            ],
+            "askWhy": true,
+            "why": "c9ma2.c9ma2-u3-quiz-5.q3.why",
+            "group": "c9ma2.part.choose"
+          },
+          {
+            "prompt": "c9ma2.c9ma2-u3-quiz-5.q4.prompt",
+            "options": [
+              {
+                "text": "c9ma2.c9ma2-u3-quiz-5.q4.o0",
+                "correct": true,
+                "feedback": "c9ma2.c9ma2-u3-quiz-5.q4.f0"
+              },
+              {
+                "text": "c9ma2.c9ma2-u3-quiz-5.q4.o1",
+                "correct": false,
+                "feedback": "c9ma2.c9ma2-u3-quiz-5.q4.f1",
+                "misconception": "model-works-everywhere"
+              },
+              {
+                "text": "c9ma2.c9ma2-u3-quiz-5.q4.o2",
+                "correct": false,
+                "feedback": "c9ma2.c9ma2-u3-quiz-5.q4.f2",
+                "misconception": "model-works-everywhere"
+              }
+            ],
+            "group": "c9ma2.part.choose"
+          },
+          {
+            "prompt": "c9ma2.c9ma2-u3-quiz-5.q5.prompt",
+            "options": [
+              {
+                "text": "c9ma2.c9ma2-u3-quiz-5.q5.o0",
+                "correct": true,
+                "feedback": "c9ma2.c9ma2-u3-quiz-5.q5.f0"
+              },
+              {
+                "text": "c9ma2.c9ma2-u3-quiz-5.q5.o1",
+                "correct": false,
+                "feedback": "c9ma2.c9ma2-u3-quiz-5.q5.f1",
+                "misconception": "include-every-factor"
+              },
+              {
+                "text": "c9ma2.c9ma2-u3-quiz-5.q5.o2",
+                "correct": false,
+                "feedback": "c9ma2.c9ma2-u3-quiz-5.q5.f2",
+                "misconception": "misfit-means-wrong-maths"
+              }
+            ],
+            "askWhy": true,
+            "why": "c9ma2.c9ma2-u3-quiz-5.q5.why",
+            "group": "c9ma2.part.choose"
+          },
+          {
+            "prompt": "c9ma2.c9ma2-u3-quiz-5.r0.prompt",
+            "answer": "c9ma2.c9ma2-u3-quiz-5.r0.answer",
+            "why": "c9ma2.c9ma2-u3-quiz-5.r0.why",
+            "group": "c9ma2.part.recall"
+          },
+          {
+            "prompt": "c9ma2.c9ma2-u3-quiz-5.r1.prompt",
+            "answer": "c9ma2.c9ma2-u3-quiz-5.r1.answer",
+            "why": "c9ma2.c9ma2-u3-quiz-5.r1.why",
+            "group": "c9ma2.part.recall"
+          },
+          {
+            "prompt": "c9ma2.c9ma2-u3-quiz-5.r2.prompt",
+            "answer": "c9ma2.c9ma2-u3-quiz-5.r2.answer",
+            "why": "c9ma2.c9ma2-u3-quiz-5.r2.why",
+            "group": "c9ma2.part.recall"
+          }
+        ],
+        "shuffleOptions": true,
+        "shuffleQuestions": true
+      }
+    },
+    {
+      "id": "c9ma2-riddles",
+      "type": "riddle",
+      "section": "s.u3",
+      "title": "c9ma2.a.c9ma2-riddles.title",
+      "minutes": 6,
+      "sourceRef": {
+        "page": 101,
+        "label": "A2.5, Summary"
+      },
+      "config": {
+        "riddles": [
+          {
+            "clues": [
+              "c9ma2.riddle.r0.c0",
+              "c9ma2.riddle.r0.c1",
+              "c9ma2.riddle.r0.c2"
+            ],
+            "answer": "c9ma2.riddle.r0.answer",
+            "why": "c9ma2.riddle.r0.why"
+          },
+          {
+            "clues": [
+              "c9ma2.riddle.r1.c0",
+              "c9ma2.riddle.r1.c1",
+              "c9ma2.riddle.r1.c2"
+            ],
+            "answer": "c9ma2.riddle.r1.answer",
+            "why": "c9ma2.riddle.r1.why"
+          },
+          {
+            "clues": [
+              "c9ma2.riddle.r2.c0",
+              "c9ma2.riddle.r2.c1",
+              "c9ma2.riddle.r2.c2"
+            ],
+            "answer": "c9ma2.riddle.r2.answer",
+            "why": "c9ma2.riddle.r2.why"
+          },
+          {
+            "clues": [
+              "c9ma2.riddle.r3.c0",
+              "c9ma2.riddle.r3.c1",
+              "c9ma2.riddle.r3.c2"
+            ],
+            "answer": "c9ma2.riddle.r3.answer",
+            "why": "c9ma2.riddle.r3.why"
+          },
+          {
+            "clues": [
+              "c9ma2.riddle.r4.c0",
+              "c9ma2.riddle.r4.c1",
+              "c9ma2.riddle.r4.c2"
+            ],
+            "answer": "c9ma2.riddle.r4.answer",
+            "why": "c9ma2.riddle.r4.why"
+          },
+          {
+            "clues": [
+              "c9ma2.riddle.r5.c0",
+              "c9ma2.riddle.r5.c1",
+              "c9ma2.riddle.r5.c2"
+            ],
+            "answer": "c9ma2.riddle.r5.answer",
+            "why": "c9ma2.riddle.r5.why"
+          }
+        ],
+        "pick": 4
+      }
+    },
+    {
+      "id": "c9ma2-make",
+      "type": "makeYourOwn",
+      "section": "s.u3",
+      "title": "c9ma2.a.c9ma2-make.title",
+      "minutes": 12,
+      "sourceRef": {
+        "page": 101,
+        "label": "A2.5, Summary"
+      },
+      "config": {
+        "tasks": [
+          {
+            "kind": "question",
+            "prompt": "c9ma2.make.t0.prompt",
+            "example": "c9ma2.make.t0.example",
+            "checklist": [
+              "c9ma2.make.t0.c0",
+              "c9ma2.make.t0.c1",
+              "c9ma2.make.t0.c2"
+            ]
+          },
+          {
+            "kind": "explain",
+            "prompt": "c9ma2.make.t1.prompt",
+            "checklist": [
+              "c9ma2.make.t1.c0",
+              "c9ma2.make.t1.c1",
+              "c9ma2.make.t1.c2"
+            ]
+          },
+          {
+            "kind": "riddle",
+            "prompt": "c9ma2.make.t2.prompt",
+            "example": "c9ma2.make.t2.example",
+            "checklist": [
+              "c9ma2.make.t2.c0",
+              "c9ma2.make.t2.c1",
+              "c9ma2.make.t2.c2"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "paths": [
+    {
+      "id": "guided",
+      "title": "c9ma2.path.guided.title",
+      "blurb": "c9ma2.path.guided.blurb",
+      "artifacts": [
+        "c9ma2-u1-read-1",
+        "c9ma2-u1-read-2",
+        "c9ma2-u1-read-3",
+        "c9ma2-u1-sort-4",
+        "c9ma2-u1-calc-5",
+        "c9ma2-u1-quiz-6",
+        "c9ma2-u2-read-1",
+        "c9ma2-u2-read-2",
+        "c9ma2-u2-graph-3",
+        "c9ma2-u2-calc-4",
+        "c9ma2-u2-quiz-5",
+        "c9ma2-u3-read-1",
+        "c9ma2-u3-sort-2",
+        "c9ma2-u3-read-3",
+        "c9ma2-u3-challenge-4",
+        "c9ma2-u3-quiz-5",
+        "c9ma2-riddles",
+        "c9ma2-make"
+      ]
+    },
+    {
+      "id": "practice",
+      "title": "c9ma2.path.practice.title",
+      "blurb": "c9ma2.path.practice.blurb",
+      "artifacts": [
+        "c9ma2-u1-sort-4",
+        "c9ma2-u1-calc-5",
+        "c9ma2-u2-graph-3",
+        "c9ma2-u2-calc-4",
+        "c9ma2-u3-sort-2",
+        "c9ma2-u3-challenge-4",
+        "c9ma2-riddles"
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "id": "mathematical-model",
+      "definition": "gloss.mathematical-model",
+      "seeAlso": [
+        "mathematical-modelling",
+        "assumption"
+      ],
+      "hard": true
+    },
+    {
+      "id": "mathematical-modelling",
+      "definition": "gloss.mathematical-modelling",
+      "seeAlso": [
+        "mathematical-model",
+        "formulation",
+        "validation"
+      ]
+    },
+    {
+      "id": "formulation",
+      "definition": "gloss.formulation",
+      "seeAlso": [
+        "relevant-factor",
+        "variable",
+        "interpretation"
+      ],
+      "hard": true
+    },
+    {
+      "id": "interpretation",
+      "definition": "gloss.interpretation",
+      "seeAlso": [
+        "formulation",
+        "validation"
+      ]
+    },
+    {
+      "id": "validation",
+      "definition": "gloss.validation",
+      "seeAlso": [
+        "interpretation",
+        "correction-factor"
+      ],
+      "hard": true
+    },
+    {
+      "id": "assumption",
+      "definition": "gloss.assumption",
+      "seeAlso": [
+        "mathematical-model",
+        "relevant-factor"
+      ]
+    },
+    {
+      "id": "relevant-factor",
+      "definition": "gloss.relevant-factor",
+      "seeAlso": [
+        "formulation",
+        "assumption"
+      ]
+    },
+    {
+      "id": "variable",
+      "definition": "gloss.variable",
+      "seeAlso": [
+        "formulation"
+      ]
+    },
+    {
+      "id": "direct-variation",
+      "definition": "gloss.direct-variation",
+      "seeAlso": [
+        "variable"
+      ]
+    },
+    {
+      "id": "correction-factor",
+      "definition": "gloss.correction-factor",
+      "seeAlso": [
+        "validation"
+      ],
+      "hard": true
+    }
+  ]
+}

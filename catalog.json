@@ -521,6 +521,87 @@
       }
     },
     {
+      "id": "ktbs.class9.maths.appendix1",
+      "dir": "ktbs-class9-maths-appendix1",
+      "version": "1.0.0",
+      "format": "paath/1",
+      "title": "Proofs in Mathematics",
+      "blurb": "A thousand examples cannot prove a statement, and one example can break it. How mathematicians decide what is true, and how a proof is built step by step.",
+      "subject": "Mathematics",
+      "level": "Class 9",
+      "chapter": 13,
+      "chapterLabel": "Appendix 1",
+      "languages": [
+        "en",
+        "kn",
+        "hi"
+      ],
+      "defaultLanguage": "en",
+      "estimatedMinutes": 229,
+      "requires": {
+        "minPlayer": 2,
+        "artifactTypes": [
+          "calculate",
+          "coordinatePlane",
+          "experiment",
+          "explainer",
+          "geometryLab",
+          "makeYourOwn",
+          "quiz",
+          "riddle",
+          "sortBins"
+        ]
+      },
+      "audio": null,
+      "sizeBytes": 578464,
+      "textSizeBytes": 578464,
+      "stringsBytes": {
+        "en": 101268,
+        "kn": 200029,
+        "hi": 192596
+      }
+    },
+    {
+      "id": "ktbs.class9.maths.appendix2",
+      "dir": "ktbs-class9-maths-appendix2",
+      "version": "1.0.0",
+      "format": "paath/1",
+      "title": "Introduction to Mathematical Modelling",
+      "blurb": "A formula can stand for a real situation. Build one, solve it, read the answer back into the real world, then check it against what actually happens.",
+      "subject": "Mathematics",
+      "level": "Class 9",
+      "chapter": 14,
+      "chapterLabel": "Appendix 2",
+      "languages": [
+        "en",
+        "kn",
+        "hi"
+      ],
+      "defaultLanguage": "en",
+      "estimatedMinutes": 150,
+      "requires": {
+        "minPlayer": 2,
+        "artifactTypes": [
+          "calculate",
+          "challenge",
+          "explainer",
+          "graphBuilder",
+          "makeYourOwn",
+          "quiz",
+          "riddle",
+          "sortBins"
+        ]
+      },
+      "audio": null,
+      "sizeBytes": 422040,
+      "textSizeBytes": 422040,
+      "stringsBytes": {
+        "en": 72401,
+        "kn": 152831,
+        "hi": 140844
+      }
+    },
+    {
       "id": "ktbs.class9.maths.ch1",
       "dir": "ktbs-class9-maths-ch1",
       "version": "1.0.0",

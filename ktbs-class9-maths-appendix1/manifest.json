@@ -1,0 +1,45 @@
+{
+  "format": "paath/1",
+  "id": "ktbs.class9.maths.appendix1",
+  "version": "1.0.0",
+  "title": "Proofs in Mathematics",
+  "blurb": "A thousand examples cannot prove a statement, and one example can break it. How mathematicians decide what is true, and how a proof is built step by step.",
+  "subject": "Mathematics",
+  "level": "Class 9",
+  "source": "Karnataka Textbook Society, 2026-27, Part 1",
+  "textbook": {
+    "title": "Class 9 Mathematics Part 1",
+    "chapter": 13,
+    "label": "Appendix 1",
+    "firstPage": 83,
+    "lastPage": 102,
+    "publisher": "Karnataka Textbook Society",
+    "edition": "2026-27"
+  },
+  "author": {
+    "name": "Paathshaala",
+    "url": "https://paathshaala.org"
+  },
+  "licence": "CC-BY-4.0",
+  "languages": [
+    "en",
+    "kn",
+    "hi"
+  ],
+  "defaultLanguage": "en",
+  "estimatedMinutes": 229,
+  "requires": {
+    "minPlayer": 2,
+    "artifactTypes": [
+      "calculate",
+      "coordinatePlane",
+      "experiment",
+      "explainer",
+      "geometryLab",
+      "makeYourOwn",
+      "quiz",
+      "riddle",
+      "sortBins"
+    ]
+  }
+}

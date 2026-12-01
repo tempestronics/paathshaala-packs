@@ -10,7 +10,7 @@ player that reads them is not open source; this content always will be.
 |---|---|
 | Chapters | 13, Karnataka Textbook Society Class 8 Science, revised 2022 edition |
 | | 12, Karnataka Textbook Society Class 9 Science, 2026-27 |
-| | 12, Karnataka Textbook Society Class 9 Mathematics, 2026-27 |
+| | 12, Karnataka Textbook Society Class 9 Mathematics, 2026-27, and its two appendices |
 | Languages | English, ಕನ್ನಡ, हिन्दी complete; தமிழ் for chapter 1 |
 | Licence | [CC BY 4.0](LICENSE) |
 | Format | [paath/1](https://paathshaala.mohsin92.workers.dev/authoring/) |

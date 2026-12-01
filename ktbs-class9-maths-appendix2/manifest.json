@@ -1,0 +1,44 @@
+{
+  "format": "paath/1",
+  "id": "ktbs.class9.maths.appendix2",
+  "version": "1.0.0",
+  "title": "Introduction to Mathematical Modelling",
+  "blurb": "A formula can stand for a real situation. Build one, solve it, read the answer back into the real world, then check it against what actually happens.",
+  "subject": "Mathematics",
+  "level": "Class 9",
+  "source": "Karnataka Textbook Society, 2026-27, Part 2",
+  "textbook": {
+    "title": "Class 9 Mathematics Part 2",
+    "chapter": 14,
+    "label": "Appendix 2",
+    "firstPage": 85,
+    "lastPage": 101,
+    "publisher": "Karnataka Textbook Society",
+    "edition": "2026-27"
+  },
+  "author": {
+    "name": "Paathshaala",
+    "url": "https://paathshaala.org"
+  },
+  "licence": "CC-BY-4.0",
+  "languages": [
+    "en",
+    "kn",
+    "hi"
+  ],
+  "defaultLanguage": "en",
+  "estimatedMinutes": 150,
+  "requires": {
+    "minPlayer": 2,
+    "artifactTypes": [
+      "calculate",
+      "challenge",
+      "explainer",
+      "graphBuilder",
+      "makeYourOwn",
+      "quiz",
+      "riddle",
+      "sortBins"
+    ]
+  }
+}
