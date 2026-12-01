@@ -1,7 +1,7 @@
 {
   "format": "paath/1",
   "id": "ktbs.class9.science.ch6",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "title": "Tissues",
   "blurb": "Why a body bothers to have different kinds of cell at all.",
   "subject": "Science",
@@ -28,13 +28,15 @@
   "defaultLanguage": "en",
   "estimatedMinutes": 186,
   "requires": {
-    "minPlayer": 1,
+    "minPlayer": 2,
     "artifactTypes": [
       "classifyTree",
       "drawAlong",
       "experiment",
       "explainer",
+      "makeYourOwn",
       "quiz",
+      "riddle",
       "sortBins"
     ]
   }

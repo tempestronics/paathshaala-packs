@@ -518,6 +518,14 @@
         "page": 47,
         "label": "Exercise 1"
       },
+      "breaks": [
+        "adjacent-makes-tissue",
+        "size-makes-tissue",
+        "origin-makes-tissue",
+        "plants-cannot-repair",
+        "plant-cells-die-fast",
+        "bones-explain-it"
+      ],
       "config": {
         "questions": [
           {
@@ -546,7 +554,8 @@
                 "feedback": "ch6.u1.quiz.q0.f3",
                 "misconception": "origin-makes-tissue"
               }
-            ]
+            ],
+            "group": "ch6.part.choose"
           },
           {
             "prompt": "ch6.u1.quiz.q1.prompt",
@@ -574,7 +583,16 @@
                 "feedback": "ch6.u1.quiz.q1.f3",
                 "misconception": "bones-explain-it"
               }
-            ]
+            ],
+            "askWhy": true,
+            "why": "ch6.u1.quiz.q1.why",
+            "group": "ch6.part.choose"
+          },
+          {
+            "prompt": "ch6.u1.more.q0.prompt",
+            "answer": "ch6.u1.more.q0.answer",
+            "why": "ch6.u1.more.q0.why",
+            "group": "ch6.part.recall"
           }
         ]
       }
@@ -701,6 +719,14 @@
         "page": 42,
         "section": "6.2.1"
       },
+      "breaks": [
+        "apical-is-lateral",
+        "apical-is-intercalary",
+        "growth-is-everywhere",
+        "too-small-for-vacuole",
+        "vacuole-is-animal",
+        "division-removes-vacuole"
+      ],
       "config": {
         "questions": [
           {
@@ -729,7 +755,8 @@
                 "feedback": "ch6.u2.quiz.q0.f3",
                 "misconception": "growth-is-everywhere"
               }
-            ]
+            ],
+            "group": "ch6.part.choose"
           },
           {
             "prompt": "ch6.u2.quiz.q1.prompt",
@@ -757,7 +784,14 @@
                 "feedback": "ch6.u2.quiz.q1.f3",
                 "misconception": "division-removes-vacuole"
               }
-            ]
+            ],
+            "group": "ch6.part.choose"
+          },
+          {
+            "prompt": "ch6.u2.more.q0.prompt",
+            "answer": "ch6.u2.more.q0.answer",
+            "why": "ch6.u2.more.q0.why",
+            "group": "ch6.part.recall"
           }
         ]
       }
@@ -938,6 +972,14 @@
         "page": 48,
         "label": "Exercise 13"
       },
+      "breaks": [
+        "parenchyma-is-hard",
+        "collenchyma-is-hard",
+        "epidermis-is-bulk",
+        "epidermis-divides",
+        "epidermis-transports",
+        "epidermis-stores"
+      ],
       "config": {
         "questions": [
           {
@@ -966,7 +1008,8 @@
                 "feedback": "ch6.u3.quiz.q0.f3",
                 "misconception": "epidermis-is-bulk"
               }
-            ]
+            ],
+            "group": "ch6.part.choose"
           },
           {
             "prompt": "ch6.u3.quiz.q1.prompt",
@@ -994,7 +1037,14 @@
                 "feedback": "ch6.u3.quiz.q1.f3",
                 "misconception": "epidermis-stores"
               }
-            ]
+            ],
+            "group": "ch6.part.choose"
+          },
+          {
+            "prompt": "ch6.u3.more.q0.prompt",
+            "answer": "ch6.u3.more.q0.answer",
+            "why": "ch6.u3.more.q0.why",
+            "group": "ch6.part.recall"
           }
         ]
       }
@@ -1135,6 +1185,14 @@
         "page": 47,
         "label": "Exercise 2"
       },
+      "breaks": [
+        "xylem-has-two",
+        "xylem-has-three",
+        "xylem-is-simple",
+        "xylem-carries-food",
+        "parenchyma-transports",
+        "epidermis-transports"
+      ],
       "config": {
         "questions": [
           {
@@ -1163,7 +1221,8 @@
                 "feedback": "ch6.u4.quiz.q0.f3",
                 "misconception": "xylem-is-simple"
               }
-            ]
+            ],
+            "group": "ch6.part.choose"
           },
           {
             "prompt": "ch6.u4.quiz.q1.prompt",
@@ -1191,9 +1250,86 @@
                 "feedback": "ch6.u4.quiz.q1.f3",
                 "misconception": "epidermis-transports"
               }
-            ]
+            ],
+            "group": "ch6.part.choose"
+          },
+          {
+            "prompt": "ch6.u4.more.q0.prompt",
+            "answer": "ch6.u4.more.q0.answer",
+            "why": "ch6.u4.more.q0.why",
+            "group": "ch6.part.recall"
           }
         ]
+      }
+    },
+    {
+      "id": "ch6-riddles",
+      "type": "riddle",
+      "section": "s.u4",
+      "title": "a.ch6-riddles.title",
+      "minutes": 6,
+      "sourceRef": {
+        "page": 41,
+        "section": "6.4"
+      },
+      "config": {
+        "riddles": [
+          {
+            "clues": [
+              "ch6.riddle.r0.c0",
+              "ch6.riddle.r0.c1",
+              "ch6.riddle.r0.c2"
+            ],
+            "answer": "ch6.riddle.r0.answer",
+            "why": "ch6.riddle.r0.why"
+          },
+          {
+            "clues": [
+              "ch6.riddle.r1.c0",
+              "ch6.riddle.r1.c1",
+              "ch6.riddle.r1.c2"
+            ],
+            "answer": "ch6.riddle.r1.answer",
+            "why": "ch6.riddle.r1.why"
+          },
+          {
+            "clues": [
+              "ch6.riddle.r2.c0",
+              "ch6.riddle.r2.c1",
+              "ch6.riddle.r2.c2"
+            ],
+            "answer": "ch6.riddle.r2.answer",
+            "why": "ch6.riddle.r2.why"
+          },
+          {
+            "clues": [
+              "ch6.riddle.r3.c0",
+              "ch6.riddle.r3.c1",
+              "ch6.riddle.r3.c2"
+            ],
+            "answer": "ch6.riddle.r3.answer",
+            "why": "ch6.riddle.r3.why"
+          },
+          {
+            "clues": [
+              "ch6.riddle.r4.c0",
+              "ch6.riddle.r4.c1",
+              "ch6.riddle.r4.c2"
+            ],
+            "answer": "ch6.riddle.r4.answer",
+            "why": "ch6.riddle.r4.why"
+          },
+          {
+            "clues": [
+              "ch6.riddle.r5.c0",
+              "ch6.riddle.r5.c1",
+              "ch6.riddle.r5.c2"
+            ],
+            "answer": "ch6.riddle.r5.answer",
+            "why": "ch6.riddle.r5.why"
+          }
+        ],
+        "pick": 3
       }
     },
     {
@@ -1368,6 +1504,14 @@
         "page": 47,
         "label": "Exercise 10"
       },
+      "breaks": [
+        "ligament-joins-muscle",
+        "cartilage-attaches",
+        "areolar-attaches",
+        "blood-connects-organs",
+        "clotting-defines-it",
+        "widespread-defines-it"
+      ],
       "config": {
         "questions": [
           {
@@ -1396,7 +1540,8 @@
                 "feedback": "ch6.u5.quiz.q0.f3",
                 "misconception": "areolar-attaches"
               }
-            ]
+            ],
+            "group": "ch6.part.choose"
           },
           {
             "prompt": "ch6.u5.quiz.q1.prompt",
@@ -1424,7 +1569,16 @@
                 "feedback": "ch6.u5.quiz.q1.f3",
                 "misconception": "widespread-defines-it"
               }
-            ]
+            ],
+            "askWhy": true,
+            "why": "ch6.u5.quiz.q1.why",
+            "group": "ch6.part.choose"
+          },
+          {
+            "prompt": "ch6.u5.more.q0.prompt",
+            "answer": "ch6.u5.more.q0.answer",
+            "why": "ch6.u5.more.q0.why",
+            "group": "ch6.part.recall"
           }
         ]
       }
@@ -1698,6 +1852,14 @@
         "page": 47,
         "label": "Exercise 7"
       },
+      "breaks": [
+        "skeletal-is-involuntary",
+        "smooth-is-striated",
+        "no-striated-involuntary",
+        "many-axons",
+        "no-axon",
+        "axon-per-target"
+      ],
       "config": {
         "questions": [
           {
@@ -1726,7 +1888,8 @@
                 "feedback": "ch6.u6.quiz.q0.f3",
                 "misconception": "no-striated-involuntary"
               }
-            ]
+            ],
+            "group": "ch6.part.choose"
           },
           {
             "prompt": "ch6.u6.quiz.q1.prompt",
@@ -1754,6 +1917,56 @@
                 "feedback": "ch6.u6.quiz.q1.f3",
                 "misconception": "axon-per-target"
               }
+            ],
+            "group": "ch6.part.choose"
+          },
+          {
+            "prompt": "ch6.u6.more.q0.prompt",
+            "answer": "ch6.u6.more.q0.answer",
+            "why": "ch6.u6.more.q0.why",
+            "group": "ch6.part.recall"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ch6-make",
+      "type": "makeYourOwn",
+      "section": "s.u6",
+      "title": "a.ch6-make.title",
+      "minutes": 10,
+      "sourceRef": {
+        "page": 47
+      },
+      "config": {
+        "tasks": [
+          {
+            "kind": "riddle",
+            "prompt": "ch6.make.t0.prompt",
+            "example": "ch6.make.t0.example",
+            "checklist": [
+              "ch6.make.t0.c0",
+              "ch6.make.t0.c1",
+              "ch6.make.t0.c2"
+            ]
+          },
+          {
+            "kind": "question",
+            "prompt": "ch6.make.t1.prompt",
+            "example": "ch6.make.t1.example",
+            "checklist": [
+              "ch6.make.t1.c0",
+              "ch6.make.t1.c1",
+              "ch6.make.t1.c2"
+            ]
+          },
+          {
+            "kind": "explain",
+            "prompt": "ch6.make.t2.prompt",
+            "checklist": [
+              "ch6.make.t2.c0",
+              "ch6.make.t2.c1",
+              "ch6.make.t2.c2"
             ]
           }
         ]
@@ -1782,6 +1995,7 @@
         "ch6-u4-sort-2",
         "ch6-u4-tree-3",
         "ch6-u4-quiz-4",
+        "ch6-riddles",
         "ch6-u5-read-1",
         "ch6-u5-sort-2",
         "ch6-u5-read-3",
@@ -1790,7 +2004,8 @@
         "ch6-u6-read-1",
         "ch6-u6-sort-2",
         "ch6-u6-draw-3",
-        "ch6-u6-quiz-4"
+        "ch6-u6-quiz-4",
+        "ch6-make"
       ]
     }
   ],
