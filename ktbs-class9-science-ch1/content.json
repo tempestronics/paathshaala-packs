@@ -331,6 +331,16 @@
       "id": "cooling-is-cold-coming-in",
       "statement": "mis.coolingIsColdComingIn.statement",
       "correction": "mis.coolingIsColdComingIn.correction"
+    },
+    {
+      "id": "particles-shrink-when-squeezed",
+      "statement": "mis.particles-shrink-when-squeezed.statement",
+      "correction": "mis.particles-shrink-when-squeezed.correction"
+    },
+    {
+      "id": "only-temperature-changes-state",
+      "statement": "mis.only-temperature-changes-state.statement",
+      "correction": "mis.only-temperature-changes-state.correction"
     }
   ],
   "artifacts": [
@@ -518,7 +528,37 @@
                 "misconception": "dissolving-destroys",
                 "feedback": "ch1.u1.check.c.fb"
               }
-            ]
+            ],
+            "group": "ch1.part.choose"
+          },
+          {
+            "prompt": "ch1.u1.more.q0.prompt",
+            "options": [
+              {
+                "text": "ch1.u1.more.q0.o0",
+                "correct": true,
+                "feedback": "ch1.u1.more.q0.f0"
+              },
+              {
+                "text": "ch1.u1.more.q0.o1",
+                "correct": false,
+                "feedback": "ch1.u1.more.q0.f1",
+                "misconception": "dissolving-destroys"
+              },
+              {
+                "text": "ch1.u1.more.q0.o2",
+                "correct": false,
+                "feedback": "ch1.u1.more.q0.f2",
+                "misconception": "dissolving-destroys"
+              }
+            ],
+            "group": "ch1.part.choose"
+          },
+          {
+            "prompt": "ch1.u1.more.q1.prompt",
+            "answer": "ch1.u1.more.q1.answer",
+            "why": "ch1.u1.more.q1.why",
+            "group": "ch1.part.recall"
           }
         ]
       },
@@ -681,7 +721,16 @@
                 "feedback": "ch1.u2.check.c.fb"
               }
             ],
-            "sourceRef": "Exercise Q3(b) in-text"
+            "sourceRef": "Exercise Q3(b) in-text",
+            "askWhy": true,
+            "why": "ch1.u2.check.why",
+            "group": "ch1.part.choose"
+          },
+          {
+            "prompt": "ch1.u2.more.q0.prompt",
+            "answer": "ch1.u2.more.q0.answer",
+            "why": "ch1.u2.more.q0.why",
+            "group": "ch1.part.recall"
           }
         ]
       }
@@ -822,7 +871,8 @@
       },
       "breaks": [
         "gases-have-no-mass",
-        "solid-particles-static"
+        "solid-particles-static",
+        "gaps-contain-air"
       ],
       "config": {
         "questions": [
@@ -847,7 +897,37 @@
                 "feedback": "ch1.u3.check.c.fb"
               }
             ],
-            "sourceRef": "Exercise 4"
+            "sourceRef": "Exercise 4",
+            "group": "ch1.part.choose"
+          },
+          {
+            "prompt": "ch1.u3.more.q0.prompt",
+            "options": [
+              {
+                "text": "ch1.u3.more.q0.o0",
+                "correct": true,
+                "feedback": "ch1.u3.more.q0.f0"
+              },
+              {
+                "text": "ch1.u3.more.q0.o1",
+                "correct": false,
+                "feedback": "ch1.u3.more.q0.f1",
+                "misconception": "solid-particles-static"
+              },
+              {
+                "text": "ch1.u3.more.q0.o2",
+                "correct": false,
+                "feedback": "ch1.u3.more.q0.f2",
+                "misconception": "gaps-contain-air"
+              }
+            ],
+            "group": "ch1.part.choose"
+          },
+          {
+            "prompt": "ch1.u3.more.q1.prompt",
+            "answer": "ch1.u3.more.q1.answer",
+            "why": "ch1.u3.more.q1.why",
+            "group": "ch1.part.recall"
           }
         ]
       }
@@ -1064,7 +1144,8 @@
       },
       "breaks": [
         "gaps-contain-air",
-        "gases-have-no-mass"
+        "gases-have-no-mass",
+        "particles-shrink-when-squeezed"
       ],
       "config": {
         "questions": [
@@ -1089,7 +1170,37 @@
                 "feedback": "ch1.u4.check.c.fb"
               }
             ],
-            "sourceRef": "Exercise Q3(a),(b)"
+            "sourceRef": "Exercise Q3(a),(b)",
+            "group": "ch1.part.choose"
+          },
+          {
+            "prompt": "ch1.u4.more.q0.prompt",
+            "options": [
+              {
+                "text": "ch1.u4.more.q0.o0",
+                "correct": true,
+                "feedback": "ch1.u4.more.q0.f0"
+              },
+              {
+                "text": "ch1.u4.more.q0.o1",
+                "correct": false,
+                "feedback": "ch1.u4.more.q0.f1",
+                "misconception": "gases-have-no-mass"
+              },
+              {
+                "text": "ch1.u4.more.q0.o2",
+                "correct": false,
+                "feedback": "ch1.u4.more.q0.f2",
+                "misconception": "particles-shrink-when-squeezed"
+              }
+            ],
+            "group": "ch1.part.choose"
+          },
+          {
+            "prompt": "ch1.u4.more.q1.prompt",
+            "answer": "ch1.u4.more.q1.answer",
+            "why": "ch1.u4.more.q1.why",
+            "group": "ch1.part.recall"
           }
         ]
       }
@@ -1305,7 +1416,8 @@
                 "feedback": "ch1.u5.check1.c.fb"
               }
             ],
-            "sourceRef": "Exercise 7"
+            "sourceRef": "Exercise 7",
+            "group": "ch1.part.choose"
           },
           {
             "prompt": "ch1.u5.check2.prompt",
@@ -1322,7 +1434,16 @@
                 "feedback": "ch1.u5.check2.b.fb"
               }
             ],
-            "sourceRef": "Exercise 8"
+            "sourceRef": "Exercise 8",
+            "askWhy": true,
+            "why": "ch1.u5.check2.why",
+            "group": "ch1.part.choose"
+          },
+          {
+            "prompt": "ch1.u5.more.q0.prompt",
+            "answer": "ch1.u5.more.q0.answer",
+            "why": "ch1.u5.more.q0.why",
+            "group": "ch1.part.recall"
           }
         ]
       }
@@ -1461,7 +1582,8 @@
       },
       "breaks": [
         "gaps-contain-air",
-        "gases-have-no-mass"
+        "gases-have-no-mass",
+        "only-temperature-changes-state"
       ],
       "config": {
         "questions": [
@@ -1486,9 +1608,109 @@
                 "feedback": "ch1.u6.check.c.fb"
               }
             ],
-            "sourceRef": "In-text Q4 (page 19)"
+            "sourceRef": "In-text Q4 (page 19)",
+            "group": "ch1.part.choose"
+          },
+          {
+            "prompt": "ch1.u6.more.q0.prompt",
+            "options": [
+              {
+                "text": "ch1.u6.more.q0.o0",
+                "correct": true,
+                "feedback": "ch1.u6.more.q0.f0"
+              },
+              {
+                "text": "ch1.u6.more.q0.o1",
+                "correct": false,
+                "feedback": "ch1.u6.more.q0.f1",
+                "misconception": "only-temperature-changes-state"
+              },
+              {
+                "text": "ch1.u6.more.q0.o2",
+                "correct": false,
+                "feedback": "ch1.u6.more.q0.f2",
+                "misconception": "only-temperature-changes-state"
+              }
+            ],
+            "group": "ch1.part.choose"
+          },
+          {
+            "prompt": "ch1.u6.more.q1.prompt",
+            "answer": "ch1.u6.more.q1.answer",
+            "why": "ch1.u6.more.q1.why",
+            "group": "ch1.part.recall"
           }
         ]
+      }
+    },
+    {
+      "id": "ch1-riddles",
+      "type": "riddle",
+      "section": "s.u6",
+      "title": "a.ch1-riddles.title",
+      "minutes": 6,
+      "sourceRef": {
+        "page": 8,
+        "section": "1.4"
+      },
+      "config": {
+        "riddles": [
+          {
+            "clues": [
+              "ch1.riddle.r0.c0",
+              "ch1.riddle.r0.c1",
+              "ch1.riddle.r0.c2"
+            ],
+            "answer": "ch1.riddle.r0.answer",
+            "why": "ch1.riddle.r0.why"
+          },
+          {
+            "clues": [
+              "ch1.riddle.r1.c0",
+              "ch1.riddle.r1.c1",
+              "ch1.riddle.r1.c2"
+            ],
+            "answer": "ch1.riddle.r1.answer",
+            "why": "ch1.riddle.r1.why"
+          },
+          {
+            "clues": [
+              "ch1.riddle.r2.c0",
+              "ch1.riddle.r2.c1",
+              "ch1.riddle.r2.c2"
+            ],
+            "answer": "ch1.riddle.r2.answer",
+            "why": "ch1.riddle.r2.why"
+          },
+          {
+            "clues": [
+              "ch1.riddle.r3.c0",
+              "ch1.riddle.r3.c1",
+              "ch1.riddle.r3.c2"
+            ],
+            "answer": "ch1.riddle.r3.answer",
+            "why": "ch1.riddle.r3.why"
+          },
+          {
+            "clues": [
+              "ch1.riddle.r4.c0",
+              "ch1.riddle.r4.c1",
+              "ch1.riddle.r4.c2"
+            ],
+            "answer": "ch1.riddle.r4.answer",
+            "why": "ch1.riddle.r4.why"
+          },
+          {
+            "clues": [
+              "ch1.riddle.r5.c0",
+              "ch1.riddle.r5.c1",
+              "ch1.riddle.r5.c2"
+            ],
+            "answer": "ch1.riddle.r5.answer",
+            "why": "ch1.riddle.r5.why"
+          }
+        ],
+        "pick": 3
       }
     },
     {
@@ -1688,7 +1910,16 @@
                 "feedback": "ch1.u7.check.c.fb"
               }
             ],
-            "sourceRef": "In-text Q1, Q2 (page 20)"
+            "sourceRef": "In-text Q1, Q2 (page 20)",
+            "askWhy": true,
+            "why": "ch1.u7.check.why",
+            "group": "ch1.part.choose"
+          },
+          {
+            "prompt": "ch1.u7.more.q0.prompt",
+            "answer": "ch1.u7.more.q0.answer",
+            "why": "ch1.u7.more.q0.why",
+            "group": "ch1.part.recall"
           }
         ]
       }
@@ -1790,6 +2021,49 @@
       }
     },
     {
+      "id": "ch1-make",
+      "type": "makeYourOwn",
+      "section": "s.u8",
+      "title": "a.ch1-make.title",
+      "minutes": 10,
+      "sourceRef": {
+        "page": 13
+      },
+      "config": {
+        "tasks": [
+          {
+            "kind": "riddle",
+            "prompt": "ch1.make.t0.prompt",
+            "example": "ch1.make.t0.example",
+            "checklist": [
+              "ch1.make.t0.c0",
+              "ch1.make.t0.c1",
+              "ch1.make.t0.c2"
+            ]
+          },
+          {
+            "kind": "question",
+            "prompt": "ch1.make.t1.prompt",
+            "example": "ch1.make.t1.example",
+            "checklist": [
+              "ch1.make.t1.c0",
+              "ch1.make.t1.c1",
+              "ch1.make.t1.c2"
+            ]
+          },
+          {
+            "kind": "explain",
+            "prompt": "ch1.make.t2.prompt",
+            "checklist": [
+              "ch1.make.t2.c0",
+              "ch1.make.t2.c1",
+              "ch1.make.t2.c2"
+            ]
+          }
+        ]
+      }
+    },
+    {
       "id": "ch1-u8-zoomscale-3",
       "type": "zoomScale",
       "section": "s.u8",
@@ -1848,6 +2122,7 @@
         "ch1-u6-read-2",
         "ch1-u6-labeldiagram-3",
         "ch1-u6-quiz-4",
+        "ch1-riddles",
         "ch1-u7-do-1",
         "ch1-u7-evaporationlab-2",
         "ch1-u7-challenge-3",
@@ -1855,6 +2130,7 @@
         "ch1-u7-quiz-5",
         "ch1-u8-challenge-1",
         "ch1-u8-do-2",
+        "ch1-make",
         "ch1-u8-zoomscale-3"
       ]
     }

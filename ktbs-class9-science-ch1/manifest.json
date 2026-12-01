@@ -1,7 +1,7 @@
 {
   "format": "paath/1",
   "id": "ktbs.class9.science.ch1",
-  "version": "1.2.0",
+  "version": "1.3.0",
   "title": "Matter in Our Surroundings",
   "blurb": "If you keep cutting something in half, what do you end up with?",
   "subject": "Science",
@@ -29,7 +29,7 @@
   "defaultLanguage": "en",
   "estimatedMinutes": 377,
   "requires": {
-    "minPlayer": 1,
+    "minPlayer": 2,
     "artifactTypes": [
       "calculate",
       "challenge",
@@ -39,10 +39,12 @@
       "forceTest",
       "heatingCurve",
       "labelDiagram",
+      "makeYourOwn",
       "paramLab",
       "particleBox",
       "phaseExplorer",
       "quiz",
+      "riddle",
       "sortBins",
       "zoomScale"
     ]
