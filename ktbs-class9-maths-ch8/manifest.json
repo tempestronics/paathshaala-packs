@@ -1,0 +1,43 @@
+{
+  "format": "paath/1",
+  "id": "ktbs.class9.maths.ch8",
+  "version": "1.0.0",
+  "title": "Quadrilaterals",
+  "blurb": "Cut a parallelogram along a diagonal and you get two identical triangles. Everything else about it follows from that one cut.",
+  "subject": "Mathematics",
+  "level": "Class 9",
+  "source": "Karnataka Textbook Society, 2026-27, Part 2",
+  "textbook": {
+    "title": "Class 9 Mathematics Part 2",
+    "chapter": 8,
+    "firstPage": 22,
+    "lastPage": 33,
+    "publisher": "Karnataka Textbook Society",
+    "edition": "2026-27"
+  },
+  "author": {
+    "name": "Paathshaala",
+    "url": "https://paathshaala.org"
+  },
+  "licence": "CC-BY-4.0",
+  "languages": [
+    "en",
+    "kn",
+    "hi"
+  ],
+  "defaultLanguage": "en",
+  "estimatedMinutes": 252,
+  "requires": {
+    "minPlayer": 2,
+    "artifactTypes": [
+      "calculate",
+      "experiment",
+      "explainer",
+      "geometryLab",
+      "makeYourOwn",
+      "quiz",
+      "riddle",
+      "sortBins"
+    ]
+  }
+}

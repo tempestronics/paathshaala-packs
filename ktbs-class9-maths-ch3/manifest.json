@@ -1,0 +1,44 @@
+{
+  "format": "paath/1",
+  "id": "ktbs.class9.maths.ch3",
+  "version": "1.0.0",
+  "title": "Coordinate Geometry",
+  "blurb": "One number finds a point on a line. A flat page needs two, and the order you say them in matters.",
+  "subject": "Mathematics",
+  "level": "Class 9",
+  "source": "Karnataka Textbook Society, 2026-27, Part 1",
+  "textbook": {
+    "title": "Class 9 Mathematics Part 1",
+    "chapter": 3,
+    "firstPage": 43,
+    "lastPage": 54,
+    "publisher": "Karnataka Textbook Society",
+    "edition": "2026-27"
+  },
+  "author": {
+    "name": "Paathshaala",
+    "url": "https://paathshaala.org"
+  },
+  "licence": "CC-BY-4.0",
+  "languages": [
+    "en",
+    "kn",
+    "hi"
+  ],
+  "defaultLanguage": "en",
+  "estimatedMinutes": 162,
+  "requires": {
+    "minPlayer": 2,
+    "artifactTypes": [
+      "calculate",
+      "coordinatePlane",
+      "drawAlong",
+      "experiment",
+      "explainer",
+      "makeYourOwn",
+      "quiz",
+      "riddle",
+      "sortBins"
+    ]
+  }
+}

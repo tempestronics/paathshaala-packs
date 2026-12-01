@@ -1,0 +1,2052 @@
+{
+  "sections": [
+    {
+      "id": "s.u1",
+      "title": "c9m10.s.u1.title",
+      "blurb": "c9m10.s.u1.blurb",
+      "recap": [
+        {
+          "ask": "c9m10.recap.s.u1.q1.ask",
+          "answer": "c9m10.recap.s.u1.q1.answer",
+          "listenFor": "c9m10.recap.s.u1.q1.listenFor",
+          "sourceRef": {
+            "page": 50,
+            "section": "10.1",
+            "label": "Fig. 10.2"
+          }
+        },
+        {
+          "ask": "c9m10.recap.s.u1.q2.ask",
+          "answer": "c9m10.recap.s.u1.q2.answer",
+          "listenFor": "c9m10.recap.s.u1.q2.listenFor",
+          "sourceRef": {
+            "page": 49,
+            "section": "10.1"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s.u2",
+      "title": "c9m10.s.u2.title",
+      "blurb": "c9m10.s.u2.blurb",
+      "recap": [
+        {
+          "ask": "c9m10.recap.s.u2.q1.ask",
+          "answer": "c9m10.recap.s.u2.q1.answer",
+          "listenFor": "c9m10.recap.s.u2.q1.listenFor",
+          "sourceRef": {
+            "page": 50,
+            "section": "10.1",
+            "label": "Formula (I)"
+          }
+        },
+        {
+          "ask": "c9m10.recap.s.u2.q2.ask",
+          "answer": "c9m10.recap.s.u2.q2.answer",
+          "listenFor": "c9m10.recap.s.u2.q2.listenFor",
+          "sourceRef": {
+            "page": 50,
+            "section": "10.1",
+            "label": "Formula (I)"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s.u3",
+      "title": "c9m10.s.u3.title",
+      "blurb": "c9m10.s.u3.blurb",
+      "recap": [
+        {
+          "ask": "c9m10.recap.s.u3.q1.ask",
+          "answer": "c9m10.recap.s.u3.q1.answer",
+          "listenFor": "c9m10.recap.s.u3.q1.listenFor",
+          "sourceRef": {
+            "page": 51,
+            "section": "10.1",
+            "label": "Verification (i) and (ii)"
+          }
+        },
+        {
+          "ask": "c9m10.recap.s.u3.q2.ask",
+          "answer": "c9m10.recap.s.u3.q2.answer",
+          "listenFor": "c9m10.recap.s.u3.q2.listenFor",
+          "sourceRef": {
+            "page": 50,
+            "section": "10.1"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s.u4",
+      "title": "c9m10.s.u4.title",
+      "blurb": "c9m10.s.u4.blurb",
+      "recap": [
+        {
+          "ask": "c9m10.recap.s.u4.q1.ask",
+          "answer": "c9m10.recap.s.u4.q1.answer",
+          "listenFor": "c9m10.recap.s.u4.q1.listenFor",
+          "sourceRef": {
+            "page": 52,
+            "section": "10.1",
+            "label": "Example 3"
+          }
+        },
+        {
+          "ask": "c9m10.recap.s.u4.q2.ask",
+          "answer": "c9m10.recap.s.u4.q2.answer",
+          "listenFor": "c9m10.recap.s.u4.q2.listenFor",
+          "sourceRef": {
+            "page": 51,
+            "section": "10.1",
+            "label": "Example 2"
+          }
+        }
+      ]
+    }
+  ],
+  "misconceptions": [
+    {
+      "id": "s-is-full-perimeter",
+      "statement": "c9m10.mis.s-is-full-perimeter.statement",
+      "correction": "c9m10.mis.s-is-full-perimeter.correction"
+    },
+    {
+      "id": "forget-square-root",
+      "statement": "c9m10.mis.forget-square-root.statement",
+      "correction": "c9m10.mis.forget-square-root.correction"
+    },
+    {
+      "id": "half-product-of-any-two-sides",
+      "statement": "c9m10.mis.half-product-of-any-two-sides.statement",
+      "correction": "c9m10.mis.half-product-of-any-two-sides.correction"
+    },
+    {
+      "id": "slant-side-as-height",
+      "statement": "c9m10.mis.slant-side-as-height.statement",
+      "correction": "c9m10.mis.slant-side-as-height.correction"
+    },
+    {
+      "id": "sides-do-not-fix-shape",
+      "statement": "c9m10.mis.sides-do-not-fix-shape.statement",
+      "correction": "c9m10.mis.sides-do-not-fix-shape.correction"
+    },
+    {
+      "id": "heron-only-for-scalene",
+      "statement": "c9m10.mis.heron-only-for-scalene.statement",
+      "correction": "c9m10.mis.heron-only-for-scalene.correction"
+    },
+    {
+      "id": "same-perimeter-same-area",
+      "statement": "c9m10.mis.same-perimeter-same-area.statement",
+      "correction": "c9m10.mis.same-perimeter-same-area.correction"
+    },
+    {
+      "id": "double-sides-double-area",
+      "statement": "c9m10.mis.double-sides-double-area.statement",
+      "correction": "c9m10.mis.double-sides-double-area.correction"
+    },
+    {
+      "id": "ratio-numbers-are-sides",
+      "statement": "c9m10.mis.ratio-numbers-are-sides.statement",
+      "correction": "c9m10.mis.ratio-numbers-are-sides.correction"
+    },
+    {
+      "id": "area-for-fencing",
+      "statement": "c9m10.mis.area-for-fencing.statement",
+      "correction": "c9m10.mis.area-for-fencing.correction"
+    }
+  ],
+  "artifacts": [
+    {
+      "id": "c9m10-u1-read-1",
+      "type": "explainer",
+      "section": "s.u1",
+      "title": "c9m10.a.c9m10-u1-read-1.title",
+      "minutes": 5,
+      "sourceRef": {
+        "page": 49,
+        "section": "10.1",
+        "label": "Fig. 10.1"
+      },
+      "breaks": [
+        "slant-side-as-height",
+        "half-product-of-any-two-sides"
+      ],
+      "config": {
+        "text": "c9m10.c9m10-u1-read-1.text"
+      },
+      "followUps": [
+        {
+          "question": "c9m10.ask.c9m10-u1-read-1.measure.q",
+          "answer": "c9m10.ask.c9m10-u1-read-1.measure.a"
+        }
+      ]
+    },
+    {
+      "id": "c9m10-u1-do-2",
+      "type": "experiment",
+      "section": "s.u1",
+      "title": "c9m10.a.c9m10-u1-do-2.title",
+      "blurb": "c9m10.a.c9m10-u1-do-2.blurb",
+      "minutes": 15,
+      "sourceRef": {
+        "page": 49,
+        "section": "10.1",
+        "label": "Section 10.1"
+      },
+      "breaks": [
+        "sides-do-not-fix-shape",
+        "slant-side-as-height"
+      ],
+      "wrap": {
+        "predict": {
+          "prompt": "c9m10.c9m10-u1-do-2.predict.prompt",
+          "options": [
+            "c9m10.c9m10-u1-do-2.predict.o0",
+            "c9m10.c9m10-u1-do-2.predict.o1",
+            "c9m10.c9m10-u1-do-2.predict.o2"
+          ],
+          "correct": 0
+        },
+        "observe": "c9m10.c9m10-u1-do-2.observe",
+        "explain": "c9m10.c9m10-u1-do-2.explain"
+      },
+      "config": {
+        "equipment": [
+          "plain paper",
+          "a ruler and a sharp pencil",
+          "a compass",
+          "a set square"
+        ],
+        "steps": "c9m10.c9m10-u1-do-2.steps",
+        "watchFor": "c9m10.c9m10-u1-do-2.watch",
+        "supervision": false,
+        "printable": true
+      }
+    },
+    {
+      "id": "c9m10-u1-lab-3",
+      "type": "geometryLab",
+      "section": "s.u1",
+      "title": "c9m10.a.c9m10-u1-lab-3.title",
+      "blurb": "c9m10.a.c9m10-u1-lab-3.blurb",
+      "minutes": 8,
+      "sourceRef": {
+        "page": 49,
+        "section": "10.1",
+        "label": "Section 10.1"
+      },
+      "breaks": [
+        "sides-do-not-fix-shape"
+      ],
+      "wrap": {
+        "predict": {
+          "prompt": "c9m10.c9m10-u1-lab-3.predict.prompt",
+          "options": [
+            "c9m10.c9m10-u1-lab-3.predict.o0",
+            "c9m10.c9m10-u1-lab-3.predict.o1",
+            "c9m10.c9m10-u1-lab-3.predict.o2"
+          ],
+          "correct": 0
+        },
+        "observe": "c9m10.c9m10-u1-lab-3.observe",
+        "explain": "c9m10.c9m10-u1-lab-3.explain"
+      },
+      "config": {
+        "figure": "triangle",
+        "shapesToTry": 3,
+        "tasks": [
+          "c9m10.c9m10-u1-lab-3.t1",
+          "c9m10.c9m10-u1-lab-3.t2",
+          "c9m10.c9m10-u1-lab-3.t3"
+        ],
+        "closing": "c9m10.c9m10-u1-lab-3.closing"
+      },
+      "followUps": [
+        {
+          "question": "c9m10.ask.c9m10-u1-lab-3.four-sides.q",
+          "answer": "c9m10.ask.c9m10-u1-lab-3.four-sides.a"
+        }
+      ]
+    },
+    {
+      "id": "c9m10-u1-calc-4",
+      "type": "calculate",
+      "section": "s.u1",
+      "title": "c9m10.a.c9m10-u1-calc-4.title",
+      "blurb": "c9m10.a.c9m10-u1-calc-4.blurb",
+      "minutes": 8,
+      "sourceRef": {
+        "page": 49,
+        "section": "10.1",
+        "label": "Section 10.1"
+      },
+      "breaks": [
+        "slant-side-as-height",
+        "half-product-of-any-two-sides"
+      ],
+      "config": {
+        "items": [
+          {
+            "prompt": "c9m10.c9m10-u1-calc-4.c0.prompt",
+            "given": [
+              "c9m10.c9m10-u1-calc-4.c0.g0",
+              "c9m10.c9m10-u1-calc-4.c0.g1"
+            ],
+            "steps": [
+              "c9m10.c9m10-u1-calc-4.c0.s0",
+              "c9m10.c9m10-u1-calc-4.c0.s1"
+            ],
+            "answer": 42,
+            "unit": "cm²",
+            "tolerance": 0.01,
+            "trap": "c9m10.c9m10-u1-calc-4.c0.trap"
+          },
+          {
+            "prompt": "c9m10.c9m10-u1-calc-4.c1.prompt",
+            "given": [
+              "c9m10.c9m10-u1-calc-4.c1.g0",
+              "c9m10.c9m10-u1-calc-4.c1.g1"
+            ],
+            "steps": [
+              "c9m10.c9m10-u1-calc-4.c1.s0",
+              "c9m10.c9m10-u1-calc-4.c1.s1"
+            ],
+            "answer": 54,
+            "unit": "cm²",
+            "tolerance": 0.01,
+            "trap": "c9m10.c9m10-u1-calc-4.c1.trap"
+          },
+          {
+            "prompt": "c9m10.c9m10-u1-calc-4.c2.prompt",
+            "given": [
+              "c9m10.c9m10-u1-calc-4.c2.g0",
+              "c9m10.c9m10-u1-calc-4.c2.g1"
+            ],
+            "steps": [
+              "c9m10.c9m10-u1-calc-4.c2.s0",
+              "c9m10.c9m10-u1-calc-4.c2.s1"
+            ],
+            "answer": 8,
+            "unit": "m",
+            "tolerance": 0.01,
+            "trap": "c9m10.c9m10-u1-calc-4.c2.trap"
+          },
+          {
+            "prompt": "c9m10.c9m10-u1-calc-4.c3.prompt",
+            "given": [
+              "c9m10.c9m10-u1-calc-4.c3.g0",
+              "c9m10.c9m10-u1-calc-4.c3.g1",
+              "c9m10.c9m10-u1-calc-4.c3.g2"
+            ],
+            "steps": [
+              "c9m10.c9m10-u1-calc-4.c3.s0",
+              "c9m10.c9m10-u1-calc-4.c3.s1"
+            ],
+            "answer": 60,
+            "unit": "cm²",
+            "tolerance": 0.01,
+            "trap": "c9m10.c9m10-u1-calc-4.c3.trap"
+          }
+        ]
+      }
+    },
+    {
+      "id": "c9m10-u1-quiz-5",
+      "type": "quiz",
+      "section": "s.u1",
+      "title": "c9m10.a.c9m10-u1-quiz-5.title",
+      "minutes": 7,
+      "sourceRef": {
+        "page": 49,
+        "section": "10.1",
+        "label": "Section 10.1"
+      },
+      "breaks": [
+        "half-product-of-any-two-sides",
+        "slant-side-as-height",
+        "sides-do-not-fix-shape"
+      ],
+      "config": {
+        "questions": [
+          {
+            "prompt": "c9m10.c9m10-u1-quiz-5.q0.prompt",
+            "options": [
+              {
+                "text": "c9m10.c9m10-u1-quiz-5.q0.o0",
+                "correct": true,
+                "feedback": "c9m10.c9m10-u1-quiz-5.q0.f0"
+              },
+              {
+                "text": "c9m10.c9m10-u1-quiz-5.q0.o1",
+                "correct": false,
+                "feedback": "c9m10.c9m10-u1-quiz-5.q0.f1",
+                "misconception": "half-product-of-any-two-sides"
+              },
+              {
+                "text": "c9m10.c9m10-u1-quiz-5.q0.o2",
+                "correct": false,
+                "feedback": "c9m10.c9m10-u1-quiz-5.q0.f2",
+                "misconception": "slant-side-as-height"
+              }
+            ],
+            "askWhy": true,
+            "why": "c9m10.c9m10-u1-quiz-5.q0.why",
+            "group": "c9m10.part.choose"
+          },
+          {
+            "prompt": "c9m10.c9m10-u1-quiz-5.q1.prompt",
+            "options": [
+              {
+                "text": "c9m10.c9m10-u1-quiz-5.q1.o0",
+                "correct": true,
+                "feedback": "c9m10.c9m10-u1-quiz-5.q1.f0"
+              },
+              {
+                "text": "c9m10.c9m10-u1-quiz-5.q1.o1",
+                "correct": false,
+                "feedback": "c9m10.c9m10-u1-quiz-5.q1.f1",
+                "misconception": "slant-side-as-height"
+              },
+              {
+                "text": "c9m10.c9m10-u1-quiz-5.q1.o2",
+                "correct": false,
+                "feedback": "c9m10.c9m10-u1-quiz-5.q1.f2",
+                "misconception": "slant-side-as-height"
+              }
+            ],
+            "group": "c9m10.part.choose"
+          },
+          {
+            "prompt": "c9m10.c9m10-u1-quiz-5.q2.prompt",
+            "options": [
+              {
+                "text": "c9m10.c9m10-u1-quiz-5.q2.o0",
+                "correct": true,
+                "feedback": "c9m10.c9m10-u1-quiz-5.q2.f0"
+              },
+              {
+                "text": "c9m10.c9m10-u1-quiz-5.q2.o1",
+                "correct": false,
+                "feedback": "c9m10.c9m10-u1-quiz-5.q2.f1",
+                "misconception": "sides-do-not-fix-shape"
+              },
+              {
+                "text": "c9m10.c9m10-u1-quiz-5.q2.o2",
+                "correct": false,
+                "feedback": "c9m10.c9m10-u1-quiz-5.q2.f2",
+                "misconception": "sides-do-not-fix-shape"
+              }
+            ],
+            "askWhy": true,
+            "why": "c9m10.c9m10-u1-quiz-5.q2.why",
+            "group": "c9m10.part.choose"
+          },
+          {
+            "prompt": "c9m10.c9m10-u1-quiz-5.q3.prompt",
+            "options": [
+              {
+                "text": "c9m10.c9m10-u1-quiz-5.q3.o0",
+                "correct": true,
+                "feedback": "c9m10.c9m10-u1-quiz-5.q3.f0"
+              },
+              {
+                "text": "c9m10.c9m10-u1-quiz-5.q3.o1",
+                "correct": false,
+                "feedback": "c9m10.c9m10-u1-quiz-5.q3.f1",
+                "misconception": "half-product-of-any-two-sides"
+              },
+              {
+                "text": "c9m10.c9m10-u1-quiz-5.q3.o2",
+                "correct": false,
+                "feedback": "c9m10.c9m10-u1-quiz-5.q3.f2",
+                "misconception": "slant-side-as-height"
+              }
+            ],
+            "group": "c9m10.part.choose"
+          },
+          {
+            "prompt": "c9m10.c9m10-u1-quiz-5.r0.prompt",
+            "answer": "c9m10.c9m10-u1-quiz-5.r0.answer",
+            "why": "c9m10.c9m10-u1-quiz-5.r0.why",
+            "group": "c9m10.part.recall"
+          },
+          {
+            "prompt": "c9m10.c9m10-u1-quiz-5.r1.prompt",
+            "answer": "c9m10.c9m10-u1-quiz-5.r1.answer",
+            "why": "c9m10.c9m10-u1-quiz-5.r1.why",
+            "group": "c9m10.part.recall"
+          }
+        ],
+        "shuffleOptions": true,
+        "shuffleQuestions": true,
+        "pick": null
+      }
+    },
+    {
+      "id": "c9m10-u2-read-1",
+      "type": "explainer",
+      "section": "s.u2",
+      "title": "c9m10.a.c9m10-u2-read-1.title",
+      "minutes": 6,
+      "sourceRef": {
+        "page": 49,
+        "section": "10.1",
+        "label": "Formula (I)"
+      },
+      "breaks": [
+        "s-is-full-perimeter",
+        "forget-square-root"
+      ],
+      "config": {
+        "text": "c9m10.c9m10-u2-read-1.text"
+      },
+      "followUps": [
+        {
+          "question": "c9m10.ask.c9m10-u2-read-1.zero.q",
+          "answer": "c9m10.ask.c9m10-u2-read-1.zero.a"
+        }
+      ]
+    },
+    {
+      "id": "c9m10-u2-read-2",
+      "type": "explainer",
+      "section": "s.u2",
+      "title": "c9m10.a.c9m10-u2-read-2.title",
+      "minutes": 6,
+      "sourceRef": {
+        "page": 50,
+        "section": "10.1",
+        "label": "Fig. 10.2"
+      },
+      "breaks": [
+        "forget-square-root",
+        "heron-only-for-scalene"
+      ],
+      "config": {
+        "text": "c9m10.c9m10-u2-read-2.text"
+      },
+      "followUps": [
+        {
+          "question": "c9m10.ask.c9m10-u2-read-2.which-a.q",
+          "answer": "c9m10.ask.c9m10-u2-read-2.which-a.a"
+        }
+      ]
+    },
+    {
+      "id": "c9m10-u2-calc-3",
+      "type": "calculate",
+      "section": "s.u2",
+      "title": "c9m10.a.c9m10-u2-calc-3.title",
+      "blurb": "c9m10.a.c9m10-u2-calc-3.blurb",
+      "minutes": 15,
+      "sourceRef": {
+        "page": 50,
+        "section": "10.1",
+        "label": "Formula (I)"
+      },
+      "breaks": [
+        "s-is-full-perimeter",
+        "forget-square-root"
+      ],
+      "config": {
+        "items": [
+          {
+            "prompt": "c9m10.c9m10-u2-calc-3.c0.prompt",
+            "given": [
+              "c9m10.c9m10-u2-calc-3.c0.g0"
+            ],
+            "steps": [
+              "c9m10.c9m10-u2-calc-3.c0.s0",
+              "c9m10.c9m10-u2-calc-3.c0.s1"
+            ],
+            "answer": 12,
+            "unit": "cm",
+            "tolerance": 0.01,
+            "trap": "c9m10.c9m10-u2-calc-3.c0.trap",
+            "sourceRef": "Formula (I)"
+          },
+          {
+            "prompt": "c9m10.c9m10-u2-calc-3.c1.prompt",
+            "given": [
+              "c9m10.c9m10-u2-calc-3.c1.g0"
+            ],
+            "steps": [
+              "c9m10.c9m10-u2-calc-3.c1.s0",
+              "c9m10.c9m10-u2-calc-3.c1.s1",
+              "c9m10.c9m10-u2-calc-3.c1.s2",
+              "c9m10.c9m10-u2-calc-3.c1.s3"
+            ],
+            "answer": 84,
+            "unit": "cm²",
+            "tolerance": 0.01,
+            "trap": "c9m10.c9m10-u2-calc-3.c1.trap",
+            "sourceRef": "Formula (I)"
+          },
+          {
+            "prompt": "c9m10.c9m10-u2-calc-3.c2.prompt",
+            "given": [
+              "c9m10.c9m10-u2-calc-3.c2.g0"
+            ],
+            "steps": [
+              "c9m10.c9m10-u2-calc-3.c2.s0",
+              "c9m10.c9m10-u2-calc-3.c2.s1",
+              "c9m10.c9m10-u2-calc-3.c2.s2",
+              "c9m10.c9m10-u2-calc-3.c2.s3"
+            ],
+            "answer": 36,
+            "unit": "m²",
+            "tolerance": 0.01,
+            "trap": "c9m10.c9m10-u2-calc-3.c2.trap",
+            "sourceRef": "Formula (I)"
+          },
+          {
+            "prompt": "c9m10.c9m10-u2-calc-3.c3.prompt",
+            "given": [
+              "c9m10.c9m10-u2-calc-3.c3.g0"
+            ],
+            "steps": [
+              "c9m10.c9m10-u2-calc-3.c3.s0",
+              "c9m10.c9m10-u2-calc-3.c3.s1",
+              "c9m10.c9m10-u2-calc-3.c3.s2",
+              "c9m10.c9m10-u2-calc-3.c3.s3"
+            ],
+            "answer": 66,
+            "unit": "cm²",
+            "tolerance": 0.01,
+            "trap": "c9m10.c9m10-u2-calc-3.c3.trap",
+            "sourceRef": "Formula (I)"
+          },
+          {
+            "prompt": "c9m10.c9m10-u2-calc-3.c4.prompt",
+            "given": [
+              "c9m10.c9m10-u2-calc-3.c4.g0"
+            ],
+            "steps": [
+              "c9m10.c9m10-u2-calc-3.c4.s0",
+              "c9m10.c9m10-u2-calc-3.c4.s1",
+              "c9m10.c9m10-u2-calc-3.c4.s2",
+              "c9m10.c9m10-u2-calc-3.c4.s3"
+            ],
+            "answer": 42,
+            "unit": "m²",
+            "tolerance": 0.01,
+            "trap": "c9m10.c9m10-u2-calc-3.c4.trap",
+            "sourceRef": "Formula (I)"
+          },
+          {
+            "prompt": "c9m10.c9m10-u2-calc-3.c5.prompt",
+            "given": [
+              "c9m10.c9m10-u2-calc-3.c5.g0"
+            ],
+            "steps": [
+              "c9m10.c9m10-u2-calc-3.c5.s0",
+              "c9m10.c9m10-u2-calc-3.c5.s1",
+              "c9m10.c9m10-u2-calc-3.c5.s2",
+              "c9m10.c9m10-u2-calc-3.c5.s3"
+            ],
+            "answer": 126,
+            "unit": "cm²",
+            "tolerance": 0.01,
+            "trap": "c9m10.c9m10-u2-calc-3.c5.trap",
+            "sourceRef": "Formula (I)"
+          },
+          {
+            "prompt": "c9m10.c9m10-u2-calc-3.c6.prompt",
+            "given": [
+              "c9m10.c9m10-u2-calc-3.c6.g0"
+            ],
+            "steps": [
+              "c9m10.c9m10-u2-calc-3.c6.s0",
+              "c9m10.c9m10-u2-calc-3.c6.s1",
+              "c9m10.c9m10-u2-calc-3.c6.s2",
+              "c9m10.c9m10-u2-calc-3.c6.s3"
+            ],
+            "answer": 84,
+            "unit": "m²",
+            "tolerance": 0.01,
+            "trap": "c9m10.c9m10-u2-calc-3.c6.trap",
+            "sourceRef": "Formula (I)"
+          },
+          {
+            "prompt": "c9m10.c9m10-u2-calc-3.c7.prompt",
+            "given": [
+              "c9m10.c9m10-u2-calc-3.c7.g0"
+            ],
+            "steps": [
+              "c9m10.c9m10-u2-calc-3.c7.s0",
+              "c9m10.c9m10-u2-calc-3.c7.s1",
+              "c9m10.c9m10-u2-calc-3.c7.s2",
+              "c9m10.c9m10-u2-calc-3.c7.s3",
+              "c9m10.c9m10-u2-calc-3.c7.s4"
+            ],
+            "answer": 24,
+            "unit": "cm²",
+            "tolerance": 0.01,
+            "trap": "c9m10.c9m10-u2-calc-3.c7.trap",
+            "sourceRef": "Formula (I)"
+          }
+        ]
+      }
+    },
+    {
+      "id": "c9m10-u2-sort-4",
+      "type": "sortBins",
+      "section": "s.u2",
+      "title": "c9m10.a.c9m10-u2-sort-4.title",
+      "blurb": "c9m10.a.c9m10-u2-sort-4.blurb",
+      "minutes": 8,
+      "sourceRef": {
+        "page": 50,
+        "section": "10.1",
+        "label": "Section 10.1"
+      },
+      "breaks": [
+        "half-product-of-any-two-sides",
+        "heron-only-for-scalene"
+      ],
+      "config": {
+        "bins": [
+          "c9m10.c9m10-u2-sort-4.bin.0",
+          "c9m10.c9m10-u2-sort-4.bin.1"
+        ],
+        "items": [
+          {
+            "label": "c9m10.c9m10-u2-sort-4.i0.label",
+            "bin": "c9m10.c9m10-u2-sort-4.bin.0",
+            "why": "c9m10.c9m10-u2-sort-4.i0.why"
+          },
+          {
+            "label": "c9m10.c9m10-u2-sort-4.i1.label",
+            "bin": "c9m10.c9m10-u2-sort-4.bin.1",
+            "why": "c9m10.c9m10-u2-sort-4.i1.why"
+          },
+          {
+            "label": "c9m10.c9m10-u2-sort-4.i2.label",
+            "bin": "c9m10.c9m10-u2-sort-4.bin.0",
+            "why": "c9m10.c9m10-u2-sort-4.i2.why",
+            "tricky": true
+          },
+          {
+            "label": "c9m10.c9m10-u2-sort-4.i3.label",
+            "bin": "c9m10.c9m10-u2-sort-4.bin.1",
+            "why": "c9m10.c9m10-u2-sort-4.i3.why"
+          },
+          {
+            "label": "c9m10.c9m10-u2-sort-4.i4.label",
+            "bin": "c9m10.c9m10-u2-sort-4.bin.0",
+            "why": "c9m10.c9m10-u2-sort-4.i4.why"
+          },
+          {
+            "label": "c9m10.c9m10-u2-sort-4.i5.label",
+            "bin": "c9m10.c9m10-u2-sort-4.bin.1",
+            "why": "c9m10.c9m10-u2-sort-4.i5.why",
+            "tricky": true
+          },
+          {
+            "label": "c9m10.c9m10-u2-sort-4.i6.label",
+            "bin": "c9m10.c9m10-u2-sort-4.bin.0",
+            "why": "c9m10.c9m10-u2-sort-4.i6.why",
+            "tricky": true
+          },
+          {
+            "label": "c9m10.c9m10-u2-sort-4.i7.label",
+            "bin": "c9m10.c9m10-u2-sort-4.bin.1",
+            "why": "c9m10.c9m10-u2-sort-4.i7.why"
+          },
+          {
+            "label": "c9m10.c9m10-u2-sort-4.i8.label",
+            "bin": "c9m10.c9m10-u2-sort-4.bin.0",
+            "why": "c9m10.c9m10-u2-sort-4.i8.why"
+          },
+          {
+            "label": "c9m10.c9m10-u2-sort-4.i9.label",
+            "bin": "c9m10.c9m10-u2-sort-4.bin.1",
+            "why": "c9m10.c9m10-u2-sort-4.i9.why",
+            "tricky": true
+          },
+          {
+            "label": "c9m10.c9m10-u2-sort-4.i10.label",
+            "bin": "c9m10.c9m10-u2-sort-4.bin.0",
+            "why": "c9m10.c9m10-u2-sort-4.i10.why"
+          },
+          {
+            "label": "c9m10.c9m10-u2-sort-4.i11.label",
+            "bin": "c9m10.c9m10-u2-sort-4.bin.1",
+            "why": "c9m10.c9m10-u2-sort-4.i11.why"
+          }
+        ]
+      }
+    },
+    {
+      "id": "c9m10-u2-quiz-5",
+      "type": "quiz",
+      "section": "s.u2",
+      "title": "c9m10.a.c9m10-u2-quiz-5.title",
+      "minutes": 8,
+      "sourceRef": {
+        "page": 50,
+        "section": "10.1",
+        "label": "Formula (I)"
+      },
+      "breaks": [
+        "s-is-full-perimeter",
+        "forget-square-root",
+        "sides-do-not-fix-shape"
+      ],
+      "config": {
+        "questions": [
+          {
+            "prompt": "c9m10.c9m10-u2-quiz-5.q0.prompt",
+            "options": [
+              {
+                "text": "c9m10.c9m10-u2-quiz-5.q0.o0",
+                "correct": true,
+                "feedback": "c9m10.c9m10-u2-quiz-5.q0.f0"
+              },
+              {
+                "text": "c9m10.c9m10-u2-quiz-5.q0.o1",
+                "correct": false,
+                "feedback": "c9m10.c9m10-u2-quiz-5.q0.f1",
+                "misconception": "s-is-full-perimeter"
+              },
+              {
+                "text": "c9m10.c9m10-u2-quiz-5.q0.o2",
+                "correct": false,
+                "feedback": "c9m10.c9m10-u2-quiz-5.q0.f2",
+                "misconception": "forget-square-root"
+              }
+            ],
+            "askWhy": true,
+            "why": "c9m10.c9m10-u2-quiz-5.q0.why",
+            "group": "c9m10.part.choose"
+          },
+          {
+            "prompt": "c9m10.c9m10-u2-quiz-5.q1.prompt",
+            "options": [
+              {
+                "text": "c9m10.c9m10-u2-quiz-5.q1.o0",
+                "correct": true,
+                "feedback": "c9m10.c9m10-u2-quiz-5.q1.f0"
+              },
+              {
+                "text": "c9m10.c9m10-u2-quiz-5.q1.o1",
+                "correct": false,
+                "feedback": "c9m10.c9m10-u2-quiz-5.q1.f1",
+                "misconception": "forget-square-root"
+              },
+              {
+                "text": "c9m10.c9m10-u2-quiz-5.q1.o2",
+                "correct": false,
+                "feedback": "c9m10.c9m10-u2-quiz-5.q1.f2",
+                "misconception": "s-is-full-perimeter"
+              }
+            ],
+            "askWhy": true,
+            "why": "c9m10.c9m10-u2-quiz-5.q1.why",
+            "group": "c9m10.part.choose"
+          },
+          {
+            "prompt": "c9m10.c9m10-u2-quiz-5.q2.prompt",
+            "options": [
+              {
+                "text": "c9m10.c9m10-u2-quiz-5.q2.o0",
+                "correct": true,
+                "feedback": "c9m10.c9m10-u2-quiz-5.q2.f0"
+              },
+              {
+                "text": "c9m10.c9m10-u2-quiz-5.q2.o1",
+                "correct": false,
+                "feedback": "c9m10.c9m10-u2-quiz-5.q2.f1",
+                "misconception": "s-is-full-perimeter"
+              },
+              {
+                "text": "c9m10.c9m10-u2-quiz-5.q2.o2",
+                "correct": false,
+                "feedback": "c9m10.c9m10-u2-quiz-5.q2.f2",
+                "misconception": "forget-square-root"
+              }
+            ],
+            "group": "c9m10.part.choose"
+          },
+          {
+            "prompt": "c9m10.c9m10-u2-quiz-5.q3.prompt",
+            "options": [
+              {
+                "text": "c9m10.c9m10-u2-quiz-5.q3.o0",
+                "correct": true,
+                "feedback": "c9m10.c9m10-u2-quiz-5.q3.f0"
+              },
+              {
+                "text": "c9m10.c9m10-u2-quiz-5.q3.o1",
+                "correct": false,
+                "feedback": "c9m10.c9m10-u2-quiz-5.q3.f1",
+                "misconception": "sides-do-not-fix-shape"
+              },
+              {
+                "text": "c9m10.c9m10-u2-quiz-5.q3.o2",
+                "correct": false,
+                "feedback": "c9m10.c9m10-u2-quiz-5.q3.f2",
+                "misconception": "slant-side-as-height"
+              }
+            ],
+            "group": "c9m10.part.choose"
+          },
+          {
+            "prompt": "c9m10.c9m10-u2-quiz-5.r0.prompt",
+            "answer": "c9m10.c9m10-u2-quiz-5.r0.answer",
+            "why": "c9m10.c9m10-u2-quiz-5.r0.why",
+            "group": "c9m10.part.recall"
+          },
+          {
+            "prompt": "c9m10.c9m10-u2-quiz-5.r1.prompt",
+            "answer": "c9m10.c9m10-u2-quiz-5.r1.answer",
+            "why": "c9m10.c9m10-u2-quiz-5.r1.why",
+            "group": "c9m10.part.recall"
+          },
+          {
+            "prompt": "c9m10.c9m10-u2-quiz-5.r2.prompt",
+            "answer": "c9m10.c9m10-u2-quiz-5.r2.answer",
+            "why": "c9m10.c9m10-u2-quiz-5.r2.why",
+            "group": "c9m10.part.recall"
+          }
+        ],
+        "shuffleOptions": true,
+        "shuffleQuestions": true,
+        "pick": null
+      }
+    },
+    {
+      "id": "c9m10-u3-read-1",
+      "type": "explainer",
+      "section": "s.u3",
+      "title": "c9m10.a.c9m10-u3-read-1.title",
+      "minutes": 7,
+      "sourceRef": {
+        "page": 50,
+        "section": "10.1",
+        "label": "Verification (i) and (ii)"
+      },
+      "breaks": [
+        "heron-only-for-scalene",
+        "half-product-of-any-two-sides"
+      ],
+      "config": {
+        "text": "c9m10.c9m10-u3-read-1.text"
+      },
+      "followUps": [
+        {
+          "question": "c9m10.ask.c9m10-u3-read-1.equilateral-shortcut.q",
+          "answer": "c9m10.ask.c9m10-u3-read-1.equilateral-shortcut.a"
+        }
+      ]
+    },
+    {
+      "id": "c9m10-u3-calc-2",
+      "type": "calculate",
+      "section": "s.u3",
+      "title": "c9m10.a.c9m10-u3-calc-2.title",
+      "blurb": "c9m10.a.c9m10-u3-calc-2.blurb",
+      "minutes": 12,
+      "sourceRef": {
+        "page": 51,
+        "section": "10.1",
+        "label": "Verification (i) and (ii)"
+      },
+      "breaks": [
+        "heron-only-for-scalene",
+        "half-product-of-any-two-sides",
+        "double-sides-double-area"
+      ],
+      "config": {
+        "items": [
+          {
+            "prompt": "c9m10.c9m10-u3-calc-2.c0.prompt",
+            "given": [
+              "c9m10.c9m10-u3-calc-2.c0.g0",
+              "c9m10.c9m10-u3-calc-2.c0.g1"
+            ],
+            "steps": [
+              "c9m10.c9m10-u3-calc-2.c0.s0",
+              "c9m10.c9m10-u3-calc-2.c0.s1",
+              "c9m10.c9m10-u3-calc-2.c0.s2",
+              "c9m10.c9m10-u3-calc-2.c0.s3"
+            ],
+            "answer": 15.59,
+            "unit": "cm²",
+            "tolerance": 0.01,
+            "trap": "c9m10.c9m10-u3-calc-2.c0.trap",
+            "sourceRef": "Verification (i)"
+          },
+          {
+            "prompt": "c9m10.c9m10-u3-calc-2.c1.prompt",
+            "given": [
+              "c9m10.c9m10-u3-calc-2.c1.g0",
+              "c9m10.c9m10-u3-calc-2.c1.g1"
+            ],
+            "steps": [
+              "c9m10.c9m10-u3-calc-2.c1.s0",
+              "c9m10.c9m10-u3-calc-2.c1.s1",
+              "c9m10.c9m10-u3-calc-2.c1.s2",
+              "c9m10.c9m10-u3-calc-2.c1.s3"
+            ],
+            "answer": 62.35,
+            "unit": "cm²",
+            "tolerance": 0.01,
+            "trap": "c9m10.c9m10-u3-calc-2.c1.trap",
+            "sourceRef": "Verification (i)"
+          },
+          {
+            "prompt": "c9m10.c9m10-u3-calc-2.c2.prompt",
+            "given": [
+              "c9m10.c9m10-u3-calc-2.c2.g0"
+            ],
+            "steps": [
+              "c9m10.c9m10-u3-calc-2.c2.s0",
+              "c9m10.c9m10-u3-calc-2.c2.s1",
+              "c9m10.c9m10-u3-calc-2.c2.s2"
+            ],
+            "answer": 60,
+            "unit": "cm²",
+            "tolerance": 0.01,
+            "trap": "c9m10.c9m10-u3-calc-2.c2.trap",
+            "sourceRef": "Verification (ii)"
+          },
+          {
+            "prompt": "c9m10.c9m10-u3-calc-2.c3.prompt",
+            "given": [
+              "c9m10.c9m10-u3-calc-2.c3.g0"
+            ],
+            "steps": [
+              "c9m10.c9m10-u3-calc-2.c3.s0",
+              "c9m10.c9m10-u3-calc-2.c3.s1",
+              "c9m10.c9m10-u3-calc-2.c3.s2"
+            ],
+            "answer": 108,
+            "unit": "cm²",
+            "tolerance": 0.01,
+            "trap": "c9m10.c9m10-u3-calc-2.c3.trap",
+            "sourceRef": "Verification (ii)"
+          },
+          {
+            "prompt": "c9m10.c9m10-u3-calc-2.c4.prompt",
+            "given": [
+              "c9m10.c9m10-u3-calc-2.c4.g0"
+            ],
+            "steps": [
+              "c9m10.c9m10-u3-calc-2.c4.s0",
+              "c9m10.c9m10-u3-calc-2.c4.s1",
+              "c9m10.c9m10-u3-calc-2.c4.s2"
+            ],
+            "answer": 12,
+            "unit": "cm²",
+            "tolerance": 0.01,
+            "trap": "c9m10.c9m10-u3-calc-2.c4.trap",
+            "sourceRef": "Verification (ii)"
+          },
+          {
+            "prompt": "c9m10.c9m10-u3-calc-2.c5.prompt",
+            "given": [
+              "c9m10.c9m10-u3-calc-2.c5.g0"
+            ],
+            "steps": [
+              "c9m10.c9m10-u3-calc-2.c5.s0",
+              "c9m10.c9m10-u3-calc-2.c5.s1",
+              "c9m10.c9m10-u3-calc-2.c5.s2",
+              "c9m10.c9m10-u3-calc-2.c5.s3"
+            ],
+            "answer": 30,
+            "unit": "m²",
+            "tolerance": 0.01,
+            "trap": "c9m10.c9m10-u3-calc-2.c5.trap",
+            "sourceRef": "Fig. 10.2"
+          }
+        ]
+      }
+    },
+    {
+      "id": "c9m10-u3-quiz-3",
+      "type": "quiz",
+      "section": "s.u3",
+      "title": "c9m10.a.c9m10-u3-quiz-3.title",
+      "minutes": 8,
+      "sourceRef": {
+        "page": 51,
+        "section": "10.1",
+        "label": "Verification (i) and (ii)"
+      },
+      "breaks": [
+        "heron-only-for-scalene",
+        "same-perimeter-same-area",
+        "double-sides-double-area",
+        "half-product-of-any-two-sides"
+      ],
+      "config": {
+        "questions": [
+          {
+            "prompt": "c9m10.c9m10-u3-quiz-3.q0.prompt",
+            "options": [
+              {
+                "text": "c9m10.c9m10-u3-quiz-3.q0.o0",
+                "correct": true,
+                "feedback": "c9m10.c9m10-u3-quiz-3.q0.f0"
+              },
+              {
+                "text": "c9m10.c9m10-u3-quiz-3.q0.o1",
+                "correct": false,
+                "feedback": "c9m10.c9m10-u3-quiz-3.q0.f1",
+                "misconception": "heron-only-for-scalene"
+              },
+              {
+                "text": "c9m10.c9m10-u3-quiz-3.q0.o2",
+                "correct": false,
+                "feedback": "c9m10.c9m10-u3-quiz-3.q0.f2",
+                "misconception": "heron-only-for-scalene"
+              }
+            ],
+            "group": "c9m10.part.choose"
+          },
+          {
+            "prompt": "c9m10.c9m10-u3-quiz-3.q1.prompt",
+            "options": [
+              {
+                "text": "c9m10.c9m10-u3-quiz-3.q1.o0",
+                "correct": true,
+                "feedback": "c9m10.c9m10-u3-quiz-3.q1.f0"
+              },
+              {
+                "text": "c9m10.c9m10-u3-quiz-3.q1.o1",
+                "correct": false,
+                "feedback": "c9m10.c9m10-u3-quiz-3.q1.f1",
+                "misconception": "heron-only-for-scalene"
+              },
+              {
+                "text": "c9m10.c9m10-u3-quiz-3.q1.o2",
+                "correct": false,
+                "feedback": "c9m10.c9m10-u3-quiz-3.q1.f2",
+                "misconception": "heron-only-for-scalene"
+              }
+            ],
+            "askWhy": true,
+            "why": "c9m10.c9m10-u3-quiz-3.q1.why",
+            "group": "c9m10.part.choose"
+          },
+          {
+            "prompt": "c9m10.c9m10-u3-quiz-3.q2.prompt",
+            "options": [
+              {
+                "text": "c9m10.c9m10-u3-quiz-3.q2.o0",
+                "correct": true,
+                "feedback": "c9m10.c9m10-u3-quiz-3.q2.f0"
+              },
+              {
+                "text": "c9m10.c9m10-u3-quiz-3.q2.o1",
+                "correct": false,
+                "feedback": "c9m10.c9m10-u3-quiz-3.q2.f1",
+                "misconception": "half-product-of-any-two-sides"
+              },
+              {
+                "text": "c9m10.c9m10-u3-quiz-3.q2.o2",
+                "correct": false,
+                "feedback": "c9m10.c9m10-u3-quiz-3.q2.f2",
+                "misconception": "half-product-of-any-two-sides"
+              }
+            ],
+            "group": "c9m10.part.choose"
+          },
+          {
+            "prompt": "c9m10.c9m10-u3-quiz-3.q3.prompt",
+            "options": [
+              {
+                "text": "c9m10.c9m10-u3-quiz-3.q3.o0",
+                "correct": true,
+                "feedback": "c9m10.c9m10-u3-quiz-3.q3.f0"
+              },
+              {
+                "text": "c9m10.c9m10-u3-quiz-3.q3.o1",
+                "correct": false,
+                "feedback": "c9m10.c9m10-u3-quiz-3.q3.f1",
+                "misconception": "double-sides-double-area"
+              },
+              {
+                "text": "c9m10.c9m10-u3-quiz-3.q3.o2",
+                "correct": false,
+                "feedback": "c9m10.c9m10-u3-quiz-3.q3.f2",
+                "misconception": "double-sides-double-area"
+              }
+            ],
+            "askWhy": true,
+            "why": "c9m10.c9m10-u3-quiz-3.q3.why",
+            "group": "c9m10.part.choose"
+          },
+          {
+            "prompt": "c9m10.c9m10-u3-quiz-3.q4.prompt",
+            "options": [
+              {
+                "text": "c9m10.c9m10-u3-quiz-3.q4.o0",
+                "correct": true,
+                "feedback": "c9m10.c9m10-u3-quiz-3.q4.f0"
+              },
+              {
+                "text": "c9m10.c9m10-u3-quiz-3.q4.o1",
+                "correct": false,
+                "feedback": "c9m10.c9m10-u3-quiz-3.q4.f1",
+                "misconception": "same-perimeter-same-area"
+              },
+              {
+                "text": "c9m10.c9m10-u3-quiz-3.q4.o2",
+                "correct": false,
+                "feedback": "c9m10.c9m10-u3-quiz-3.q4.f2",
+                "misconception": "same-perimeter-same-area"
+              }
+            ],
+            "askWhy": true,
+            "why": "c9m10.c9m10-u3-quiz-3.q4.why",
+            "group": "c9m10.part.choose"
+          },
+          {
+            "prompt": "c9m10.c9m10-u3-quiz-3.r0.prompt",
+            "answer": "c9m10.c9m10-u3-quiz-3.r0.answer",
+            "why": "c9m10.c9m10-u3-quiz-3.r0.why",
+            "group": "c9m10.part.recall"
+          },
+          {
+            "prompt": "c9m10.c9m10-u3-quiz-3.r1.prompt",
+            "answer": "c9m10.c9m10-u3-quiz-3.r1.answer",
+            "why": "c9m10.c9m10-u3-quiz-3.r1.why",
+            "group": "c9m10.part.recall"
+          }
+        ],
+        "shuffleOptions": true,
+        "shuffleQuestions": true,
+        "pick": null
+      }
+    },
+    {
+      "id": "c9m10-u4-read-1",
+      "type": "explainer",
+      "section": "s.u4",
+      "title": "c9m10.a.c9m10-u4-read-1.title",
+      "minutes": 7,
+      "sourceRef": {
+        "page": 51,
+        "section": "10.1",
+        "label": "Examples 1, 2 and 3"
+      },
+      "breaks": [
+        "ratio-numbers-are-sides",
+        "area-for-fencing",
+        "s-is-full-perimeter"
+      ],
+      "config": {
+        "text": "c9m10.c9m10-u4-read-1.text"
+      },
+      "followUps": [
+        {
+          "question": "c9m10.ask.c9m10-u4-read-1.double.q",
+          "answer": "c9m10.ask.c9m10-u4-read-1.double.a"
+        }
+      ]
+    },
+    {
+      "id": "c9m10-u4-calc-2",
+      "type": "calculate",
+      "section": "s.u4",
+      "title": "c9m10.a.c9m10-u4-calc-2.title",
+      "blurb": "c9m10.a.c9m10-u4-calc-2.blurb",
+      "minutes": 15,
+      "sourceRef": {
+        "page": 52,
+        "section": "10.1",
+        "label": "Example 3, Exercise 10.1"
+      },
+      "breaks": [
+        "ratio-numbers-are-sides",
+        "s-is-full-perimeter",
+        "double-sides-double-area"
+      ],
+      "config": {
+        "items": [
+          {
+            "prompt": "c9m10.c9m10-u4-calc-2.c0.prompt",
+            "given": [
+              "c9m10.c9m10-u4-calc-2.c0.g0",
+              "c9m10.c9m10-u4-calc-2.c0.g1"
+            ],
+            "steps": [
+              "c9m10.c9m10-u4-calc-2.c0.s0",
+              "c9m10.c9m10-u4-calc-2.c0.s1",
+              "c9m10.c9m10-u4-calc-2.c0.s2"
+            ],
+            "answer": 84,
+            "unit": "cm²",
+            "tolerance": 0.01,
+            "trap": "c9m10.c9m10-u4-calc-2.c0.trap",
+            "sourceRef": "Example 1"
+          },
+          {
+            "prompt": "c9m10.c9m10-u4-calc-2.c1.prompt",
+            "given": [
+              "c9m10.c9m10-u4-calc-2.c1.g0",
+              "c9m10.c9m10-u4-calc-2.c1.g1"
+            ],
+            "steps": [
+              "c9m10.c9m10-u4-calc-2.c1.s0",
+              "c9m10.c9m10-u4-calc-2.c1.s1",
+              "c9m10.c9m10-u4-calc-2.c1.s2"
+            ],
+            "answer": 60,
+            "unit": "cm²",
+            "tolerance": 0.01,
+            "trap": "c9m10.c9m10-u4-calc-2.c1.trap",
+            "sourceRef": "Exercise 10.1, Q6"
+          },
+          {
+            "prompt": "c9m10.c9m10-u4-calc-2.c2.prompt",
+            "given": [
+              "c9m10.c9m10-u4-calc-2.c2.g0",
+              "c9m10.c9m10-u4-calc-2.c2.g1"
+            ],
+            "steps": [
+              "c9m10.c9m10-u4-calc-2.c2.s0",
+              "c9m10.c9m10-u4-calc-2.c2.s1",
+              "c9m10.c9m10-u4-calc-2.c2.s2"
+            ],
+            "answer": 168,
+            "unit": "cm²",
+            "tolerance": 0.01,
+            "trap": "c9m10.c9m10-u4-calc-2.c2.trap",
+            "sourceRef": "Exercise 10.1, Q6"
+          },
+          {
+            "prompt": "c9m10.c9m10-u4-calc-2.c3.prompt",
+            "given": [
+              "c9m10.c9m10-u4-calc-2.c3.g0",
+              "c9m10.c9m10-u4-calc-2.c3.g1"
+            ],
+            "steps": [
+              "c9m10.c9m10-u4-calc-2.c3.s0",
+              "c9m10.c9m10-u4-calc-2.c3.s1",
+              "c9m10.c9m10-u4-calc-2.c3.s2",
+              "c9m10.c9m10-u4-calc-2.c3.s3"
+            ],
+            "answer": 120,
+            "unit": "m²",
+            "tolerance": 0.01,
+            "trap": "c9m10.c9m10-u4-calc-2.c3.trap",
+            "sourceRef": "Example 3"
+          },
+          {
+            "prompt": "c9m10.c9m10-u4-calc-2.c4.prompt",
+            "given": [
+              "c9m10.c9m10-u4-calc-2.c4.g0",
+              "c9m10.c9m10-u4-calc-2.c4.g1"
+            ],
+            "steps": [
+              "c9m10.c9m10-u4-calc-2.c4.s0",
+              "c9m10.c9m10-u4-calc-2.c4.s1",
+              "c9m10.c9m10-u4-calc-2.c4.s2",
+              "c9m10.c9m10-u4-calc-2.c4.s3"
+            ],
+            "answer": 864,
+            "unit": "cm²",
+            "tolerance": 0.01,
+            "trap": "c9m10.c9m10-u4-calc-2.c4.trap",
+            "sourceRef": "Example 3"
+          },
+          {
+            "prompt": "c9m10.c9m10-u4-calc-2.c5.prompt",
+            "given": [
+              "c9m10.c9m10-u4-calc-2.c5.g0",
+              "c9m10.c9m10-u4-calc-2.c5.g1"
+            ],
+            "steps": [
+              "c9m10.c9m10-u4-calc-2.c5.s0",
+              "c9m10.c9m10-u4-calc-2.c5.s1",
+              "c9m10.c9m10-u4-calc-2.c5.s2",
+              "c9m10.c9m10-u4-calc-2.c5.s3"
+            ],
+            "answer": 1344,
+            "unit": "m²",
+            "tolerance": 0.01,
+            "trap": "c9m10.c9m10-u4-calc-2.c5.trap",
+            "sourceRef": "Example 3"
+          },
+          {
+            "prompt": "c9m10.c9m10-u4-calc-2.c6.prompt",
+            "given": [
+              "c9m10.c9m10-u4-calc-2.c6.g0",
+              "c9m10.c9m10-u4-calc-2.c6.g1"
+            ],
+            "steps": [
+              "c9m10.c9m10-u4-calc-2.c6.s0",
+              "c9m10.c9m10-u4-calc-2.c6.s1",
+              "c9m10.c9m10-u4-calc-2.c6.s2",
+              "c9m10.c9m10-u4-calc-2.c6.s3"
+            ],
+            "answer": 110.85,
+            "unit": "cm²",
+            "tolerance": 0.01,
+            "trap": "c9m10.c9m10-u4-calc-2.c6.trap",
+            "sourceRef": "Exercise 10.1, Q1"
+          }
+        ]
+      }
+    },
+    {
+      "id": "c9m10-u4-calc-3",
+      "type": "calculate",
+      "section": "s.u4",
+      "title": "c9m10.a.c9m10-u4-calc-3.title",
+      "blurb": "c9m10.a.c9m10-u4-calc-3.blurb",
+      "minutes": 15,
+      "sourceRef": {
+        "page": 51,
+        "section": "10.1",
+        "label": "Example 2, Exercise 10.1"
+      },
+      "breaks": [
+        "area-for-fencing",
+        "forget-square-root"
+      ],
+      "config": {
+        "items": [
+          {
+            "prompt": "c9m10.c9m10-u4-calc-3.c0.prompt",
+            "given": [
+              "c9m10.c9m10-u4-calc-3.c0.g0",
+              "c9m10.c9m10-u4-calc-3.c0.g1"
+            ],
+            "steps": [
+              "c9m10.c9m10-u4-calc-3.c0.s0",
+              "c9m10.c9m10-u4-calc-3.c0.s1",
+              "c9m10.c9m10-u4-calc-3.c0.s2"
+            ],
+            "answer": 12000,
+            "tolerance": 0.01,
+            "trap": "c9m10.c9m10-u4-calc-3.c0.trap",
+            "sourceRef": "Example 2"
+          },
+          {
+            "prompt": "c9m10.c9m10-u4-calc-3.c1.prompt",
+            "given": [
+              "c9m10.c9m10-u4-calc-3.c1.g0",
+              "c9m10.c9m10-u4-calc-3.c1.g1",
+              "c9m10.c9m10-u4-calc-3.c1.g2"
+            ],
+            "steps": [
+              "c9m10.c9m10-u4-calc-3.c1.s0",
+              "c9m10.c9m10-u4-calc-3.c1.s1",
+              "c9m10.c9m10-u4-calc-3.c1.s2"
+            ],
+            "answer": 7400,
+            "tolerance": 0.01,
+            "trap": "c9m10.c9m10-u4-calc-3.c1.trap",
+            "sourceRef": "Example 2"
+          },
+          {
+            "prompt": "c9m10.c9m10-u4-calc-3.c2.prompt",
+            "given": [
+              "c9m10.c9m10-u4-calc-3.c2.g0",
+              "c9m10.c9m10-u4-calc-3.c2.g1",
+              "c9m10.c9m10-u4-calc-3.c2.g2"
+            ],
+            "steps": [
+              "c9m10.c9m10-u4-calc-3.c2.s0",
+              "c9m10.c9m10-u4-calc-3.c2.s1",
+              "c9m10.c9m10-u4-calc-3.c2.s2",
+              "c9m10.c9m10-u4-calc-3.c2.s3"
+            ],
+            "answer": 84000,
+            "tolerance": 0.01,
+            "trap": "c9m10.c9m10-u4-calc-3.c2.trap",
+            "sourceRef": "Exercise 10.1, Q2"
+          },
+          {
+            "prompt": "c9m10.c9m10-u4-calc-3.c3.prompt",
+            "given": [
+              "c9m10.c9m10-u4-calc-3.c3.g0",
+              "c9m10.c9m10-u4-calc-3.c3.g1",
+              "c9m10.c9m10-u4-calc-3.c3.g2"
+            ],
+            "steps": [
+              "c9m10.c9m10-u4-calc-3.c3.s0",
+              "c9m10.c9m10-u4-calc-3.c3.s1",
+              "c9m10.c9m10-u4-calc-3.c3.s2",
+              "c9m10.c9m10-u4-calc-3.c3.s3"
+            ],
+            "answer": 105000,
+            "tolerance": 0.01,
+            "trap": "c9m10.c9m10-u4-calc-3.c3.trap",
+            "sourceRef": "Exercise 10.1, Q2"
+          },
+          {
+            "prompt": "c9m10.c9m10-u4-calc-3.c4.prompt",
+            "given": [
+              "c9m10.c9m10-u4-calc-3.c4.g0",
+              "c9m10.c9m10-u4-calc-3.c4.g1"
+            ],
+            "steps": [
+              "c9m10.c9m10-u4-calc-3.c4.s0",
+              "c9m10.c9m10-u4-calc-3.c4.s1",
+              "c9m10.c9m10-u4-calc-3.c4.s2"
+            ],
+            "answer": 1620,
+            "tolerance": 0.01,
+            "trap": "c9m10.c9m10-u4-calc-3.c4.trap",
+            "sourceRef": "Exercise 10.1, Q3"
+          },
+          {
+            "prompt": "c9m10.c9m10-u4-calc-3.c5.prompt",
+            "given": [
+              "c9m10.c9m10-u4-calc-3.c5.g0",
+              "c9m10.c9m10-u4-calc-3.c5.g1"
+            ],
+            "steps": [
+              "c9m10.c9m10-u4-calc-3.c5.s0",
+              "c9m10.c9m10-u4-calc-3.c5.s1",
+              "c9m10.c9m10-u4-calc-3.c5.s2"
+            ],
+            "answer": 8400,
+            "tolerance": 0.01,
+            "trap": "c9m10.c9m10-u4-calc-3.c5.trap",
+            "sourceRef": "Exercise 10.1, Q3"
+          }
+        ]
+      },
+      "followUps": [
+        {
+          "question": "c9m10.ask.c9m10-u4-calc-3.gate.q",
+          "answer": "c9m10.ask.c9m10-u4-calc-3.gate.a"
+        }
+      ]
+    },
+    {
+      "id": "c9m10-u4-sort-4",
+      "type": "sortBins",
+      "section": "s.u4",
+      "title": "c9m10.a.c9m10-u4-sort-4.title",
+      "blurb": "c9m10.a.c9m10-u4-sort-4.blurb",
+      "minutes": 7,
+      "sourceRef": {
+        "page": 51,
+        "section": "10.1",
+        "label": "Example 2"
+      },
+      "breaks": [
+        "area-for-fencing"
+      ],
+      "config": {
+        "bins": [
+          "c9m10.c9m10-u4-sort-4.bin.0",
+          "c9m10.c9m10-u4-sort-4.bin.1"
+        ],
+        "items": [
+          {
+            "label": "c9m10.c9m10-u4-sort-4.i0.label",
+            "bin": "c9m10.c9m10-u4-sort-4.bin.0",
+            "why": "c9m10.c9m10-u4-sort-4.i0.why"
+          },
+          {
+            "label": "c9m10.c9m10-u4-sort-4.i1.label",
+            "bin": "c9m10.c9m10-u4-sort-4.bin.1",
+            "why": "c9m10.c9m10-u4-sort-4.i1.why"
+          },
+          {
+            "label": "c9m10.c9m10-u4-sort-4.i2.label",
+            "bin": "c9m10.c9m10-u4-sort-4.bin.1",
+            "why": "c9m10.c9m10-u4-sort-4.i2.why"
+          },
+          {
+            "label": "c9m10.c9m10-u4-sort-4.i3.label",
+            "bin": "c9m10.c9m10-u4-sort-4.bin.0",
+            "why": "c9m10.c9m10-u4-sort-4.i3.why"
+          },
+          {
+            "label": "c9m10.c9m10-u4-sort-4.i4.label",
+            "bin": "c9m10.c9m10-u4-sort-4.bin.1",
+            "why": "c9m10.c9m10-u4-sort-4.i4.why"
+          },
+          {
+            "label": "c9m10.c9m10-u4-sort-4.i5.label",
+            "bin": "c9m10.c9m10-u4-sort-4.bin.0",
+            "why": "c9m10.c9m10-u4-sort-4.i5.why"
+          },
+          {
+            "label": "c9m10.c9m10-u4-sort-4.i6.label",
+            "bin": "c9m10.c9m10-u4-sort-4.bin.1",
+            "why": "c9m10.c9m10-u4-sort-4.i6.why"
+          },
+          {
+            "label": "c9m10.c9m10-u4-sort-4.i7.label",
+            "bin": "c9m10.c9m10-u4-sort-4.bin.0",
+            "why": "c9m10.c9m10-u4-sort-4.i7.why"
+          },
+          {
+            "label": "c9m10.c9m10-u4-sort-4.i8.label",
+            "bin": "c9m10.c9m10-u4-sort-4.bin.1",
+            "why": "c9m10.c9m10-u4-sort-4.i8.why"
+          },
+          {
+            "label": "c9m10.c9m10-u4-sort-4.i9.label",
+            "bin": "c9m10.c9m10-u4-sort-4.bin.0",
+            "why": "c9m10.c9m10-u4-sort-4.i9.why",
+            "tricky": true
+          },
+          {
+            "label": "c9m10.c9m10-u4-sort-4.i10.label",
+            "bin": "c9m10.c9m10-u4-sort-4.bin.1",
+            "why": "c9m10.c9m10-u4-sort-4.i10.why",
+            "tricky": true
+          },
+          {
+            "label": "c9m10.c9m10-u4-sort-4.i11.label",
+            "bin": "c9m10.c9m10-u4-sort-4.bin.0",
+            "why": "c9m10.c9m10-u4-sort-4.i11.why",
+            "tricky": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "c9m10-u4-quiz-5",
+      "type": "quiz",
+      "section": "s.u4",
+      "title": "c9m10.a.c9m10-u4-quiz-5.title",
+      "minutes": 8,
+      "sourceRef": {
+        "page": 52,
+        "section": "10.1",
+        "label": "Examples 2 and 3"
+      },
+      "breaks": [
+        "ratio-numbers-are-sides",
+        "area-for-fencing",
+        "s-is-full-perimeter",
+        "double-sides-double-area",
+        "same-perimeter-same-area"
+      ],
+      "config": {
+        "questions": [
+          {
+            "prompt": "c9m10.c9m10-u4-quiz-5.q0.prompt",
+            "options": [
+              {
+                "text": "c9m10.c9m10-u4-quiz-5.q0.o0",
+                "correct": true,
+                "feedback": "c9m10.c9m10-u4-quiz-5.q0.f0"
+              },
+              {
+                "text": "c9m10.c9m10-u4-quiz-5.q0.o1",
+                "correct": false,
+                "feedback": "c9m10.c9m10-u4-quiz-5.q0.f1",
+                "misconception": "ratio-numbers-are-sides"
+              },
+              {
+                "text": "c9m10.c9m10-u4-quiz-5.q0.o2",
+                "correct": false,
+                "feedback": "c9m10.c9m10-u4-quiz-5.q0.f2",
+                "misconception": "ratio-numbers-are-sides"
+              }
+            ],
+            "group": "c9m10.part.choose"
+          },
+          {
+            "prompt": "c9m10.c9m10-u4-quiz-5.q1.prompt",
+            "options": [
+              {
+                "text": "c9m10.c9m10-u4-quiz-5.q1.o0",
+                "correct": true,
+                "feedback": "c9m10.c9m10-u4-quiz-5.q1.f0"
+              },
+              {
+                "text": "c9m10.c9m10-u4-quiz-5.q1.o1",
+                "correct": false,
+                "feedback": "c9m10.c9m10-u4-quiz-5.q1.f1",
+                "misconception": "area-for-fencing"
+              },
+              {
+                "text": "c9m10.c9m10-u4-quiz-5.q1.o2",
+                "correct": false,
+                "feedback": "c9m10.c9m10-u4-quiz-5.q1.f2",
+                "misconception": "area-for-fencing"
+              }
+            ],
+            "askWhy": true,
+            "why": "c9m10.c9m10-u4-quiz-5.q1.why",
+            "group": "c9m10.part.choose"
+          },
+          {
+            "prompt": "c9m10.c9m10-u4-quiz-5.q2.prompt",
+            "options": [
+              {
+                "text": "c9m10.c9m10-u4-quiz-5.q2.o0",
+                "correct": true,
+                "feedback": "c9m10.c9m10-u4-quiz-5.q2.f0"
+              },
+              {
+                "text": "c9m10.c9m10-u4-quiz-5.q2.o1",
+                "correct": false,
+                "feedback": "c9m10.c9m10-u4-quiz-5.q2.f1",
+                "misconception": "s-is-full-perimeter"
+              },
+              {
+                "text": "c9m10.c9m10-u4-quiz-5.q2.o2",
+                "correct": false,
+                "feedback": "c9m10.c9m10-u4-quiz-5.q2.f2",
+                "misconception": "s-is-full-perimeter"
+              }
+            ],
+            "group": "c9m10.part.choose"
+          },
+          {
+            "prompt": "c9m10.c9m10-u4-quiz-5.q3.prompt",
+            "options": [
+              {
+                "text": "c9m10.c9m10-u4-quiz-5.q3.o0",
+                "correct": true,
+                "feedback": "c9m10.c9m10-u4-quiz-5.q3.f0"
+              },
+              {
+                "text": "c9m10.c9m10-u4-quiz-5.q3.o1",
+                "correct": false,
+                "feedback": "c9m10.c9m10-u4-quiz-5.q3.f1",
+                "misconception": "double-sides-double-area"
+              },
+              {
+                "text": "c9m10.c9m10-u4-quiz-5.q3.o2",
+                "correct": false,
+                "feedback": "c9m10.c9m10-u4-quiz-5.q3.f2",
+                "misconception": "double-sides-double-area"
+              }
+            ],
+            "askWhy": true,
+            "why": "c9m10.c9m10-u4-quiz-5.q3.why",
+            "group": "c9m10.part.choose"
+          },
+          {
+            "prompt": "c9m10.c9m10-u4-quiz-5.q4.prompt",
+            "options": [
+              {
+                "text": "c9m10.c9m10-u4-quiz-5.q4.o0",
+                "correct": true,
+                "feedback": "c9m10.c9m10-u4-quiz-5.q4.f0"
+              },
+              {
+                "text": "c9m10.c9m10-u4-quiz-5.q4.o1",
+                "correct": false,
+                "feedback": "c9m10.c9m10-u4-quiz-5.q4.f1",
+                "misconception": "same-perimeter-same-area"
+              },
+              {
+                "text": "c9m10.c9m10-u4-quiz-5.q4.o2",
+                "correct": false,
+                "feedback": "c9m10.c9m10-u4-quiz-5.q4.f2",
+                "misconception": "same-perimeter-same-area"
+              }
+            ],
+            "askWhy": true,
+            "why": "c9m10.c9m10-u4-quiz-5.q4.why",
+            "group": "c9m10.part.choose"
+          },
+          {
+            "prompt": "c9m10.c9m10-u4-quiz-5.r0.prompt",
+            "answer": "c9m10.c9m10-u4-quiz-5.r0.answer",
+            "why": "c9m10.c9m10-u4-quiz-5.r0.why",
+            "group": "c9m10.part.recall"
+          },
+          {
+            "prompt": "c9m10.c9m10-u4-quiz-5.r1.prompt",
+            "answer": "c9m10.c9m10-u4-quiz-5.r1.answer",
+            "why": "c9m10.c9m10-u4-quiz-5.r1.why",
+            "group": "c9m10.part.recall"
+          }
+        ],
+        "shuffleOptions": true,
+        "shuffleQuestions": true,
+        "pick": null
+      }
+    },
+    {
+      "id": "c9m10-riddles",
+      "type": "riddle",
+      "section": "s.u4",
+      "title": "c9m10.a.c9m10-riddles.title",
+      "minutes": 6,
+      "sourceRef": {
+        "page": 54,
+        "section": "10.2",
+        "label": "Summary"
+      },
+      "config": {
+        "riddles": [
+          {
+            "clues": [
+              "c9m10.riddle.r0.c0",
+              "c9m10.riddle.r0.c1",
+              "c9m10.riddle.r0.c2"
+            ],
+            "answer": "c9m10.riddle.r0.answer",
+            "why": "c9m10.riddle.r0.why"
+          },
+          {
+            "clues": [
+              "c9m10.riddle.r1.c0",
+              "c9m10.riddle.r1.c1",
+              "c9m10.riddle.r1.c2"
+            ],
+            "answer": "c9m10.riddle.r1.answer",
+            "why": "c9m10.riddle.r1.why"
+          },
+          {
+            "clues": [
+              "c9m10.riddle.r2.c0",
+              "c9m10.riddle.r2.c1",
+              "c9m10.riddle.r2.c2"
+            ],
+            "answer": "c9m10.riddle.r2.answer",
+            "why": "c9m10.riddle.r2.why"
+          },
+          {
+            "clues": [
+              "c9m10.riddle.r3.c0",
+              "c9m10.riddle.r3.c1",
+              "c9m10.riddle.r3.c2"
+            ],
+            "answer": "c9m10.riddle.r3.answer",
+            "why": "c9m10.riddle.r3.why"
+          },
+          {
+            "clues": [
+              "c9m10.riddle.r4.c0",
+              "c9m10.riddle.r4.c1",
+              "c9m10.riddle.r4.c2"
+            ],
+            "answer": "c9m10.riddle.r4.answer",
+            "why": "c9m10.riddle.r4.why"
+          },
+          {
+            "clues": [
+              "c9m10.riddle.r5.c0",
+              "c9m10.riddle.r5.c1",
+              "c9m10.riddle.r5.c2"
+            ],
+            "answer": "c9m10.riddle.r5.answer",
+            "why": "c9m10.riddle.r5.why"
+          },
+          {
+            "clues": [
+              "c9m10.riddle.r6.c0",
+              "c9m10.riddle.r6.c1",
+              "c9m10.riddle.r6.c2"
+            ],
+            "answer": "c9m10.riddle.r6.answer",
+            "why": "c9m10.riddle.r6.why"
+          },
+          {
+            "clues": [
+              "c9m10.riddle.r7.c0",
+              "c9m10.riddle.r7.c1",
+              "c9m10.riddle.r7.c2"
+            ],
+            "answer": "c9m10.riddle.r7.answer",
+            "why": "c9m10.riddle.r7.why"
+          }
+        ],
+        "pick": 4
+      }
+    },
+    {
+      "id": "c9m10-make",
+      "type": "makeYourOwn",
+      "section": "s.u4",
+      "title": "c9m10.a.c9m10-make.title",
+      "minutes": 10,
+      "sourceRef": {
+        "page": 54,
+        "section": "10.2",
+        "label": "Summary"
+      },
+      "config": {
+        "tasks": [
+          {
+            "kind": "question",
+            "prompt": "c9m10.make.t0.prompt",
+            "example": "c9m10.make.t0.example",
+            "checklist": [
+              "c9m10.make.t0.c0",
+              "c9m10.make.t0.c1",
+              "c9m10.make.t0.c2"
+            ]
+          },
+          {
+            "kind": "riddle",
+            "prompt": "c9m10.make.t1.prompt",
+            "example": "c9m10.make.t1.example",
+            "checklist": [
+              "c9m10.make.t1.c0",
+              "c9m10.make.t1.c1",
+              "c9m10.make.t1.c2"
+            ]
+          },
+          {
+            "kind": "explain",
+            "prompt": "c9m10.make.t2.prompt",
+            "checklist": [
+              "c9m10.make.t2.c0",
+              "c9m10.make.t2.c1",
+              "c9m10.make.t2.c2"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "paths": [
+    {
+      "id": "guided",
+      "title": "c9m10.path.guided.title",
+      "blurb": "c9m10.path.guided.blurb",
+      "artifacts": [
+        "c9m10-u1-read-1",
+        "c9m10-u1-do-2",
+        "c9m10-u1-lab-3",
+        "c9m10-u1-calc-4",
+        "c9m10-u1-quiz-5",
+        "c9m10-u2-read-1",
+        "c9m10-u2-read-2",
+        "c9m10-u2-calc-3",
+        "c9m10-u2-sort-4",
+        "c9m10-u2-quiz-5",
+        "c9m10-u3-read-1",
+        "c9m10-u3-calc-2",
+        "c9m10-u3-quiz-3",
+        "c9m10-u4-read-1",
+        "c9m10-u4-calc-2",
+        "c9m10-u4-calc-3",
+        "c9m10-u4-sort-4",
+        "c9m10-u4-quiz-5",
+        "c9m10-riddles",
+        "c9m10-make"
+      ]
+    },
+    {
+      "id": "practice",
+      "title": "c9m10.path.practice.title",
+      "blurb": "c9m10.path.practice.blurb",
+      "artifacts": [
+        "c9m10-u1-lab-3",
+        "c9m10-u1-calc-4",
+        "c9m10-u2-calc-3",
+        "c9m10-u2-sort-4",
+        "c9m10-u3-calc-2",
+        "c9m10-u4-calc-2",
+        "c9m10-u4-calc-3",
+        "c9m10-u4-sort-4",
+        "c9m10-riddles"
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "id": "semi-perimeter",
+      "definition": "gloss.semi-perimeter",
+      "seeAlso": [
+        "perimeter",
+        "herons-formula"
+      ],
+      "hard": true
+    },
+    {
+      "id": "perimeter",
+      "definition": "gloss.perimeter",
+      "seeAlso": [
+        "semi-perimeter",
+        "area"
+      ]
+    },
+    {
+      "id": "area",
+      "definition": "gloss.area",
+      "seeAlso": [
+        "perimeter",
+        "herons-formula"
+      ]
+    },
+    {
+      "id": "herons-formula",
+      "definition": "gloss.herons-formula",
+      "seeAlso": [
+        "semi-perimeter",
+        "square-root"
+      ],
+      "hard": true
+    },
+    {
+      "id": "height",
+      "definition": "gloss.height",
+      "seeAlso": [
+        "area",
+        "hypotenuse"
+      ]
+    },
+    {
+      "id": "hypotenuse",
+      "definition": "gloss.hypotenuse",
+      "seeAlso": [
+        "height"
+      ],
+      "hard": true
+    },
+    {
+      "id": "scalene-triangle",
+      "definition": "gloss.scalene-triangle",
+      "seeAlso": [
+        "isosceles-triangle",
+        "equilateral-triangle"
+      ]
+    },
+    {
+      "id": "isosceles-triangle",
+      "definition": "gloss.isosceles-triangle",
+      "seeAlso": [
+        "scalene-triangle",
+        "equilateral-triangle"
+      ]
+    },
+    {
+      "id": "equilateral-triangle",
+      "definition": "gloss.equilateral-triangle",
+      "seeAlso": [
+        "isosceles-triangle",
+        "scalene-triangle"
+      ]
+    },
+    {
+      "id": "square-root",
+      "definition": "gloss.square-root",
+      "seeAlso": [
+        "herons-formula"
+      ]
+    },
+    {
+      "id": "ratio",
+      "definition": "gloss.ratio",
+      "seeAlso": [
+        "perimeter"
+      ]
+    },
+    {
+      "id": "mensuration",
+      "definition": "gloss.mensuration",
+      "seeAlso": [
+        "area",
+        "perimeter"
+      ],
+      "hard": true
+    }
+  ]
+}

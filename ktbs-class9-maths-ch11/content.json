@@ -1,0 +1,2872 @@
+{
+  "sections": [
+    {
+      "id": "s.u1",
+      "title": "c9m11.s.u1.title",
+      "blurb": "c9m11.s.u1.blurb",
+      "recap": [
+        {
+          "ask": "c9m11.recap.s.u1.q1.ask",
+          "answer": "c9m11.recap.s.u1.q1.answer",
+          "listenFor": "c9m11.recap.s.u1.q1.listenFor",
+          "sourceRef": {
+            "page": 57,
+            "section": "11.1",
+            "label": "Fig. 11.4"
+          }
+        },
+        {
+          "ask": "c9m11.recap.s.u1.q2.ask",
+          "answer": "c9m11.recap.s.u1.q2.answer",
+          "sourceRef": {
+            "page": 58,
+            "section": "11.1",
+            "label": "Exercise 11.1"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s.u2",
+      "title": "c9m11.s.u2.title",
+      "blurb": "c9m11.s.u2.blurb",
+      "recap": [
+        {
+          "ask": "c9m11.recap.s.u2.q1.ask",
+          "answer": "c9m11.recap.s.u2.q1.answer",
+          "listenFor": "c9m11.recap.s.u2.q1.listenFor",
+          "sourceRef": {
+            "page": 61,
+            "section": "11.2"
+          }
+        },
+        {
+          "ask": "c9m11.recap.s.u2.q2.ask",
+          "answer": "c9m11.recap.s.u2.q2.answer",
+          "sourceRef": {
+            "page": 62,
+            "section": "11.2",
+            "label": "Exercise 11.2"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s.u3",
+      "title": "c9m11.s.u3.title",
+      "blurb": "c9m11.s.u3.blurb",
+      "recap": [
+        {
+          "ask": "c9m11.recap.s.u3.q1.ask",
+          "answer": "c9m11.recap.s.u3.q1.answer",
+          "listenFor": "c9m11.recap.s.u3.q1.listenFor",
+          "sourceRef": {
+            "page": 64,
+            "section": "11.3",
+            "label": "Fig. 11.12"
+          }
+        },
+        {
+          "ask": "c9m11.recap.s.u3.q2.ask",
+          "answer": "c9m11.recap.s.u3.q2.answer",
+          "sourceRef": {
+            "page": 65,
+            "section": "11.3",
+            "label": "Exercise 11.3"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s.u4",
+      "title": "c9m11.s.u4.title",
+      "blurb": "c9m11.s.u4.blurb",
+      "recap": [
+        {
+          "ask": "c9m11.recap.s.u4.q1.ask",
+          "answer": "c9m11.recap.s.u4.q1.answer",
+          "listenFor": "c9m11.recap.s.u4.q1.listenFor",
+          "sourceRef": {
+            "page": 67,
+            "section": "11.4"
+          }
+        },
+        {
+          "ask": "c9m11.recap.s.u4.q2.ask",
+          "answer": "c9m11.recap.s.u4.q2.answer",
+          "sourceRef": {
+            "page": 68,
+            "section": "11.4",
+            "label": "Exercise 11.4"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s.u5",
+      "title": "c9m11.s.u5.title",
+      "blurb": "c9m11.s.u5.blurb",
+      "recap": [
+        {
+          "ask": "c9m11.recap.s.u5.q1.ask",
+          "answer": "c9m11.recap.s.u5.q1.answer",
+          "listenFor": "c9m11.recap.s.u5.q1.listenFor",
+          "sourceRef": {
+            "page": 68,
+            "section": "11.5",
+            "label": "Summary"
+          }
+        },
+        {
+          "ask": "c9m11.recap.s.u5.q2.ask",
+          "answer": "c9m11.recap.s.u5.q2.answer",
+          "sourceRef": {
+            "page": 67,
+            "section": "11.4"
+          }
+        }
+      ]
+    }
+  ],
+  "misconceptions": [
+    {
+      "id": "slant-is-height",
+      "statement": "c9m11.mis.slant-is-height.statement",
+      "correction": "c9m11.mis.slant-is-height.correction"
+    },
+    {
+      "id": "slant-equals-r-plus-h",
+      "statement": "c9m11.mis.slant-equals-r-plus-h.statement",
+      "correction": "c9m11.mis.slant-equals-r-plus-h.correction"
+    },
+    {
+      "id": "diameter-for-radius",
+      "statement": "c9m11.mis.diameter-for-radius.statement",
+      "correction": "c9m11.mis.diameter-for-radius.correction"
+    },
+    {
+      "id": "cone-tsa-forgets-base",
+      "statement": "c9m11.mis.cone-tsa-forgets-base.statement",
+      "correction": "c9m11.mis.cone-tsa-forgets-base.correction"
+    },
+    {
+      "id": "open-shape-gets-base",
+      "statement": "c9m11.mis.open-shape-gets-base.statement",
+      "correction": "c9m11.mis.open-shape-gets-base.correction"
+    },
+    {
+      "id": "sphere-area-is-circle",
+      "statement": "c9m11.mis.sphere-area-is-circle.statement",
+      "correction": "c9m11.mis.sphere-area-is-circle.correction"
+    },
+    {
+      "id": "hemisphere-tsa-no-base",
+      "statement": "c9m11.mis.hemisphere-tsa-no-base.statement",
+      "correction": "c9m11.mis.hemisphere-tsa-no-base.correction"
+    },
+    {
+      "id": "cone-is-half-cylinder",
+      "statement": "c9m11.mis.cone-is-half-cylinder.statement",
+      "correction": "c9m11.mis.cone-is-half-cylinder.correction"
+    },
+    {
+      "id": "cone-volume-no-third",
+      "statement": "c9m11.mis.cone-volume-no-third.statement",
+      "correction": "c9m11.mis.cone-volume-no-third.correction"
+    },
+    {
+      "id": "scale-like-radius",
+      "statement": "c9m11.mis.scale-like-radius.statement",
+      "correction": "c9m11.mis.scale-like-radius.correction"
+    },
+    {
+      "id": "area-volume-units",
+      "statement": "c9m11.mis.area-volume-units.statement",
+      "correction": "c9m11.mis.area-volume-units.correction"
+    },
+    {
+      "id": "litre-conversion",
+      "statement": "c9m11.mis.litre-conversion.statement",
+      "correction": "c9m11.mis.litre-conversion.correction"
+    }
+  ],
+  "artifacts": [
+    {
+      "id": "c9m11-u1-read-1",
+      "type": "explainer",
+      "section": "s.u1",
+      "title": "c9m11.a.c9m11-u1-read-1.title",
+      "minutes": 4,
+      "sourceRef": {
+        "page": 55,
+        "section": "11.1"
+      },
+      "breaks": [
+        "slant-is-height"
+      ],
+      "config": {
+        "text": "c9m11.c9m11-u1-read-1.text"
+      },
+      "followUps": [
+        {
+          "question": "c9m11.ask.c9m11-u1-read-1.tilted.q",
+          "answer": "c9m11.ask.c9m11-u1-read-1.tilted.a"
+        }
+      ]
+    },
+    {
+      "id": "c9m11-u1-do-2",
+      "type": "experiment",
+      "section": "s.u1",
+      "title": "c9m11.a.c9m11-u1-do-2.title",
+      "blurb": "c9m11.a.c9m11-u1-do-2.blurb",
+      "minutes": 8,
+      "sourceRef": {
+        "page": 55,
+        "section": "11.1",
+        "label": "Activity, Fig. 11.1"
+      },
+      "breaks": [
+        "slant-is-height"
+      ],
+      "wrap": {
+        "predict": {
+          "prompt": "c9m11.c9m11-u1-do-2.predict.prompt",
+          "options": [
+            "c9m11.c9m11-u1-do-2.predict.o0",
+            "c9m11.c9m11-u1-do-2.predict.o1",
+            "c9m11.c9m11-u1-do-2.predict.o2"
+          ],
+          "correct": 0
+        },
+        "observe": "c9m11.c9m11-u1-do-2.observe",
+        "explain": "c9m11.c9m11-u1-do-2.explain"
+      },
+      "config": {
+        "equipment": [
+          "stiff paper or card",
+          "a ruler and a pencil",
+          "a pair of scissors",
+          "a long thick thread",
+          "glue or tape"
+        ],
+        "steps": "c9m11.c9m11-u1-do-2.steps",
+        "watchFor": "c9m11.c9m11-u1-do-2.watch",
+        "supervision": false,
+        "printable": true
+      }
+    },
+    {
+      "id": "c9m11-u1-draw-3",
+      "type": "drawAlong",
+      "section": "s.u1",
+      "title": "c9m11.a.c9m11-u1-draw-3.title",
+      "blurb": "c9m11.a.c9m11-u1-draw-3.blurb",
+      "minutes": 7,
+      "sourceRef": {
+        "page": 56,
+        "section": "11.1",
+        "label": "Fig. 11.1(c)"
+      },
+      "breaks": [
+        "slant-is-height",
+        "slant-equals-r-plus-h"
+      ],
+      "config": {
+        "caption": "c9m11.c9m11-u1-draw-3.caption",
+        "ratio": 1.43,
+        "viewBox": "0 0 1000 700",
+        "steps": [
+          {
+            "id": "base",
+            "label": "c9m11.c9m11-u1-draw-3.base.label",
+            "instruction": "c9m11.c9m11-u1-draw-3.base.do",
+            "does": "c9m11.c9m11-u1-draw-3.base.does",
+            "shapes": [
+              {
+                "kind": "ellipse",
+                "x": 280,
+                "y": 520,
+                "w": 440,
+                "h": 120,
+                "tone": "outline",
+                "strokeWidth": 5
+              }
+            ]
+          },
+          {
+            "id": "vertex",
+            "label": "c9m11.c9m11-u1-draw-3.vertex.label",
+            "instruction": "c9m11.c9m11-u1-draw-3.vertex.do",
+            "does": "c9m11.c9m11-u1-draw-3.vertex.does",
+            "shapes": [
+              {
+                "kind": "ellipse",
+                "x": 488,
+                "y": 68,
+                "w": 24,
+                "h": 24,
+                "tone": "accent1",
+                "filled": true
+              }
+            ]
+          },
+          {
+            "id": "side",
+            "label": "c9m11.c9m11-u1-draw-3.side.label",
+            "instruction": "c9m11.c9m11-u1-draw-3.side.do",
+            "does": "c9m11.c9m11-u1-draw-3.side.does",
+            "shapes": [
+              {
+                "kind": "path",
+                "d": "M 280 580 L 500 80 L 720 580",
+                "tone": "outline",
+                "strokeWidth": 5
+              }
+            ]
+          },
+          {
+            "id": "radius",
+            "label": "c9m11.c9m11-u1-draw-3.radius.label",
+            "instruction": "c9m11.c9m11-u1-draw-3.radius.do",
+            "does": "c9m11.c9m11-u1-draw-3.radius.does",
+            "shapes": [
+              {
+                "kind": "line",
+                "x": 500,
+                "y": 580,
+                "w": 220,
+                "h": 0,
+                "tone": "accent3",
+                "strokeWidth": 6
+              }
+            ]
+          },
+          {
+            "id": "height",
+            "label": "c9m11.c9m11-u1-draw-3.height.label",
+            "instruction": "c9m11.c9m11-u1-draw-3.height.do",
+            "does": "c9m11.c9m11-u1-draw-3.height.does",
+            "shapes": [
+              {
+                "kind": "line",
+                "x": 500,
+                "y": 92,
+                "w": 0,
+                "h": 488,
+                "tone": "accent2",
+                "strokeWidth": 5
+              },
+              {
+                "kind": "path",
+                "d": "M 500 550 L 530 550 L 530 580",
+                "tone": "accent2",
+                "strokeWidth": 3
+              }
+            ]
+          },
+          {
+            "id": "slant",
+            "label": "c9m11.c9m11-u1-draw-3.slant.label",
+            "instruction": "c9m11.c9m11-u1-draw-3.slant.do",
+            "does": "c9m11.c9m11-u1-draw-3.slant.does",
+            "shapes": [
+              {
+                "kind": "line",
+                "x": 500,
+                "y": 80,
+                "w": 220,
+                "h": 500,
+                "tone": "accent4",
+                "strokeWidth": 7
+              }
+            ]
+          }
+        ]
+      },
+      "followUps": [
+        {
+          "question": "c9m11.ask.c9m11-u1-draw-3.longest.q",
+          "answer": "c9m11.ask.c9m11-u1-draw-3.longest.a"
+        }
+      ]
+    },
+    {
+      "id": "c9m11-u1-do-4",
+      "type": "experiment",
+      "section": "s.u1",
+      "title": "c9m11.a.c9m11-u1-do-4.title",
+      "blurb": "c9m11.a.c9m11-u1-do-4.blurb",
+      "minutes": 10,
+      "sourceRef": {
+        "page": 56,
+        "section": "11.1",
+        "label": "Activity, Fig. 11.3"
+      },
+      "breaks": [
+        "slant-is-height"
+      ],
+      "wrap": {
+        "predict": {
+          "prompt": "c9m11.c9m11-u1-do-4.predict.prompt",
+          "options": [
+            "c9m11.c9m11-u1-do-4.predict.o0",
+            "c9m11.c9m11-u1-do-4.predict.o1",
+            "c9m11.c9m11-u1-do-4.predict.o2"
+          ],
+          "correct": 1
+        },
+        "observe": "c9m11.c9m11-u1-do-4.observe",
+        "explain": "c9m11.c9m11-u1-do-4.explain"
+      },
+      "config": {
+        "equipment": [
+          "a paper cone with no overlap (a cone of old notebook paper, a party hat or a paper cup cone)",
+          "a pair of scissors",
+          "a ruler and a pencil",
+          "tape"
+        ],
+        "steps": "c9m11.c9m11-u1-do-4.steps",
+        "watchFor": "c9m11.c9m11-u1-do-4.watch",
+        "supervision": false,
+        "printable": true
+      }
+    },
+    {
+      "id": "c9m11-u1-draw-5",
+      "type": "drawAlong",
+      "section": "s.u1",
+      "title": "c9m11.a.c9m11-u1-draw-5.title",
+      "blurb": "c9m11.a.c9m11-u1-draw-5.blurb",
+      "minutes": 7,
+      "sourceRef": {
+        "page": 56,
+        "section": "11.1",
+        "label": "Fig. 11.3"
+      },
+      "breaks": [
+        "cone-tsa-forgets-base",
+        "open-shape-gets-base"
+      ],
+      "config": {
+        "caption": "c9m11.c9m11-u1-draw-5.caption",
+        "ratio": 1.61,
+        "viewBox": "0 0 1000 620",
+        "steps": [
+          {
+            "id": "centre",
+            "label": "c9m11.c9m11-u1-draw-5.centre.label",
+            "instruction": "c9m11.c9m11-u1-draw-5.centre.do",
+            "does": "c9m11.c9m11-u1-draw-5.centre.does",
+            "shapes": [
+              {
+                "kind": "ellipse",
+                "x": 388,
+                "y": 288,
+                "w": 24,
+                "h": 24,
+                "tone": "accent1",
+                "filled": true
+              }
+            ]
+          },
+          {
+            "id": "edges",
+            "label": "c9m11.c9m11-u1-draw-5.edges.label",
+            "instruction": "c9m11.c9m11-u1-draw-5.edges.do",
+            "does": "c9m11.c9m11-u1-draw-5.edges.does",
+            "shapes": [
+              {
+                "kind": "line",
+                "x": 400,
+                "y": 300,
+                "w": 247.3,
+                "h": -80.3,
+                "tone": "accent4",
+                "strokeWidth": 6
+              },
+              {
+                "kind": "line",
+                "x": 400,
+                "y": 300,
+                "w": -247.3,
+                "h": -80.3,
+                "tone": "accent4",
+                "strokeWidth": 6
+              }
+            ]
+          },
+          {
+            "id": "arc",
+            "label": "c9m11.c9m11-u1-draw-5.arc.label",
+            "instruction": "c9m11.c9m11-u1-draw-5.arc.do",
+            "does": "c9m11.c9m11-u1-draw-5.arc.does",
+            "shapes": [
+              {
+                "kind": "path",
+                "d": "M 647.3 219.7 A 260 260 0 1 1 152.7 219.7",
+                "tone": "accent1",
+                "strokeWidth": 6
+              }
+            ]
+          },
+          {
+            "id": "slice",
+            "label": "c9m11.c9m11-u1-draw-5.slice.label",
+            "instruction": "c9m11.c9m11-u1-draw-5.slice.do",
+            "does": "c9m11.c9m11-u1-draw-5.slice.does",
+            "shapes": [
+              {
+                "kind": "path",
+                "d": "M 400 300 L 436.2 557.5 L 363.8 557.5 Z",
+                "tone": "accent2",
+                "filled": true
+              }
+            ]
+          },
+          {
+            "id": "base",
+            "label": "c9m11.c9m11-u1-draw-5.base.label",
+            "instruction": "c9m11.c9m11-u1-draw-5.base.do",
+            "does": "c9m11.c9m11-u1-draw-5.base.does",
+            "shapes": [
+              {
+                "kind": "ellipse",
+                "x": 680,
+                "y": 224,
+                "w": 312,
+                "h": 312,
+                "tone": "accent3",
+                "strokeWidth": 5
+              }
+            ]
+          }
+        ]
+      },
+      "followUps": [
+        {
+          "question": "c9m11.ask.c9m11-u1-draw-5.angle.q",
+          "answer": "c9m11.ask.c9m11-u1-draw-5.angle.a"
+        }
+      ]
+    },
+    {
+      "id": "c9m11-u1-read-6",
+      "type": "explainer",
+      "section": "s.u1",
+      "title": "c9m11.a.c9m11-u1-read-6.title",
+      "minutes": 5,
+      "sourceRef": {
+        "page": 57,
+        "section": "11.1"
+      },
+      "breaks": [
+        "cone-tsa-forgets-base",
+        "slant-equals-r-plus-h"
+      ],
+      "config": {
+        "text": "c9m11.c9m11-u1-read-6.text"
+      },
+      "followUps": [
+        {
+          "question": "c9m11.ask.c9m11-u1-read-6.grains.q",
+          "answer": "c9m11.ask.c9m11-u1-read-6.grains.a"
+        }
+      ]
+    },
+    {
+      "id": "c9m11-u1-calc-7",
+      "type": "calculate",
+      "section": "s.u1",
+      "title": "c9m11.a.c9m11-u1-calc-7.title",
+      "blurb": "c9m11.a.c9m11-u1-calc-7.blurb",
+      "minutes": 15,
+      "sourceRef": {
+        "page": 58,
+        "section": "11.1",
+        "label": "Exercise 11.1"
+      },
+      "breaks": [
+        "slant-is-height",
+        "slant-equals-r-plus-h",
+        "diameter-for-radius",
+        "cone-tsa-forgets-base",
+        "open-shape-gets-base"
+      ],
+      "config": {
+        "items": [
+          {
+            "prompt": "c9m11.c9m11-u1-calc-7.c0.prompt",
+            "given": [
+              "c9m11.c9m11-u1-calc-7.c0.g0",
+              "c9m11.c9m11-u1-calc-7.c0.g1"
+            ],
+            "steps": [
+              "c9m11.c9m11-u1-calc-7.c0.s0",
+              "c9m11.c9m11-u1-calc-7.c0.s1"
+            ],
+            "answer": 13,
+            "unit": "cm",
+            "tolerance": 0.01,
+            "trap": "c9m11.c9m11-u1-calc-7.c0.trap",
+            "sourceRef": "Example 2"
+          },
+          {
+            "prompt": "c9m11.c9m11-u1-calc-7.c1.prompt",
+            "given": [
+              "c9m11.c9m11-u1-calc-7.c1.g0",
+              "c9m11.c9m11-u1-calc-7.c1.g1",
+              "c9m11.c9m11-u1-calc-7.c1.g2"
+            ],
+            "steps": [
+              "c9m11.c9m11-u1-calc-7.c1.s0",
+              "c9m11.c9m11-u1-calc-7.c1.s1"
+            ],
+            "answer": 330,
+            "unit": "cm²",
+            "tolerance": 0.01,
+            "trap": "c9m11.c9m11-u1-calc-7.c1.trap",
+            "sourceRef": "Exercise 11.1"
+          },
+          {
+            "prompt": "c9m11.c9m11-u1-calc-7.c2.prompt",
+            "given": [
+              "c9m11.c9m11-u1-calc-7.c2.g0",
+              "c9m11.c9m11-u1-calc-7.c2.g1"
+            ],
+            "steps": [
+              "c9m11.c9m11-u1-calc-7.c2.s0",
+              "c9m11.c9m11-u1-calc-7.c2.s1"
+            ],
+            "answer": 440,
+            "unit": "cm²",
+            "tolerance": 0.01,
+            "trap": "c9m11.c9m11-u1-calc-7.c2.trap",
+            "sourceRef": "Exercise 11.1"
+          },
+          {
+            "prompt": "c9m11.c9m11-u1-calc-7.c3.prompt",
+            "given": [
+              "c9m11.c9m11-u1-calc-7.c3.g0",
+              "c9m11.c9m11-u1-calc-7.c3.g1"
+            ],
+            "steps": [
+              "c9m11.c9m11-u1-calc-7.c3.s0",
+              "c9m11.c9m11-u1-calc-7.c3.s1"
+            ],
+            "answer": 550,
+            "unit": "cm²",
+            "tolerance": 0.01,
+            "trap": "c9m11.c9m11-u1-calc-7.c3.trap",
+            "sourceRef": "Exercise 11.1"
+          },
+          {
+            "prompt": "c9m11.c9m11-u1-calc-7.c4.prompt",
+            "given": [
+              "c9m11.c9m11-u1-calc-7.c4.g0",
+              "c9m11.c9m11-u1-calc-7.c4.g1",
+              "c9m11.c9m11-u1-calc-7.c4.g2"
+            ],
+            "steps": [
+              "c9m11.c9m11-u1-calc-7.c4.s0",
+              "c9m11.c9m11-u1-calc-7.c4.s1"
+            ],
+            "answer": 188.4,
+            "unit": "cm²",
+            "tolerance": 0.01,
+            "trap": "c9m11.c9m11-u1-calc-7.c4.trap",
+            "sourceRef": "Example 2"
+          },
+          {
+            "prompt": "c9m11.c9m11-u1-calc-7.c5.prompt",
+            "given": [
+              "c9m11.c9m11-u1-calc-7.c5.g0",
+              "c9m11.c9m11-u1-calc-7.c5.g1"
+            ],
+            "steps": [
+              "c9m11.c9m11-u1-calc-7.c5.s0",
+              "c9m11.c9m11-u1-calc-7.c5.s1"
+            ],
+            "answer": 7,
+            "unit": "cm",
+            "tolerance": 0.01,
+            "trap": "c9m11.c9m11-u1-calc-7.c5.trap",
+            "sourceRef": "Exercise 11.1"
+          },
+          {
+            "prompt": "c9m11.c9m11-u1-calc-7.c6.prompt",
+            "given": [
+              "c9m11.c9m11-u1-calc-7.c6.g0",
+              "c9m11.c9m11-u1-calc-7.c6.g1",
+              "c9m11.c9m11-u1-calc-7.c6.g2"
+            ],
+            "steps": [
+              "c9m11.c9m11-u1-calc-7.c6.s0",
+              "c9m11.c9m11-u1-calc-7.c6.s1",
+              "c9m11.c9m11-u1-calc-7.c6.s2"
+            ],
+            "answer": 11000,
+            "unit": "₹",
+            "tolerance": 0.01,
+            "trap": "c9m11.c9m11-u1-calc-7.c6.trap",
+            "sourceRef": "Exercise 11.1"
+          },
+          {
+            "prompt": "c9m11.c9m11-u1-calc-7.c7.prompt",
+            "given": [
+              "c9m11.c9m11-u1-calc-7.c7.g0",
+              "c9m11.c9m11-u1-calc-7.c7.g1",
+              "c9m11.c9m11-u1-calc-7.c7.g2"
+            ],
+            "steps": [
+              "c9m11.c9m11-u1-calc-7.c7.s0",
+              "c9m11.c9m11-u1-calc-7.c7.s1",
+              "c9m11.c9m11-u1-calc-7.c7.s2"
+            ],
+            "answer": 1632.8,
+            "unit": "cm²",
+            "tolerance": 0.1,
+            "trap": "c9m11.c9m11-u1-calc-7.c7.trap",
+            "sourceRef": "Exercise 11.1"
+          },
+          {
+            "prompt": "c9m11.c9m11-u1-calc-7.c8.prompt",
+            "given": [
+              "c9m11.c9m11-u1-calc-7.c8.g0",
+              "c9m11.c9m11-u1-calc-7.c8.g1"
+            ],
+            "steps": [
+              "c9m11.c9m11-u1-calc-7.c8.s0",
+              "c9m11.c9m11-u1-calc-7.c8.s1"
+            ],
+            "answer": 47.1,
+            "unit": "cm²",
+            "tolerance": 0.01,
+            "trap": "c9m11.c9m11-u1-calc-7.c8.trap",
+            "sourceRef": "Example 3"
+          }
+        ]
+      }
+    },
+    {
+      "id": "c9m11-u1-quiz-8",
+      "type": "quiz",
+      "section": "s.u1",
+      "title": "c9m11.a.c9m11-u1-quiz-8.title",
+      "minutes": 7,
+      "sourceRef": {
+        "page": 57,
+        "section": "11.1"
+      },
+      "breaks": [
+        "slant-is-height",
+        "slant-equals-r-plus-h",
+        "cone-tsa-forgets-base",
+        "open-shape-gets-base",
+        "diameter-for-radius"
+      ],
+      "config": {
+        "questions": [
+          {
+            "prompt": "c9m11.c9m11-u1-quiz-8.q0.prompt",
+            "options": [
+              {
+                "text": "c9m11.c9m11-u1-quiz-8.q0.o0",
+                "correct": true,
+                "feedback": "c9m11.c9m11-u1-quiz-8.q0.f0"
+              },
+              {
+                "text": "c9m11.c9m11-u1-quiz-8.q0.o1",
+                "correct": false,
+                "feedback": "c9m11.c9m11-u1-quiz-8.q0.f1",
+                "misconception": "slant-equals-r-plus-h"
+              },
+              {
+                "text": "c9m11.c9m11-u1-quiz-8.q0.o2",
+                "correct": false,
+                "feedback": "c9m11.c9m11-u1-quiz-8.q0.f2",
+                "misconception": "slant-is-height"
+              }
+            ],
+            "askWhy": true,
+            "why": "c9m11.c9m11-u1-quiz-8.q0.why",
+            "group": "c9m11.part.choose"
+          },
+          {
+            "prompt": "c9m11.c9m11-u1-quiz-8.q1.prompt",
+            "options": [
+              {
+                "text": "c9m11.c9m11-u1-quiz-8.q1.o0",
+                "correct": true,
+                "feedback": "c9m11.c9m11-u1-quiz-8.q1.f0"
+              },
+              {
+                "text": "c9m11.c9m11-u1-quiz-8.q1.o1",
+                "correct": false,
+                "feedback": "c9m11.c9m11-u1-quiz-8.q1.f1",
+                "misconception": "cone-tsa-forgets-base"
+              },
+              {
+                "text": "c9m11.c9m11-u1-quiz-8.q1.o2",
+                "correct": false,
+                "feedback": "c9m11.c9m11-u1-quiz-8.q1.f2",
+                "misconception": "slant-is-height"
+              }
+            ],
+            "askWhy": true,
+            "why": "c9m11.c9m11-u1-quiz-8.q1.why",
+            "group": "c9m11.part.choose"
+          },
+          {
+            "prompt": "c9m11.c9m11-u1-quiz-8.q2.prompt",
+            "options": [
+              {
+                "text": "c9m11.c9m11-u1-quiz-8.q2.o0",
+                "correct": true,
+                "feedback": "c9m11.c9m11-u1-quiz-8.q2.f0"
+              },
+              {
+                "text": "c9m11.c9m11-u1-quiz-8.q2.o1",
+                "correct": false,
+                "feedback": "c9m11.c9m11-u1-quiz-8.q2.f1",
+                "misconception": "open-shape-gets-base"
+              }
+            ],
+            "askWhy": true,
+            "why": "c9m11.c9m11-u1-quiz-8.q2.why",
+            "group": "c9m11.part.choose"
+          },
+          {
+            "prompt": "c9m11.c9m11-u1-quiz-8.q3.prompt",
+            "options": [
+              {
+                "text": "c9m11.c9m11-u1-quiz-8.q3.o0",
+                "correct": true,
+                "feedback": "c9m11.c9m11-u1-quiz-8.q3.f0"
+              },
+              {
+                "text": "c9m11.c9m11-u1-quiz-8.q3.o1",
+                "correct": false,
+                "feedback": "c9m11.c9m11-u1-quiz-8.q3.f1",
+                "misconception": "diameter-for-radius"
+              },
+              {
+                "text": "c9m11.c9m11-u1-quiz-8.q3.o2",
+                "correct": false,
+                "feedback": "c9m11.c9m11-u1-quiz-8.q3.f2",
+                "misconception": "open-shape-gets-base"
+              }
+            ],
+            "askWhy": true,
+            "why": "c9m11.c9m11-u1-quiz-8.q3.why",
+            "group": "c9m11.part.choose"
+          },
+          {
+            "prompt": "c9m11.c9m11-u1-quiz-8.q4.prompt",
+            "answer": "c9m11.c9m11-u1-quiz-8.q4.answer",
+            "why": "c9m11.c9m11-u1-quiz-8.q4.why",
+            "group": "c9m11.part.recall"
+          },
+          {
+            "prompt": "c9m11.c9m11-u1-quiz-8.q5.prompt",
+            "answer": "c9m11.c9m11-u1-quiz-8.q5.answer",
+            "why": "c9m11.c9m11-u1-quiz-8.q5.why",
+            "group": "c9m11.part.recall"
+          }
+        ],
+        "shuffleOptions": true,
+        "shuffleQuestions": true,
+        "pick": null
+      }
+    },
+    {
+      "id": "c9m11-u2-read-1",
+      "type": "explainer",
+      "section": "s.u2",
+      "title": "c9m11.a.c9m11-u2-read-1.title",
+      "minutes": 4,
+      "sourceRef": {
+        "page": 59,
+        "section": "11.2"
+      },
+      "breaks": [
+        "sphere-area-is-circle"
+      ],
+      "config": {
+        "text": "c9m11.c9m11-u2-read-1.text"
+      },
+      "followUps": [
+        {
+          "question": "c9m11.ask.c9m11-u2-read-1.earth.q",
+          "answer": "c9m11.ask.c9m11-u2-read-1.earth.a"
+        }
+      ]
+    },
+    {
+      "id": "c9m11-u2-do-2",
+      "type": "experiment",
+      "section": "s.u2",
+      "title": "c9m11.a.c9m11-u2-do-2.title",
+      "blurb": "c9m11.a.c9m11-u2-do-2.blurb",
+      "minutes": 15,
+      "sourceRef": {
+        "page": 60,
+        "section": "11.2",
+        "label": "Activity, Fig. 11.7"
+      },
+      "breaks": [
+        "sphere-area-is-circle"
+      ],
+      "wrap": {
+        "predict": {
+          "prompt": "c9m11.c9m11-u2-do-2.predict.prompt",
+          "options": [
+            "c9m11.c9m11-u2-do-2.predict.o0",
+            "c9m11.c9m11-u2-do-2.predict.o1",
+            "c9m11.c9m11-u2-do-2.predict.o2"
+          ],
+          "correct": 2
+        },
+        "observe": "c9m11.c9m11-u2-do-2.observe",
+        "explain": "c9m11.c9m11-u2-do-2.explain"
+      },
+      "config": {
+        "equipment": [
+          "a rubber or plastic ball",
+          "a long piece of thin string or wool",
+          "a few pins",
+          "a sheet of paper",
+          "a compass and a ruler",
+          "glue (optional)"
+        ],
+        "steps": "c9m11.c9m11-u2-do-2.steps",
+        "watchFor": "c9m11.c9m11-u2-do-2.watch",
+        "supervision": false,
+        "printable": true
+      },
+      "followUps": [
+        {
+          "question": "c9m11.ask.c9m11-u2-do-2.exact.q",
+          "answer": "c9m11.ask.c9m11-u2-do-2.exact.a"
+        }
+      ]
+    },
+    {
+      "id": "c9m11-u2-read-3",
+      "type": "explainer",
+      "section": "s.u2",
+      "title": "c9m11.a.c9m11-u2-read-3.title",
+      "minutes": 4,
+      "sourceRef": {
+        "page": 61,
+        "section": "11.2"
+      },
+      "breaks": [
+        "hemisphere-tsa-no-base",
+        "open-shape-gets-base"
+      ],
+      "config": {
+        "text": "c9m11.c9m11-u2-read-3.text"
+      },
+      "followUps": [
+        {
+          "question": "c9m11.ask.c9m11-u2-read-3.halves.q",
+          "answer": "c9m11.ask.c9m11-u2-read-3.halves.a"
+        }
+      ]
+    },
+    {
+      "id": "c9m11-u2-draw-4",
+      "type": "drawAlong",
+      "section": "s.u2",
+      "title": "c9m11.a.c9m11-u2-draw-4.title",
+      "blurb": "c9m11.a.c9m11-u2-draw-4.blurb",
+      "minutes": 5,
+      "sourceRef": {
+        "page": 61,
+        "section": "11.2",
+        "label": "Fig. 11.8"
+      },
+      "breaks": [
+        "hemisphere-tsa-no-base"
+      ],
+      "wrap": {
+        "predict": {
+          "prompt": "c9m11.c9m11-u2-draw-4.predict.prompt",
+          "options": [
+            "c9m11.c9m11-u2-draw-4.predict.o0",
+            "c9m11.c9m11-u2-draw-4.predict.o1"
+          ],
+          "correct": 1
+        },
+        "observe": "c9m11.c9m11-u2-draw-4.observe",
+        "explain": "c9m11.c9m11-u2-draw-4.explain"
+      },
+      "config": {
+        "caption": "c9m11.c9m11-u2-draw-4.caption",
+        "ratio": 1.67,
+        "viewBox": "0 0 1000 600",
+        "steps": [
+          {
+            "id": "curved",
+            "label": "c9m11.c9m11-u2-draw-4.curved.label",
+            "instruction": "c9m11.c9m11-u2-draw-4.curved.do",
+            "does": "c9m11.c9m11-u2-draw-4.curved.does",
+            "shapes": [
+              {
+                "kind": "path",
+                "d": "M 250 260 A 250 250 0 0 0 750 260",
+                "tone": "accent1",
+                "strokeWidth": 6
+              }
+            ]
+          },
+          {
+            "id": "flat",
+            "label": "c9m11.c9m11-u2-draw-4.flat.label",
+            "instruction": "c9m11.c9m11-u2-draw-4.flat.do",
+            "does": "c9m11.c9m11-u2-draw-4.flat.does",
+            "shapes": [
+              {
+                "kind": "ellipse",
+                "x": 250,
+                "y": 200,
+                "w": 500,
+                "h": 120,
+                "tone": "accent2",
+                "strokeWidth": 5,
+                "filled": true
+              }
+            ]
+          },
+          {
+            "id": "radius",
+            "label": "c9m11.c9m11-u2-draw-4.radius.label",
+            "instruction": "c9m11.c9m11-u2-draw-4.radius.do",
+            "does": "c9m11.c9m11-u2-draw-4.radius.does",
+            "shapes": [
+              {
+                "kind": "line",
+                "x": 500,
+                "y": 260,
+                "w": 250,
+                "h": 0,
+                "tone": "accent3",
+                "strokeWidth": 6
+              },
+              {
+                "kind": "ellipse",
+                "x": 490,
+                "y": 250,
+                "w": 20,
+                "h": 20,
+                "tone": "outline",
+                "filled": true
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "c9m11-u2-sort-5",
+      "type": "sortBins",
+      "section": "s.u2",
+      "title": "c9m11.a.c9m11-u2-sort-5.title",
+      "blurb": "c9m11.a.c9m11-u2-sort-5.blurb",
+      "minutes": 8,
+      "sourceRef": {
+        "page": 61,
+        "section": "11.2"
+      },
+      "config": {
+        "bins": [
+          "c9m11.c9m11-u2-sort-5.bin.0",
+          "c9m11.c9m11-u2-sort-5.bin.1",
+          "c9m11.c9m11-u2-sort-5.bin.2"
+        ],
+        "items": [
+          {
+            "label": "c9m11.c9m11-u2-sort-5.i0.label",
+            "bin": "c9m11.c9m11-u2-sort-5.bin.0",
+            "why": "c9m11.c9m11-u2-sort-5.i0.why"
+          },
+          {
+            "label": "c9m11.c9m11-u2-sort-5.i1.label",
+            "bin": "c9m11.c9m11-u2-sort-5.bin.0",
+            "why": "c9m11.c9m11-u2-sort-5.i1.why"
+          },
+          {
+            "label": "c9m11.c9m11-u2-sort-5.i2.label",
+            "bin": "c9m11.c9m11-u2-sort-5.bin.0",
+            "why": "c9m11.c9m11-u2-sort-5.i2.why"
+          },
+          {
+            "label": "c9m11.c9m11-u2-sort-5.i3.label",
+            "bin": "c9m11.c9m11-u2-sort-5.bin.0",
+            "why": "c9m11.c9m11-u2-sort-5.i3.why"
+          },
+          {
+            "label": "c9m11.c9m11-u2-sort-5.i4.label",
+            "bin": "c9m11.c9m11-u2-sort-5.bin.0",
+            "why": "c9m11.c9m11-u2-sort-5.i4.why",
+            "tricky": true
+          },
+          {
+            "label": "c9m11.c9m11-u2-sort-5.i5.label",
+            "bin": "c9m11.c9m11-u2-sort-5.bin.1",
+            "why": "c9m11.c9m11-u2-sort-5.i5.why"
+          },
+          {
+            "label": "c9m11.c9m11-u2-sort-5.i6.label",
+            "bin": "c9m11.c9m11-u2-sort-5.bin.1",
+            "why": "c9m11.c9m11-u2-sort-5.i6.why"
+          },
+          {
+            "label": "c9m11.c9m11-u2-sort-5.i7.label",
+            "bin": "c9m11.c9m11-u2-sort-5.bin.1",
+            "why": "c9m11.c9m11-u2-sort-5.i7.why"
+          },
+          {
+            "label": "c9m11.c9m11-u2-sort-5.i8.label",
+            "bin": "c9m11.c9m11-u2-sort-5.bin.1",
+            "why": "c9m11.c9m11-u2-sort-5.i8.why"
+          },
+          {
+            "label": "c9m11.c9m11-u2-sort-5.i9.label",
+            "bin": "c9m11.c9m11-u2-sort-5.bin.1",
+            "why": "c9m11.c9m11-u2-sort-5.i9.why",
+            "tricky": true
+          },
+          {
+            "label": "c9m11.c9m11-u2-sort-5.i10.label",
+            "bin": "c9m11.c9m11-u2-sort-5.bin.2",
+            "why": "c9m11.c9m11-u2-sort-5.i10.why"
+          },
+          {
+            "label": "c9m11.c9m11-u2-sort-5.i11.label",
+            "bin": "c9m11.c9m11-u2-sort-5.bin.2",
+            "why": "c9m11.c9m11-u2-sort-5.i11.why"
+          },
+          {
+            "label": "c9m11.c9m11-u2-sort-5.i12.label",
+            "bin": "c9m11.c9m11-u2-sort-5.bin.2",
+            "why": "c9m11.c9m11-u2-sort-5.i12.why"
+          },
+          {
+            "label": "c9m11.c9m11-u2-sort-5.i13.label",
+            "bin": "c9m11.c9m11-u2-sort-5.bin.2",
+            "why": "c9m11.c9m11-u2-sort-5.i13.why"
+          },
+          {
+            "label": "c9m11.c9m11-u2-sort-5.i14.label",
+            "bin": "c9m11.c9m11-u2-sort-5.bin.2",
+            "why": "c9m11.c9m11-u2-sort-5.i14.why",
+            "tricky": true
+          }
+        ]
+      },
+      "followUps": [
+        {
+          "question": "c9m11.ask.c9m11-u2-sort-5.egg.q",
+          "answer": "c9m11.ask.c9m11-u2-sort-5.egg.a"
+        }
+      ]
+    },
+    {
+      "id": "c9m11-u2-calc-6",
+      "type": "calculate",
+      "section": "s.u2",
+      "title": "c9m11.a.c9m11-u2-calc-6.title",
+      "blurb": "c9m11.a.c9m11-u2-calc-6.blurb",
+      "minutes": 15,
+      "sourceRef": {
+        "page": 62,
+        "section": "11.2",
+        "label": "Exercise 11.2"
+      },
+      "breaks": [
+        "sphere-area-is-circle",
+        "hemisphere-tsa-no-base",
+        "diameter-for-radius",
+        "scale-like-radius",
+        "open-shape-gets-base"
+      ],
+      "config": {
+        "items": [
+          {
+            "prompt": "c9m11.c9m11-u2-calc-6.c0.prompt",
+            "given": [
+              "c9m11.c9m11-u2-calc-6.c0.g0",
+              "c9m11.c9m11-u2-calc-6.c0.g1"
+            ],
+            "steps": [
+              "c9m11.c9m11-u2-calc-6.c0.s0",
+              "c9m11.c9m11-u2-calc-6.c0.s1"
+            ],
+            "answer": 2464,
+            "unit": "cm²",
+            "tolerance": 0.01,
+            "trap": "c9m11.c9m11-u2-calc-6.c0.trap",
+            "sourceRef": "Example 4"
+          },
+          {
+            "prompt": "c9m11.c9m11-u2-calc-6.c1.prompt",
+            "given": [
+              "c9m11.c9m11-u2-calc-6.c1.g0"
+            ],
+            "steps": [
+              "c9m11.c9m11-u2-calc-6.c1.s0",
+              "c9m11.c9m11-u2-calc-6.c1.s1"
+            ],
+            "answer": 1386,
+            "unit": "cm²",
+            "tolerance": 0.01,
+            "trap": "c9m11.c9m11-u2-calc-6.c1.trap",
+            "sourceRef": "Exercise 11.2"
+          },
+          {
+            "prompt": "c9m11.c9m11-u2-calc-6.c2.prompt",
+            "given": [
+              "c9m11.c9m11-u2-calc-6.c2.g0"
+            ],
+            "steps": [
+              "c9m11.c9m11-u2-calc-6.c2.s0",
+              "c9m11.c9m11-u2-calc-6.c2.s1"
+            ],
+            "answer": 308,
+            "unit": "cm²",
+            "tolerance": 0.01,
+            "trap": "c9m11.c9m11-u2-calc-6.c2.trap",
+            "sourceRef": "Example 5"
+          },
+          {
+            "prompt": "c9m11.c9m11-u2-calc-6.c3.prompt",
+            "given": [
+              "c9m11.c9m11-u2-calc-6.c3.g0",
+              "c9m11.c9m11-u2-calc-6.c3.g1"
+            ],
+            "steps": [
+              "c9m11.c9m11-u2-calc-6.c3.s0",
+              "c9m11.c9m11-u2-calc-6.c3.s1"
+            ],
+            "answer": 1848,
+            "unit": "cm²",
+            "tolerance": 0.01,
+            "trap": "c9m11.c9m11-u2-calc-6.c3.trap",
+            "sourceRef": "Exercise 11.2"
+          },
+          {
+            "prompt": "c9m11.c9m11-u2-calc-6.c4.prompt",
+            "given": [
+              "c9m11.c9m11-u2-calc-6.c4.g0"
+            ],
+            "steps": [
+              "c9m11.c9m11-u2-calc-6.c4.s0",
+              "c9m11.c9m11-u2-calc-6.c4.s1",
+              "c9m11.c9m11-u2-calc-6.c4.s2"
+            ],
+            "answer": 7,
+            "unit": "cm",
+            "tolerance": 0.01,
+            "trap": "c9m11.c9m11-u2-calc-6.c4.trap",
+            "sourceRef": "Exercise 11.2"
+          },
+          {
+            "prompt": "c9m11.c9m11-u2-calc-6.c5.prompt",
+            "given": [
+              "c9m11.c9m11-u2-calc-6.c5.g0",
+              "c9m11.c9m11-u2-calc-6.c5.g1"
+            ],
+            "steps": [
+              "c9m11.c9m11-u2-calc-6.c5.s0",
+              "c9m11.c9m11-u2-calc-6.c5.s1"
+            ],
+            "answer": 4,
+            "unit": "times",
+            "tolerance": 0.01,
+            "trap": "c9m11.c9m11-u2-calc-6.c5.trap",
+            "sourceRef": "Exercise 11.2"
+          },
+          {
+            "prompt": "c9m11.c9m11-u2-calc-6.c6.prompt",
+            "given": [
+              "c9m11.c9m11-u2-calc-6.c6.g0",
+              "c9m11.c9m11-u2-calc-6.c6.g1"
+            ],
+            "steps": [
+              "c9m11.c9m11-u2-calc-6.c6.s0",
+              "c9m11.c9m11-u2-calc-6.c6.s1"
+            ],
+            "answer": 15.4,
+            "unit": "₹",
+            "tolerance": 0.01,
+            "trap": "c9m11.c9m11-u2-calc-6.c6.trap",
+            "sourceRef": "Exercise 11.2"
+          },
+          {
+            "prompt": "c9m11.c9m11-u2-calc-6.c7.prompt",
+            "given": [
+              "c9m11.c9m11-u2-calc-6.c7.g0"
+            ],
+            "steps": [
+              "c9m11.c9m11-u2-calc-6.c7.s0",
+              "c9m11.c9m11-u2-calc-6.c7.s1"
+            ],
+            "answer": 308,
+            "unit": "m²",
+            "tolerance": 0.01,
+            "trap": "c9m11.c9m11-u2-calc-6.c7.trap",
+            "sourceRef": "Example 7"
+          },
+          {
+            "prompt": "c9m11.c9m11-u2-calc-6.c8.prompt",
+            "given": [
+              "c9m11.c9m11-u2-calc-6.c8.g0",
+              "c9m11.c9m11-u2-calc-6.c8.g1"
+            ],
+            "steps": [
+              "c9m11.c9m11-u2-calc-6.c8.s0",
+              "c9m11.c9m11-u2-calc-6.c8.s1"
+            ],
+            "answer": 616,
+            "unit": "cm²",
+            "tolerance": 0.01,
+            "trap": "c9m11.c9m11-u2-calc-6.c8.trap",
+            "sourceRef": "Exercise 11.2, Fig. 11.10"
+          }
+        ]
+      },
+      "followUps": [
+        {
+          "question": "c9m11.ask.c9m11-u2-calc-6.archimedes.q",
+          "answer": "c9m11.ask.c9m11-u2-calc-6.archimedes.a"
+        }
+      ]
+    },
+    {
+      "id": "c9m11-u2-quiz-7",
+      "type": "quiz",
+      "section": "s.u2",
+      "title": "c9m11.a.c9m11-u2-quiz-7.title",
+      "minutes": 8,
+      "sourceRef": {
+        "page": 61,
+        "section": "11.2"
+      },
+      "breaks": [
+        "sphere-area-is-circle",
+        "hemisphere-tsa-no-base",
+        "scale-like-radius",
+        "open-shape-gets-base"
+      ],
+      "config": {
+        "questions": [
+          {
+            "prompt": "c9m11.c9m11-u2-quiz-7.q0.prompt",
+            "options": [
+              {
+                "text": "c9m11.c9m11-u2-quiz-7.q0.o0",
+                "correct": true,
+                "feedback": "c9m11.c9m11-u2-quiz-7.q0.f0"
+              },
+              {
+                "text": "c9m11.c9m11-u2-quiz-7.q0.o1",
+                "correct": false,
+                "feedback": "c9m11.c9m11-u2-quiz-7.q0.f1",
+                "misconception": "sphere-area-is-circle"
+              },
+              {
+                "text": "c9m11.c9m11-u2-quiz-7.q0.o2",
+                "correct": false,
+                "feedback": "c9m11.c9m11-u2-quiz-7.q0.f2",
+                "misconception": "area-volume-units"
+              }
+            ],
+            "askWhy": true,
+            "why": "c9m11.c9m11-u2-quiz-7.q0.why",
+            "group": "c9m11.part.choose"
+          },
+          {
+            "prompt": "c9m11.c9m11-u2-quiz-7.q1.prompt",
+            "options": [
+              {
+                "text": "c9m11.c9m11-u2-quiz-7.q1.o0",
+                "correct": true,
+                "feedback": "c9m11.c9m11-u2-quiz-7.q1.f0"
+              },
+              {
+                "text": "c9m11.c9m11-u2-quiz-7.q1.o1",
+                "correct": false,
+                "feedback": "c9m11.c9m11-u2-quiz-7.q1.f1",
+                "misconception": "hemisphere-tsa-no-base"
+              },
+              {
+                "text": "c9m11.c9m11-u2-quiz-7.q1.o2",
+                "correct": false,
+                "feedback": "c9m11.c9m11-u2-quiz-7.q1.f2",
+                "misconception": "diameter-for-radius"
+              }
+            ],
+            "askWhy": true,
+            "why": "c9m11.c9m11-u2-quiz-7.q1.why",
+            "group": "c9m11.part.choose"
+          },
+          {
+            "prompt": "c9m11.c9m11-u2-quiz-7.q2.prompt",
+            "options": [
+              {
+                "text": "c9m11.c9m11-u2-quiz-7.q2.o0",
+                "correct": true,
+                "feedback": "c9m11.c9m11-u2-quiz-7.q2.f0"
+              },
+              {
+                "text": "c9m11.c9m11-u2-quiz-7.q2.o1",
+                "correct": false,
+                "feedback": "c9m11.c9m11-u2-quiz-7.q2.f1",
+                "misconception": "scale-like-radius"
+              },
+              {
+                "text": "c9m11.c9m11-u2-quiz-7.q2.o2",
+                "correct": false,
+                "feedback": "c9m11.c9m11-u2-quiz-7.q2.f2",
+                "misconception": "area-volume-units"
+              }
+            ],
+            "askWhy": true,
+            "why": "c9m11.c9m11-u2-quiz-7.q2.why",
+            "group": "c9m11.part.choose"
+          },
+          {
+            "prompt": "c9m11.c9m11-u2-quiz-7.q3.prompt",
+            "options": [
+              {
+                "text": "c9m11.c9m11-u2-quiz-7.q3.o0",
+                "correct": true,
+                "feedback": "c9m11.c9m11-u2-quiz-7.q3.f0"
+              },
+              {
+                "text": "c9m11.c9m11-u2-quiz-7.q3.o1",
+                "correct": false,
+                "feedback": "c9m11.c9m11-u2-quiz-7.q3.f1",
+                "misconception": "open-shape-gets-base"
+              },
+              {
+                "text": "c9m11.c9m11-u2-quiz-7.q3.o2",
+                "correct": false,
+                "feedback": "c9m11.c9m11-u2-quiz-7.q3.f2",
+                "misconception": "sphere-area-is-circle"
+              }
+            ],
+            "askWhy": true,
+            "why": "c9m11.c9m11-u2-quiz-7.q3.why",
+            "group": "c9m11.part.choose"
+          },
+          {
+            "prompt": "c9m11.c9m11-u2-quiz-7.q4.prompt",
+            "options": [
+              {
+                "text": "c9m11.c9m11-u2-quiz-7.q4.o0",
+                "correct": true,
+                "feedback": "c9m11.c9m11-u2-quiz-7.q4.f0"
+              },
+              {
+                "text": "c9m11.c9m11-u2-quiz-7.q4.o1",
+                "correct": false,
+                "feedback": "c9m11.c9m11-u2-quiz-7.q4.f1",
+                "misconception": "sphere-area-is-circle"
+              },
+              {
+                "text": "c9m11.c9m11-u2-quiz-7.q4.o2",
+                "correct": false,
+                "feedback": "c9m11.c9m11-u2-quiz-7.q4.f2",
+                "misconception": "sphere-area-is-circle"
+              }
+            ],
+            "askWhy": true,
+            "why": "c9m11.c9m11-u2-quiz-7.q4.why",
+            "group": "c9m11.part.choose"
+          },
+          {
+            "prompt": "c9m11.c9m11-u2-quiz-7.q5.prompt",
+            "answer": "c9m11.c9m11-u2-quiz-7.q5.answer",
+            "why": "c9m11.c9m11-u2-quiz-7.q5.why",
+            "group": "c9m11.part.recall"
+          },
+          {
+            "prompt": "c9m11.c9m11-u2-quiz-7.q6.prompt",
+            "answer": "c9m11.c9m11-u2-quiz-7.q6.answer",
+            "why": "c9m11.c9m11-u2-quiz-7.q6.why",
+            "group": "c9m11.part.recall"
+          }
+        ],
+        "shuffleOptions": true,
+        "shuffleQuestions": true,
+        "pick": null
+      }
+    },
+    {
+      "id": "c9m11-u3-do-1",
+      "type": "experiment",
+      "section": "s.u3",
+      "title": "c9m11.a.c9m11-u3-do-1.title",
+      "blurb": "c9m11.a.c9m11-u3-do-1.blurb",
+      "minutes": 15,
+      "sourceRef": {
+        "page": 63,
+        "section": "11.3",
+        "label": "Activity, Fig. 11.11 and Fig. 11.12"
+      },
+      "breaks": [
+        "cone-is-half-cylinder",
+        "cone-volume-no-third"
+      ],
+      "wrap": {
+        "predict": {
+          "prompt": "c9m11.c9m11-u3-do-1.predict.prompt",
+          "options": [
+            "c9m11.c9m11-u3-do-1.predict.o0",
+            "c9m11.c9m11-u3-do-1.predict.o1",
+            "c9m11.c9m11-u3-do-1.predict.o2"
+          ],
+          "correct": 1
+        },
+        "observe": "c9m11.c9m11-u3-do-1.observe",
+        "explain": "c9m11.c9m11-u3-do-1.explain"
+      },
+      "config": {
+        "equipment": [
+          "two sheets of stiff paper or chart paper",
+          "a pair of scissors",
+          "tape or glue",
+          "a ruler and a pencil",
+          "dry sand, rice or salt",
+          "a tray or newspaper to catch spills"
+        ],
+        "steps": "c9m11.c9m11-u3-do-1.steps",
+        "watchFor": "c9m11.c9m11-u3-do-1.watch",
+        "supervision": false,
+        "printable": true
+      },
+      "followUps": [
+        {
+          "question": "c9m11.ask.c9m11-u3-do-1.other-shapes.q",
+          "answer": "c9m11.ask.c9m11-u3-do-1.other-shapes.a"
+        }
+      ]
+    },
+    {
+      "id": "c9m11-u3-read-2",
+      "type": "explainer",
+      "section": "s.u3",
+      "title": "c9m11.a.c9m11-u3-read-2.title",
+      "minutes": 5,
+      "sourceRef": {
+        "page": 64,
+        "section": "11.3"
+      },
+      "breaks": [
+        "cone-volume-no-third",
+        "slant-is-height",
+        "litre-conversion"
+      ],
+      "config": {
+        "text": "c9m11.c9m11-u3-read-2.text"
+      },
+      "followUps": [
+        {
+          "question": "c9m11.ask.c9m11-u3-read-2.double-h.q",
+          "answer": "c9m11.ask.c9m11-u3-read-2.double-h.a"
+        }
+      ]
+    },
+    {
+      "id": "c9m11-u3-calc-3",
+      "type": "calculate",
+      "section": "s.u3",
+      "title": "c9m11.a.c9m11-u3-calc-3.title",
+      "blurb": "c9m11.a.c9m11-u3-calc-3.blurb",
+      "minutes": 15,
+      "sourceRef": {
+        "page": 65,
+        "section": "11.3",
+        "label": "Exercise 11.3"
+      },
+      "breaks": [
+        "cone-volume-no-third",
+        "slant-is-height",
+        "litre-conversion",
+        "diameter-for-radius",
+        "area-volume-units"
+      ],
+      "config": {
+        "items": [
+          {
+            "prompt": "c9m11.c9m11-u3-calc-3.c0.prompt",
+            "given": [
+              "c9m11.c9m11-u3-calc-3.c0.g0",
+              "c9m11.c9m11-u3-calc-3.c0.g1",
+              "c9m11.c9m11-u3-calc-3.c0.g2"
+            ],
+            "steps": [
+              "c9m11.c9m11-u3-calc-3.c0.s0",
+              "c9m11.c9m11-u3-calc-3.c0.s1"
+            ],
+            "answer": 66,
+            "unit": "cm³",
+            "tolerance": 0.01,
+            "trap": "c9m11.c9m11-u3-calc-3.c0.trap",
+            "sourceRef": "Exercise 11.3"
+          },
+          {
+            "prompt": "c9m11.c9m11-u3-calc-3.c1.prompt",
+            "given": [
+              "c9m11.c9m11-u3-calc-3.c1.g0",
+              "c9m11.c9m11-u3-calc-3.c1.g1"
+            ],
+            "steps": [
+              "c9m11.c9m11-u3-calc-3.c1.s0",
+              "c9m11.c9m11-u3-calc-3.c1.s1"
+            ],
+            "answer": 616,
+            "unit": "cm³",
+            "tolerance": 0.01,
+            "trap": "c9m11.c9m11-u3-calc-3.c1.trap",
+            "sourceRef": "Exercise 11.3"
+          },
+          {
+            "prompt": "c9m11.c9m11-u3-calc-3.c2.prompt",
+            "given": [
+              "c9m11.c9m11-u3-calc-3.c2.g0",
+              "c9m11.c9m11-u3-calc-3.c2.g1",
+              "c9m11.c9m11-u3-calc-3.c2.g2"
+            ],
+            "steps": [
+              "c9m11.c9m11-u3-calc-3.c2.s0",
+              "c9m11.c9m11-u3-calc-3.c2.s1"
+            ],
+            "answer": 301.44,
+            "unit": "cm³",
+            "tolerance": 0.01,
+            "trap": "c9m11.c9m11-u3-calc-3.c2.trap",
+            "sourceRef": "Example 8"
+          },
+          {
+            "prompt": "c9m11.c9m11-u3-calc-3.c3.prompt",
+            "given": [
+              "c9m11.c9m11-u3-calc-3.c3.g0",
+              "c9m11.c9m11-u3-calc-3.c3.g1",
+              "c9m11.c9m11-u3-calc-3.c3.g2"
+            ],
+            "steps": [
+              "c9m11.c9m11-u3-calc-3.c3.s0",
+              "c9m11.c9m11-u3-calc-3.c3.s1"
+            ],
+            "answer": 3.08,
+            "unit": "L",
+            "tolerance": 0.01,
+            "trap": "c9m11.c9m11-u3-calc-3.c3.trap",
+            "sourceRef": "Exercise 11.3"
+          },
+          {
+            "prompt": "c9m11.c9m11-u3-calc-3.c4.prompt",
+            "given": [
+              "c9m11.c9m11-u3-calc-3.c4.g0",
+              "c9m11.c9m11-u3-calc-3.c4.g1"
+            ],
+            "steps": [
+              "c9m11.c9m11-u3-calc-3.c4.s0",
+              "c9m11.c9m11-u3-calc-3.c4.s1",
+              "c9m11.c9m11-u3-calc-3.c4.s2"
+            ],
+            "answer": 7,
+            "unit": "cm",
+            "tolerance": 0.01,
+            "trap": "c9m11.c9m11-u3-calc-3.c4.trap",
+            "sourceRef": "Exercise 11.3"
+          },
+          {
+            "prompt": "c9m11.c9m11-u3-calc-3.c5.prompt",
+            "given": [
+              "c9m11.c9m11-u3-calc-3.c5.g0",
+              "c9m11.c9m11-u3-calc-3.c5.g1",
+              "c9m11.c9m11-u3-calc-3.c5.g2"
+            ],
+            "steps": [
+              "c9m11.c9m11-u3-calc-3.c5.s0",
+              "c9m11.c9m11-u3-calc-3.c5.s1",
+              "c9m11.c9m11-u3-calc-3.c5.s2"
+            ],
+            "answer": 46.2,
+            "unit": "kL",
+            "tolerance": 0.01,
+            "trap": "c9m11.c9m11-u3-calc-3.c5.trap",
+            "sourceRef": "Exercise 11.3"
+          },
+          {
+            "prompt": "c9m11.c9m11-u3-calc-3.c6.prompt",
+            "given": [
+              "c9m11.c9m11-u3-calc-3.c6.g0",
+              "c9m11.c9m11-u3-calc-3.c6.g1",
+              "c9m11.c9m11-u3-calc-3.c6.g2"
+            ],
+            "steps": [
+              "c9m11.c9m11-u3-calc-3.c6.s0",
+              "c9m11.c9m11-u3-calc-3.c6.s1"
+            ],
+            "answer": 1017.36,
+            "unit": "cm³",
+            "tolerance": 0.01,
+            "trap": "c9m11.c9m11-u3-calc-3.c6.trap",
+            "sourceRef": "Exercise 11.3"
+          },
+          {
+            "prompt": "c9m11.c9m11-u3-calc-3.c7.prompt",
+            "given": [
+              "c9m11.c9m11-u3-calc-3.c7.g0",
+              "c9m11.c9m11-u3-calc-3.c7.g1"
+            ],
+            "steps": [
+              "c9m11.c9m11-u3-calc-3.c7.s0",
+              "c9m11.c9m11-u3-calc-3.c7.s1"
+            ],
+            "answer": 154,
+            "unit": "m³",
+            "tolerance": 0.01,
+            "trap": "c9m11.c9m11-u3-calc-3.c7.trap",
+            "sourceRef": "Exercise 11.3"
+          },
+          {
+            "prompt": "c9m11.c9m11-u3-calc-3.c8.prompt",
+            "given": [
+              "c9m11.c9m11-u3-calc-3.c8.g0",
+              "c9m11.c9m11-u3-calc-3.c8.g1"
+            ],
+            "steps": [
+              "c9m11.c9m11-u3-calc-3.c8.s0",
+              "c9m11.c9m11-u3-calc-3.c8.s1"
+            ],
+            "answer": 12,
+            "unit": "cm",
+            "tolerance": 0.01,
+            "trap": "c9m11.c9m11-u3-calc-3.c8.trap",
+            "sourceRef": "Exercise 11.3"
+          }
+        ]
+      }
+    },
+    {
+      "id": "c9m11-u3-quiz-4",
+      "type": "quiz",
+      "section": "s.u3",
+      "title": "c9m11.a.c9m11-u3-quiz-4.title",
+      "minutes": 7,
+      "sourceRef": {
+        "page": 64,
+        "section": "11.3"
+      },
+      "breaks": [
+        "cone-is-half-cylinder",
+        "cone-volume-no-third",
+        "slant-is-height",
+        "litre-conversion"
+      ],
+      "config": {
+        "questions": [
+          {
+            "prompt": "c9m11.c9m11-u3-quiz-4.q0.prompt",
+            "options": [
+              {
+                "text": "c9m11.c9m11-u3-quiz-4.q0.o0",
+                "correct": true,
+                "feedback": "c9m11.c9m11-u3-quiz-4.q0.f0"
+              },
+              {
+                "text": "c9m11.c9m11-u3-quiz-4.q0.o1",
+                "correct": false,
+                "feedback": "c9m11.c9m11-u3-quiz-4.q0.f1",
+                "misconception": "cone-is-half-cylinder"
+              },
+              {
+                "text": "c9m11.c9m11-u3-quiz-4.q0.o2",
+                "correct": false,
+                "feedback": "c9m11.c9m11-u3-quiz-4.q0.f2",
+                "misconception": "cone-volume-no-third"
+              }
+            ],
+            "askWhy": true,
+            "why": "c9m11.c9m11-u3-quiz-4.q0.why",
+            "group": "c9m11.part.choose"
+          },
+          {
+            "prompt": "c9m11.c9m11-u3-quiz-4.q1.prompt",
+            "options": [
+              {
+                "text": "c9m11.c9m11-u3-quiz-4.q1.o0",
+                "correct": true,
+                "feedback": "c9m11.c9m11-u3-quiz-4.q1.f0"
+              },
+              {
+                "text": "c9m11.c9m11-u3-quiz-4.q1.o1",
+                "correct": false,
+                "feedback": "c9m11.c9m11-u3-quiz-4.q1.f1",
+                "misconception": "cone-volume-no-third"
+              },
+              {
+                "text": "c9m11.c9m11-u3-quiz-4.q1.o2",
+                "correct": false,
+                "feedback": "c9m11.c9m11-u3-quiz-4.q1.f2",
+                "misconception": "cone-is-half-cylinder"
+              }
+            ],
+            "askWhy": true,
+            "why": "c9m11.c9m11-u3-quiz-4.q1.why",
+            "group": "c9m11.part.choose"
+          },
+          {
+            "prompt": "c9m11.c9m11-u3-quiz-4.q2.prompt",
+            "options": [
+              {
+                "text": "c9m11.c9m11-u3-quiz-4.q2.o0",
+                "correct": true,
+                "feedback": "c9m11.c9m11-u3-quiz-4.q2.f0"
+              },
+              {
+                "text": "c9m11.c9m11-u3-quiz-4.q2.o1",
+                "correct": false,
+                "feedback": "c9m11.c9m11-u3-quiz-4.q2.f1",
+                "misconception": "slant-is-height"
+              },
+              {
+                "text": "c9m11.c9m11-u3-quiz-4.q2.o2",
+                "correct": false,
+                "feedback": "c9m11.c9m11-u3-quiz-4.q2.f2",
+                "misconception": "slant-equals-r-plus-h"
+              }
+            ],
+            "askWhy": true,
+            "why": "c9m11.c9m11-u3-quiz-4.q2.why",
+            "group": "c9m11.part.choose"
+          },
+          {
+            "prompt": "c9m11.c9m11-u3-quiz-4.q3.prompt",
+            "options": [
+              {
+                "text": "c9m11.c9m11-u3-quiz-4.q3.o0",
+                "correct": true,
+                "feedback": "c9m11.c9m11-u3-quiz-4.q3.f0"
+              },
+              {
+                "text": "c9m11.c9m11-u3-quiz-4.q3.o1",
+                "correct": false,
+                "feedback": "c9m11.c9m11-u3-quiz-4.q3.f1",
+                "misconception": "litre-conversion"
+              },
+              {
+                "text": "c9m11.c9m11-u3-quiz-4.q3.o2",
+                "correct": false,
+                "feedback": "c9m11.c9m11-u3-quiz-4.q3.f2",
+                "misconception": "litre-conversion"
+              }
+            ],
+            "askWhy": true,
+            "why": "c9m11.c9m11-u3-quiz-4.q3.why",
+            "group": "c9m11.part.choose"
+          },
+          {
+            "prompt": "c9m11.c9m11-u3-quiz-4.q4.prompt",
+            "answer": "c9m11.c9m11-u3-quiz-4.q4.answer",
+            "why": "c9m11.c9m11-u3-quiz-4.q4.why",
+            "group": "c9m11.part.recall"
+          },
+          {
+            "prompt": "c9m11.c9m11-u3-quiz-4.q5.prompt",
+            "answer": "c9m11.c9m11-u3-quiz-4.q5.answer",
+            "why": "c9m11.c9m11-u3-quiz-4.q5.why",
+            "group": "c9m11.part.recall"
+          }
+        ],
+        "shuffleOptions": true,
+        "shuffleQuestions": true,
+        "pick": null
+      }
+    },
+    {
+      "id": "c9m11-u4-do-1",
+      "type": "experiment",
+      "section": "s.u4",
+      "title": "c9m11.a.c9m11-u4-do-1.title",
+      "blurb": "c9m11.a.c9m11-u4-do-1.blurb",
+      "minutes": 15,
+      "sourceRef": {
+        "page": 66,
+        "section": "11.4",
+        "label": "Fig. 11.13"
+      },
+      "breaks": [
+        "area-volume-units"
+      ],
+      "wrap": {
+        "predict": {
+          "prompt": "c9m11.c9m11-u4-do-1.predict.prompt",
+          "options": [
+            "c9m11.c9m11-u4-do-1.predict.o0",
+            "c9m11.c9m11-u4-do-1.predict.o1",
+            "c9m11.c9m11-u4-do-1.predict.o2"
+          ],
+          "correct": 0
+        },
+        "observe": "c9m11.c9m11-u4-do-1.observe",
+        "explain": "c9m11.c9m11-u4-do-1.explain"
+      },
+      "config": {
+        "equipment": [
+          "two or three solid balls of different sizes that sink (a steel ball, a stone marble, a cricket ball)",
+          "a tumbler or jar wide enough for the biggest ball",
+          "a tray or a wide plate",
+          "a measuring cylinder or a measuring jug marked in mL",
+          "water",
+          "a ruler"
+        ],
+        "steps": "c9m11.c9m11-u4-do-1.steps",
+        "watchFor": "c9m11.c9m11-u4-do-1.watch",
+        "supervision": false,
+        "printable": true
+      },
+      "followUps": [
+        {
+          "question": "c9m11.ask.c9m11-u4-do-1.float.q",
+          "answer": "c9m11.ask.c9m11-u4-do-1.float.a"
+        }
+      ]
+    },
+    {
+      "id": "c9m11-u4-read-2",
+      "type": "explainer",
+      "section": "s.u4",
+      "title": "c9m11.a.c9m11-u4-read-2.title",
+      "minutes": 5,
+      "sourceRef": {
+        "page": 66,
+        "section": "11.4"
+      },
+      "breaks": [
+        "scale-like-radius",
+        "area-volume-units"
+      ],
+      "config": {
+        "text": "c9m11.c9m11-u4-read-2.text"
+      },
+      "followUps": [
+        {
+          "question": "c9m11.ask.c9m11-u4-read-2.melt.q",
+          "answer": "c9m11.ask.c9m11-u4-read-2.melt.a"
+        }
+      ]
+    },
+    {
+      "id": "c9m11-u4-graph-3",
+      "type": "graphBuilder",
+      "section": "s.u4",
+      "title": "c9m11.a.c9m11-u4-graph-3.title",
+      "blurb": "c9m11.a.c9m11-u4-graph-3.blurb",
+      "minutes": 8,
+      "sourceRef": {
+        "page": 67,
+        "section": "11.4",
+        "label": "Volume of a Hemisphere"
+      },
+      "breaks": [
+        "cone-is-half-cylinder",
+        "cone-volume-no-third"
+      ],
+      "wrap": {
+        "predict": {
+          "prompt": "c9m11.c9m11-u4-graph-3.predict.prompt",
+          "options": [
+            "c9m11.c9m11-u4-graph-3.predict.o0",
+            "c9m11.c9m11-u4-graph-3.predict.o1",
+            "c9m11.c9m11-u4-graph-3.predict.o2"
+          ],
+          "correct": 2
+        },
+        "observe": "c9m11.c9m11-u4-graph-3.observe",
+        "explain": "c9m11.c9m11-u4-graph-3.explain"
+      },
+      "config": {
+        "kind": "bar",
+        "frequencies": [
+          18,
+          18,
+          36,
+          54
+        ],
+        "labels": [
+          "c9m11.c9m11-u4-graph-3.l0",
+          "c9m11.c9m11-u4-graph-3.l1",
+          "c9m11.c9m11-u4-graph-3.l2",
+          "c9m11.c9m11-u4-graph-3.l3"
+        ],
+        "step": 6,
+        "max": 60,
+        "xTitle": "c9m11.c9m11-u4-graph-3.x",
+        "yTitle": "c9m11.c9m11-u4-graph-3.y",
+        "closing": "c9m11.c9m11-u4-graph-3.closing"
+      },
+      "followUps": [
+        {
+          "question": "c9m11.ask.c9m11-u4-graph-3.why-pi.q",
+          "answer": "c9m11.ask.c9m11-u4-graph-3.why-pi.a"
+        }
+      ]
+    },
+    {
+      "id": "c9m11-u4-calc-4",
+      "type": "calculate",
+      "section": "s.u4",
+      "title": "c9m11.a.c9m11-u4-calc-4.title",
+      "blurb": "c9m11.a.c9m11-u4-calc-4.blurb",
+      "minutes": 15,
+      "sourceRef": {
+        "page": 68,
+        "section": "11.4",
+        "label": "Exercise 11.4"
+      },
+      "breaks": [
+        "diameter-for-radius",
+        "scale-like-radius",
+        "area-volume-units",
+        "litre-conversion"
+      ],
+      "config": {
+        "items": [
+          {
+            "prompt": "c9m11.c9m11-u4-calc-4.c0.prompt",
+            "given": [
+              "c9m11.c9m11-u4-calc-4.c0.g0",
+              "c9m11.c9m11-u4-calc-4.c0.g1"
+            ],
+            "steps": [
+              "c9m11.c9m11-u4-calc-4.c0.s0",
+              "c9m11.c9m11-u4-calc-4.c0.s1"
+            ],
+            "answer": 38808,
+            "unit": "cm³",
+            "tolerance": 0.01,
+            "trap": "c9m11.c9m11-u4-calc-4.c0.trap",
+            "sourceRef": "Exercise 11.4"
+          },
+          {
+            "prompt": "c9m11.c9m11-u4-calc-4.c1.prompt",
+            "given": [
+              "c9m11.c9m11-u4-calc-4.c1.g0"
+            ],
+            "steps": [
+              "c9m11.c9m11-u4-calc-4.c1.s0",
+              "c9m11.c9m11-u4-calc-4.c1.s1"
+            ],
+            "answer": 38.808,
+            "unit": "cm³",
+            "tolerance": 0.01,
+            "trap": "c9m11.c9m11-u4-calc-4.c1.trap",
+            "sourceRef": "Exercise 11.4"
+          },
+          {
+            "prompt": "c9m11.c9m11-u4-calc-4.c2.prompt",
+            "given": [
+              "c9m11.c9m11-u4-calc-4.c2.g0",
+              "c9m11.c9m11-u4-calc-4.c2.g1"
+            ],
+            "steps": [
+              "c9m11.c9m11-u4-calc-4.c2.s0",
+              "c9m11.c9m11-u4-calc-4.c2.s1"
+            ],
+            "answer": 19.404,
+            "unit": "L",
+            "tolerance": 0.01,
+            "trap": "c9m11.c9m11-u4-calc-4.c2.trap",
+            "sourceRef": "Example 12"
+          },
+          {
+            "prompt": "c9m11.c9m11-u4-calc-4.c3.prompt",
+            "given": [
+              "c9m11.c9m11-u4-calc-4.c3.g0",
+              "c9m11.c9m11-u4-calc-4.c3.g1"
+            ],
+            "steps": [
+              "c9m11.c9m11-u4-calc-4.c3.s0",
+              "c9m11.c9m11-u4-calc-4.c3.s1"
+            ],
+            "answer": 388.08,
+            "unit": "g",
+            "tolerance": 0.1,
+            "trap": "c9m11.c9m11-u4-calc-4.c3.trap",
+            "sourceRef": "Example 11"
+          },
+          {
+            "prompt": "c9m11.c9m11-u4-calc-4.c4.prompt",
+            "given": [
+              "c9m11.c9m11-u4-calc-4.c4.g0"
+            ],
+            "steps": [
+              "c9m11.c9m11-u4-calc-4.c4.s0",
+              "c9m11.c9m11-u4-calc-4.c4.s1"
+            ],
+            "answer": 8,
+            "unit": "times",
+            "tolerance": 0.01,
+            "trap": "c9m11.c9m11-u4-calc-4.c4.trap",
+            "sourceRef": "Exercise 11.4"
+          },
+          {
+            "prompt": "c9m11.c9m11-u4-calc-4.c5.prompt",
+            "given": [
+              "c9m11.c9m11-u4-calc-4.c5.g0"
+            ],
+            "steps": [
+              "c9m11.c9m11-u4-calc-4.c5.s0",
+              "c9m11.c9m11-u4-calc-4.c5.s1"
+            ],
+            "answer": 1437.33,
+            "unit": "cm³",
+            "tolerance": 0.01,
+            "trap": "c9m11.c9m11-u4-calc-4.c5.trap",
+            "sourceRef": "Exercise 11.4"
+          },
+          {
+            "prompt": "c9m11.c9m11-u4-calc-4.c6.prompt",
+            "given": [
+              "c9m11.c9m11-u4-calc-4.c6.g0"
+            ],
+            "steps": [
+              "c9m11.c9m11-u4-calc-4.c6.s0",
+              "c9m11.c9m11-u4-calc-4.c6.s1"
+            ],
+            "answer": 179.67,
+            "unit": "mm³",
+            "tolerance": 0.01,
+            "trap": "c9m11.c9m11-u4-calc-4.c6.trap",
+            "sourceRef": "Exercise 11.4"
+          },
+          {
+            "prompt": "c9m11.c9m11-u4-calc-4.c7.prompt",
+            "given": [
+              "c9m11.c9m11-u4-calc-4.c7.g0",
+              "c9m11.c9m11-u4-calc-4.c7.g1"
+            ],
+            "steps": [
+              "c9m11.c9m11-u4-calc-4.c7.s0",
+              "c9m11.c9m11-u4-calc-4.c7.s1"
+            ],
+            "answer": 6,
+            "unit": "cm",
+            "tolerance": 0.01,
+            "trap": "c9m11.c9m11-u4-calc-4.c7.trap",
+            "sourceRef": "Exercise 11.4"
+          },
+          {
+            "prompt": "c9m11.c9m11-u4-calc-4.c8.prompt",
+            "given": [
+              "c9m11.c9m11-u4-calc-4.c8.g0",
+              "c9m11.c9m11-u4-calc-4.c8.g1"
+            ],
+            "steps": [
+              "c9m11.c9m11-u4-calc-4.c8.s0",
+              "c9m11.c9m11-u4-calc-4.c8.s1"
+            ],
+            "answer": 56.52,
+            "unit": "cm³",
+            "tolerance": 0.01,
+            "trap": "c9m11.c9m11-u4-calc-4.c8.trap",
+            "sourceRef": "Example 12"
+          }
+        ]
+      }
+    },
+    {
+      "id": "c9m11-u4-quiz-5",
+      "type": "quiz",
+      "section": "s.u4",
+      "title": "c9m11.a.c9m11-u4-quiz-5.title",
+      "minutes": 8,
+      "sourceRef": {
+        "page": 67,
+        "section": "11.4"
+      },
+      "breaks": [
+        "area-volume-units",
+        "scale-like-radius",
+        "litre-conversion",
+        "diameter-for-radius"
+      ],
+      "config": {
+        "questions": [
+          {
+            "prompt": "c9m11.c9m11-u4-quiz-5.q0.prompt",
+            "options": [
+              {
+                "text": "c9m11.c9m11-u4-quiz-5.q0.o0",
+                "correct": true,
+                "feedback": "c9m11.c9m11-u4-quiz-5.q0.f0"
+              },
+              {
+                "text": "c9m11.c9m11-u4-quiz-5.q0.o1",
+                "correct": false,
+                "feedback": "c9m11.c9m11-u4-quiz-5.q0.f1",
+                "misconception": "area-volume-units"
+              },
+              {
+                "text": "c9m11.c9m11-u4-quiz-5.q0.o2",
+                "correct": false,
+                "feedback": "c9m11.c9m11-u4-quiz-5.q0.f2",
+                "misconception": "diameter-for-radius"
+              }
+            ],
+            "askWhy": true,
+            "why": "c9m11.c9m11-u4-quiz-5.q0.why",
+            "group": "c9m11.part.choose"
+          },
+          {
+            "prompt": "c9m11.c9m11-u4-quiz-5.q1.prompt",
+            "options": [
+              {
+                "text": "c9m11.c9m11-u4-quiz-5.q1.o0",
+                "correct": true,
+                "feedback": "c9m11.c9m11-u4-quiz-5.q1.f0"
+              },
+              {
+                "text": "c9m11.c9m11-u4-quiz-5.q1.o1",
+                "correct": false,
+                "feedback": "c9m11.c9m11-u4-quiz-5.q1.f1",
+                "misconception": "scale-like-radius"
+              },
+              {
+                "text": "c9m11.c9m11-u4-quiz-5.q1.o2",
+                "correct": false,
+                "feedback": "c9m11.c9m11-u4-quiz-5.q1.f2",
+                "misconception": "area-volume-units"
+              }
+            ],
+            "askWhy": true,
+            "why": "c9m11.c9m11-u4-quiz-5.q1.why",
+            "group": "c9m11.part.choose"
+          },
+          {
+            "prompt": "c9m11.c9m11-u4-quiz-5.q2.prompt",
+            "options": [
+              {
+                "text": "c9m11.c9m11-u4-quiz-5.q2.o0",
+                "correct": true,
+                "feedback": "c9m11.c9m11-u4-quiz-5.q2.f0"
+              },
+              {
+                "text": "c9m11.c9m11-u4-quiz-5.q2.o1",
+                "correct": false,
+                "feedback": "c9m11.c9m11-u4-quiz-5.q2.f1",
+                "misconception": "litre-conversion"
+              },
+              {
+                "text": "c9m11.c9m11-u4-quiz-5.q2.o2",
+                "correct": false,
+                "feedback": "c9m11.c9m11-u4-quiz-5.q2.f2",
+                "misconception": "litre-conversion"
+              }
+            ],
+            "askWhy": true,
+            "why": "c9m11.c9m11-u4-quiz-5.q2.why",
+            "group": "c9m11.part.choose"
+          },
+          {
+            "prompt": "c9m11.c9m11-u4-quiz-5.q3.prompt",
+            "options": [
+              {
+                "text": "c9m11.c9m11-u4-quiz-5.q3.o0",
+                "correct": true,
+                "feedback": "c9m11.c9m11-u4-quiz-5.q3.f0"
+              },
+              {
+                "text": "c9m11.c9m11-u4-quiz-5.q3.o1",
+                "correct": false,
+                "feedback": "c9m11.c9m11-u4-quiz-5.q3.f1",
+                "misconception": "area-volume-units"
+              }
+            ],
+            "askWhy": true,
+            "why": "c9m11.c9m11-u4-quiz-5.q3.why",
+            "group": "c9m11.part.choose"
+          },
+          {
+            "prompt": "c9m11.c9m11-u4-quiz-5.q4.prompt",
+            "options": [
+              {
+                "text": "c9m11.c9m11-u4-quiz-5.q4.o0",
+                "correct": true,
+                "feedback": "c9m11.c9m11-u4-quiz-5.q4.f0"
+              },
+              {
+                "text": "c9m11.c9m11-u4-quiz-5.q4.o1",
+                "correct": false,
+                "feedback": "c9m11.c9m11-u4-quiz-5.q4.f1",
+                "misconception": "area-volume-units"
+              },
+              {
+                "text": "c9m11.c9m11-u4-quiz-5.q4.o2",
+                "correct": false,
+                "feedback": "c9m11.c9m11-u4-quiz-5.q4.f2",
+                "misconception": "area-volume-units"
+              }
+            ],
+            "askWhy": true,
+            "why": "c9m11.c9m11-u4-quiz-5.q4.why",
+            "group": "c9m11.part.choose"
+          },
+          {
+            "prompt": "c9m11.c9m11-u4-quiz-5.q5.prompt",
+            "answer": "c9m11.c9m11-u4-quiz-5.q5.answer",
+            "why": "c9m11.c9m11-u4-quiz-5.q5.why",
+            "group": "c9m11.part.recall"
+          },
+          {
+            "prompt": "c9m11.c9m11-u4-quiz-5.q6.prompt",
+            "answer": "c9m11.c9m11-u4-quiz-5.q6.answer",
+            "why": "c9m11.c9m11-u4-quiz-5.q6.why",
+            "group": "c9m11.part.recall"
+          }
+        ],
+        "shuffleOptions": true,
+        "shuffleQuestions": true,
+        "pick": null
+      }
+    },
+    {
+      "id": "c9m11-u5-read-1",
+      "type": "explainer",
+      "section": "s.u5",
+      "title": "c9m11.a.c9m11-u5-read-1.title",
+      "minutes": 5,
+      "sourceRef": {
+        "page": 68,
+        "section": "11.5",
+        "label": "Summary"
+      },
+      "breaks": [
+        "area-volume-units",
+        "open-shape-gets-base",
+        "diameter-for-radius"
+      ],
+      "config": {
+        "text": "c9m11.c9m11-u5-read-1.text"
+      },
+      "followUps": [
+        {
+          "question": "c9m11.ask.c9m11-u5-read-1.combined.q",
+          "answer": "c9m11.ask.c9m11-u5-read-1.combined.a"
+        }
+      ]
+    },
+    {
+      "id": "c9m11-u5-sort-2",
+      "type": "sortBins",
+      "section": "s.u5",
+      "title": "c9m11.a.c9m11-u5-sort-2.title",
+      "blurb": "c9m11.a.c9m11-u5-sort-2.blurb",
+      "minutes": 8,
+      "sourceRef": {
+        "page": 68,
+        "section": "11.5",
+        "label": "Summary"
+      },
+      "breaks": [
+        "area-volume-units"
+      ],
+      "config": {
+        "bins": [
+          "c9m11.c9m11-u5-sort-2.bin.0",
+          "c9m11.c9m11-u5-sort-2.bin.1"
+        ],
+        "items": [
+          {
+            "label": "c9m11.c9m11-u5-sort-2.i0.label",
+            "bin": "c9m11.c9m11-u5-sort-2.bin.0",
+            "why": "c9m11.c9m11-u5-sort-2.i0.why"
+          },
+          {
+            "label": "c9m11.c9m11-u5-sort-2.i1.label",
+            "bin": "c9m11.c9m11-u5-sort-2.bin.0",
+            "why": "c9m11.c9m11-u5-sort-2.i1.why"
+          },
+          {
+            "label": "c9m11.c9m11-u5-sort-2.i2.label",
+            "bin": "c9m11.c9m11-u5-sort-2.bin.0",
+            "why": "c9m11.c9m11-u5-sort-2.i2.why"
+          },
+          {
+            "label": "c9m11.c9m11-u5-sort-2.i3.label",
+            "bin": "c9m11.c9m11-u5-sort-2.bin.0",
+            "why": "c9m11.c9m11-u5-sort-2.i3.why",
+            "tricky": true
+          },
+          {
+            "label": "c9m11.c9m11-u5-sort-2.i4.label",
+            "bin": "c9m11.c9m11-u5-sort-2.bin.0",
+            "why": "c9m11.c9m11-u5-sort-2.i4.why"
+          },
+          {
+            "label": "c9m11.c9m11-u5-sort-2.i5.label",
+            "bin": "c9m11.c9m11-u5-sort-2.bin.1",
+            "why": "c9m11.c9m11-u5-sort-2.i5.why"
+          },
+          {
+            "label": "c9m11.c9m11-u5-sort-2.i6.label",
+            "bin": "c9m11.c9m11-u5-sort-2.bin.1",
+            "why": "c9m11.c9m11-u5-sort-2.i6.why"
+          },
+          {
+            "label": "c9m11.c9m11-u5-sort-2.i7.label",
+            "bin": "c9m11.c9m11-u5-sort-2.bin.1",
+            "why": "c9m11.c9m11-u5-sort-2.i7.why"
+          },
+          {
+            "label": "c9m11.c9m11-u5-sort-2.i8.label",
+            "bin": "c9m11.c9m11-u5-sort-2.bin.0",
+            "why": "c9m11.c9m11-u5-sort-2.i8.why"
+          },
+          {
+            "label": "c9m11.c9m11-u5-sort-2.i9.label",
+            "bin": "c9m11.c9m11-u5-sort-2.bin.0",
+            "why": "c9m11.c9m11-u5-sort-2.i9.why"
+          },
+          {
+            "label": "c9m11.c9m11-u5-sort-2.i10.label",
+            "bin": "c9m11.c9m11-u5-sort-2.bin.0",
+            "why": "c9m11.c9m11-u5-sort-2.i10.why"
+          },
+          {
+            "label": "c9m11.c9m11-u5-sort-2.i11.label",
+            "bin": "c9m11.c9m11-u5-sort-2.bin.0",
+            "why": "c9m11.c9m11-u5-sort-2.i11.why",
+            "tricky": true
+          },
+          {
+            "label": "c9m11.c9m11-u5-sort-2.i12.label",
+            "bin": "c9m11.c9m11-u5-sort-2.bin.1",
+            "why": "c9m11.c9m11-u5-sort-2.i12.why"
+          },
+          {
+            "label": "c9m11.c9m11-u5-sort-2.i13.label",
+            "bin": "c9m11.c9m11-u5-sort-2.bin.1",
+            "why": "c9m11.c9m11-u5-sort-2.i13.why"
+          },
+          {
+            "label": "c9m11.c9m11-u5-sort-2.i14.label",
+            "bin": "c9m11.c9m11-u5-sort-2.bin.1",
+            "why": "c9m11.c9m11-u5-sort-2.i14.why"
+          },
+          {
+            "label": "c9m11.c9m11-u5-sort-2.i15.label",
+            "bin": "c9m11.c9m11-u5-sort-2.bin.0",
+            "why": "c9m11.c9m11-u5-sort-2.i15.why",
+            "tricky": true
+          },
+          {
+            "label": "c9m11.c9m11-u5-sort-2.i16.label",
+            "bin": "c9m11.c9m11-u5-sort-2.bin.1",
+            "why": "c9m11.c9m11-u5-sort-2.i16.why"
+          }
+        ]
+      },
+      "followUps": [
+        {
+          "question": "c9m11.ask.c9m11-u5-sort-2.count.q",
+          "answer": "c9m11.ask.c9m11-u5-sort-2.count.a"
+        }
+      ]
+    },
+    {
+      "id": "c9m11-u5-quiz-3",
+      "type": "quiz",
+      "section": "s.u5",
+      "title": "c9m11.a.c9m11-u5-quiz-3.title",
+      "minutes": 7,
+      "sourceRef": {
+        "page": 68,
+        "section": "11.5",
+        "label": "Summary"
+      },
+      "breaks": [
+        "area-volume-units",
+        "cone-tsa-forgets-base",
+        "diameter-for-radius",
+        "sphere-area-is-circle"
+      ],
+      "config": {
+        "questions": [
+          {
+            "prompt": "c9m11.c9m11-u5-quiz-3.q0.prompt",
+            "options": [
+              {
+                "text": "c9m11.c9m11-u5-quiz-3.q0.o0",
+                "correct": true,
+                "feedback": "c9m11.c9m11-u5-quiz-3.q0.f0"
+              },
+              {
+                "text": "c9m11.c9m11-u5-quiz-3.q0.o1",
+                "correct": false,
+                "feedback": "c9m11.c9m11-u5-quiz-3.q0.f1",
+                "misconception": "area-volume-units"
+              },
+              {
+                "text": "c9m11.c9m11-u5-quiz-3.q0.o2",
+                "correct": false,
+                "feedback": "c9m11.c9m11-u5-quiz-3.q0.f2",
+                "misconception": "area-volume-units"
+              }
+            ],
+            "askWhy": true,
+            "why": "c9m11.c9m11-u5-quiz-3.q0.why",
+            "group": "c9m11.part.choose"
+          },
+          {
+            "prompt": "c9m11.c9m11-u5-quiz-3.q1.prompt",
+            "options": [
+              {
+                "text": "c9m11.c9m11-u5-quiz-3.q1.o0",
+                "correct": true,
+                "feedback": "c9m11.c9m11-u5-quiz-3.q1.f0"
+              },
+              {
+                "text": "c9m11.c9m11-u5-quiz-3.q1.o1",
+                "correct": false,
+                "feedback": "c9m11.c9m11-u5-quiz-3.q1.f1",
+                "misconception": "cone-tsa-forgets-base"
+              },
+              {
+                "text": "c9m11.c9m11-u5-quiz-3.q1.o2",
+                "correct": false,
+                "feedback": "c9m11.c9m11-u5-quiz-3.q1.f2",
+                "misconception": "slant-is-height"
+              }
+            ],
+            "askWhy": true,
+            "why": "c9m11.c9m11-u5-quiz-3.q1.why",
+            "group": "c9m11.part.choose"
+          },
+          {
+            "prompt": "c9m11.c9m11-u5-quiz-3.q2.prompt",
+            "options": [
+              {
+                "text": "c9m11.c9m11-u5-quiz-3.q2.o0",
+                "correct": true,
+                "feedback": "c9m11.c9m11-u5-quiz-3.q2.f0"
+              },
+              {
+                "text": "c9m11.c9m11-u5-quiz-3.q2.o1",
+                "correct": false,
+                "feedback": "c9m11.c9m11-u5-quiz-3.q2.f1",
+                "misconception": "diameter-for-radius"
+              },
+              {
+                "text": "c9m11.c9m11-u5-quiz-3.q2.o2",
+                "correct": false,
+                "feedback": "c9m11.c9m11-u5-quiz-3.q2.f2",
+                "misconception": "sphere-area-is-circle"
+              }
+            ],
+            "askWhy": true,
+            "why": "c9m11.c9m11-u5-quiz-3.q2.why",
+            "group": "c9m11.part.choose"
+          },
+          {
+            "prompt": "c9m11.c9m11-u5-quiz-3.q3.prompt",
+            "options": [
+              {
+                "text": "c9m11.c9m11-u5-quiz-3.q3.o0",
+                "correct": true,
+                "feedback": "c9m11.c9m11-u5-quiz-3.q3.f0"
+              },
+              {
+                "text": "c9m11.c9m11-u5-quiz-3.q3.o1",
+                "correct": false,
+                "feedback": "c9m11.c9m11-u5-quiz-3.q3.f1",
+                "misconception": "area-volume-units"
+              }
+            ],
+            "askWhy": true,
+            "why": "c9m11.c9m11-u5-quiz-3.q3.why",
+            "group": "c9m11.part.choose"
+          },
+          {
+            "prompt": "c9m11.c9m11-u5-quiz-3.q4.prompt",
+            "answer": "c9m11.c9m11-u5-quiz-3.q4.answer",
+            "why": "c9m11.c9m11-u5-quiz-3.q4.why",
+            "group": "c9m11.part.recall"
+          },
+          {
+            "prompt": "c9m11.c9m11-u5-quiz-3.q5.prompt",
+            "answer": "c9m11.c9m11-u5-quiz-3.q5.answer",
+            "why": "c9m11.c9m11-u5-quiz-3.q5.why",
+            "group": "c9m11.part.recall"
+          }
+        ],
+        "shuffleOptions": true,
+        "shuffleQuestions": true,
+        "pick": null
+      }
+    },
+    {
+      "id": "c9m11-riddles",
+      "type": "riddle",
+      "section": "s.u5",
+      "title": "c9m11.a.c9m11-riddles.title",
+      "minutes": 6,
+      "sourceRef": {
+        "page": 68,
+        "section": "11.5"
+      },
+      "config": {
+        "riddles": [
+          {
+            "clues": [
+              "c9m11.riddle.r0.c0",
+              "c9m11.riddle.r0.c1",
+              "c9m11.riddle.r0.c2"
+            ],
+            "answer": "c9m11.riddle.r0.answer",
+            "why": "c9m11.riddle.r0.why"
+          },
+          {
+            "clues": [
+              "c9m11.riddle.r1.c0",
+              "c9m11.riddle.r1.c1",
+              "c9m11.riddle.r1.c2"
+            ],
+            "answer": "c9m11.riddle.r1.answer",
+            "why": "c9m11.riddle.r1.why"
+          },
+          {
+            "clues": [
+              "c9m11.riddle.r2.c0",
+              "c9m11.riddle.r2.c1",
+              "c9m11.riddle.r2.c2"
+            ],
+            "answer": "c9m11.riddle.r2.answer",
+            "why": "c9m11.riddle.r2.why"
+          },
+          {
+            "clues": [
+              "c9m11.riddle.r3.c0",
+              "c9m11.riddle.r3.c1",
+              "c9m11.riddle.r3.c2"
+            ],
+            "answer": "c9m11.riddle.r3.answer",
+            "why": "c9m11.riddle.r3.why"
+          },
+          {
+            "clues": [
+              "c9m11.riddle.r4.c0",
+              "c9m11.riddle.r4.c1",
+              "c9m11.riddle.r4.c2"
+            ],
+            "answer": "c9m11.riddle.r4.answer",
+            "why": "c9m11.riddle.r4.why"
+          },
+          {
+            "clues": [
+              "c9m11.riddle.r5.c0",
+              "c9m11.riddle.r5.c1",
+              "c9m11.riddle.r5.c2"
+            ],
+            "answer": "c9m11.riddle.r5.answer",
+            "why": "c9m11.riddle.r5.why"
+          },
+          {
+            "clues": [
+              "c9m11.riddle.r6.c0",
+              "c9m11.riddle.r6.c1",
+              "c9m11.riddle.r6.c2"
+            ],
+            "answer": "c9m11.riddle.r6.answer",
+            "why": "c9m11.riddle.r6.why"
+          }
+        ],
+        "pick": 4
+      }
+    },
+    {
+      "id": "c9m11-make",
+      "type": "makeYourOwn",
+      "section": "s.u5",
+      "title": "c9m11.a.c9m11-make.title",
+      "minutes": 10,
+      "sourceRef": {
+        "page": 68,
+        "section": "11.5"
+      },
+      "config": {
+        "tasks": [
+          {
+            "kind": "question",
+            "prompt": "c9m11.make.t0.prompt",
+            "example": "c9m11.make.t0.example",
+            "checklist": [
+              "c9m11.make.t0.c0",
+              "c9m11.make.t0.c1",
+              "c9m11.make.t0.c2"
+            ]
+          },
+          {
+            "kind": "riddle",
+            "prompt": "c9m11.make.t1.prompt",
+            "example": "c9m11.make.t1.example",
+            "checklist": [
+              "c9m11.make.t1.c0",
+              "c9m11.make.t1.c1",
+              "c9m11.make.t1.c2"
+            ]
+          },
+          {
+            "kind": "explain",
+            "prompt": "c9m11.make.t2.prompt",
+            "checklist": [
+              "c9m11.make.t2.c0",
+              "c9m11.make.t2.c1",
+              "c9m11.make.t2.c2"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "paths": [
+    {
+      "id": "guided",
+      "title": "c9m11.path.guided.title",
+      "blurb": "c9m11.path.guided.blurb",
+      "artifacts": [
+        "c9m11-u1-read-1",
+        "c9m11-u1-do-2",
+        "c9m11-u1-draw-3",
+        "c9m11-u1-do-4",
+        "c9m11-u1-draw-5",
+        "c9m11-u1-read-6",
+        "c9m11-u1-calc-7",
+        "c9m11-u1-quiz-8",
+        "c9m11-u2-read-1",
+        "c9m11-u2-do-2",
+        "c9m11-u2-read-3",
+        "c9m11-u2-draw-4",
+        "c9m11-u2-sort-5",
+        "c9m11-u2-calc-6",
+        "c9m11-u2-quiz-7",
+        "c9m11-u3-do-1",
+        "c9m11-u3-read-2",
+        "c9m11-u3-calc-3",
+        "c9m11-u3-quiz-4",
+        "c9m11-u4-do-1",
+        "c9m11-u4-read-2",
+        "c9m11-u4-graph-3",
+        "c9m11-u4-calc-4",
+        "c9m11-u4-quiz-5",
+        "c9m11-u5-read-1",
+        "c9m11-u5-sort-2",
+        "c9m11-u5-quiz-3",
+        "c9m11-riddles",
+        "c9m11-make"
+      ]
+    },
+    {
+      "id": "revise",
+      "title": "c9m11.path.revise.title",
+      "blurb": "c9m11.path.revise.blurb",
+      "artifacts": [
+        "c9m11-u1-calc-7",
+        "c9m11-u1-quiz-8",
+        "c9m11-u2-sort-5",
+        "c9m11-u2-calc-6",
+        "c9m11-u2-quiz-7",
+        "c9m11-u3-calc-3",
+        "c9m11-u3-quiz-4",
+        "c9m11-u4-calc-4",
+        "c9m11-u4-quiz-5",
+        "c9m11-u5-sort-2",
+        "c9m11-u5-quiz-3",
+        "c9m11-riddles"
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "id": "right-circular-cone",
+      "definition": "gloss.right-circular-cone",
+      "seeAlso": [
+        "vertex",
+        "slant-height"
+      ],
+      "hard": true
+    },
+    {
+      "id": "vertex",
+      "definition": "gloss.vertex",
+      "seeAlso": [
+        "right-circular-cone"
+      ],
+      "hard": false
+    },
+    {
+      "id": "slant-height",
+      "definition": "gloss.slant-height",
+      "seeAlso": [
+        "right-circular-cone"
+      ],
+      "hard": true
+    },
+    {
+      "id": "curved-surface-area",
+      "definition": "gloss.curved-surface-area",
+      "seeAlso": [
+        "total-surface-area"
+      ],
+      "hard": true
+    },
+    {
+      "id": "total-surface-area",
+      "definition": "gloss.total-surface-area",
+      "seeAlso": [
+        "curved-surface-area"
+      ],
+      "hard": true
+    },
+    {
+      "id": "sphere",
+      "definition": "gloss.sphere",
+      "seeAlso": [
+        "hemisphere"
+      ],
+      "hard": true
+    },
+    {
+      "id": "hemisphere",
+      "definition": "gloss.hemisphere",
+      "seeAlso": [
+        "sphere"
+      ],
+      "hard": true
+    },
+    {
+      "id": "volume",
+      "definition": "gloss.volume",
+      "seeAlso": [
+        "capacity"
+      ],
+      "hard": true
+    },
+    {
+      "id": "capacity",
+      "definition": "gloss.capacity",
+      "seeAlso": [
+        "volume"
+      ],
+      "hard": true
+    }
+  ]
+}

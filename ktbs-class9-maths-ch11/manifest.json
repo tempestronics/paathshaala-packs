@@ -1,0 +1,44 @@
+{
+  "format": "paath/1",
+  "id": "ktbs.class9.maths.ch11",
+  "version": "1.0.0",
+  "title": "Surface Areas and Volumes",
+  "blurb": "Spin a triangle and you get a cone; spin a disc and you get a ball. Find how much paper covers them and how much they hold.",
+  "subject": "Mathematics",
+  "level": "Class 9",
+  "source": "Karnataka Textbook Society, 2026-27, Part 2",
+  "textbook": {
+    "title": "Class 9 Mathematics Part 2",
+    "chapter": 11,
+    "firstPage": 55,
+    "lastPage": 68,
+    "publisher": "Karnataka Textbook Society",
+    "edition": "2026-27"
+  },
+  "author": {
+    "name": "Paathshaala",
+    "url": "https://paathshaala.org"
+  },
+  "licence": "CC-BY-4.0",
+  "languages": [
+    "en",
+    "kn",
+    "hi"
+  ],
+  "defaultLanguage": "en",
+  "estimatedMinutes": 251,
+  "requires": {
+    "minPlayer": 2,
+    "artifactTypes": [
+      "calculate",
+      "drawAlong",
+      "experiment",
+      "explainer",
+      "graphBuilder",
+      "makeYourOwn",
+      "quiz",
+      "riddle",
+      "sortBins"
+    ]
+  }
+}

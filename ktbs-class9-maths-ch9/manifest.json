@@ -1,0 +1,43 @@
+{
+  "format": "paath/1",
+  "id": "ktbs.class9.maths.ch9",
+  "version": "1.0.0",
+  "title": "Circles",
+  "blurb": "A chord, its distance from the centre and the angles it makes are tied together. Pull one and the others follow.",
+  "subject": "Mathematics",
+  "level": "Class 9",
+  "source": "Karnataka Textbook Society, 2026-27, Part 2",
+  "textbook": {
+    "title": "Class 9 Mathematics Part 2",
+    "chapter": 9,
+    "firstPage": 34,
+    "lastPage": 48,
+    "publisher": "Karnataka Textbook Society",
+    "edition": "2026-27"
+  },
+  "author": {
+    "name": "Paathshaala",
+    "url": "https://paathshaala.org"
+  },
+  "licence": "CC-BY-4.0",
+  "languages": [
+    "en",
+    "kn",
+    "hi"
+  ],
+  "defaultLanguage": "en",
+  "estimatedMinutes": 307,
+  "requires": {
+    "minPlayer": 2,
+    "artifactTypes": [
+      "calculate",
+      "experiment",
+      "explainer",
+      "geometryLab",
+      "makeYourOwn",
+      "quiz",
+      "riddle",
+      "sortBins"
+    ]
+  }
+}

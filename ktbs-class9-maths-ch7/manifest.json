@@ -1,0 +1,43 @@
+{
+  "format": "paath/1",
+  "id": "ktbs.class9.maths.ch7",
+  "version": "1.0.0",
+  "title": "Triangles",
+  "blurb": "Two triangles can be proved identical without laying one on the other. Which three facts are enough to be sure?",
+  "subject": "Mathematics",
+  "level": "Class 9",
+  "source": "Karnataka Textbook Society, 2026-27, Part 2",
+  "textbook": {
+    "title": "Class 9 Mathematics Part 2",
+    "chapter": 7,
+    "firstPage": 1,
+    "lastPage": 21,
+    "publisher": "Karnataka Textbook Society",
+    "edition": "2026-27"
+  },
+  "author": {
+    "name": "Paathshaala",
+    "url": "https://paathshaala.org"
+  },
+  "licence": "CC-BY-4.0",
+  "languages": [
+    "en",
+    "kn",
+    "hi"
+  ],
+  "defaultLanguage": "en",
+  "estimatedMinutes": 261,
+  "requires": {
+    "minPlayer": 2,
+    "artifactTypes": [
+      "calculate",
+      "experiment",
+      "explainer",
+      "geometryLab",
+      "makeYourOwn",
+      "quiz",
+      "riddle",
+      "sortBins"
+    ]
+  }
+}

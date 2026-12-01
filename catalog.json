@@ -521,6 +521,474 @@
       }
     },
     {
+      "id": "ktbs.class9.maths.ch1",
+      "dir": "ktbs-class9-maths-ch1",
+      "version": "1.0.0",
+      "format": "paath/1",
+      "title": "Number Systems",
+      "blurb": "Fractions fill the number line? Not quite: √2 and π live in the gaps, and they still obey the rules.",
+      "subject": "Mathematics",
+      "level": "Class 9",
+      "chapter": 1,
+      "languages": [
+        "en",
+        "kn",
+        "hi"
+      ],
+      "defaultLanguage": "en",
+      "estimatedMinutes": 306,
+      "requires": {
+        "minPlayer": 2,
+        "artifactTypes": [
+          "calculate",
+          "drawAlong",
+          "experiment",
+          "explainer",
+          "makeYourOwn",
+          "quiz",
+          "riddle",
+          "sortBins"
+        ]
+      },
+      "audio": null,
+      "sizeBytes": 532500,
+      "textSizeBytes": 532500,
+      "stringsBytes": {
+        "en": 95216,
+        "kn": 175083,
+        "hi": 161288
+      }
+    },
+    {
+      "id": "ktbs.class9.maths.ch10",
+      "dir": "ktbs-class9-maths-ch10",
+      "version": "1.0.0",
+      "format": "paath/1",
+      "title": "Heron's Formula",
+      "blurb": "Three sides are enough to fix a triangle, so they are enough to find its area, even when nobody can tell you the height.",
+      "subject": "Mathematics",
+      "level": "Class 9",
+      "chapter": 10,
+      "languages": [
+        "en",
+        "kn",
+        "hi"
+      ],
+      "defaultLanguage": "en",
+      "estimatedMinutes": 181,
+      "requires": {
+        "minPlayer": 2,
+        "artifactTypes": [
+          "calculate",
+          "experiment",
+          "explainer",
+          "geometryLab",
+          "makeYourOwn",
+          "quiz",
+          "riddle",
+          "sortBins"
+        ]
+      },
+      "audio": null,
+      "sizeBytes": 397478,
+      "textSizeBytes": 397478,
+      "stringsBytes": {
+        "en": 73388,
+        "kn": 133996,
+        "hi": 127003
+      }
+    },
+    {
+      "id": "ktbs.class9.maths.ch11",
+      "dir": "ktbs-class9-maths-ch11",
+      "version": "1.0.0",
+      "format": "paath/1",
+      "title": "Surface Areas and Volumes",
+      "blurb": "Spin a triangle and you get a cone; spin a disc and you get a ball. Find how much paper covers them and how much they hold.",
+      "subject": "Mathematics",
+      "level": "Class 9",
+      "chapter": 11,
+      "languages": [
+        "en",
+        "kn",
+        "hi"
+      ],
+      "defaultLanguage": "en",
+      "estimatedMinutes": 251,
+      "requires": {
+        "minPlayer": 2,
+        "artifactTypes": [
+          "calculate",
+          "drawAlong",
+          "experiment",
+          "explainer",
+          "graphBuilder",
+          "makeYourOwn",
+          "quiz",
+          "riddle",
+          "sortBins"
+        ]
+      },
+      "audio": null,
+      "sizeBytes": 470634,
+      "textSizeBytes": 470634,
+      "stringsBytes": {
+        "en": 85441,
+        "kn": 152052,
+        "hi": 146201
+      }
+    },
+    {
+      "id": "ktbs.class9.maths.ch12",
+      "dir": "ktbs-class9-maths-ch12",
+      "version": "1.0.0",
+      "format": "paath/1",
+      "title": "Statistics",
+      "blurb": "A table of numbers hides its pattern. A graph shows it at a glance, as long as each bar is drawn for the right reason.",
+      "subject": "Mathematics",
+      "level": "Class 9",
+      "chapter": 12,
+      "languages": [
+        "en",
+        "kn",
+        "hi"
+      ],
+      "defaultLanguage": "en",
+      "estimatedMinutes": 209,
+      "requires": {
+        "minPlayer": 2,
+        "artifactTypes": [
+          "calculate",
+          "experiment",
+          "explainer",
+          "graphBuilder",
+          "makeYourOwn",
+          "quiz",
+          "riddle",
+          "sortBins"
+        ]
+      },
+      "audio": null,
+      "sizeBytes": 424699,
+      "textSizeBytes": 424699,
+      "stringsBytes": {
+        "en": 72666,
+        "kn": 151403,
+        "hi": 139115
+      }
+    },
+    {
+      "id": "ktbs.class9.maths.ch2",
+      "dir": "ktbs-class9-maths-ch2",
+      "version": "1.0.0",
+      "format": "paath/1",
+      "title": "Polynomials",
+      "blurb": "Algebra with only whole-number powers: name a polynomial by its highest power, find where it becomes zero, break it into factors, and stop believing (a + b)² = a² + b².",
+      "subject": "Mathematics",
+      "level": "Class 9",
+      "chapter": 2,
+      "languages": [
+        "en",
+        "kn",
+        "hi"
+      ],
+      "defaultLanguage": "en",
+      "estimatedMinutes": 239,
+      "requires": {
+        "minPlayer": 2,
+        "artifactTypes": [
+          "calculate",
+          "drawAlong",
+          "explainer",
+          "makeYourOwn",
+          "quiz",
+          "riddle",
+          "sortBins"
+        ]
+      },
+      "audio": null,
+      "sizeBytes": 417450,
+      "textSizeBytes": 417450,
+      "stringsBytes": {
+        "en": 78902,
+        "kn": 133008,
+        "hi": 123901
+      }
+    },
+    {
+      "id": "ktbs.class9.maths.ch3",
+      "dir": "ktbs-class9-maths-ch3",
+      "version": "1.0.0",
+      "format": "paath/1",
+      "title": "Coordinate Geometry",
+      "blurb": "One number finds a point on a line. A flat page needs two, and the order you say them in matters.",
+      "subject": "Mathematics",
+      "level": "Class 9",
+      "chapter": 3,
+      "languages": [
+        "en",
+        "kn",
+        "hi"
+      ],
+      "defaultLanguage": "en",
+      "estimatedMinutes": 162,
+      "requires": {
+        "minPlayer": 2,
+        "artifactTypes": [
+          "calculate",
+          "coordinatePlane",
+          "drawAlong",
+          "experiment",
+          "explainer",
+          "makeYourOwn",
+          "quiz",
+          "riddle",
+          "sortBins"
+        ]
+      },
+      "audio": null,
+      "sizeBytes": 367480,
+      "textSizeBytes": 367480,
+      "stringsBytes": {
+        "en": 62487,
+        "kn": 125982,
+        "hi": 113817
+      }
+    },
+    {
+      "id": "ktbs.class9.maths.ch4",
+      "dir": "ktbs-class9-maths-ch4",
+      "version": "1.0.0",
+      "format": "paath/1",
+      "title": "Linear Equations in Two Variables",
+      "blurb": "An equation in one letter has one answer. Give it two letters and the answers never run out, and they all fall on one straight line.",
+      "subject": "Mathematics",
+      "level": "Class 9",
+      "chapter": 4,
+      "languages": [
+        "en",
+        "kn",
+        "hi"
+      ],
+      "defaultLanguage": "en",
+      "estimatedMinutes": 170,
+      "requires": {
+        "minPlayer": 2,
+        "artifactTypes": [
+          "calculate",
+          "coordinatePlane",
+          "drawAlong",
+          "explainer",
+          "makeYourOwn",
+          "quiz",
+          "riddle",
+          "sortBins"
+        ]
+      },
+      "audio": null,
+      "sizeBytes": 396772,
+      "textSizeBytes": 396772,
+      "stringsBytes": {
+        "en": 71631,
+        "kn": 129189,
+        "hi": 119974
+      }
+    },
+    {
+      "id": "ktbs.class9.maths.ch5",
+      "dir": "ktbs-class9-maths-ch5",
+      "version": "1.0.0",
+      "format": "paath/1",
+      "title": "Introduction to Euclid's Geometry",
+      "blurb": "Farmers along the Nile measured land with rules that worked. Euclid asked a different question: which few things must we simply accept, so that everything else can be proved?",
+      "subject": "Mathematics",
+      "level": "Class 9",
+      "chapter": 5,
+      "languages": [
+        "en",
+        "kn",
+        "hi"
+      ],
+      "defaultLanguage": "en",
+      "estimatedMinutes": 164,
+      "requires": {
+        "minPlayer": 2,
+        "artifactTypes": [
+          "calculate",
+          "experiment",
+          "explainer",
+          "makeYourOwn",
+          "quiz",
+          "riddle",
+          "sortBins"
+        ]
+      },
+      "audio": null,
+      "sizeBytes": 416977,
+      "textSizeBytes": 416977,
+      "stringsBytes": {
+        "en": 70895,
+        "kn": 147472,
+        "hi": 138582
+      }
+    },
+    {
+      "id": "ktbs.class9.maths.ch6",
+      "dir": "ktbs-class9-maths-ch6",
+      "version": "1.0.0",
+      "format": "paath/1",
+      "title": "Lines and Angles",
+      "blurb": "Two lines cross and four angles appear, but you only ever need to measure one. Why is that, and what changes when the lines never meet?",
+      "subject": "Mathematics",
+      "level": "Class 9",
+      "chapter": 6,
+      "languages": [
+        "en",
+        "kn",
+        "hi"
+      ],
+      "defaultLanguage": "en",
+      "estimatedMinutes": 188,
+      "requires": {
+        "minPlayer": 2,
+        "artifactTypes": [
+          "calculate",
+          "experiment",
+          "explainer",
+          "geometryLab",
+          "makeYourOwn",
+          "quiz",
+          "riddle",
+          "sortBins"
+        ]
+      },
+      "audio": null,
+      "sizeBytes": 455048,
+      "textSizeBytes": 455048,
+      "stringsBytes": {
+        "en": 83039,
+        "kn": 155482,
+        "hi": 147013
+      }
+    },
+    {
+      "id": "ktbs.class9.maths.ch7",
+      "dir": "ktbs-class9-maths-ch7",
+      "version": "1.0.0",
+      "format": "paath/1",
+      "title": "Triangles",
+      "blurb": "Two triangles can be proved identical without laying one on the other. Which three facts are enough to be sure?",
+      "subject": "Mathematics",
+      "level": "Class 9",
+      "chapter": 7,
+      "languages": [
+        "en",
+        "kn",
+        "hi"
+      ],
+      "defaultLanguage": "en",
+      "estimatedMinutes": 261,
+      "requires": {
+        "minPlayer": 2,
+        "artifactTypes": [
+          "calculate",
+          "experiment",
+          "explainer",
+          "geometryLab",
+          "makeYourOwn",
+          "quiz",
+          "riddle",
+          "sortBins"
+        ]
+      },
+      "audio": null,
+      "sizeBytes": 447714,
+      "textSizeBytes": 447714,
+      "stringsBytes": {
+        "en": 80151,
+        "kn": 152399,
+        "hi": 146320
+      }
+    },
+    {
+      "id": "ktbs.class9.maths.ch8",
+      "dir": "ktbs-class9-maths-ch8",
+      "version": "1.0.0",
+      "format": "paath/1",
+      "title": "Quadrilaterals",
+      "blurb": "Cut a parallelogram along a diagonal and you get two identical triangles. Everything else about it follows from that one cut.",
+      "subject": "Mathematics",
+      "level": "Class 9",
+      "chapter": 8,
+      "languages": [
+        "en",
+        "kn",
+        "hi"
+      ],
+      "defaultLanguage": "en",
+      "estimatedMinutes": 252,
+      "requires": {
+        "minPlayer": 2,
+        "artifactTypes": [
+          "calculate",
+          "experiment",
+          "explainer",
+          "geometryLab",
+          "makeYourOwn",
+          "quiz",
+          "riddle",
+          "sortBins"
+        ]
+      },
+      "audio": null,
+      "sizeBytes": 464031,
+      "textSizeBytes": 464031,
+      "stringsBytes": {
+        "en": 81633,
+        "kn": 157159,
+        "hi": 155762
+      }
+    },
+    {
+      "id": "ktbs.class9.maths.ch9",
+      "dir": "ktbs-class9-maths-ch9",
+      "version": "1.0.0",
+      "format": "paath/1",
+      "title": "Circles",
+      "blurb": "A chord, its distance from the centre and the angles it makes are tied together. Pull one and the others follow.",
+      "subject": "Mathematics",
+      "level": "Class 9",
+      "chapter": 9,
+      "languages": [
+        "en",
+        "kn",
+        "hi"
+      ],
+      "defaultLanguage": "en",
+      "estimatedMinutes": 307,
+      "requires": {
+        "minPlayer": 2,
+        "artifactTypes": [
+          "calculate",
+          "experiment",
+          "explainer",
+          "geometryLab",
+          "makeYourOwn",
+          "quiz",
+          "riddle",
+          "sortBins"
+        ]
+      },
+      "audio": null,
+      "sizeBytes": 484809,
+      "textSizeBytes": 484809,
+      "stringsBytes": {
+        "en": 89141,
+        "kn": 161812,
+        "hi": 157572
+      }
+    },
+    {
       "id": "ktbs.class9.science.ch1",
       "dir": "ktbs-class9-science-ch1",
       "version": "1.3.0",

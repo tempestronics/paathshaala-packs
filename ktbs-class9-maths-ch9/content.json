@@ -1,0 +1,2628 @@
+{
+  "sections": [
+    {
+      "id": "s.u1",
+      "title": "c9m9.s.u1.title",
+      "blurb": "c9m9.s.u1.blurb",
+      "recap": [
+        {
+          "ask": "c9m9.recap.s.u1.q1.ask",
+          "answer": "c9m9.recap.s.u1.q1.answer",
+          "listenFor": "c9m9.recap.s.u1.q1.listenFor",
+          "sourceRef": {
+            "page": 35,
+            "section": "9.1",
+            "label": "Theorem 9.1"
+          }
+        },
+        {
+          "ask": "c9m9.recap.s.u1.q2.ask",
+          "answer": "c9m9.recap.s.u1.q2.answer",
+          "sourceRef": {
+            "page": 36,
+            "section": "9.1",
+            "label": "Exercise 9.1"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s.u2",
+      "title": "c9m9.s.u2.title",
+      "blurb": "c9m9.s.u2.blurb",
+      "recap": [
+        {
+          "ask": "c9m9.recap.s.u2.q1.ask",
+          "answer": "c9m9.recap.s.u2.q1.answer",
+          "listenFor": "c9m9.recap.s.u2.q1.listenFor",
+          "sourceRef": {
+            "page": 37,
+            "section": "9.2"
+          }
+        },
+        {
+          "ask": "c9m9.recap.s.u2.q2.ask",
+          "answer": "c9m9.recap.s.u2.q2.answer",
+          "listenFor": "c9m9.recap.s.u2.q2.listenFor",
+          "sourceRef": {
+            "page": 37,
+            "section": "9.2",
+            "label": "Theorem 9.4"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s.u3",
+      "title": "c9m9.s.u3.title",
+      "blurb": "c9m9.s.u3.blurb",
+      "recap": [
+        {
+          "ask": "c9m9.recap.s.u3.q1.ask",
+          "answer": "c9m9.recap.s.u3.q1.answer",
+          "listenFor": "c9m9.recap.s.u3.q1.listenFor",
+          "sourceRef": {
+            "page": 38,
+            "section": "9.3"
+          }
+        },
+        {
+          "ask": "c9m9.recap.s.u3.q2.ask",
+          "answer": "c9m9.recap.s.u3.q2.answer",
+          "sourceRef": {
+            "page": 40,
+            "section": "9.3",
+            "label": "Exercise 9.2"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s.u4",
+      "title": "c9m9.s.u4.title",
+      "blurb": "c9m9.s.u4.blurb",
+      "recap": [
+        {
+          "ask": "c9m9.recap.s.u4.q1.ask",
+          "answer": "c9m9.recap.s.u4.q1.answer",
+          "listenFor": "c9m9.recap.s.u4.q1.listenFor",
+          "sourceRef": {
+            "page": 41,
+            "section": "9.4",
+            "label": "Theorem 9.7"
+          }
+        },
+        {
+          "ask": "c9m9.recap.s.u4.q2.ask",
+          "answer": "c9m9.recap.s.u4.q2.answer",
+          "sourceRef": {
+            "page": 41,
+            "section": "9.4",
+            "label": "Fig. 9.14"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s.u5",
+      "title": "c9m9.s.u5.title",
+      "blurb": "c9m9.s.u5.blurb",
+      "recap": [
+        {
+          "ask": "c9m9.recap.s.u5.q1.ask",
+          "answer": "c9m9.recap.s.u5.q1.answer",
+          "listenFor": "c9m9.recap.s.u5.q1.listenFor",
+          "sourceRef": {
+            "page": 42,
+            "section": "9.4"
+          }
+        },
+        {
+          "ask": "c9m9.recap.s.u5.q2.ask",
+          "answer": "c9m9.recap.s.u5.q2.answer",
+          "sourceRef": {
+            "page": 46,
+            "section": "9.4",
+            "label": "Exercise 9.3"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s.u6",
+      "title": "c9m9.s.u6.title",
+      "blurb": "c9m9.s.u6.blurb",
+      "recap": [
+        {
+          "ask": "c9m9.recap.s.u6.q1.ask",
+          "answer": "c9m9.recap.s.u6.q1.answer",
+          "listenFor": "c9m9.recap.s.u6.q1.listenFor",
+          "sourceRef": {
+            "page": 44,
+            "section": "9.5",
+            "label": "Theorem 9.10"
+          }
+        },
+        {
+          "ask": "c9m9.recap.s.u6.q2.ask",
+          "answer": "c9m9.recap.s.u6.q2.answer",
+          "sourceRef": {
+            "page": 47,
+            "section": "9.5",
+            "label": "Exercise 9.3"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s.u7",
+      "title": "c9m9.s.u7.title",
+      "blurb": "c9m9.s.u7.blurb",
+      "recap": [
+        {
+          "ask": "c9m9.recap.s.u7.q1.ask",
+          "answer": "c9m9.recap.s.u7.q1.answer",
+          "listenFor": "c9m9.recap.s.u7.q1.listenFor",
+          "sourceRef": {
+            "page": 47,
+            "section": "9.6"
+          }
+        },
+        {
+          "ask": "c9m9.recap.s.u7.q2.ask",
+          "answer": "c9m9.recap.s.u7.q2.answer",
+          "sourceRef": {
+            "page": 47,
+            "section": "9.6"
+          }
+        }
+      ]
+    }
+  ],
+  "misconceptions": [
+    {
+      "id": "equal-chords-any-circles",
+      "statement": "c9m9.mis.equal-chords-any-circles.statement",
+      "correction": "c9m9.mis.equal-chords-any-circles.correction"
+    },
+    {
+      "id": "angle-proportional-to-chord",
+      "statement": "c9m9.mis.angle-proportional-to-chord.statement",
+      "correction": "c9m9.mis.angle-proportional-to-chord.correction"
+    },
+    {
+      "id": "any-perpendicular-bisects",
+      "statement": "c9m9.mis.any-perpendicular-bisects.statement",
+      "correction": "c9m9.mis.any-perpendicular-bisects.correction"
+    },
+    {
+      "id": "longer-chord-farther",
+      "statement": "c9m9.mis.longer-chord-farther.statement",
+      "correction": "c9m9.mis.longer-chord-farther.correction"
+    },
+    {
+      "id": "distance-along-any-segment",
+      "statement": "c9m9.mis.distance-along-any-segment.statement",
+      "correction": "c9m9.mis.distance-along-any-segment.correction"
+    },
+    {
+      "id": "centre-angle-equals-circumference",
+      "statement": "c9m9.mis.centre-angle-equals-circumference.statement",
+      "correction": "c9m9.mis.centre-angle-equals-circumference.correction"
+    },
+    {
+      "id": "circumference-is-double",
+      "statement": "c9m9.mis.circumference-is-double.statement",
+      "correction": "c9m9.mis.circumference-is-double.correction"
+    },
+    {
+      "id": "opposite-segment-also-equal",
+      "statement": "c9m9.mis.opposite-segment-also-equal.statement",
+      "correction": "c9m9.mis.opposite-segment-also-equal.correction"
+    },
+    {
+      "id": "right-angle-only-at-top",
+      "statement": "c9m9.mis.right-angle-only-at-top.statement",
+      "correction": "c9m9.mis.right-angle-only-at-top.correction"
+    },
+    {
+      "id": "adjacent-angles-cyclic",
+      "statement": "c9m9.mis.adjacent-angles-cyclic.statement",
+      "correction": "c9m9.mis.adjacent-angles-cyclic.correction"
+    },
+    {
+      "id": "every-quadrilateral-cyclic",
+      "statement": "c9m9.mis.every-quadrilateral-cyclic.statement",
+      "correction": "c9m9.mis.every-quadrilateral-cyclic.correction"
+    }
+  ],
+  "artifacts": [
+    {
+      "id": "c9m9-u1-read-1",
+      "type": "explainer",
+      "section": "s.u1",
+      "title": "c9m9.a.c9m9-u1-read-1.title",
+      "minutes": 5,
+      "sourceRef": {
+        "page": 34,
+        "section": "9.1"
+      },
+      "breaks": [
+        "angle-proportional-to-chord"
+      ],
+      "config": {
+        "text": "c9m9.c9m9-u1-read-1.text"
+      },
+      "followUps": [
+        {
+          "question": "c9m9.ask.c9m9-u1-read-1.double.q",
+          "answer": "c9m9.ask.c9m9-u1-read-1.double.a"
+        }
+      ]
+    },
+    {
+      "id": "c9m9-u1-read-2",
+      "type": "explainer",
+      "section": "s.u1",
+      "title": "c9m9.a.c9m9-u1-read-2.title",
+      "minutes": 6,
+      "sourceRef": {
+        "page": 35,
+        "section": "9.1",
+        "label": "Theorem 9.1"
+      },
+      "breaks": [
+        "equal-chords-any-circles"
+      ],
+      "config": {
+        "text": "c9m9.c9m9-u1-read-2.text"
+      },
+      "followUps": [
+        {
+          "question": "c9m9.ask.c9m9-u1-read-2.two-circles.q",
+          "answer": "c9m9.ask.c9m9-u1-read-2.two-circles.a"
+        }
+      ]
+    },
+    {
+      "id": "c9m9-u1-do-3",
+      "type": "experiment",
+      "section": "s.u1",
+      "title": "c9m9.a.c9m9-u1-do-3.title",
+      "blurb": "c9m9.a.c9m9-u1-do-3.blurb",
+      "minutes": 12,
+      "sourceRef": {
+        "page": 35,
+        "section": "9.1",
+        "label": "Fig. 9.5"
+      },
+      "breaks": [
+        "equal-chords-any-circles"
+      ],
+      "wrap": {
+        "predict": {
+          "prompt": "c9m9.c9m9-u1-do-3.predict.prompt",
+          "options": [
+            "c9m9.c9m9-u1-do-3.predict.o0",
+            "c9m9.c9m9-u1-do-3.predict.o1",
+            "c9m9.c9m9-u1-do-3.predict.o2"
+          ],
+          "correct": 0
+        },
+        "observe": "c9m9.c9m9-u1-do-3.observe",
+        "explain": "c9m9.c9m9-u1-do-3.explain"
+      },
+      "config": {
+        "equipment": [
+          "tracing paper or thin paper",
+          "a compass",
+          "a protractor",
+          "a ruler and a pencil",
+          "a pair of scissors"
+        ],
+        "steps": "c9m9.c9m9-u1-do-3.steps",
+        "watchFor": "c9m9.c9m9-u1-do-3.watch",
+        "supervision": false,
+        "printable": true
+      }
+    },
+    {
+      "id": "c9m9-u1-calc-4",
+      "type": "calculate",
+      "section": "s.u1",
+      "title": "c9m9.a.c9m9-u1-calc-4.title",
+      "blurb": "c9m9.a.c9m9-u1-calc-4.blurb",
+      "minutes": 8,
+      "sourceRef": {
+        "page": 35,
+        "section": "9.1",
+        "label": "Theorem 9.1"
+      },
+      "config": {
+        "items": [
+          {
+            "prompt": "c9m9.c9m9-u1-calc-4.c0.prompt",
+            "given": [
+              "c9m9.c9m9-u1-calc-4.c0.g0",
+              "c9m9.c9m9-u1-calc-4.c0.g1"
+            ],
+            "steps": [
+              "c9m9.c9m9-u1-calc-4.c0.s0",
+              "c9m9.c9m9-u1-calc-4.c0.s1"
+            ],
+            "answer": 84,
+            "unit": "°",
+            "tolerance": 0.01,
+            "trap": "c9m9.c9m9-u1-calc-4.c0.trap"
+          },
+          {
+            "prompt": "c9m9.c9m9-u1-calc-4.c1.prompt",
+            "given": [
+              "c9m9.c9m9-u1-calc-4.c1.g0",
+              "c9m9.c9m9-u1-calc-4.c1.g1"
+            ],
+            "steps": [
+              "c9m9.c9m9-u1-calc-4.c1.s0",
+              "c9m9.c9m9-u1-calc-4.c1.s1"
+            ],
+            "answer": 7.5,
+            "unit": "cm",
+            "tolerance": 0.01,
+            "trap": "c9m9.c9m9-u1-calc-4.c1.trap"
+          },
+          {
+            "prompt": "c9m9.c9m9-u1-calc-4.c2.prompt",
+            "given": [
+              "c9m9.c9m9-u1-calc-4.c2.g0",
+              "c9m9.c9m9-u1-calc-4.c2.g1"
+            ],
+            "steps": [
+              "c9m9.c9m9-u1-calc-4.c2.s0",
+              "c9m9.c9m9-u1-calc-4.c2.s1",
+              "c9m9.c9m9-u1-calc-4.c2.s2"
+            ],
+            "answer": 60,
+            "unit": "°",
+            "tolerance": 0.01,
+            "trap": "c9m9.c9m9-u1-calc-4.c2.trap"
+          },
+          {
+            "prompt": "c9m9.c9m9-u1-calc-4.c3.prompt",
+            "given": [
+              "c9m9.c9m9-u1-calc-4.c3.g0",
+              "c9m9.c9m9-u1-calc-4.c3.g1"
+            ],
+            "steps": [
+              "c9m9.c9m9-u1-calc-4.c3.s0",
+              "c9m9.c9m9-u1-calc-4.c3.s1",
+              "c9m9.c9m9-u1-calc-4.c3.s2"
+            ],
+            "answer": 72,
+            "unit": "°",
+            "tolerance": 0.01,
+            "trap": "c9m9.c9m9-u1-calc-4.c3.trap"
+          }
+        ]
+      }
+    },
+    {
+      "id": "c9m9-u1-quiz-5",
+      "type": "quiz",
+      "section": "s.u1",
+      "title": "c9m9.a.c9m9-u1-quiz-5.title",
+      "minutes": 6,
+      "sourceRef": {
+        "page": 36,
+        "section": "9.1"
+      },
+      "breaks": [
+        "equal-chords-any-circles",
+        "angle-proportional-to-chord"
+      ],
+      "config": {
+        "questions": [
+          {
+            "prompt": "c9m9.c9m9-u1-quiz-5.q0.prompt",
+            "options": [
+              {
+                "text": "c9m9.c9m9-u1-quiz-5.q0.o0",
+                "correct": true,
+                "feedback": "c9m9.c9m9-u1-quiz-5.q0.f0"
+              },
+              {
+                "text": "c9m9.c9m9-u1-quiz-5.q0.o1",
+                "correct": false,
+                "feedback": "c9m9.c9m9-u1-quiz-5.q0.f1",
+                "misconception": "equal-chords-any-circles"
+              },
+              {
+                "text": "c9m9.c9m9-u1-quiz-5.q0.o2",
+                "correct": false,
+                "feedback": "c9m9.c9m9-u1-quiz-5.q0.f2",
+                "misconception": "equal-chords-any-circles"
+              }
+            ],
+            "askWhy": true,
+            "why": "c9m9.c9m9-u1-quiz-5.q0.why",
+            "group": "c9m9.part.choose"
+          },
+          {
+            "prompt": "c9m9.c9m9-u1-quiz-5.q1.prompt",
+            "options": [
+              {
+                "text": "c9m9.c9m9-u1-quiz-5.q1.o0",
+                "correct": true,
+                "feedback": "c9m9.c9m9-u1-quiz-5.q1.f0"
+              },
+              {
+                "text": "c9m9.c9m9-u1-quiz-5.q1.o1",
+                "correct": false,
+                "feedback": "c9m9.c9m9-u1-quiz-5.q1.f1",
+                "misconception": "equal-chords-any-circles"
+              },
+              {
+                "text": "c9m9.c9m9-u1-quiz-5.q1.o2",
+                "correct": false,
+                "feedback": "c9m9.c9m9-u1-quiz-5.q1.f2",
+                "misconception": "any-perpendicular-bisects"
+              }
+            ],
+            "group": "c9m9.part.choose"
+          },
+          {
+            "prompt": "c9m9.c9m9-u1-quiz-5.q2.prompt",
+            "options": [
+              {
+                "text": "c9m9.c9m9-u1-quiz-5.q2.o0",
+                "correct": true,
+                "feedback": "c9m9.c9m9-u1-quiz-5.q2.f0"
+              },
+              {
+                "text": "c9m9.c9m9-u1-quiz-5.q2.o1",
+                "correct": false,
+                "feedback": "c9m9.c9m9-u1-quiz-5.q2.f1",
+                "misconception": "angle-proportional-to-chord"
+              },
+              {
+                "text": "c9m9.c9m9-u1-quiz-5.q2.o2",
+                "correct": false,
+                "feedback": "c9m9.c9m9-u1-quiz-5.q2.f2",
+                "misconception": "circumference-is-double"
+              }
+            ],
+            "group": "c9m9.part.choose"
+          },
+          {
+            "prompt": "c9m9.c9m9-u1-quiz-5.q3.prompt",
+            "answer": "c9m9.c9m9-u1-quiz-5.q3.answer",
+            "why": "c9m9.c9m9-u1-quiz-5.q3.why",
+            "group": "c9m9.part.recall"
+          }
+        ],
+        "shuffleOptions": true,
+        "shuffleQuestions": true,
+        "pick": null
+      }
+    },
+    {
+      "id": "c9m9-u2-do-1",
+      "type": "experiment",
+      "section": "s.u2",
+      "title": "c9m9.a.c9m9-u2-do-1.title",
+      "blurb": "c9m9.a.c9m9-u2-do-1.blurb",
+      "minutes": 10,
+      "sourceRef": {
+        "page": 36,
+        "section": "9.2",
+        "label": "Fig. 9.6"
+      },
+      "breaks": [
+        "any-perpendicular-bisects"
+      ],
+      "config": {
+        "equipment": [
+          "tracing paper or thin paper",
+          "a compass",
+          "a ruler and a pencil",
+          "a set square or protractor"
+        ],
+        "steps": "c9m9.c9m9-u2-do-1.steps",
+        "watchFor": "c9m9.c9m9-u2-do-1.watch",
+        "supervision": false,
+        "printable": true
+      }
+    },
+    {
+      "id": "c9m9-u2-lab-2",
+      "type": "geometryLab",
+      "section": "s.u2",
+      "title": "c9m9.a.c9m9-u2-lab-2.title",
+      "blurb": "c9m9.a.c9m9-u2-lab-2.blurb",
+      "minutes": 8,
+      "sourceRef": {
+        "page": 36,
+        "section": "9.2",
+        "label": "Theorem 9.3"
+      },
+      "breaks": [
+        "any-perpendicular-bisects"
+      ],
+      "wrap": {
+        "predict": {
+          "prompt": "c9m9.c9m9-u2-lab-2.predict.prompt",
+          "options": [
+            "c9m9.c9m9-u2-lab-2.predict.o0",
+            "c9m9.c9m9-u2-lab-2.predict.o1",
+            "c9m9.c9m9-u2-lab-2.predict.o2"
+          ],
+          "correct": 1
+        },
+        "observe": "c9m9.c9m9-u2-lab-2.observe",
+        "explain": "c9m9.c9m9-u2-lab-2.explain"
+      },
+      "config": {
+        "figure": "chord",
+        "shapesToTry": 3,
+        "tasks": [
+          "c9m9.c9m9-u2-lab-2.t1",
+          "c9m9.c9m9-u2-lab-2.t2",
+          "c9m9.c9m9-u2-lab-2.t3"
+        ],
+        "closing": "c9m9.c9m9-u2-lab-2.closing"
+      },
+      "followUps": [
+        {
+          "question": "c9m9.ask.c9m9-u2-lab-2.other-perp.q",
+          "answer": "c9m9.ask.c9m9-u2-lab-2.other-perp.a"
+        }
+      ]
+    },
+    {
+      "id": "c9m9-u2-read-3",
+      "type": "explainer",
+      "section": "s.u2",
+      "title": "c9m9.a.c9m9-u2-read-3.title",
+      "minutes": 6,
+      "sourceRef": {
+        "page": 36,
+        "section": "9.2",
+        "label": "Theorems 9.3 and 9.4"
+      },
+      "breaks": [
+        "any-perpendicular-bisects"
+      ],
+      "config": {
+        "text": "c9m9.c9m9-u2-read-3.text"
+      },
+      "followUps": [
+        {
+          "question": "c9m9.ask.c9m9-u2-read-3.find-centre.q",
+          "answer": "c9m9.ask.c9m9-u2-read-3.find-centre.a"
+        }
+      ]
+    },
+    {
+      "id": "c9m9-u2-calc-4",
+      "type": "calculate",
+      "section": "s.u2",
+      "title": "c9m9.a.c9m9-u2-calc-4.title",
+      "blurb": "c9m9.a.c9m9-u2-calc-4.blurb",
+      "minutes": 12,
+      "sourceRef": {
+        "page": 40,
+        "section": "9.2",
+        "label": "Exercise 9.2"
+      },
+      "breaks": [
+        "distance-along-any-segment"
+      ],
+      "config": {
+        "items": [
+          {
+            "prompt": "c9m9.c9m9-u2-calc-4.c0.prompt",
+            "given": [
+              "c9m9.c9m9-u2-calc-4.c0.g0",
+              "c9m9.c9m9-u2-calc-4.c0.g1"
+            ],
+            "steps": [
+              "c9m9.c9m9-u2-calc-4.c0.s0",
+              "c9m9.c9m9-u2-calc-4.c0.s1",
+              "c9m9.c9m9-u2-calc-4.c0.s2"
+            ],
+            "answer": 8,
+            "unit": "cm",
+            "tolerance": 0.01,
+            "trap": "c9m9.c9m9-u2-calc-4.c0.trap"
+          },
+          {
+            "prompt": "c9m9.c9m9-u2-calc-4.c1.prompt",
+            "given": [
+              "c9m9.c9m9-u2-calc-4.c1.g0",
+              "c9m9.c9m9-u2-calc-4.c1.g1"
+            ],
+            "steps": [
+              "c9m9.c9m9-u2-calc-4.c1.s0",
+              "c9m9.c9m9-u2-calc-4.c1.s1",
+              "c9m9.c9m9-u2-calc-4.c1.s2"
+            ],
+            "answer": 5,
+            "unit": "cm",
+            "tolerance": 0.01,
+            "trap": "c9m9.c9m9-u2-calc-4.c1.trap"
+          },
+          {
+            "prompt": "c9m9.c9m9-u2-calc-4.c2.prompt",
+            "given": [
+              "c9m9.c9m9-u2-calc-4.c2.g0",
+              "c9m9.c9m9-u2-calc-4.c2.g1"
+            ],
+            "steps": [
+              "c9m9.c9m9-u2-calc-4.c2.s0",
+              "c9m9.c9m9-u2-calc-4.c2.s1",
+              "c9m9.c9m9-u2-calc-4.c2.s2"
+            ],
+            "answer": 10,
+            "unit": "cm",
+            "tolerance": 0.01,
+            "trap": "c9m9.c9m9-u2-calc-4.c2.trap"
+          },
+          {
+            "prompt": "c9m9.c9m9-u2-calc-4.c3.prompt",
+            "given": [
+              "c9m9.c9m9-u2-calc-4.c3.g0",
+              "c9m9.c9m9-u2-calc-4.c3.g1"
+            ],
+            "steps": [
+              "c9m9.c9m9-u2-calc-4.c3.s0",
+              "c9m9.c9m9-u2-calc-4.c3.s1",
+              "c9m9.c9m9-u2-calc-4.c3.s2"
+            ],
+            "answer": 30,
+            "unit": "cm",
+            "tolerance": 0.01,
+            "trap": "c9m9.c9m9-u2-calc-4.c3.trap"
+          },
+          {
+            "prompt": "c9m9.c9m9-u2-calc-4.c4.prompt",
+            "given": [
+              "c9m9.c9m9-u2-calc-4.c4.g0",
+              "c9m9.c9m9-u2-calc-4.c4.g1"
+            ],
+            "steps": [
+              "c9m9.c9m9-u2-calc-4.c4.s0",
+              "c9m9.c9m9-u2-calc-4.c4.s1"
+            ],
+            "answer": 90,
+            "unit": "°",
+            "tolerance": 0.01,
+            "trap": "c9m9.c9m9-u2-calc-4.c4.trap"
+          },
+          {
+            "prompt": "c9m9.c9m9-u2-calc-4.c5.prompt",
+            "given": [
+              "c9m9.c9m9-u2-calc-4.c5.g0",
+              "c9m9.c9m9-u2-calc-4.c5.g1",
+              "c9m9.c9m9-u2-calc-4.c5.g2"
+            ],
+            "steps": [
+              "c9m9.c9m9-u2-calc-4.c5.s0",
+              "c9m9.c9m9-u2-calc-4.c5.s1",
+              "c9m9.c9m9-u2-calc-4.c5.s2"
+            ],
+            "answer": 16,
+            "unit": "cm",
+            "tolerance": 0.01,
+            "trap": "c9m9.c9m9-u2-calc-4.c5.trap"
+          }
+        ]
+      },
+      "followUps": [
+        {
+          "question": "c9m9.ask.c9m9-u2-calc-4.too-far.q",
+          "answer": "c9m9.ask.c9m9-u2-calc-4.too-far.a"
+        }
+      ]
+    },
+    {
+      "id": "c9m9-u2-quiz-5",
+      "type": "quiz",
+      "section": "s.u2",
+      "title": "c9m9.a.c9m9-u2-quiz-5.title",
+      "minutes": 6,
+      "sourceRef": {
+        "page": 37,
+        "section": "9.2"
+      },
+      "breaks": [
+        "any-perpendicular-bisects",
+        "distance-along-any-segment"
+      ],
+      "config": {
+        "questions": [
+          {
+            "prompt": "c9m9.c9m9-u2-quiz-5.q0.prompt",
+            "options": [
+              {
+                "text": "c9m9.c9m9-u2-quiz-5.q0.o0",
+                "correct": true,
+                "feedback": "c9m9.c9m9-u2-quiz-5.q0.f0"
+              },
+              {
+                "text": "c9m9.c9m9-u2-quiz-5.q0.o1",
+                "correct": false,
+                "feedback": "c9m9.c9m9-u2-quiz-5.q0.f1",
+                "misconception": "any-perpendicular-bisects"
+              },
+              {
+                "text": "c9m9.c9m9-u2-quiz-5.q0.o2",
+                "correct": false,
+                "feedback": "c9m9.c9m9-u2-quiz-5.q0.f2",
+                "misconception": "any-perpendicular-bisects"
+              }
+            ],
+            "askWhy": true,
+            "why": "c9m9.c9m9-u2-quiz-5.q0.why",
+            "group": "c9m9.part.choose"
+          },
+          {
+            "prompt": "c9m9.c9m9-u2-quiz-5.q1.prompt",
+            "options": [
+              {
+                "text": "c9m9.c9m9-u2-quiz-5.q1.o0",
+                "correct": true,
+                "feedback": "c9m9.c9m9-u2-quiz-5.q1.f0"
+              },
+              {
+                "text": "c9m9.c9m9-u2-quiz-5.q1.o1",
+                "correct": false,
+                "feedback": "c9m9.c9m9-u2-quiz-5.q1.f1",
+                "misconception": "any-perpendicular-bisects"
+              },
+              {
+                "text": "c9m9.c9m9-u2-quiz-5.q1.o2",
+                "correct": false,
+                "feedback": "c9m9.c9m9-u2-quiz-5.q1.f2",
+                "misconception": "any-perpendicular-bisects"
+              }
+            ],
+            "group": "c9m9.part.choose"
+          },
+          {
+            "prompt": "c9m9.c9m9-u2-quiz-5.q2.prompt",
+            "options": [
+              {
+                "text": "c9m9.c9m9-u2-quiz-5.q2.o0",
+                "correct": true,
+                "feedback": "c9m9.c9m9-u2-quiz-5.q2.f0"
+              },
+              {
+                "text": "c9m9.c9m9-u2-quiz-5.q2.o1",
+                "correct": false,
+                "feedback": "c9m9.c9m9-u2-quiz-5.q2.f1",
+                "misconception": "distance-along-any-segment"
+              },
+              {
+                "text": "c9m9.c9m9-u2-quiz-5.q2.o2",
+                "correct": false,
+                "feedback": "c9m9.c9m9-u2-quiz-5.q2.f2",
+                "misconception": "any-perpendicular-bisects"
+              }
+            ],
+            "group": "c9m9.part.choose"
+          },
+          {
+            "prompt": "c9m9.c9m9-u2-quiz-5.q3.prompt",
+            "answer": "c9m9.c9m9-u2-quiz-5.q3.answer",
+            "why": "c9m9.c9m9-u2-quiz-5.q3.why",
+            "group": "c9m9.part.recall"
+          },
+          {
+            "prompt": "c9m9.c9m9-u2-quiz-5.q4.prompt",
+            "answer": "c9m9.c9m9-u2-quiz-5.q4.answer",
+            "why": "c9m9.c9m9-u2-quiz-5.q4.why",
+            "group": "c9m9.part.recall"
+          }
+        ],
+        "shuffleOptions": true,
+        "shuffleQuestions": true,
+        "pick": null
+      }
+    },
+    {
+      "id": "c9m9-u3-read-1",
+      "type": "explainer",
+      "section": "s.u3",
+      "title": "c9m9.a.c9m9-u3-read-1.title",
+      "minutes": 5,
+      "sourceRef": {
+        "page": 37,
+        "section": "9.3",
+        "label": "Fig. 9.8"
+      },
+      "breaks": [
+        "distance-along-any-segment",
+        "longer-chord-farther"
+      ],
+      "config": {
+        "text": "c9m9.c9m9-u3-read-1.text"
+      },
+      "followUps": [
+        {
+          "question": "c9m9.ask.c9m9-u3-read-1.shortest.q",
+          "answer": "c9m9.ask.c9m9-u3-read-1.shortest.a"
+        }
+      ]
+    },
+    {
+      "id": "c9m9-u3-lab-2",
+      "type": "geometryLab",
+      "section": "s.u3",
+      "title": "c9m9.a.c9m9-u3-lab-2.title",
+      "blurb": "c9m9.a.c9m9-u3-lab-2.blurb",
+      "minutes": 8,
+      "sourceRef": {
+        "page": 37,
+        "section": "9.3"
+      },
+      "breaks": [
+        "longer-chord-farther"
+      ],
+      "wrap": {
+        "predict": {
+          "prompt": "c9m9.c9m9-u3-lab-2.predict.prompt",
+          "options": [
+            "c9m9.c9m9-u3-lab-2.predict.o0",
+            "c9m9.c9m9-u3-lab-2.predict.o1",
+            "c9m9.c9m9-u3-lab-2.predict.o2"
+          ],
+          "correct": 1
+        },
+        "observe": "c9m9.c9m9-u3-lab-2.observe",
+        "explain": "c9m9.c9m9-u3-lab-2.explain"
+      },
+      "config": {
+        "figure": "chord",
+        "shapesToTry": 3,
+        "tasks": [
+          "c9m9.c9m9-u3-lab-2.t1",
+          "c9m9.c9m9-u3-lab-2.t2",
+          "c9m9.c9m9-u3-lab-2.t3"
+        ],
+        "closing": "c9m9.c9m9-u3-lab-2.closing"
+      },
+      "followUps": [
+        {
+          "question": "c9m9.ask.c9m9-u3-lab-2.zero.q",
+          "answer": "c9m9.ask.c9m9-u3-lab-2.zero.a"
+        }
+      ]
+    },
+    {
+      "id": "c9m9-u3-do-3",
+      "type": "experiment",
+      "section": "s.u3",
+      "title": "c9m9.a.c9m9-u3-do-3.title",
+      "blurb": "c9m9.a.c9m9-u3-do-3.blurb",
+      "minutes": 15,
+      "sourceRef": {
+        "page": 38,
+        "section": "9.3",
+        "label": "Fig. 9.9 and Fig. 9.10"
+      },
+      "breaks": [
+        "longer-chord-farther",
+        "distance-along-any-segment"
+      ],
+      "wrap": {
+        "predict": {
+          "prompt": "c9m9.c9m9-u3-do-3.predict.prompt",
+          "options": [
+            "c9m9.c9m9-u3-do-3.predict.o0",
+            "c9m9.c9m9-u3-do-3.predict.o1",
+            "c9m9.c9m9-u3-do-3.predict.o2"
+          ],
+          "correct": 0
+        },
+        "observe": "c9m9.c9m9-u3-do-3.observe",
+        "explain": "c9m9.c9m9-u3-do-3.explain"
+      },
+      "config": {
+        "equipment": [
+          "tracing paper or thin paper",
+          "a compass",
+          "a ruler and a pencil",
+          "a set square"
+        ],
+        "steps": "c9m9.c9m9-u3-do-3.steps",
+        "watchFor": "c9m9.c9m9-u3-do-3.watch",
+        "supervision": false,
+        "printable": true
+      }
+    },
+    {
+      "id": "c9m9-u3-read-4",
+      "type": "explainer",
+      "section": "s.u3",
+      "title": "c9m9.a.c9m9-u3-read-4.title",
+      "minutes": 6,
+      "sourceRef": {
+        "page": 38,
+        "section": "9.3",
+        "label": "Theorems 9.5 and 9.6, Example 1"
+      },
+      "breaks": [
+        "longer-chord-farther"
+      ],
+      "config": {
+        "text": "c9m9.c9m9-u3-read-4.text"
+      },
+      "followUps": [
+        {
+          "question": "c9m9.ask.c9m9-u3-read-4.unequal.q",
+          "answer": "c9m9.ask.c9m9-u3-read-4.unequal.a"
+        }
+      ]
+    },
+    {
+      "id": "c9m9-u3-calc-5",
+      "type": "calculate",
+      "section": "s.u3",
+      "title": "c9m9.a.c9m9-u3-calc-5.title",
+      "blurb": "c9m9.a.c9m9-u3-calc-5.blurb",
+      "minutes": 12,
+      "sourceRef": {
+        "page": 39,
+        "section": "9.3",
+        "label": "Theorems 9.5 and 9.6"
+      },
+      "breaks": [
+        "longer-chord-farther"
+      ],
+      "config": {
+        "items": [
+          {
+            "prompt": "c9m9.c9m9-u3-calc-5.c0.prompt",
+            "given": [
+              "c9m9.c9m9-u3-calc-5.c0.g0",
+              "c9m9.c9m9-u3-calc-5.c0.g1"
+            ],
+            "steps": [
+              "c9m9.c9m9-u3-calc-5.c0.s0",
+              "c9m9.c9m9-u3-calc-5.c0.s1"
+            ],
+            "answer": 4,
+            "unit": "cm",
+            "tolerance": 0.01,
+            "trap": "c9m9.c9m9-u3-calc-5.c0.trap"
+          },
+          {
+            "prompt": "c9m9.c9m9-u3-calc-5.c1.prompt",
+            "given": [
+              "c9m9.c9m9-u3-calc-5.c1.g0",
+              "c9m9.c9m9-u3-calc-5.c1.g1"
+            ],
+            "steps": [
+              "c9m9.c9m9-u3-calc-5.c1.s0",
+              "c9m9.c9m9-u3-calc-5.c1.s1",
+              "c9m9.c9m9-u3-calc-5.c1.s2"
+            ],
+            "answer": 48,
+            "unit": "cm",
+            "tolerance": 0.01,
+            "trap": "c9m9.c9m9-u3-calc-5.c1.trap"
+          },
+          {
+            "prompt": "c9m9.c9m9-u3-calc-5.c2.prompt",
+            "given": [
+              "c9m9.c9m9-u3-calc-5.c2.g0",
+              "c9m9.c9m9-u3-calc-5.c2.g1",
+              "c9m9.c9m9-u3-calc-5.c2.g2"
+            ],
+            "steps": [
+              "c9m9.c9m9-u3-calc-5.c2.s0",
+              "c9m9.c9m9-u3-calc-5.c2.s1",
+              "c9m9.c9m9-u3-calc-5.c2.s2"
+            ],
+            "answer": 2,
+            "unit": "cm",
+            "tolerance": 0.01,
+            "trap": "c9m9.c9m9-u3-calc-5.c2.trap"
+          },
+          {
+            "prompt": "c9m9.c9m9-u3-calc-5.c3.prompt",
+            "given": [
+              "c9m9.c9m9-u3-calc-5.c3.g0",
+              "c9m9.c9m9-u3-calc-5.c3.g1"
+            ],
+            "steps": [
+              "c9m9.c9m9-u3-calc-5.c3.s0",
+              "c9m9.c9m9-u3-calc-5.c3.s1",
+              "c9m9.c9m9-u3-calc-5.c3.s2",
+              "c9m9.c9m9-u3-calc-5.c3.s3"
+            ],
+            "answer": 19.2,
+            "unit": "m",
+            "tolerance": 0.05,
+            "trap": "c9m9.c9m9-u3-calc-5.c3.trap"
+          }
+        ]
+      }
+    },
+    {
+      "id": "c9m9-u3-quiz-6",
+      "type": "quiz",
+      "section": "s.u3",
+      "title": "c9m9.a.c9m9-u3-quiz-6.title",
+      "minutes": 6,
+      "sourceRef": {
+        "page": 39,
+        "section": "9.3"
+      },
+      "breaks": [
+        "longer-chord-farther",
+        "distance-along-any-segment"
+      ],
+      "config": {
+        "questions": [
+          {
+            "prompt": "c9m9.c9m9-u3-quiz-6.q0.prompt",
+            "options": [
+              {
+                "text": "c9m9.c9m9-u3-quiz-6.q0.o0",
+                "correct": true,
+                "feedback": "c9m9.c9m9-u3-quiz-6.q0.f0"
+              },
+              {
+                "text": "c9m9.c9m9-u3-quiz-6.q0.o1",
+                "correct": false,
+                "feedback": "c9m9.c9m9-u3-quiz-6.q0.f1",
+                "misconception": "longer-chord-farther"
+              },
+              {
+                "text": "c9m9.c9m9-u3-quiz-6.q0.o2",
+                "correct": false,
+                "feedback": "c9m9.c9m9-u3-quiz-6.q0.f2",
+                "misconception": "equal-chords-any-circles"
+              }
+            ],
+            "askWhy": true,
+            "why": "c9m9.c9m9-u3-quiz-6.q0.why",
+            "group": "c9m9.part.choose"
+          },
+          {
+            "prompt": "c9m9.c9m9-u3-quiz-6.q1.prompt",
+            "options": [
+              {
+                "text": "c9m9.c9m9-u3-quiz-6.q1.o0",
+                "correct": true,
+                "feedback": "c9m9.c9m9-u3-quiz-6.q1.f0"
+              },
+              {
+                "text": "c9m9.c9m9-u3-quiz-6.q1.o1",
+                "correct": false,
+                "feedback": "c9m9.c9m9-u3-quiz-6.q1.f1",
+                "misconception": "distance-along-any-segment"
+              },
+              {
+                "text": "c9m9.c9m9-u3-quiz-6.q1.o2",
+                "correct": false,
+                "feedback": "c9m9.c9m9-u3-quiz-6.q1.f2",
+                "misconception": "distance-along-any-segment"
+              }
+            ],
+            "group": "c9m9.part.choose"
+          },
+          {
+            "prompt": "c9m9.c9m9-u3-quiz-6.q2.prompt",
+            "options": [
+              {
+                "text": "c9m9.c9m9-u3-quiz-6.q2.o0",
+                "correct": true,
+                "feedback": "c9m9.c9m9-u3-quiz-6.q2.f0"
+              },
+              {
+                "text": "c9m9.c9m9-u3-quiz-6.q2.o1",
+                "correct": false,
+                "feedback": "c9m9.c9m9-u3-quiz-6.q2.f1",
+                "misconception": "distance-along-any-segment"
+              },
+              {
+                "text": "c9m9.c9m9-u3-quiz-6.q2.o2",
+                "correct": false,
+                "feedback": "c9m9.c9m9-u3-quiz-6.q2.f2",
+                "misconception": "longer-chord-farther"
+              }
+            ],
+            "group": "c9m9.part.choose"
+          },
+          {
+            "prompt": "c9m9.c9m9-u3-quiz-6.q3.prompt",
+            "answer": "c9m9.c9m9-u3-quiz-6.q3.answer",
+            "why": "c9m9.c9m9-u3-quiz-6.q3.why",
+            "group": "c9m9.part.recall"
+          }
+        ],
+        "shuffleOptions": true,
+        "shuffleQuestions": true,
+        "pick": null
+      }
+    },
+    {
+      "id": "c9m9-u4-read-1",
+      "type": "explainer",
+      "section": "s.u4",
+      "title": "c9m9.a.c9m9-u4-read-1.title",
+      "minutes": 5,
+      "sourceRef": {
+        "page": 40,
+        "section": "9.4",
+        "label": "Fig. 9.13 and Fig. 9.14"
+      },
+      "breaks": [
+        "equal-chords-any-circles"
+      ],
+      "config": {
+        "text": "c9m9.c9m9-u4-read-1.text"
+      },
+      "followUps": [
+        {
+          "question": "c9m9.ask.c9m9-u4-read-1.same-length.q",
+          "answer": "c9m9.ask.c9m9-u4-read-1.same-length.a"
+        }
+      ]
+    },
+    {
+      "id": "c9m9-u4-lab-2",
+      "type": "geometryLab",
+      "section": "s.u4",
+      "title": "c9m9.a.c9m9-u4-lab-2.title",
+      "blurb": "c9m9.a.c9m9-u4-lab-2.blurb",
+      "minutes": 10,
+      "sourceRef": {
+        "page": 41,
+        "section": "9.4",
+        "label": "Theorem 9.7"
+      },
+      "breaks": [
+        "centre-angle-equals-circumference",
+        "circumference-is-double"
+      ],
+      "wrap": {
+        "predict": {
+          "prompt": "c9m9.c9m9-u4-lab-2.predict.prompt",
+          "options": [
+            "c9m9.c9m9-u4-lab-2.predict.o0",
+            "c9m9.c9m9-u4-lab-2.predict.o1",
+            "c9m9.c9m9-u4-lab-2.predict.o2",
+            "c9m9.c9m9-u4-lab-2.predict.o3"
+          ],
+          "correct": 1
+        },
+        "observe": "c9m9.c9m9-u4-lab-2.observe",
+        "explain": "c9m9.c9m9-u4-lab-2.explain"
+      },
+      "config": {
+        "figure": "arcAngle",
+        "shapesToTry": 3,
+        "tasks": [
+          "c9m9.c9m9-u4-lab-2.t1",
+          "c9m9.c9m9-u4-lab-2.t2",
+          "c9m9.c9m9-u4-lab-2.t3"
+        ],
+        "closing": "c9m9.c9m9-u4-lab-2.closing"
+      },
+      "followUps": [
+        {
+          "question": "c9m9.ask.c9m9-u4-lab-2.other-side.q",
+          "answer": "c9m9.ask.c9m9-u4-lab-2.other-side.a"
+        }
+      ]
+    },
+    {
+      "id": "c9m9-u4-read-3",
+      "type": "explainer",
+      "section": "s.u4",
+      "title": "c9m9.a.c9m9-u4-read-3.title",
+      "minutes": 7,
+      "sourceRef": {
+        "page": 41,
+        "section": "9.4",
+        "label": "Theorem 9.7"
+      },
+      "breaks": [
+        "centre-angle-equals-circumference",
+        "circumference-is-double"
+      ],
+      "config": {
+        "text": "c9m9.c9m9-u4-read-3.text"
+      },
+      "followUps": [
+        {
+          "question": "c9m9.ask.c9m9-u4-read-3.why-extend.q",
+          "answer": "c9m9.ask.c9m9-u4-read-3.why-extend.a"
+        }
+      ]
+    },
+    {
+      "id": "c9m9-u4-calc-4",
+      "type": "calculate",
+      "section": "s.u4",
+      "title": "c9m9.a.c9m9-u4-calc-4.title",
+      "blurb": "c9m9.a.c9m9-u4-calc-4.blurb",
+      "minutes": 12,
+      "sourceRef": {
+        "page": 42,
+        "section": "9.4",
+        "label": "Theorem 9.7"
+      },
+      "breaks": [
+        "circumference-is-double",
+        "opposite-segment-also-equal"
+      ],
+      "config": {
+        "items": [
+          {
+            "prompt": "c9m9.c9m9-u4-calc-4.c0.prompt",
+            "given": [
+              "c9m9.c9m9-u4-calc-4.c0.g0"
+            ],
+            "steps": [
+              "c9m9.c9m9-u4-calc-4.c0.s0",
+              "c9m9.c9m9-u4-calc-4.c0.s1"
+            ],
+            "answer": 65,
+            "unit": "°",
+            "tolerance": 0.01,
+            "trap": "c9m9.c9m9-u4-calc-4.c0.trap"
+          },
+          {
+            "prompt": "c9m9.c9m9-u4-calc-4.c1.prompt",
+            "given": [
+              "c9m9.c9m9-u4-calc-4.c1.g0"
+            ],
+            "steps": [
+              "c9m9.c9m9-u4-calc-4.c1.s0",
+              "c9m9.c9m9-u4-calc-4.c1.s1"
+            ],
+            "answer": 76,
+            "unit": "°",
+            "tolerance": 0.01,
+            "trap": "c9m9.c9m9-u4-calc-4.c1.trap"
+          },
+          {
+            "prompt": "c9m9.c9m9-u4-calc-4.c2.prompt",
+            "given": [
+              "c9m9.c9m9-u4-calc-4.c2.g0",
+              "c9m9.c9m9-u4-calc-4.c2.g1"
+            ],
+            "steps": [
+              "c9m9.c9m9-u4-calc-4.c2.s0",
+              "c9m9.c9m9-u4-calc-4.c2.s1",
+              "c9m9.c9m9-u4-calc-4.c2.s2"
+            ],
+            "answer": 60,
+            "unit": "°",
+            "tolerance": 0.01,
+            "trap": "c9m9.c9m9-u4-calc-4.c2.trap"
+          },
+          {
+            "prompt": "c9m9.c9m9-u4-calc-4.c3.prompt",
+            "given": [
+              "c9m9.c9m9-u4-calc-4.c3.g0",
+              "c9m9.c9m9-u4-calc-4.c3.g1"
+            ],
+            "steps": [
+              "c9m9.c9m9-u4-calc-4.c3.s0",
+              "c9m9.c9m9-u4-calc-4.c3.s1",
+              "c9m9.c9m9-u4-calc-4.c3.s2"
+            ],
+            "answer": 35,
+            "unit": "°",
+            "tolerance": 0.01,
+            "trap": "c9m9.c9m9-u4-calc-4.c3.trap"
+          },
+          {
+            "prompt": "c9m9.c9m9-u4-calc-4.c4.prompt",
+            "given": [
+              "c9m9.c9m9-u4-calc-4.c4.g0",
+              "c9m9.c9m9-u4-calc-4.c4.g1"
+            ],
+            "steps": [
+              "c9m9.c9m9-u4-calc-4.c4.s0",
+              "c9m9.c9m9-u4-calc-4.c4.s1"
+            ],
+            "answer": 135,
+            "unit": "°",
+            "tolerance": 0.01,
+            "trap": "c9m9.c9m9-u4-calc-4.c4.trap"
+          }
+        ]
+      }
+    },
+    {
+      "id": "c9m9-u4-quiz-5",
+      "type": "quiz",
+      "section": "s.u4",
+      "title": "c9m9.a.c9m9-u4-quiz-5.title",
+      "minutes": 6,
+      "sourceRef": {
+        "page": 42,
+        "section": "9.4"
+      },
+      "breaks": [
+        "centre-angle-equals-circumference",
+        "circumference-is-double",
+        "opposite-segment-also-equal"
+      ],
+      "config": {
+        "questions": [
+          {
+            "prompt": "c9m9.c9m9-u4-quiz-5.q0.prompt",
+            "options": [
+              {
+                "text": "c9m9.c9m9-u4-quiz-5.q0.o0",
+                "correct": true,
+                "feedback": "c9m9.c9m9-u4-quiz-5.q0.f0"
+              },
+              {
+                "text": "c9m9.c9m9-u4-quiz-5.q0.o1",
+                "correct": false,
+                "feedback": "c9m9.c9m9-u4-quiz-5.q0.f1",
+                "misconception": "centre-angle-equals-circumference"
+              },
+              {
+                "text": "c9m9.c9m9-u4-quiz-5.q0.o2",
+                "correct": false,
+                "feedback": "c9m9.c9m9-u4-quiz-5.q0.f2",
+                "misconception": "circumference-is-double"
+              }
+            ],
+            "askWhy": true,
+            "why": "c9m9.c9m9-u4-quiz-5.q0.why",
+            "group": "c9m9.part.choose"
+          },
+          {
+            "prompt": "c9m9.c9m9-u4-quiz-5.q1.prompt",
+            "options": [
+              {
+                "text": "c9m9.c9m9-u4-quiz-5.q1.o0",
+                "correct": true,
+                "feedback": "c9m9.c9m9-u4-quiz-5.q1.f0"
+              },
+              {
+                "text": "c9m9.c9m9-u4-quiz-5.q1.o1",
+                "correct": false,
+                "feedback": "c9m9.c9m9-u4-quiz-5.q1.f1",
+                "misconception": "opposite-segment-also-equal"
+              },
+              {
+                "text": "c9m9.c9m9-u4-quiz-5.q1.o2",
+                "correct": false,
+                "feedback": "c9m9.c9m9-u4-quiz-5.q1.f2",
+                "misconception": "circumference-is-double"
+              }
+            ],
+            "group": "c9m9.part.choose"
+          },
+          {
+            "prompt": "c9m9.c9m9-u4-quiz-5.q2.prompt",
+            "options": [
+              {
+                "text": "c9m9.c9m9-u4-quiz-5.q2.o0",
+                "correct": true,
+                "feedback": "c9m9.c9m9-u4-quiz-5.q2.f0"
+              },
+              {
+                "text": "c9m9.c9m9-u4-quiz-5.q2.o1",
+                "correct": false,
+                "feedback": "c9m9.c9m9-u4-quiz-5.q2.f1",
+                "misconception": "opposite-segment-also-equal"
+              },
+              {
+                "text": "c9m9.c9m9-u4-quiz-5.q2.o2",
+                "correct": false,
+                "feedback": "c9m9.c9m9-u4-quiz-5.q2.f2",
+                "misconception": "circumference-is-double"
+              }
+            ],
+            "group": "c9m9.part.choose"
+          },
+          {
+            "prompt": "c9m9.c9m9-u4-quiz-5.q3.prompt",
+            "answer": "c9m9.c9m9-u4-quiz-5.q3.answer",
+            "why": "c9m9.c9m9-u4-quiz-5.q3.why",
+            "group": "c9m9.part.recall"
+          }
+        ],
+        "shuffleOptions": true,
+        "shuffleQuestions": true,
+        "pick": null
+      }
+    },
+    {
+      "id": "c9m9-u5-lab-1",
+      "type": "geometryLab",
+      "section": "s.u5",
+      "title": "c9m9.a.c9m9-u5-lab-1.title",
+      "blurb": "c9m9.a.c9m9-u5-lab-1.blurb",
+      "minutes": 10,
+      "sourceRef": {
+        "page": 42,
+        "section": "9.4",
+        "label": "Theorem 9.8"
+      },
+      "breaks": [
+        "right-angle-only-at-top",
+        "opposite-segment-also-equal"
+      ],
+      "wrap": {
+        "predict": {
+          "prompt": "c9m9.c9m9-u5-lab-1.predict.prompt",
+          "options": [
+            "c9m9.c9m9-u5-lab-1.predict.o0",
+            "c9m9.c9m9-u5-lab-1.predict.o1",
+            "c9m9.c9m9-u5-lab-1.predict.o2"
+          ],
+          "correct": 2
+        },
+        "observe": "c9m9.c9m9-u5-lab-1.observe",
+        "explain": "c9m9.c9m9-u5-lab-1.explain"
+      },
+      "config": {
+        "figure": "arcAngle",
+        "options": [
+          "sameSegment"
+        ],
+        "shapesToTry": 3,
+        "tasks": [
+          "c9m9.c9m9-u5-lab-1.t1",
+          "c9m9.c9m9-u5-lab-1.t2",
+          "c9m9.c9m9-u5-lab-1.t3"
+        ],
+        "closing": "c9m9.c9m9-u5-lab-1.closing"
+      },
+      "followUps": [
+        {
+          "question": "c9m9.ask.c9m9-u5-lab-1.cross-over.q",
+          "answer": "c9m9.ask.c9m9-u5-lab-1.cross-over.a"
+        }
+      ]
+    },
+    {
+      "id": "c9m9-u5-read-2",
+      "type": "explainer",
+      "section": "s.u5",
+      "title": "c9m9.a.c9m9-u5-read-2.title",
+      "minutes": 7,
+      "sourceRef": {
+        "page": 42,
+        "section": "9.4",
+        "label": "Theorems 9.8 and 9.9"
+      },
+      "breaks": [
+        "opposite-segment-also-equal",
+        "right-angle-only-at-top"
+      ],
+      "config": {
+        "text": "c9m9.c9m9-u5-read-2.text"
+      },
+      "followUps": [
+        {
+          "question": "c9m9.ask.c9m9-u5-read-2.find-centre.q",
+          "answer": "c9m9.ask.c9m9-u5-read-2.find-centre.a"
+        }
+      ]
+    },
+    {
+      "id": "c9m9-u5-calc-3",
+      "type": "calculate",
+      "section": "s.u5",
+      "title": "c9m9.a.c9m9-u5-calc-3.title",
+      "blurb": "c9m9.a.c9m9-u5-calc-3.blurb",
+      "minutes": 12,
+      "sourceRef": {
+        "page": 42,
+        "section": "9.4",
+        "label": "Theorem 9.8"
+      },
+      "breaks": [
+        "right-angle-only-at-top"
+      ],
+      "config": {
+        "items": [
+          {
+            "prompt": "c9m9.c9m9-u5-calc-3.c0.prompt",
+            "given": [
+              "c9m9.c9m9-u5-calc-3.c0.g0",
+              "c9m9.c9m9-u5-calc-3.c0.g1"
+            ],
+            "steps": [
+              "c9m9.c9m9-u5-calc-3.c0.s0",
+              "c9m9.c9m9-u5-calc-3.c0.s1",
+              "c9m9.c9m9-u5-calc-3.c0.s2"
+            ],
+            "answer": 30,
+            "unit": "°",
+            "tolerance": 0.01,
+            "trap": "c9m9.c9m9-u5-calc-3.c0.trap"
+          },
+          {
+            "prompt": "c9m9.c9m9-u5-calc-3.c1.prompt",
+            "given": [
+              "c9m9.c9m9-u5-calc-3.c1.g0",
+              "c9m9.c9m9-u5-calc-3.c1.g1"
+            ],
+            "steps": [
+              "c9m9.c9m9-u5-calc-3.c1.s0",
+              "c9m9.c9m9-u5-calc-3.c1.s1"
+            ],
+            "answer": 55,
+            "unit": "°",
+            "tolerance": 0.01,
+            "trap": "c9m9.c9m9-u5-calc-3.c1.trap"
+          },
+          {
+            "prompt": "c9m9.c9m9-u5-calc-3.c2.prompt",
+            "given": [
+              "c9m9.c9m9-u5-calc-3.c2.g0",
+              "c9m9.c9m9-u5-calc-3.c2.g1"
+            ],
+            "steps": [
+              "c9m9.c9m9-u5-calc-3.c2.s0",
+              "c9m9.c9m9-u5-calc-3.c2.s1",
+              "c9m9.c9m9-u5-calc-3.c2.s2"
+            ],
+            "answer": 5,
+            "unit": "cm",
+            "tolerance": 0.01,
+            "trap": "c9m9.c9m9-u5-calc-3.c2.trap"
+          },
+          {
+            "prompt": "c9m9.c9m9-u5-calc-3.c3.prompt",
+            "given": [
+              "c9m9.c9m9-u5-calc-3.c3.g0",
+              "c9m9.c9m9-u5-calc-3.c3.g1"
+            ],
+            "steps": [
+              "c9m9.c9m9-u5-calc-3.c3.s0",
+              "c9m9.c9m9-u5-calc-3.c3.s1",
+              "c9m9.c9m9-u5-calc-3.c3.s2"
+            ],
+            "answer": 75,
+            "unit": "°",
+            "tolerance": 0.01,
+            "trap": "c9m9.c9m9-u5-calc-3.c3.trap"
+          }
+        ]
+      }
+    },
+    {
+      "id": "c9m9-u5-quiz-4",
+      "type": "quiz",
+      "section": "s.u5",
+      "title": "c9m9.a.c9m9-u5-quiz-4.title",
+      "minutes": 6,
+      "sourceRef": {
+        "page": 42,
+        "section": "9.4"
+      },
+      "breaks": [
+        "right-angle-only-at-top",
+        "opposite-segment-also-equal"
+      ],
+      "config": {
+        "questions": [
+          {
+            "prompt": "c9m9.c9m9-u5-quiz-4.q0.prompt",
+            "options": [
+              {
+                "text": "c9m9.c9m9-u5-quiz-4.q0.o0",
+                "correct": true,
+                "feedback": "c9m9.c9m9-u5-quiz-4.q0.f0"
+              },
+              {
+                "text": "c9m9.c9m9-u5-quiz-4.q0.o1",
+                "correct": false,
+                "feedback": "c9m9.c9m9-u5-quiz-4.q0.f1",
+                "misconception": "right-angle-only-at-top"
+              },
+              {
+                "text": "c9m9.c9m9-u5-quiz-4.q0.o2",
+                "correct": false,
+                "feedback": "c9m9.c9m9-u5-quiz-4.q0.f2",
+                "misconception": "right-angle-only-at-top"
+              }
+            ],
+            "askWhy": true,
+            "why": "c9m9.c9m9-u5-quiz-4.q0.why",
+            "group": "c9m9.part.choose"
+          },
+          {
+            "prompt": "c9m9.c9m9-u5-quiz-4.q1.prompt",
+            "options": [
+              {
+                "text": "c9m9.c9m9-u5-quiz-4.q1.o0",
+                "correct": true,
+                "feedback": "c9m9.c9m9-u5-quiz-4.q1.f0"
+              },
+              {
+                "text": "c9m9.c9m9-u5-quiz-4.q1.o1",
+                "correct": false,
+                "feedback": "c9m9.c9m9-u5-quiz-4.q1.f1",
+                "misconception": "opposite-segment-also-equal"
+              },
+              {
+                "text": "c9m9.c9m9-u5-quiz-4.q1.o2",
+                "correct": false,
+                "feedback": "c9m9.c9m9-u5-quiz-4.q1.f2",
+                "misconception": "circumference-is-double"
+              }
+            ],
+            "group": "c9m9.part.choose"
+          },
+          {
+            "prompt": "c9m9.c9m9-u5-quiz-4.q2.prompt",
+            "options": [
+              {
+                "text": "c9m9.c9m9-u5-quiz-4.q2.o0",
+                "correct": true,
+                "feedback": "c9m9.c9m9-u5-quiz-4.q2.f0"
+              },
+              {
+                "text": "c9m9.c9m9-u5-quiz-4.q2.o1",
+                "correct": false,
+                "feedback": "c9m9.c9m9-u5-quiz-4.q2.f1",
+                "misconception": "right-angle-only-at-top"
+              },
+              {
+                "text": "c9m9.c9m9-u5-quiz-4.q2.o2",
+                "correct": false,
+                "feedback": "c9m9.c9m9-u5-quiz-4.q2.f2",
+                "misconception": "every-quadrilateral-cyclic"
+              }
+            ],
+            "group": "c9m9.part.choose"
+          },
+          {
+            "prompt": "c9m9.c9m9-u5-quiz-4.q3.prompt",
+            "answer": "c9m9.c9m9-u5-quiz-4.q3.answer",
+            "why": "c9m9.c9m9-u5-quiz-4.q3.why",
+            "group": "c9m9.part.recall"
+          },
+          {
+            "prompt": "c9m9.c9m9-u5-quiz-4.q4.prompt",
+            "answer": "c9m9.c9m9-u5-quiz-4.q4.answer",
+            "why": "c9m9.c9m9-u5-quiz-4.q4.why",
+            "group": "c9m9.part.recall"
+          }
+        ],
+        "shuffleOptions": true,
+        "shuffleQuestions": true,
+        "pick": null
+      }
+    },
+    {
+      "id": "c9m9-u6-do-1",
+      "type": "experiment",
+      "section": "s.u6",
+      "title": "c9m9.a.c9m9-u6-do-1.title",
+      "blurb": "c9m9.a.c9m9-u6-do-1.blurb",
+      "minutes": 15,
+      "sourceRef": {
+        "page": 43,
+        "section": "9.5",
+        "label": "Fig. 9.18"
+      },
+      "breaks": [
+        "adjacent-angles-cyclic",
+        "every-quadrilateral-cyclic"
+      ],
+      "wrap": {
+        "predict": {
+          "prompt": "c9m9.c9m9-u6-do-1.predict.prompt",
+          "options": [
+            "c9m9.c9m9-u6-do-1.predict.o0",
+            "c9m9.c9m9-u6-do-1.predict.o1",
+            "c9m9.c9m9-u6-do-1.predict.o2",
+            "c9m9.c9m9-u6-do-1.predict.o3"
+          ],
+          "correct": 1
+        },
+        "observe": "c9m9.c9m9-u6-do-1.observe",
+        "explain": "c9m9.c9m9-u6-do-1.explain"
+      },
+      "config": {
+        "equipment": [
+          "plain paper",
+          "a compass",
+          "a protractor",
+          "a ruler and a pencil"
+        ],
+        "steps": "c9m9.c9m9-u6-do-1.steps",
+        "watchFor": "c9m9.c9m9-u6-do-1.watch",
+        "supervision": false,
+        "printable": true
+      }
+    },
+    {
+      "id": "c9m9-u6-lab-2",
+      "type": "geometryLab",
+      "section": "s.u6",
+      "title": "c9m9.a.c9m9-u6-lab-2.title",
+      "blurb": "c9m9.a.c9m9-u6-lab-2.blurb",
+      "minutes": 8,
+      "sourceRef": {
+        "page": 44,
+        "section": "9.5",
+        "label": "Theorem 9.10"
+      },
+      "breaks": [
+        "adjacent-angles-cyclic"
+      ],
+      "config": {
+        "figure": "cyclicQuad",
+        "shapesToTry": 3,
+        "tasks": [
+          "c9m9.c9m9-u6-lab-2.t1",
+          "c9m9.c9m9-u6-lab-2.t2",
+          "c9m9.c9m9-u6-lab-2.t3"
+        ],
+        "closing": "c9m9.c9m9-u6-lab-2.closing"
+      },
+      "followUps": [
+        {
+          "question": "c9m9.ask.c9m9-u6-lab-2.off-circle.q",
+          "answer": "c9m9.ask.c9m9-u6-lab-2.off-circle.a"
+        }
+      ]
+    },
+    {
+      "id": "c9m9-u6-read-3",
+      "type": "explainer",
+      "section": "s.u6",
+      "title": "c9m9.a.c9m9-u6-read-3.title",
+      "minutes": 7,
+      "sourceRef": {
+        "page": 44,
+        "section": "9.5",
+        "label": "Theorems 9.10 and 9.11, Examples 2 and 3"
+      },
+      "breaks": [
+        "adjacent-angles-cyclic",
+        "every-quadrilateral-cyclic"
+      ],
+      "config": {
+        "text": "c9m9.c9m9-u6-read-3.text"
+      },
+      "followUps": [
+        {
+          "question": "c9m9.ask.c9m9-u6-read-3.rectangle.q",
+          "answer": "c9m9.ask.c9m9-u6-read-3.rectangle.a"
+        }
+      ]
+    },
+    {
+      "id": "c9m9-u6-read-4",
+      "type": "explainer",
+      "section": "s.u6",
+      "title": "c9m9.a.c9m9-u6-read-4.title",
+      "minutes": 6,
+      "sourceRef": {
+        "page": 45,
+        "section": "9.5",
+        "label": "Examples 4 and 5"
+      },
+      "breaks": [
+        "every-quadrilateral-cyclic"
+      ],
+      "config": {
+        "text": "c9m9.c9m9-u6-read-4.text"
+      },
+      "followUps": [
+        {
+          "question": "c9m9.ask.c9m9-u6-read-4.one-pair.q",
+          "answer": "c9m9.ask.c9m9-u6-read-4.one-pair.a"
+        }
+      ]
+    },
+    {
+      "id": "c9m9-u6-calc-5",
+      "type": "calculate",
+      "section": "s.u6",
+      "title": "c9m9.a.c9m9-u6-calc-5.title",
+      "blurb": "c9m9.a.c9m9-u6-calc-5.blurb",
+      "minutes": 12,
+      "sourceRef": {
+        "page": 44,
+        "section": "9.5",
+        "label": "Examples 2 and 3"
+      },
+      "breaks": [
+        "adjacent-angles-cyclic"
+      ],
+      "config": {
+        "items": [
+          {
+            "prompt": "c9m9.c9m9-u6-calc-5.c0.prompt",
+            "given": [
+              "c9m9.c9m9-u6-calc-5.c0.g0"
+            ],
+            "steps": [
+              "c9m9.c9m9-u6-calc-5.c0.s0",
+              "c9m9.c9m9-u6-calc-5.c0.s1"
+            ],
+            "answer": 105,
+            "unit": "°",
+            "tolerance": 0.01,
+            "trap": "c9m9.c9m9-u6-calc-5.c0.trap"
+          },
+          {
+            "prompt": "c9m9.c9m9-u6-calc-5.c1.prompt",
+            "given": [
+              "c9m9.c9m9-u6-calc-5.c1.g0",
+              "c9m9.c9m9-u6-calc-5.c1.g1"
+            ],
+            "steps": [
+              "c9m9.c9m9-u6-calc-5.c1.s0",
+              "c9m9.c9m9-u6-calc-5.c1.s1",
+              "c9m9.c9m9-u6-calc-5.c1.s2"
+            ],
+            "answer": 75,
+            "unit": "°",
+            "tolerance": 0.01,
+            "trap": "c9m9.c9m9-u6-calc-5.c1.trap"
+          },
+          {
+            "prompt": "c9m9.c9m9-u6-calc-5.c2.prompt",
+            "given": [
+              "c9m9.c9m9-u6-calc-5.c2.g0",
+              "c9m9.c9m9-u6-calc-5.c2.g1"
+            ],
+            "steps": [
+              "c9m9.c9m9-u6-calc-5.c2.s0",
+              "c9m9.c9m9-u6-calc-5.c2.s1",
+              "c9m9.c9m9-u6-calc-5.c2.s2"
+            ],
+            "answer": 120,
+            "unit": "°",
+            "tolerance": 0.01,
+            "trap": "c9m9.c9m9-u6-calc-5.c2.trap"
+          },
+          {
+            "prompt": "c9m9.c9m9-u6-calc-5.c3.prompt",
+            "given": [
+              "c9m9.c9m9-u6-calc-5.c3.g0",
+              "c9m9.c9m9-u6-calc-5.c3.g1"
+            ],
+            "steps": [
+              "c9m9.c9m9-u6-calc-5.c3.s0",
+              "c9m9.c9m9-u6-calc-5.c3.s1",
+              "c9m9.c9m9-u6-calc-5.c3.s2"
+            ],
+            "answer": 110,
+            "unit": "°",
+            "tolerance": 0.01,
+            "trap": "c9m9.c9m9-u6-calc-5.c3.trap"
+          },
+          {
+            "prompt": "c9m9.c9m9-u6-calc-5.c4.prompt",
+            "given": [
+              "c9m9.c9m9-u6-calc-5.c4.g0",
+              "c9m9.c9m9-u6-calc-5.c4.g1"
+            ],
+            "steps": [
+              "c9m9.c9m9-u6-calc-5.c4.s0",
+              "c9m9.c9m9-u6-calc-5.c4.s1"
+            ],
+            "answer": 80,
+            "unit": "°",
+            "tolerance": 0.01,
+            "trap": "c9m9.c9m9-u6-calc-5.c4.trap"
+          }
+        ]
+      }
+    },
+    {
+      "id": "c9m9-u6-sort-6",
+      "type": "sortBins",
+      "section": "s.u6",
+      "title": "c9m9.a.c9m9-u6-sort-6.title",
+      "blurb": "c9m9.a.c9m9-u6-sort-6.blurb",
+      "minutes": 8,
+      "sourceRef": {
+        "page": 44,
+        "section": "9.5",
+        "label": "Theorem 9.11"
+      },
+      "breaks": [
+        "every-quadrilateral-cyclic",
+        "adjacent-angles-cyclic"
+      ],
+      "config": {
+        "bins": [
+          "c9m9.c9m9-u6-sort-6.bin.0",
+          "c9m9.c9m9-u6-sort-6.bin.1"
+        ],
+        "items": [
+          {
+            "label": "c9m9.c9m9-u6-sort-6.i0.label",
+            "bin": "c9m9.c9m9-u6-sort-6.bin.0",
+            "why": "c9m9.c9m9-u6-sort-6.i0.why"
+          },
+          {
+            "label": "c9m9.c9m9-u6-sort-6.i1.label",
+            "bin": "c9m9.c9m9-u6-sort-6.bin.0",
+            "why": "c9m9.c9m9-u6-sort-6.i1.why"
+          },
+          {
+            "label": "c9m9.c9m9-u6-sort-6.i2.label",
+            "bin": "c9m9.c9m9-u6-sort-6.bin.0",
+            "why": "c9m9.c9m9-u6-sort-6.i2.why",
+            "tricky": true
+          },
+          {
+            "label": "c9m9.c9m9-u6-sort-6.i3.label",
+            "bin": "c9m9.c9m9-u6-sort-6.bin.0",
+            "why": "c9m9.c9m9-u6-sort-6.i3.why",
+            "tricky": true
+          },
+          {
+            "label": "c9m9.c9m9-u6-sort-6.i4.label",
+            "bin": "c9m9.c9m9-u6-sort-6.bin.0",
+            "why": "c9m9.c9m9-u6-sort-6.i4.why"
+          },
+          {
+            "label": "c9m9.c9m9-u6-sort-6.i5.label",
+            "bin": "c9m9.c9m9-u6-sort-6.bin.0",
+            "why": "c9m9.c9m9-u6-sort-6.i5.why",
+            "tricky": true
+          },
+          {
+            "label": "c9m9.c9m9-u6-sort-6.i6.label",
+            "bin": "c9m9.c9m9-u6-sort-6.bin.1",
+            "why": "c9m9.c9m9-u6-sort-6.i6.why",
+            "tricky": true
+          },
+          {
+            "label": "c9m9.c9m9-u6-sort-6.i7.label",
+            "bin": "c9m9.c9m9-u6-sort-6.bin.1",
+            "why": "c9m9.c9m9-u6-sort-6.i7.why"
+          },
+          {
+            "label": "c9m9.c9m9-u6-sort-6.i8.label",
+            "bin": "c9m9.c9m9-u6-sort-6.bin.1",
+            "why": "c9m9.c9m9-u6-sort-6.i8.why",
+            "tricky": true
+          },
+          {
+            "label": "c9m9.c9m9-u6-sort-6.i9.label",
+            "bin": "c9m9.c9m9-u6-sort-6.bin.1",
+            "why": "c9m9.c9m9-u6-sort-6.i9.why"
+          },
+          {
+            "label": "c9m9.c9m9-u6-sort-6.i10.label",
+            "bin": "c9m9.c9m9-u6-sort-6.bin.1",
+            "why": "c9m9.c9m9-u6-sort-6.i10.why"
+          },
+          {
+            "label": "c9m9.c9m9-u6-sort-6.i11.label",
+            "bin": "c9m9.c9m9-u6-sort-6.bin.1",
+            "why": "c9m9.c9m9-u6-sort-6.i11.why"
+          }
+        ]
+      }
+    },
+    {
+      "id": "c9m9-u6-quiz-7",
+      "type": "quiz",
+      "section": "s.u6",
+      "title": "c9m9.a.c9m9-u6-quiz-7.title",
+      "minutes": 6,
+      "sourceRef": {
+        "page": 44,
+        "section": "9.5"
+      },
+      "breaks": [
+        "adjacent-angles-cyclic",
+        "every-quadrilateral-cyclic"
+      ],
+      "config": {
+        "questions": [
+          {
+            "prompt": "c9m9.c9m9-u6-quiz-7.q0.prompt",
+            "options": [
+              {
+                "text": "c9m9.c9m9-u6-quiz-7.q0.o0",
+                "correct": true,
+                "feedback": "c9m9.c9m9-u6-quiz-7.q0.f0"
+              },
+              {
+                "text": "c9m9.c9m9-u6-quiz-7.q0.o1",
+                "correct": false,
+                "feedback": "c9m9.c9m9-u6-quiz-7.q0.f1",
+                "misconception": "adjacent-angles-cyclic"
+              },
+              {
+                "text": "c9m9.c9m9-u6-quiz-7.q0.o2",
+                "correct": false,
+                "feedback": "c9m9.c9m9-u6-quiz-7.q0.f2",
+                "misconception": "adjacent-angles-cyclic"
+              }
+            ],
+            "askWhy": true,
+            "why": "c9m9.c9m9-u6-quiz-7.q0.why",
+            "group": "c9m9.part.choose"
+          },
+          {
+            "prompt": "c9m9.c9m9-u6-quiz-7.q1.prompt",
+            "options": [
+              {
+                "text": "c9m9.c9m9-u6-quiz-7.q1.o0",
+                "correct": true,
+                "feedback": "c9m9.c9m9-u6-quiz-7.q1.f0"
+              },
+              {
+                "text": "c9m9.c9m9-u6-quiz-7.q1.o1",
+                "correct": false,
+                "feedback": "c9m9.c9m9-u6-quiz-7.q1.f1",
+                "misconception": "adjacent-angles-cyclic"
+              },
+              {
+                "text": "c9m9.c9m9-u6-quiz-7.q1.o2",
+                "correct": false,
+                "feedback": "c9m9.c9m9-u6-quiz-7.q1.f2",
+                "misconception": "every-quadrilateral-cyclic"
+              }
+            ],
+            "group": "c9m9.part.choose"
+          },
+          {
+            "prompt": "c9m9.c9m9-u6-quiz-7.q2.prompt",
+            "options": [
+              {
+                "text": "c9m9.c9m9-u6-quiz-7.q2.o0",
+                "correct": true,
+                "feedback": "c9m9.c9m9-u6-quiz-7.q2.f0"
+              },
+              {
+                "text": "c9m9.c9m9-u6-quiz-7.q2.o1",
+                "correct": false,
+                "feedback": "c9m9.c9m9-u6-quiz-7.q2.f1",
+                "misconception": "adjacent-angles-cyclic"
+              },
+              {
+                "text": "c9m9.c9m9-u6-quiz-7.q2.o2",
+                "correct": false,
+                "feedback": "c9m9.c9m9-u6-quiz-7.q2.f2",
+                "misconception": "every-quadrilateral-cyclic"
+              }
+            ],
+            "group": "c9m9.part.choose"
+          },
+          {
+            "prompt": "c9m9.c9m9-u6-quiz-7.q3.prompt",
+            "answer": "c9m9.c9m9-u6-quiz-7.q3.answer",
+            "why": "c9m9.c9m9-u6-quiz-7.q3.why",
+            "group": "c9m9.part.recall"
+          }
+        ],
+        "shuffleOptions": true,
+        "shuffleQuestions": true,
+        "pick": null
+      }
+    },
+    {
+      "id": "c9m9-u7-read-1",
+      "type": "explainer",
+      "section": "s.u7",
+      "title": "c9m9.a.c9m9-u7-read-1.title",
+      "minutes": 5,
+      "sourceRef": {
+        "page": 47,
+        "section": "9.6"
+      },
+      "config": {
+        "text": "c9m9.c9m9-u7-read-1.text"
+      },
+      "followUps": [
+        {
+          "question": "c9m9.ask.c9m9-u7-read-1.tangent.q",
+          "answer": "c9m9.ask.c9m9-u7-read-1.tangent.a"
+        }
+      ]
+    },
+    {
+      "id": "c9m9-u7-sort-2",
+      "type": "sortBins",
+      "section": "s.u7",
+      "title": "c9m9.a.c9m9-u7-sort-2.title",
+      "blurb": "c9m9.a.c9m9-u7-sort-2.blurb",
+      "minutes": 10,
+      "sourceRef": {
+        "page": 47,
+        "section": "9.6"
+      },
+      "breaks": [
+        "opposite-segment-also-equal",
+        "centre-angle-equals-circumference",
+        "adjacent-angles-cyclic"
+      ],
+      "config": {
+        "bins": [
+          "c9m9.c9m9-u7-sort-2.bin.0",
+          "c9m9.c9m9-u7-sort-2.bin.1",
+          "c9m9.c9m9-u7-sort-2.bin.2"
+        ],
+        "items": [
+          {
+            "label": "c9m9.c9m9-u7-sort-2.i0.label",
+            "bin": "c9m9.c9m9-u7-sort-2.bin.0",
+            "why": "c9m9.c9m9-u7-sort-2.i0.why"
+          },
+          {
+            "label": "c9m9.c9m9-u7-sort-2.i1.label",
+            "bin": "c9m9.c9m9-u7-sort-2.bin.0",
+            "why": "c9m9.c9m9-u7-sort-2.i1.why"
+          },
+          {
+            "label": "c9m9.c9m9-u7-sort-2.i2.label",
+            "bin": "c9m9.c9m9-u7-sort-2.bin.0",
+            "why": "c9m9.c9m9-u7-sort-2.i2.why",
+            "tricky": true
+          },
+          {
+            "label": "c9m9.c9m9-u7-sort-2.i3.label",
+            "bin": "c9m9.c9m9-u7-sort-2.bin.0",
+            "why": "c9m9.c9m9-u7-sort-2.i3.why",
+            "tricky": true
+          },
+          {
+            "label": "c9m9.c9m9-u7-sort-2.i4.label",
+            "bin": "c9m9.c9m9-u7-sort-2.bin.1",
+            "why": "c9m9.c9m9-u7-sort-2.i4.why"
+          },
+          {
+            "label": "c9m9.c9m9-u7-sort-2.i5.label",
+            "bin": "c9m9.c9m9-u7-sort-2.bin.1",
+            "why": "c9m9.c9m9-u7-sort-2.i5.why",
+            "tricky": true
+          },
+          {
+            "label": "c9m9.c9m9-u7-sort-2.i6.label",
+            "bin": "c9m9.c9m9-u7-sort-2.bin.1",
+            "why": "c9m9.c9m9-u7-sort-2.i6.why"
+          },
+          {
+            "label": "c9m9.c9m9-u7-sort-2.i7.label",
+            "bin": "c9m9.c9m9-u7-sort-2.bin.1",
+            "why": "c9m9.c9m9-u7-sort-2.i7.why"
+          },
+          {
+            "label": "c9m9.c9m9-u7-sort-2.i8.label",
+            "bin": "c9m9.c9m9-u7-sort-2.bin.2",
+            "why": "c9m9.c9m9-u7-sort-2.i8.why"
+          },
+          {
+            "label": "c9m9.c9m9-u7-sort-2.i9.label",
+            "bin": "c9m9.c9m9-u7-sort-2.bin.2",
+            "why": "c9m9.c9m9-u7-sort-2.i9.why",
+            "tricky": true
+          },
+          {
+            "label": "c9m9.c9m9-u7-sort-2.i10.label",
+            "bin": "c9m9.c9m9-u7-sort-2.bin.2",
+            "why": "c9m9.c9m9-u7-sort-2.i10.why",
+            "tricky": true
+          },
+          {
+            "label": "c9m9.c9m9-u7-sort-2.i11.label",
+            "bin": "c9m9.c9m9-u7-sort-2.bin.2",
+            "why": "c9m9.c9m9-u7-sort-2.i11.why",
+            "tricky": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "c9m9-u7-quiz-3",
+      "type": "quiz",
+      "section": "s.u7",
+      "title": "c9m9.a.c9m9-u7-quiz-3.title",
+      "minutes": 8,
+      "sourceRef": {
+        "page": 47,
+        "section": "9.6"
+      },
+      "breaks": [
+        "longer-chord-farther",
+        "circumference-is-double",
+        "adjacent-angles-cyclic",
+        "equal-chords-any-circles"
+      ],
+      "config": {
+        "questions": [
+          {
+            "prompt": "c9m9.c9m9-u7-quiz-3.q0.prompt",
+            "options": [
+              {
+                "text": "c9m9.c9m9-u7-quiz-3.q0.o0",
+                "correct": true,
+                "feedback": "c9m9.c9m9-u7-quiz-3.q0.f0"
+              },
+              {
+                "text": "c9m9.c9m9-u7-quiz-3.q0.o1",
+                "correct": false,
+                "feedback": "c9m9.c9m9-u7-quiz-3.q0.f1",
+                "misconception": "longer-chord-farther"
+              },
+              {
+                "text": "c9m9.c9m9-u7-quiz-3.q0.o2",
+                "correct": false,
+                "feedback": "c9m9.c9m9-u7-quiz-3.q0.f2",
+                "misconception": "distance-along-any-segment"
+              }
+            ],
+            "group": "c9m9.part.choose"
+          },
+          {
+            "prompt": "c9m9.c9m9-u7-quiz-3.q1.prompt",
+            "options": [
+              {
+                "text": "c9m9.c9m9-u7-quiz-3.q1.o0",
+                "correct": true,
+                "feedback": "c9m9.c9m9-u7-quiz-3.q1.f0"
+              },
+              {
+                "text": "c9m9.c9m9-u7-quiz-3.q1.o1",
+                "correct": false,
+                "feedback": "c9m9.c9m9-u7-quiz-3.q1.f1",
+                "misconception": "circumference-is-double"
+              },
+              {
+                "text": "c9m9.c9m9-u7-quiz-3.q1.o2",
+                "correct": false,
+                "feedback": "c9m9.c9m9-u7-quiz-3.q1.f2",
+                "misconception": "centre-angle-equals-circumference"
+              }
+            ],
+            "askWhy": true,
+            "why": "c9m9.c9m9-u7-quiz-3.q1.why",
+            "group": "c9m9.part.choose"
+          },
+          {
+            "prompt": "c9m9.c9m9-u7-quiz-3.q2.prompt",
+            "options": [
+              {
+                "text": "c9m9.c9m9-u7-quiz-3.q2.o0",
+                "correct": true,
+                "feedback": "c9m9.c9m9-u7-quiz-3.q2.f0"
+              },
+              {
+                "text": "c9m9.c9m9-u7-quiz-3.q2.o1",
+                "correct": false,
+                "feedback": "c9m9.c9m9-u7-quiz-3.q2.f1",
+                "misconception": "adjacent-angles-cyclic"
+              },
+              {
+                "text": "c9m9.c9m9-u7-quiz-3.q2.o2",
+                "correct": false,
+                "feedback": "c9m9.c9m9-u7-quiz-3.q2.f2",
+                "misconception": "every-quadrilateral-cyclic"
+              }
+            ],
+            "group": "c9m9.part.choose"
+          },
+          {
+            "prompt": "c9m9.c9m9-u7-quiz-3.q3.prompt",
+            "options": [
+              {
+                "text": "c9m9.c9m9-u7-quiz-3.q3.o0",
+                "correct": true,
+                "feedback": "c9m9.c9m9-u7-quiz-3.q3.f0"
+              },
+              {
+                "text": "c9m9.c9m9-u7-quiz-3.q3.o1",
+                "correct": false,
+                "feedback": "c9m9.c9m9-u7-quiz-3.q3.f1",
+                "misconception": "equal-chords-any-circles"
+              },
+              {
+                "text": "c9m9.c9m9-u7-quiz-3.q3.o2",
+                "correct": false,
+                "feedback": "c9m9.c9m9-u7-quiz-3.q3.f2",
+                "misconception": "angle-proportional-to-chord"
+              }
+            ],
+            "group": "c9m9.part.choose"
+          },
+          {
+            "prompt": "c9m9.c9m9-u7-quiz-3.q4.prompt",
+            "answer": "c9m9.c9m9-u7-quiz-3.q4.answer",
+            "why": "c9m9.c9m9-u7-quiz-3.q4.why",
+            "group": "c9m9.part.recall"
+          },
+          {
+            "prompt": "c9m9.c9m9-u7-quiz-3.q5.prompt",
+            "answer": "c9m9.c9m9-u7-quiz-3.q5.answer",
+            "why": "c9m9.c9m9-u7-quiz-3.q5.why",
+            "group": "c9m9.part.recall"
+          }
+        ],
+        "shuffleOptions": true,
+        "shuffleQuestions": true,
+        "pick": null
+      }
+    },
+    {
+      "id": "c9m9-riddles",
+      "type": "riddle",
+      "section": "s.u7",
+      "title": "c9m9.a.c9m9-riddles.title",
+      "minutes": 6,
+      "sourceRef": {
+        "page": 47,
+        "section": "9.6"
+      },
+      "config": {
+        "riddles": [
+          {
+            "clues": [
+              "c9m9.riddle.r0.c0",
+              "c9m9.riddle.r0.c1",
+              "c9m9.riddle.r0.c2"
+            ],
+            "answer": "c9m9.riddle.r0.answer",
+            "why": "c9m9.riddle.r0.why"
+          },
+          {
+            "clues": [
+              "c9m9.riddle.r1.c0",
+              "c9m9.riddle.r1.c1",
+              "c9m9.riddle.r1.c2",
+              "c9m9.riddle.r1.c3"
+            ],
+            "answer": "c9m9.riddle.r1.answer",
+            "why": "c9m9.riddle.r1.why"
+          },
+          {
+            "clues": [
+              "c9m9.riddle.r2.c0",
+              "c9m9.riddle.r2.c1",
+              "c9m9.riddle.r2.c2",
+              "c9m9.riddle.r2.c3"
+            ],
+            "answer": "c9m9.riddle.r2.answer",
+            "why": "c9m9.riddle.r2.why"
+          },
+          {
+            "clues": [
+              "c9m9.riddle.r3.c0",
+              "c9m9.riddle.r3.c1",
+              "c9m9.riddle.r3.c2"
+            ],
+            "answer": "c9m9.riddle.r3.answer",
+            "why": "c9m9.riddle.r3.why"
+          },
+          {
+            "clues": [
+              "c9m9.riddle.r4.c0",
+              "c9m9.riddle.r4.c1",
+              "c9m9.riddle.r4.c2"
+            ],
+            "answer": "c9m9.riddle.r4.answer",
+            "why": "c9m9.riddle.r4.why"
+          },
+          {
+            "clues": [
+              "c9m9.riddle.r5.c0",
+              "c9m9.riddle.r5.c1",
+              "c9m9.riddle.r5.c2"
+            ],
+            "answer": "c9m9.riddle.r5.answer",
+            "why": "c9m9.riddle.r5.why"
+          },
+          {
+            "clues": [
+              "c9m9.riddle.r6.c0",
+              "c9m9.riddle.r6.c1",
+              "c9m9.riddle.r6.c2"
+            ],
+            "answer": "c9m9.riddle.r6.answer",
+            "why": "c9m9.riddle.r6.why"
+          }
+        ],
+        "pick": 4
+      }
+    },
+    {
+      "id": "c9m9-make",
+      "type": "makeYourOwn",
+      "section": "s.u7",
+      "title": "c9m9.a.c9m9-make.title",
+      "minutes": 10,
+      "sourceRef": {
+        "page": 47,
+        "section": "9.6"
+      },
+      "config": {
+        "tasks": [
+          {
+            "kind": "question",
+            "prompt": "c9m9.make.t0.prompt",
+            "example": "c9m9.make.t0.example",
+            "checklist": [
+              "c9m9.make.t0.c0",
+              "c9m9.make.t0.c1",
+              "c9m9.make.t0.c2"
+            ]
+          },
+          {
+            "kind": "riddle",
+            "prompt": "c9m9.make.t1.prompt",
+            "example": "c9m9.make.t1.example",
+            "checklist": [
+              "c9m9.make.t1.c0",
+              "c9m9.make.t1.c1",
+              "c9m9.make.t1.c2"
+            ]
+          },
+          {
+            "kind": "explain",
+            "prompt": "c9m9.make.t2.prompt",
+            "checklist": [
+              "c9m9.make.t2.c0",
+              "c9m9.make.t2.c1",
+              "c9m9.make.t2.c2"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "paths": [
+    {
+      "id": "guided",
+      "title": "c9m9.path.guided.title",
+      "blurb": "c9m9.path.guided.blurb",
+      "artifacts": [
+        "c9m9-u1-read-1",
+        "c9m9-u1-read-2",
+        "c9m9-u1-do-3",
+        "c9m9-u1-calc-4",
+        "c9m9-u1-quiz-5",
+        "c9m9-u2-do-1",
+        "c9m9-u2-lab-2",
+        "c9m9-u2-read-3",
+        "c9m9-u2-calc-4",
+        "c9m9-u2-quiz-5",
+        "c9m9-u3-read-1",
+        "c9m9-u3-lab-2",
+        "c9m9-u3-do-3",
+        "c9m9-u3-read-4",
+        "c9m9-u3-calc-5",
+        "c9m9-u3-quiz-6",
+        "c9m9-u4-read-1",
+        "c9m9-u4-lab-2",
+        "c9m9-u4-read-3",
+        "c9m9-u4-calc-4",
+        "c9m9-u4-quiz-5",
+        "c9m9-u5-lab-1",
+        "c9m9-u5-read-2",
+        "c9m9-u5-calc-3",
+        "c9m9-u5-quiz-4",
+        "c9m9-u6-do-1",
+        "c9m9-u6-lab-2",
+        "c9m9-u6-read-3",
+        "c9m9-u6-read-4",
+        "c9m9-u6-calc-5",
+        "c9m9-u6-sort-6",
+        "c9m9-u6-quiz-7",
+        "c9m9-u7-read-1",
+        "c9m9-u7-sort-2",
+        "c9m9-u7-quiz-3",
+        "c9m9-riddles",
+        "c9m9-make"
+      ]
+    },
+    {
+      "id": "revise",
+      "title": "c9m9.path.revise.title",
+      "blurb": "c9m9.path.revise.blurb",
+      "artifacts": [
+        "c9m9-u1-calc-4",
+        "c9m9-u1-quiz-5",
+        "c9m9-u2-calc-4",
+        "c9m9-u2-quiz-5",
+        "c9m9-u3-calc-5",
+        "c9m9-u3-quiz-6",
+        "c9m9-u4-calc-4",
+        "c9m9-u4-quiz-5",
+        "c9m9-u5-calc-3",
+        "c9m9-u5-quiz-4",
+        "c9m9-u6-calc-5",
+        "c9m9-u6-sort-6",
+        "c9m9-u6-quiz-7",
+        "c9m9-u7-sort-2",
+        "c9m9-u7-quiz-3",
+        "c9m9-riddles"
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "id": "chord",
+      "definition": "gloss.chord",
+      "seeAlso": [
+        "arc",
+        "segment"
+      ],
+      "hard": true
+    },
+    {
+      "id": "arc",
+      "definition": "gloss.arc",
+      "seeAlso": [
+        "chord"
+      ],
+      "hard": true
+    },
+    {
+      "id": "subtend",
+      "definition": "gloss.subtend",
+      "hard": true
+    },
+    {
+      "id": "segment",
+      "definition": "gloss.segment",
+      "seeAlso": [
+        "chord",
+        "semicircle"
+      ],
+      "hard": true
+    },
+    {
+      "id": "semicircle",
+      "definition": "gloss.semicircle",
+      "seeAlso": [
+        "segment"
+      ],
+      "hard": false
+    },
+    {
+      "id": "equidistant",
+      "definition": "gloss.equidistant",
+      "hard": true
+    },
+    {
+      "id": "bisect",
+      "definition": "gloss.bisect",
+      "hard": true
+    },
+    {
+      "id": "reflex-angle",
+      "definition": "gloss.reflex-angle",
+      "hard": true
+    },
+    {
+      "id": "cyclic-quadrilateral",
+      "definition": "gloss.cyclic-quadrilateral",
+      "seeAlso": [
+        "concyclic"
+      ],
+      "hard": true
+    },
+    {
+      "id": "concyclic",
+      "definition": "gloss.concyclic",
+      "seeAlso": [
+        "cyclic-quadrilateral"
+      ],
+      "hard": true
+    },
+    {
+      "id": "converse",
+      "definition": "gloss.converse",
+      "hard": true
+    }
+  ]
+}

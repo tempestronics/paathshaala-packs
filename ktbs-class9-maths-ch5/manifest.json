@@ -1,0 +1,42 @@
+{
+  "format": "paath/1",
+  "id": "ktbs.class9.maths.ch5",
+  "version": "1.0.0",
+  "title": "Introduction to Euclid's Geometry",
+  "blurb": "Farmers along the Nile measured land with rules that worked. Euclid asked a different question: which few things must we simply accept, so that everything else can be proved?",
+  "subject": "Mathematics",
+  "level": "Class 9",
+  "source": "Karnataka Textbook Society, 2026-27, Part 1",
+  "textbook": {
+    "title": "Class 9 Mathematics Part 1",
+    "chapter": 5,
+    "firstPage": 60,
+    "lastPage": 68,
+    "publisher": "Karnataka Textbook Society",
+    "edition": "2026-27"
+  },
+  "author": {
+    "name": "Paathshaala",
+    "url": "https://paathshaala.org"
+  },
+  "licence": "CC-BY-4.0",
+  "languages": [
+    "en",
+    "kn",
+    "hi"
+  ],
+  "defaultLanguage": "en",
+  "estimatedMinutes": 164,
+  "requires": {
+    "minPlayer": 2,
+    "artifactTypes": [
+      "calculate",
+      "experiment",
+      "explainer",
+      "makeYourOwn",
+      "quiz",
+      "riddle",
+      "sortBins"
+    ]
+  }
+}

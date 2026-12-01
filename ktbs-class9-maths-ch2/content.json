@@ -1,0 +1,2811 @@
+{
+  "sections": [
+    {
+      "id": "s.u1",
+      "title": "c9m2.s.u1.title",
+      "blurb": "c9m2.s.u1.blurb",
+      "recap": [
+        {
+          "ask": "c9m2.recap.s.u1.q1.ask",
+          "answer": "c9m2.recap.s.u1.q1.answer",
+          "listenFor": "c9m2.recap.s.u1.q1.listenFor",
+          "sourceRef": {
+            "page": 26,
+            "section": "2.2"
+          }
+        },
+        {
+          "ask": "c9m2.recap.s.u1.q2.ask",
+          "answer": "c9m2.recap.s.u1.q2.answer",
+          "listenFor": "c9m2.recap.s.u1.q2.listenFor",
+          "sourceRef": {
+            "page": 29,
+            "section": "2.2",
+            "label": "Exercise 2.1, Q3"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s.u2",
+      "title": "c9m2.s.u2.title",
+      "blurb": "c9m2.s.u2.blurb",
+      "recap": [
+        {
+          "ask": "c9m2.recap.s.u2.q1.ask",
+          "answer": "c9m2.recap.s.u2.q1.answer",
+          "listenFor": "c9m2.recap.s.u2.q1.listenFor",
+          "sourceRef": {
+            "page": 29,
+            "section": "2.2",
+            "label": "Exercise 2.1, Q4"
+          }
+        },
+        {
+          "ask": "c9m2.recap.s.u2.q2.ask",
+          "answer": "c9m2.recap.s.u2.q2.answer",
+          "sourceRef": {
+            "page": 28,
+            "section": "2.2"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s.u3",
+      "title": "c9m2.s.u3.title",
+      "blurb": "c9m2.s.u3.blurb",
+      "recap": [
+        {
+          "ask": "c9m2.recap.s.u3.q1.ask",
+          "answer": "c9m2.recap.s.u3.q1.answer",
+          "listenFor": "c9m2.recap.s.u3.q1.listenFor",
+          "sourceRef": {
+            "page": 32,
+            "section": "2.3",
+            "label": "Exercise 2.2, Q4"
+          }
+        },
+        {
+          "ask": "c9m2.recap.s.u3.q2.ask",
+          "answer": "c9m2.recap.s.u3.q2.answer",
+          "listenFor": "c9m2.recap.s.u3.q2.listenFor",
+          "sourceRef": {
+            "page": 31,
+            "section": "2.3"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s.u4",
+      "title": "c9m2.s.u4.title",
+      "blurb": "c9m2.s.u4.blurb",
+      "recap": [
+        {
+          "ask": "c9m2.recap.s.u4.q1.ask",
+          "answer": "c9m2.recap.s.u4.q1.answer",
+          "listenFor": "c9m2.recap.s.u4.q1.listenFor",
+          "sourceRef": {
+            "page": 35,
+            "section": "2.4",
+            "label": "Exercise 2.3, Q1"
+          }
+        },
+        {
+          "ask": "c9m2.recap.s.u4.q2.ask",
+          "answer": "c9m2.recap.s.u4.q2.answer",
+          "sourceRef": {
+            "page": 32,
+            "section": "2.4",
+            "label": "Factor Theorem"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s.u5",
+      "title": "c9m2.s.u5.title",
+      "blurb": "c9m2.s.u5.blurb",
+      "recap": [
+        {
+          "ask": "c9m2.recap.s.u5.q1.ask",
+          "answer": "c9m2.recap.s.u5.q1.answer",
+          "listenFor": "c9m2.recap.s.u5.q1.listenFor",
+          "sourceRef": {
+            "page": 36,
+            "section": "2.4",
+            "label": "Exercise 2.3, Q4"
+          }
+        },
+        {
+          "ask": "c9m2.recap.s.u5.q2.ask",
+          "answer": "c9m2.recap.s.u5.q2.answer",
+          "listenFor": "c9m2.recap.s.u5.q2.listenFor",
+          "sourceRef": {
+            "page": 35,
+            "section": "2.4",
+            "label": "Example 10"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s.u6",
+      "title": "c9m2.s.u6.title",
+      "blurb": "c9m2.s.u6.blurb",
+      "recap": [
+        {
+          "ask": "c9m2.recap.s.u6.q1.ask",
+          "answer": "c9m2.recap.s.u6.q1.answer",
+          "listenFor": "c9m2.recap.s.u6.q1.listenFor",
+          "sourceRef": {
+            "page": 36,
+            "section": "2.5",
+            "label": "Identity I"
+          }
+        },
+        {
+          "ask": "c9m2.recap.s.u6.q2.ask",
+          "answer": "c9m2.recap.s.u6.q2.answer",
+          "sourceRef": {
+            "page": 40,
+            "section": "2.5",
+            "label": "Exercise 2.4, Q2"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s.u7",
+      "title": "c9m2.s.u7.title",
+      "blurb": "c9m2.s.u7.blurb",
+      "recap": [
+        {
+          "ask": "c9m2.recap.s.u7.q1.ask",
+          "answer": "c9m2.recap.s.u7.q1.answer",
+          "listenFor": "c9m2.recap.s.u7.q1.listenFor",
+          "sourceRef": {
+            "page": 38,
+            "section": "2.5",
+            "label": "Identity V"
+          }
+        },
+        {
+          "ask": "c9m2.recap.s.u7.q2.ask",
+          "answer": "c9m2.recap.s.u7.q2.answer",
+          "listenFor": "c9m2.recap.s.u7.q2.listenFor",
+          "sourceRef": {
+            "page": 41,
+            "section": "2.5",
+            "label": "Exercise 2.4, Q13"
+          }
+        }
+      ]
+    }
+  ],
+  "misconceptions": [
+    {
+      "id": "anything-with-x-is-polynomial",
+      "statement": "c9m2.mis.anything-with-x-is-polynomial.statement",
+      "correction": "c9m2.mis.anything-with-x-is-polynomial.correction"
+    },
+    {
+      "id": "coefficient-drops-sign",
+      "statement": "c9m2.mis.coefficient-drops-sign.statement",
+      "correction": "c9m2.mis.coefficient-drops-sign.correction"
+    },
+    {
+      "id": "degree-is-term-count",
+      "statement": "c9m2.mis.degree-is-term-count.statement",
+      "correction": "c9m2.mis.degree-is-term-count.correction"
+    },
+    {
+      "id": "constant-degree-one",
+      "statement": "c9m2.mis.constant-degree-one.statement",
+      "correction": "c9m2.mis.constant-degree-one.correction"
+    },
+    {
+      "id": "square-keeps-minus",
+      "statement": "c9m2.mis.square-keeps-minus.statement",
+      "correction": "c9m2.mis.square-keeps-minus.correction"
+    },
+    {
+      "id": "zero-is-constant-term",
+      "statement": "c9m2.mis.zero-is-constant-term.statement",
+      "correction": "c9m2.mis.zero-is-constant-term.correction"
+    },
+    {
+      "id": "zero-must-be-0",
+      "statement": "c9m2.mis.zero-must-be-0.statement",
+      "correction": "c9m2.mis.zero-must-be-0.correction"
+    },
+    {
+      "id": "one-zero-each",
+      "statement": "c9m2.mis.one-zero-each.statement",
+      "correction": "c9m2.mis.one-zero-each.correction"
+    },
+    {
+      "id": "factor-sign-same",
+      "statement": "c9m2.mis.factor-sign-same.statement",
+      "correction": "c9m2.mis.factor-sign-same.correction"
+    },
+    {
+      "id": "split-product-c",
+      "statement": "c9m2.mis.split-product-c.statement",
+      "correction": "c9m2.mis.split-product-c.correction"
+    },
+    {
+      "id": "square-of-sum",
+      "statement": "c9m2.mis.square-of-sum.statement",
+      "correction": "c9m2.mis.square-of-sum.correction"
+    },
+    {
+      "id": "diff-squares-is-square",
+      "statement": "c9m2.mis.diff-squares-is-square.statement",
+      "correction": "c9m2.mis.diff-squares-is-square.correction"
+    },
+    {
+      "id": "cube-of-sum",
+      "statement": "c9m2.mis.cube-of-sum.statement",
+      "correction": "c9m2.mis.cube-of-sum.correction"
+    }
+  ],
+  "artifacts": [
+    {
+      "id": "c9m2-u1-read-1",
+      "type": "explainer",
+      "section": "s.u1",
+      "title": "c9m2.a.c9m2-u1-read-1.title",
+      "minutes": 4,
+      "sourceRef": {
+        "page": 26,
+        "section": "2.2",
+        "label": "Fig. 2.1 and 2.2"
+      },
+      "config": {
+        "text": "c9m2.c9m2-u1-read-1.text"
+      }
+    },
+    {
+      "id": "c9m2-u1-read-2",
+      "type": "explainer",
+      "section": "s.u1",
+      "title": "c9m2.a.c9m2-u1-read-2.title",
+      "minutes": 5,
+      "sourceRef": {
+        "page": 26,
+        "section": "2.2"
+      },
+      "config": {
+        "text": "c9m2.c9m2-u1-read-2.text"
+      },
+      "followUps": [
+        {
+          "question": "c9m2.ask.c9m2-u1-read-2.root-two.q",
+          "answer": "c9m2.ask.c9m2-u1-read-2.root-two.a"
+        }
+      ]
+    },
+    {
+      "id": "c9m2-u1-sort-3",
+      "type": "sortBins",
+      "section": "s.u1",
+      "title": "c9m2.a.c9m2-u1-sort-3.title",
+      "blurb": "c9m2.a.c9m2-u1-sort-3.blurb",
+      "minutes": 8,
+      "sourceRef": {
+        "page": 29,
+        "section": "2.2",
+        "label": "Exercise 2.1, Q1"
+      },
+      "config": {
+        "bins": [
+          "c9m2.c9m2-u1-sort-3.bin.0",
+          "c9m2.c9m2-u1-sort-3.bin.1"
+        ],
+        "items": [
+          {
+            "label": "c9m2.c9m2-u1-sort-3.i0.label",
+            "bin": "c9m2.c9m2-u1-sort-3.bin.0",
+            "why": "c9m2.c9m2-u1-sort-3.i0.why"
+          },
+          {
+            "label": "c9m2.c9m2-u1-sort-3.i1.label",
+            "bin": "c9m2.c9m2-u1-sort-3.bin.0",
+            "why": "c9m2.c9m2-u1-sort-3.i1.why"
+          },
+          {
+            "label": "c9m2.c9m2-u1-sort-3.i2.label",
+            "bin": "c9m2.c9m2-u1-sort-3.bin.0",
+            "why": "c9m2.c9m2-u1-sort-3.i2.why",
+            "tricky": true
+          },
+          {
+            "label": "c9m2.c9m2-u1-sort-3.i3.label",
+            "bin": "c9m2.c9m2-u1-sort-3.bin.0",
+            "why": "c9m2.c9m2-u1-sort-3.i3.why",
+            "tricky": true
+          },
+          {
+            "label": "c9m2.c9m2-u1-sort-3.i4.label",
+            "bin": "c9m2.c9m2-u1-sort-3.bin.0",
+            "why": "c9m2.c9m2-u1-sort-3.i4.why",
+            "tricky": true
+          },
+          {
+            "label": "c9m2.c9m2-u1-sort-3.i5.label",
+            "bin": "c9m2.c9m2-u1-sort-3.bin.0",
+            "why": "c9m2.c9m2-u1-sort-3.i5.why"
+          },
+          {
+            "label": "c9m2.c9m2-u1-sort-3.i6.label",
+            "bin": "c9m2.c9m2-u1-sort-3.bin.0",
+            "why": "c9m2.c9m2-u1-sort-3.i6.why",
+            "tricky": true
+          },
+          {
+            "label": "c9m2.c9m2-u1-sort-3.i7.label",
+            "bin": "c9m2.c9m2-u1-sort-3.bin.1",
+            "why": "c9m2.c9m2-u1-sort-3.i7.why"
+          },
+          {
+            "label": "c9m2.c9m2-u1-sort-3.i8.label",
+            "bin": "c9m2.c9m2-u1-sort-3.bin.1",
+            "why": "c9m2.c9m2-u1-sort-3.i8.why"
+          },
+          {
+            "label": "c9m2.c9m2-u1-sort-3.i9.label",
+            "bin": "c9m2.c9m2-u1-sort-3.bin.1",
+            "why": "c9m2.c9m2-u1-sort-3.i9.why"
+          },
+          {
+            "label": "c9m2.c9m2-u1-sort-3.i10.label",
+            "bin": "c9m2.c9m2-u1-sort-3.bin.1",
+            "why": "c9m2.c9m2-u1-sort-3.i10.why",
+            "tricky": true
+          },
+          {
+            "label": "c9m2.c9m2-u1-sort-3.i11.label",
+            "bin": "c9m2.c9m2-u1-sort-3.bin.1",
+            "why": "c9m2.c9m2-u1-sort-3.i11.why"
+          },
+          {
+            "label": "c9m2.c9m2-u1-sort-3.i12.label",
+            "bin": "c9m2.c9m2-u1-sort-3.bin.1",
+            "why": "c9m2.c9m2-u1-sort-3.i12.why",
+            "tricky": true
+          }
+        ]
+      },
+      "breaks": [
+        "anything-with-x-is-polynomial"
+      ]
+    },
+    {
+      "id": "c9m2-u1-read-4",
+      "type": "explainer",
+      "section": "s.u1",
+      "title": "c9m2.a.c9m2-u1-read-4.title",
+      "minutes": 3,
+      "sourceRef": {
+        "page": 27,
+        "section": "2.2"
+      },
+      "config": {
+        "text": "c9m2.c9m2-u1-read-4.text"
+      }
+    },
+    {
+      "id": "c9m2-u1-sort-5",
+      "type": "sortBins",
+      "section": "s.u1",
+      "title": "c9m2.a.c9m2-u1-sort-5.title",
+      "blurb": "c9m2.a.c9m2-u1-sort-5.blurb",
+      "minutes": 7,
+      "sourceRef": {
+        "page": 27,
+        "section": "2.2"
+      },
+      "config": {
+        "bins": [
+          "c9m2.c9m2-u1-sort-5.bin.0",
+          "c9m2.c9m2-u1-sort-5.bin.1",
+          "c9m2.c9m2-u1-sort-5.bin.2"
+        ],
+        "items": [
+          {
+            "label": "c9m2.c9m2-u1-sort-5.i0.label",
+            "bin": "c9m2.c9m2-u1-sort-5.bin.0",
+            "why": "c9m2.c9m2-u1-sort-5.i0.why"
+          },
+          {
+            "label": "c9m2.c9m2-u1-sort-5.i1.label",
+            "bin": "c9m2.c9m2-u1-sort-5.bin.0",
+            "why": "c9m2.c9m2-u1-sort-5.i1.why",
+            "tricky": true
+          },
+          {
+            "label": "c9m2.c9m2-u1-sort-5.i2.label",
+            "bin": "c9m2.c9m2-u1-sort-5.bin.0",
+            "why": "c9m2.c9m2-u1-sort-5.i2.why"
+          },
+          {
+            "label": "c9m2.c9m2-u1-sort-5.i3.label",
+            "bin": "c9m2.c9m2-u1-sort-5.bin.0",
+            "why": "c9m2.c9m2-u1-sort-5.i3.why",
+            "tricky": true
+          },
+          {
+            "label": "c9m2.c9m2-u1-sort-5.i4.label",
+            "bin": "c9m2.c9m2-u1-sort-5.bin.1",
+            "why": "c9m2.c9m2-u1-sort-5.i4.why"
+          },
+          {
+            "label": "c9m2.c9m2-u1-sort-5.i5.label",
+            "bin": "c9m2.c9m2-u1-sort-5.bin.1",
+            "why": "c9m2.c9m2-u1-sort-5.i5.why",
+            "tricky": true
+          },
+          {
+            "label": "c9m2.c9m2-u1-sort-5.i6.label",
+            "bin": "c9m2.c9m2-u1-sort-5.bin.1",
+            "why": "c9m2.c9m2-u1-sort-5.i6.why"
+          },
+          {
+            "label": "c9m2.c9m2-u1-sort-5.i7.label",
+            "bin": "c9m2.c9m2-u1-sort-5.bin.0",
+            "why": "c9m2.c9m2-u1-sort-5.i7.why",
+            "tricky": true
+          },
+          {
+            "label": "c9m2.c9m2-u1-sort-5.i8.label",
+            "bin": "c9m2.c9m2-u1-sort-5.bin.2",
+            "why": "c9m2.c9m2-u1-sort-5.i8.why"
+          },
+          {
+            "label": "c9m2.c9m2-u1-sort-5.i9.label",
+            "bin": "c9m2.c9m2-u1-sort-5.bin.2",
+            "why": "c9m2.c9m2-u1-sort-5.i9.why"
+          },
+          {
+            "label": "c9m2.c9m2-u1-sort-5.i10.label",
+            "bin": "c9m2.c9m2-u1-sort-5.bin.2",
+            "why": "c9m2.c9m2-u1-sort-5.i10.why"
+          },
+          {
+            "label": "c9m2.c9m2-u1-sort-5.i11.label",
+            "bin": "c9m2.c9m2-u1-sort-5.bin.2",
+            "why": "c9m2.c9m2-u1-sort-5.i11.why"
+          }
+        ]
+      },
+      "breaks": [
+        "degree-is-term-count"
+      ]
+    },
+    {
+      "id": "c9m2-u1-quiz-6",
+      "type": "quiz",
+      "section": "s.u1",
+      "title": "c9m2.a.c9m2-u1-quiz-6.title",
+      "minutes": 6,
+      "sourceRef": {
+        "page": 27,
+        "section": "2.2",
+        "label": "Exercise 2.1"
+      },
+      "config": {
+        "questions": [
+          {
+            "prompt": "c9m2.c9m2-u1-quiz-6.q0.prompt",
+            "options": [
+              {
+                "text": "c9m2.c9m2-u1-quiz-6.q0.o0",
+                "correct": true,
+                "feedback": "c9m2.c9m2-u1-quiz-6.q0.f0"
+              },
+              {
+                "text": "c9m2.c9m2-u1-quiz-6.q0.o1",
+                "correct": false,
+                "feedback": "c9m2.c9m2-u1-quiz-6.q0.f1",
+                "misconception": "anything-with-x-is-polynomial"
+              },
+              {
+                "text": "c9m2.c9m2-u1-quiz-6.q0.o2",
+                "correct": false,
+                "feedback": "c9m2.c9m2-u1-quiz-6.q0.f2",
+                "misconception": "anything-with-x-is-polynomial"
+              }
+            ],
+            "askWhy": true,
+            "why": "c9m2.c9m2-u1-quiz-6.q0.why",
+            "group": "c9m2.part.choose"
+          },
+          {
+            "prompt": "c9m2.c9m2-u1-quiz-6.q1.prompt",
+            "options": [
+              {
+                "text": "c9m2.c9m2-u1-quiz-6.q1.o0",
+                "correct": true,
+                "feedback": "c9m2.c9m2-u1-quiz-6.q1.f0"
+              },
+              {
+                "text": "c9m2.c9m2-u1-quiz-6.q1.o1",
+                "correct": false,
+                "feedback": "c9m2.c9m2-u1-quiz-6.q1.f1",
+                "misconception": "coefficient-drops-sign"
+              },
+              {
+                "text": "c9m2.c9m2-u1-quiz-6.q1.o2",
+                "correct": false,
+                "feedback": "c9m2.c9m2-u1-quiz-6.q1.f2",
+                "misconception": "coefficient-drops-sign"
+              }
+            ],
+            "askWhy": true,
+            "why": "c9m2.c9m2-u1-quiz-6.q1.why",
+            "group": "c9m2.part.choose"
+          },
+          {
+            "prompt": "c9m2.c9m2-u1-quiz-6.q2.prompt",
+            "options": [
+              {
+                "text": "c9m2.c9m2-u1-quiz-6.q2.o0",
+                "correct": true,
+                "feedback": "c9m2.c9m2-u1-quiz-6.q2.f0"
+              },
+              {
+                "text": "c9m2.c9m2-u1-quiz-6.q2.o1",
+                "correct": false,
+                "feedback": "c9m2.c9m2-u1-quiz-6.q2.f1",
+                "misconception": "degree-is-term-count"
+              },
+              {
+                "text": "c9m2.c9m2-u1-quiz-6.q2.o2",
+                "correct": false,
+                "feedback": "c9m2.c9m2-u1-quiz-6.q2.f2",
+                "misconception": "degree-is-term-count"
+              }
+            ],
+            "group": "c9m2.part.choose"
+          },
+          {
+            "prompt": "c9m2.c9m2-u1-quiz-6.r0.prompt",
+            "answer": "c9m2.c9m2-u1-quiz-6.r0.answer",
+            "why": "c9m2.c9m2-u1-quiz-6.r0.why",
+            "group": "c9m2.part.recall"
+          },
+          {
+            "prompt": "c9m2.c9m2-u1-quiz-6.r1.prompt",
+            "answer": "c9m2.c9m2-u1-quiz-6.r1.answer",
+            "why": "c9m2.c9m2-u1-quiz-6.r1.why",
+            "group": "c9m2.part.recall"
+          }
+        ],
+        "shuffleOptions": true,
+        "shuffleQuestions": true
+      },
+      "breaks": [
+        "anything-with-x-is-polynomial",
+        "coefficient-drops-sign",
+        "degree-is-term-count"
+      ]
+    },
+    {
+      "id": "c9m2-u2-read-1",
+      "type": "explainer",
+      "section": "s.u2",
+      "title": "c9m2.a.c9m2-u2-read-1.title",
+      "minutes": 4,
+      "sourceRef": {
+        "page": 27,
+        "section": "2.2",
+        "label": "Example 1"
+      },
+      "config": {
+        "text": "c9m2.c9m2-u2-read-1.text"
+      }
+    },
+    {
+      "id": "c9m2-u2-read-2",
+      "type": "explainer",
+      "section": "s.u2",
+      "title": "c9m2.a.c9m2-u2-read-2.title",
+      "minutes": 5,
+      "sourceRef": {
+        "page": 28,
+        "section": "2.2"
+      },
+      "config": {
+        "text": "c9m2.c9m2-u2-read-2.text"
+      },
+      "followUps": [
+        {
+          "question": "c9m2.ask.c9m2-u2-read-2.zero-degree.q",
+          "answer": "c9m2.ask.c9m2-u2-read-2.zero-degree.a"
+        }
+      ]
+    },
+    {
+      "id": "c9m2-u2-sort-3",
+      "type": "sortBins",
+      "section": "s.u2",
+      "title": "c9m2.a.c9m2-u2-sort-3.title",
+      "blurb": "c9m2.a.c9m2-u2-sort-3.blurb",
+      "minutes": 8,
+      "sourceRef": {
+        "page": 29,
+        "section": "2.2",
+        "label": "Exercise 2.1, Q5"
+      },
+      "config": {
+        "bins": [
+          "c9m2.c9m2-u2-sort-3.bin.0",
+          "c9m2.c9m2-u2-sort-3.bin.1",
+          "c9m2.c9m2-u2-sort-3.bin.2"
+        ],
+        "items": [
+          {
+            "label": "c9m2.c9m2-u2-sort-3.i0.label",
+            "bin": "c9m2.c9m2-u2-sort-3.bin.0",
+            "why": "c9m2.c9m2-u2-sort-3.i0.why"
+          },
+          {
+            "label": "c9m2.c9m2-u2-sort-3.i1.label",
+            "bin": "c9m2.c9m2-u2-sort-3.bin.0",
+            "why": "c9m2.c9m2-u2-sort-3.i1.why"
+          },
+          {
+            "label": "c9m2.c9m2-u2-sort-3.i2.label",
+            "bin": "c9m2.c9m2-u2-sort-3.bin.0",
+            "why": "c9m2.c9m2-u2-sort-3.i2.why",
+            "tricky": true
+          },
+          {
+            "label": "c9m2.c9m2-u2-sort-3.i3.label",
+            "bin": "c9m2.c9m2-u2-sort-3.bin.0",
+            "why": "c9m2.c9m2-u2-sort-3.i3.why",
+            "tricky": true
+          },
+          {
+            "label": "c9m2.c9m2-u2-sort-3.i4.label",
+            "bin": "c9m2.c9m2-u2-sort-3.bin.1",
+            "why": "c9m2.c9m2-u2-sort-3.i4.why",
+            "tricky": true
+          },
+          {
+            "label": "c9m2.c9m2-u2-sort-3.i5.label",
+            "bin": "c9m2.c9m2-u2-sort-3.bin.1",
+            "why": "c9m2.c9m2-u2-sort-3.i5.why"
+          },
+          {
+            "label": "c9m2.c9m2-u2-sort-3.i6.label",
+            "bin": "c9m2.c9m2-u2-sort-3.bin.1",
+            "why": "c9m2.c9m2-u2-sort-3.i6.why"
+          },
+          {
+            "label": "c9m2.c9m2-u2-sort-3.i7.label",
+            "bin": "c9m2.c9m2-u2-sort-3.bin.1",
+            "why": "c9m2.c9m2-u2-sort-3.i7.why"
+          },
+          {
+            "label": "c9m2.c9m2-u2-sort-3.i8.label",
+            "bin": "c9m2.c9m2-u2-sort-3.bin.2",
+            "why": "c9m2.c9m2-u2-sort-3.i8.why",
+            "tricky": true
+          },
+          {
+            "label": "c9m2.c9m2-u2-sort-3.i9.label",
+            "bin": "c9m2.c9m2-u2-sort-3.bin.2",
+            "why": "c9m2.c9m2-u2-sort-3.i9.why"
+          },
+          {
+            "label": "c9m2.c9m2-u2-sort-3.i10.label",
+            "bin": "c9m2.c9m2-u2-sort-3.bin.2",
+            "why": "c9m2.c9m2-u2-sort-3.i10.why"
+          },
+          {
+            "label": "c9m2.c9m2-u2-sort-3.i11.label",
+            "bin": "c9m2.c9m2-u2-sort-3.bin.2",
+            "why": "c9m2.c9m2-u2-sort-3.i11.why",
+            "tricky": true
+          }
+        ]
+      },
+      "breaks": [
+        "degree-is-term-count"
+      ]
+    },
+    {
+      "id": "c9m2-u2-calc-4",
+      "type": "calculate",
+      "section": "s.u2",
+      "title": "c9m2.a.c9m2-u2-calc-4.title",
+      "minutes": 7,
+      "sourceRef": {
+        "page": 29,
+        "section": "2.2",
+        "label": "Exercise 2.1"
+      },
+      "config": {
+        "items": [
+          {
+            "prompt": "c9m2.c9m2-u2-calc-4.c0.prompt",
+            "given": [
+              "c9m2.c9m2-u2-calc-4.c0.g0"
+            ],
+            "steps": [
+              "c9m2.c9m2-u2-calc-4.c0.s0",
+              "c9m2.c9m2-u2-calc-4.c0.s1"
+            ],
+            "answer": 5,
+            "trap": "c9m2.c9m2-u2-calc-4.c0.trap",
+            "sourceRef": "Example 1"
+          },
+          {
+            "prompt": "c9m2.c9m2-u2-calc-4.c1.prompt",
+            "given": [
+              "c9m2.c9m2-u2-calc-4.c1.g0"
+            ],
+            "steps": [
+              "c9m2.c9m2-u2-calc-4.c1.s0",
+              "c9m2.c9m2-u2-calc-4.c1.s1"
+            ],
+            "answer": "−1",
+            "trap": "c9m2.c9m2-u2-calc-4.c1.trap",
+            "sourceRef": "Exercise 2.1, Q2"
+          },
+          {
+            "prompt": "c9m2.c9m2-u2-calc-4.c2.prompt",
+            "given": [
+              "c9m2.c9m2-u2-calc-4.c2.g0"
+            ],
+            "steps": [
+              "c9m2.c9m2-u2-calc-4.c2.s0",
+              "c9m2.c9m2-u2-calc-4.c2.s1"
+            ],
+            "answer": 0,
+            "trap": "c9m2.c9m2-u2-calc-4.c2.trap",
+            "sourceRef": "Exercise 2.1, Q2"
+          },
+          {
+            "prompt": "c9m2.c9m2-u2-calc-4.c3.prompt",
+            "given": [
+              "c9m2.c9m2-u2-calc-4.c3.g0"
+            ],
+            "steps": [
+              "c9m2.c9m2-u2-calc-4.c3.s0",
+              "c9m2.c9m2-u2-calc-4.c3.s1"
+            ],
+            "answer": 0,
+            "trap": "c9m2.c9m2-u2-calc-4.c3.trap",
+            "sourceRef": "Exercise 2.1, Q4"
+          },
+          {
+            "prompt": "c9m2.c9m2-u2-calc-4.c4.prompt",
+            "given": [
+              "c9m2.c9m2-u2-calc-4.c4.g0"
+            ],
+            "steps": [
+              "c9m2.c9m2-u2-calc-4.c4.s0",
+              "c9m2.c9m2-u2-calc-4.c4.s1"
+            ],
+            "answer": 21,
+            "trap": "c9m2.c9m2-u2-calc-4.c4.trap",
+            "sourceRef": "Section 2.2"
+          }
+        ]
+      },
+      "breaks": [
+        "degree-is-term-count",
+        "coefficient-drops-sign",
+        "constant-degree-one"
+      ]
+    },
+    {
+      "id": "c9m2-u2-quiz-5",
+      "type": "quiz",
+      "section": "s.u2",
+      "title": "c9m2.a.c9m2-u2-quiz-5.title",
+      "minutes": 6,
+      "sourceRef": {
+        "page": 28,
+        "section": "2.2"
+      },
+      "config": {
+        "questions": [
+          {
+            "prompt": "c9m2.c9m2-u2-quiz-5.q0.prompt",
+            "options": [
+              {
+                "text": "c9m2.c9m2-u2-quiz-5.q0.o0",
+                "correct": true,
+                "feedback": "c9m2.c9m2-u2-quiz-5.q0.f0"
+              },
+              {
+                "text": "c9m2.c9m2-u2-quiz-5.q0.o1",
+                "correct": false,
+                "feedback": "c9m2.c9m2-u2-quiz-5.q0.f1",
+                "misconception": "degree-is-term-count"
+              },
+              {
+                "text": "c9m2.c9m2-u2-quiz-5.q0.o2",
+                "correct": false,
+                "feedback": "c9m2.c9m2-u2-quiz-5.q0.f2",
+                "misconception": "constant-degree-one"
+              }
+            ],
+            "askWhy": true,
+            "why": "c9m2.c9m2-u2-quiz-5.q0.why",
+            "group": "c9m2.part.choose"
+          },
+          {
+            "prompt": "c9m2.c9m2-u2-quiz-5.q1.prompt",
+            "options": [
+              {
+                "text": "c9m2.c9m2-u2-quiz-5.q1.o0",
+                "correct": true,
+                "feedback": "c9m2.c9m2-u2-quiz-5.q1.f0"
+              },
+              {
+                "text": "c9m2.c9m2-u2-quiz-5.q1.o1",
+                "correct": false,
+                "feedback": "c9m2.c9m2-u2-quiz-5.q1.f1",
+                "misconception": "constant-degree-one"
+              },
+              {
+                "text": "c9m2.c9m2-u2-quiz-5.q1.o2",
+                "correct": false,
+                "feedback": "c9m2.c9m2-u2-quiz-5.q1.f2",
+                "misconception": "constant-degree-one"
+              }
+            ],
+            "askWhy": true,
+            "why": "c9m2.c9m2-u2-quiz-5.q1.why",
+            "group": "c9m2.part.choose"
+          },
+          {
+            "prompt": "c9m2.c9m2-u2-quiz-5.q2.prompt",
+            "options": [
+              {
+                "text": "c9m2.c9m2-u2-quiz-5.q2.o0",
+                "correct": true,
+                "feedback": "c9m2.c9m2-u2-quiz-5.q2.f0"
+              },
+              {
+                "text": "c9m2.c9m2-u2-quiz-5.q2.o1",
+                "correct": false,
+                "feedback": "c9m2.c9m2-u2-quiz-5.q2.f1",
+                "misconception": "degree-is-term-count"
+              },
+              {
+                "text": "c9m2.c9m2-u2-quiz-5.q2.o2",
+                "correct": false,
+                "feedback": "c9m2.c9m2-u2-quiz-5.q2.f2",
+                "misconception": "degree-is-term-count"
+              }
+            ],
+            "group": "c9m2.part.choose"
+          },
+          {
+            "prompt": "c9m2.c9m2-u2-quiz-5.r0.prompt",
+            "answer": "c9m2.c9m2-u2-quiz-5.r0.answer",
+            "why": "c9m2.c9m2-u2-quiz-5.r0.why",
+            "group": "c9m2.part.recall"
+          },
+          {
+            "prompt": "c9m2.c9m2-u2-quiz-5.r1.prompt",
+            "answer": "c9m2.c9m2-u2-quiz-5.r1.answer",
+            "why": "c9m2.c9m2-u2-quiz-5.r1.why",
+            "group": "c9m2.part.recall"
+          }
+        ],
+        "shuffleOptions": true,
+        "shuffleQuestions": true
+      },
+      "breaks": [
+        "degree-is-term-count",
+        "constant-degree-one"
+      ]
+    },
+    {
+      "id": "c9m2-u3-read-1",
+      "type": "explainer",
+      "section": "s.u3",
+      "title": "c9m2.a.c9m2-u3-read-1.title",
+      "minutes": 4,
+      "sourceRef": {
+        "page": 29,
+        "section": "2.3",
+        "label": "Example 2"
+      },
+      "config": {
+        "text": "c9m2.c9m2-u3-read-1.text"
+      }
+    },
+    {
+      "id": "c9m2-u3-calc-2",
+      "type": "calculate",
+      "section": "s.u3",
+      "title": "c9m2.a.c9m2-u3-calc-2.title",
+      "minutes": 9,
+      "sourceRef": {
+        "page": 31,
+        "section": "2.3",
+        "label": "Exercise 2.2, Q1 and Q2"
+      },
+      "config": {
+        "items": [
+          {
+            "prompt": "c9m2.c9m2-u3-calc-2.c0.prompt",
+            "given": [
+              "c9m2.c9m2-u3-calc-2.c0.g0",
+              "c9m2.c9m2-u3-calc-2.c0.g1"
+            ],
+            "steps": [
+              "c9m2.c9m2-u3-calc-2.c0.s0",
+              "c9m2.c9m2-u3-calc-2.c0.s1"
+            ],
+            "answer": 1,
+            "trap": "c9m2.c9m2-u3-calc-2.c0.trap",
+            "sourceRef": "Exercise 2.2, Q1"
+          },
+          {
+            "prompt": "c9m2.c9m2-u3-calc-2.c1.prompt",
+            "given": [
+              "c9m2.c9m2-u3-calc-2.c1.g0",
+              "c9m2.c9m2-u3-calc-2.c1.g1"
+            ],
+            "steps": [
+              "c9m2.c9m2-u3-calc-2.c1.s0",
+              "c9m2.c9m2-u3-calc-2.c1.s1",
+              "c9m2.c9m2-u3-calc-2.c1.s2"
+            ],
+            "answer": 10,
+            "trap": "c9m2.c9m2-u3-calc-2.c1.trap",
+            "sourceRef": "Exercise 2.2, Q1"
+          },
+          {
+            "prompt": "c9m2.c9m2-u3-calc-2.c2.prompt",
+            "given": [
+              "c9m2.c9m2-u3-calc-2.c2.g0"
+            ],
+            "steps": [
+              "c9m2.c9m2-u3-calc-2.c2.s0",
+              "c9m2.c9m2-u3-calc-2.c2.s1"
+            ],
+            "answer": 7,
+            "trap": "c9m2.c9m2-u3-calc-2.c2.trap",
+            "sourceRef": "Exercise 2.2, Q2"
+          },
+          {
+            "prompt": "c9m2.c9m2-u3-calc-2.c3.prompt",
+            "given": [
+              "c9m2.c9m2-u3-calc-2.c3.g0",
+              "c9m2.c9m2-u3-calc-2.c3.g1"
+            ],
+            "steps": [
+              "c9m2.c9m2-u3-calc-2.c3.s0",
+              "c9m2.c9m2-u3-calc-2.c3.s1",
+              "c9m2.c9m2-u3-calc-2.c3.s2"
+            ],
+            "answer": "−11",
+            "trap": "c9m2.c9m2-u3-calc-2.c3.trap",
+            "sourceRef": "Exercise 2.2, Q2"
+          },
+          {
+            "prompt": "c9m2.c9m2-u3-calc-2.c4.prompt",
+            "given": [
+              "c9m2.c9m2-u3-calc-2.c4.g0"
+            ],
+            "steps": [
+              "c9m2.c9m2-u3-calc-2.c4.s0",
+              "c9m2.c9m2-u3-calc-2.c4.s1"
+            ],
+            "answer": "−10",
+            "trap": "c9m2.c9m2-u3-calc-2.c4.trap",
+            "sourceRef": "Exercise 2.2, Q2"
+          },
+          {
+            "prompt": "c9m2.c9m2-u3-calc-2.c5.prompt",
+            "given": [
+              "c9m2.c9m2-u3-calc-2.c5.g0"
+            ],
+            "steps": [
+              "c9m2.c9m2-u3-calc-2.c5.s0",
+              "c9m2.c9m2-u3-calc-2.c5.s1"
+            ],
+            "answer": 13,
+            "trap": "c9m2.c9m2-u3-calc-2.c5.trap",
+            "sourceRef": "Exercise 2.2, Q1"
+          }
+        ]
+      },
+      "breaks": [
+        "square-keeps-minus"
+      ]
+    },
+    {
+      "id": "c9m2-u3-read-3",
+      "type": "explainer",
+      "section": "s.u3",
+      "title": "c9m2.a.c9m2-u3-read-3.title",
+      "minutes": 5,
+      "sourceRef": {
+        "page": 30,
+        "section": "2.3",
+        "label": "Examples 3 to 5"
+      },
+      "config": {
+        "text": "c9m2.c9m2-u3-read-3.text"
+      },
+      "followUps": [
+        {
+          "question": "c9m2.ask.c9m2-u3-read-3.no-zero.q",
+          "answer": "c9m2.ask.c9m2-u3-read-3.no-zero.a"
+        }
+      ]
+    },
+    {
+      "id": "c9m2-u3-calc-4",
+      "type": "calculate",
+      "section": "s.u3",
+      "title": "c9m2.a.c9m2-u3-calc-4.title",
+      "minutes": 9,
+      "sourceRef": {
+        "page": 32,
+        "section": "2.3",
+        "label": "Exercise 2.2, Q3 and Q4"
+      },
+      "config": {
+        "items": [
+          {
+            "prompt": "c9m2.c9m2-u3-calc-4.c0.prompt",
+            "given": [
+              "c9m2.c9m2-u3-calc-4.c0.g0"
+            ],
+            "steps": [
+              "c9m2.c9m2-u3-calc-4.c0.s0",
+              "c9m2.c9m2-u3-calc-4.c0.s1",
+              "c9m2.c9m2-u3-calc-4.c0.s2"
+            ],
+            "answer": "−7",
+            "trap": "c9m2.c9m2-u3-calc-4.c0.trap",
+            "sourceRef": "Exercise 2.2, Q4"
+          },
+          {
+            "prompt": "c9m2.c9m2-u3-calc-4.c1.prompt",
+            "given": [
+              "c9m2.c9m2-u3-calc-4.c1.g0"
+            ],
+            "steps": [
+              "c9m2.c9m2-u3-calc-4.c1.s0",
+              "c9m2.c9m2-u3-calc-4.c1.s1",
+              "c9m2.c9m2-u3-calc-4.c1.s2"
+            ],
+            "answer": 3,
+            "trap": "c9m2.c9m2-u3-calc-4.c1.trap",
+            "sourceRef": "Exercise 2.2, Q4"
+          },
+          {
+            "prompt": "c9m2.c9m2-u3-calc-4.c2.prompt",
+            "given": [
+              "c9m2.c9m2-u3-calc-4.c2.g0"
+            ],
+            "steps": [
+              "c9m2.c9m2-u3-calc-4.c2.s0",
+              "c9m2.c9m2-u3-calc-4.c2.s1",
+              "c9m2.c9m2-u3-calc-4.c2.s2"
+            ],
+            "answer": "−3/4",
+            "trap": "c9m2.c9m2-u3-calc-4.c2.trap",
+            "sourceRef": "Exercise 2.2, Q4"
+          },
+          {
+            "prompt": "c9m2.c9m2-u3-calc-4.c3.prompt",
+            "given": [
+              "c9m2.c9m2-u3-calc-4.c3.g0"
+            ],
+            "steps": [
+              "c9m2.c9m2-u3-calc-4.c3.s0",
+              "c9m2.c9m2-u3-calc-4.c3.s1"
+            ],
+            "answer": 0,
+            "trap": "c9m2.c9m2-u3-calc-4.c3.trap",
+            "sourceRef": "Exercise 2.2, Q4"
+          },
+          {
+            "prompt": "c9m2.c9m2-u3-calc-4.c4.prompt",
+            "given": [
+              "c9m2.c9m2-u3-calc-4.c4.g0"
+            ],
+            "steps": [
+              "c9m2.c9m2-u3-calc-4.c4.s0",
+              "c9m2.c9m2-u3-calc-4.c4.s1",
+              "c9m2.c9m2-u3-calc-4.c4.s2"
+            ],
+            "answer": "3/2",
+            "trap": "c9m2.c9m2-u3-calc-4.c4.trap",
+            "sourceRef": "Exercise 2.2, Q4"
+          },
+          {
+            "prompt": "c9m2.c9m2-u3-calc-4.c5.prompt",
+            "given": [
+              "c9m2.c9m2-u3-calc-4.c5.g0",
+              "c9m2.c9m2-u3-calc-4.c5.g1"
+            ],
+            "steps": [
+              "c9m2.c9m2-u3-calc-4.c5.s0",
+              "c9m2.c9m2-u3-calc-4.c5.s1",
+              "c9m2.c9m2-u3-calc-4.c5.s2"
+            ],
+            "answer": 0,
+            "trap": "c9m2.c9m2-u3-calc-4.c5.trap",
+            "sourceRef": "Exercise 2.2, Q3"
+          }
+        ]
+      },
+      "breaks": [
+        "zero-is-constant-term",
+        "square-keeps-minus"
+      ]
+    },
+    {
+      "id": "c9m2-u3-quiz-5",
+      "type": "quiz",
+      "section": "s.u3",
+      "title": "c9m2.a.c9m2-u3-quiz-5.title",
+      "minutes": 7,
+      "sourceRef": {
+        "page": 31,
+        "section": "2.3"
+      },
+      "config": {
+        "questions": [
+          {
+            "prompt": "c9m2.c9m2-u3-quiz-5.q0.prompt",
+            "options": [
+              {
+                "text": "c9m2.c9m2-u3-quiz-5.q0.o0",
+                "correct": true,
+                "feedback": "c9m2.c9m2-u3-quiz-5.q0.f0"
+              },
+              {
+                "text": "c9m2.c9m2-u3-quiz-5.q0.o1",
+                "correct": false,
+                "feedback": "c9m2.c9m2-u3-quiz-5.q0.f1",
+                "misconception": "zero-is-constant-term"
+              },
+              {
+                "text": "c9m2.c9m2-u3-quiz-5.q0.o2",
+                "correct": false,
+                "feedback": "c9m2.c9m2-u3-quiz-5.q0.f2",
+                "misconception": "zero-must-be-0"
+              }
+            ],
+            "askWhy": true,
+            "why": "c9m2.c9m2-u3-quiz-5.q0.why",
+            "group": "c9m2.part.choose"
+          },
+          {
+            "prompt": "c9m2.c9m2-u3-quiz-5.q1.prompt",
+            "options": [
+              {
+                "text": "c9m2.c9m2-u3-quiz-5.q1.o0",
+                "correct": true,
+                "feedback": "c9m2.c9m2-u3-quiz-5.q1.f0"
+              },
+              {
+                "text": "c9m2.c9m2-u3-quiz-5.q1.o1",
+                "correct": false,
+                "feedback": "c9m2.c9m2-u3-quiz-5.q1.f1",
+                "misconception": "one-zero-each"
+              },
+              {
+                "text": "c9m2.c9m2-u3-quiz-5.q1.o2",
+                "correct": false,
+                "feedback": "c9m2.c9m2-u3-quiz-5.q1.f2",
+                "misconception": "zero-is-constant-term"
+              }
+            ],
+            "askWhy": true,
+            "why": "c9m2.c9m2-u3-quiz-5.q1.why",
+            "group": "c9m2.part.choose"
+          },
+          {
+            "prompt": "c9m2.c9m2-u3-quiz-5.q2.prompt",
+            "options": [
+              {
+                "text": "c9m2.c9m2-u3-quiz-5.q2.o0",
+                "correct": true,
+                "feedback": "c9m2.c9m2-u3-quiz-5.q2.f0"
+              },
+              {
+                "text": "c9m2.c9m2-u3-quiz-5.q2.o1",
+                "correct": false,
+                "feedback": "c9m2.c9m2-u3-quiz-5.q2.f1",
+                "misconception": "one-zero-each"
+              },
+              {
+                "text": "c9m2.c9m2-u3-quiz-5.q2.o2",
+                "correct": false,
+                "feedback": "c9m2.c9m2-u3-quiz-5.q2.f2",
+                "misconception": "zero-must-be-0"
+              }
+            ],
+            "askWhy": true,
+            "why": "c9m2.c9m2-u3-quiz-5.q2.why",
+            "group": "c9m2.part.choose"
+          },
+          {
+            "prompt": "c9m2.c9m2-u3-quiz-5.q3.prompt",
+            "options": [
+              {
+                "text": "c9m2.c9m2-u3-quiz-5.q3.o0",
+                "correct": true,
+                "feedback": "c9m2.c9m2-u3-quiz-5.q3.f0"
+              },
+              {
+                "text": "c9m2.c9m2-u3-quiz-5.q3.o1",
+                "correct": false,
+                "feedback": "c9m2.c9m2-u3-quiz-5.q3.f1",
+                "misconception": "zero-is-constant-term"
+              },
+              {
+                "text": "c9m2.c9m2-u3-quiz-5.q3.o2",
+                "correct": false,
+                "feedback": "c9m2.c9m2-u3-quiz-5.q3.f2",
+                "misconception": "zero-is-constant-term"
+              }
+            ],
+            "group": "c9m2.part.choose"
+          },
+          {
+            "prompt": "c9m2.c9m2-u3-quiz-5.r0.prompt",
+            "answer": "c9m2.c9m2-u3-quiz-5.r0.answer",
+            "why": "c9m2.c9m2-u3-quiz-5.r0.why",
+            "group": "c9m2.part.recall"
+          },
+          {
+            "prompt": "c9m2.c9m2-u3-quiz-5.r1.prompt",
+            "answer": "c9m2.c9m2-u3-quiz-5.r1.answer",
+            "why": "c9m2.c9m2-u3-quiz-5.r1.why",
+            "group": "c9m2.part.recall"
+          }
+        ],
+        "shuffleOptions": true,
+        "shuffleQuestions": true
+      },
+      "breaks": [
+        "zero-is-constant-term",
+        "zero-must-be-0",
+        "one-zero-each"
+      ]
+    },
+    {
+      "id": "c9m2-u4-read-1",
+      "type": "explainer",
+      "section": "s.u4",
+      "title": "c9m2.a.c9m2-u4-read-1.title",
+      "minutes": 5,
+      "sourceRef": {
+        "page": 32,
+        "section": "2.4",
+        "label": "Factor Theorem"
+      },
+      "config": {
+        "text": "c9m2.c9m2-u4-read-1.text"
+      }
+    },
+    {
+      "id": "c9m2-u4-read-2",
+      "type": "explainer",
+      "section": "s.u4",
+      "title": "c9m2.a.c9m2-u4-read-2.title",
+      "minutes": 5,
+      "sourceRef": {
+        "page": 32,
+        "section": "2.4",
+        "label": "Examples 6 and 7"
+      },
+      "config": {
+        "text": "c9m2.c9m2-u4-read-2.text"
+      },
+      "followUps": [
+        {
+          "question": "c9m2.ask.c9m2-u4-read-2.two-x.q",
+          "answer": "c9m2.ask.c9m2-u4-read-2.two-x.a"
+        }
+      ]
+    },
+    {
+      "id": "c9m2-u4-calc-3",
+      "type": "calculate",
+      "section": "s.u4",
+      "title": "c9m2.a.c9m2-u4-calc-3.title",
+      "minutes": 10,
+      "sourceRef": {
+        "page": 33,
+        "section": "2.4",
+        "label": "Example 7"
+      },
+      "config": {
+        "items": [
+          {
+            "prompt": "c9m2.c9m2-u4-calc-3.c0.prompt",
+            "given": [
+              "c9m2.c9m2-u4-calc-3.c0.g0",
+              "c9m2.c9m2-u4-calc-3.c0.g1"
+            ],
+            "steps": [
+              "c9m2.c9m2-u4-calc-3.c0.s0",
+              "c9m2.c9m2-u4-calc-3.c0.s1"
+            ],
+            "answer": 3,
+            "trap": "c9m2.c9m2-u4-calc-3.c0.trap",
+            "sourceRef": "Exercise 2.3, Q3"
+          },
+          {
+            "prompt": "c9m2.c9m2-u4-calc-3.c1.prompt",
+            "given": [
+              "c9m2.c9m2-u4-calc-3.c1.g0",
+              "c9m2.c9m2-u4-calc-3.c1.g1"
+            ],
+            "steps": [
+              "c9m2.c9m2-u4-calc-3.c1.s0",
+              "c9m2.c9m2-u4-calc-3.c1.s1"
+            ],
+            "answer": 6,
+            "trap": "c9m2.c9m2-u4-calc-3.c1.trap",
+            "sourceRef": "Exercise 2.3, Q3"
+          },
+          {
+            "prompt": "c9m2.c9m2-u4-calc-3.c2.prompt",
+            "given": [
+              "c9m2.c9m2-u4-calc-3.c2.g0"
+            ],
+            "steps": [
+              "c9m2.c9m2-u4-calc-3.c2.s0",
+              "c9m2.c9m2-u4-calc-3.c2.s1"
+            ],
+            "answer": 3,
+            "trap": "c9m2.c9m2-u4-calc-3.c2.trap",
+            "sourceRef": "Exercise 2.3, Q3"
+          },
+          {
+            "prompt": "c9m2.c9m2-u4-calc-3.c3.prompt",
+            "given": [
+              "c9m2.c9m2-u4-calc-3.c3.g0",
+              "c9m2.c9m2-u4-calc-3.c3.g1"
+            ],
+            "steps": [
+              "c9m2.c9m2-u4-calc-3.c3.s0",
+              "c9m2.c9m2-u4-calc-3.c3.s1"
+            ],
+            "answer": 0,
+            "trap": "c9m2.c9m2-u4-calc-3.c3.trap",
+            "sourceRef": "Exercise 2.3, Q2"
+          },
+          {
+            "prompt": "c9m2.c9m2-u4-calc-3.c4.prompt",
+            "given": [
+              "c9m2.c9m2-u4-calc-3.c4.g0"
+            ],
+            "steps": [
+              "c9m2.c9m2-u4-calc-3.c4.s0",
+              "c9m2.c9m2-u4-calc-3.c4.s1"
+            ],
+            "answer": "−9/4",
+            "trap": "c9m2.c9m2-u4-calc-3.c4.trap",
+            "sourceRef": "Exercise 2.3, Q3"
+          },
+          {
+            "prompt": "c9m2.c9m2-u4-calc-3.c5.prompt",
+            "given": [
+              "c9m2.c9m2-u4-calc-3.c5.g0",
+              "c9m2.c9m2-u4-calc-3.c5.g1"
+            ],
+            "steps": [
+              "c9m2.c9m2-u4-calc-3.c5.s0",
+              "c9m2.c9m2-u4-calc-3.c5.s1"
+            ],
+            "answer": "−1",
+            "trap": "c9m2.c9m2-u4-calc-3.c5.trap",
+            "sourceRef": "Section 2.4"
+          }
+        ]
+      },
+      "breaks": [
+        "factor-sign-same",
+        "square-keeps-minus"
+      ]
+    },
+    {
+      "id": "c9m2-u4-quiz-4",
+      "type": "quiz",
+      "section": "s.u4",
+      "title": "c9m2.a.c9m2-u4-quiz-4.title",
+      "minutes": 6,
+      "sourceRef": {
+        "page": 32,
+        "section": "2.4"
+      },
+      "config": {
+        "questions": [
+          {
+            "prompt": "c9m2.c9m2-u4-quiz-4.q0.prompt",
+            "options": [
+              {
+                "text": "c9m2.c9m2-u4-quiz-4.q0.o0",
+                "correct": true,
+                "feedback": "c9m2.c9m2-u4-quiz-4.q0.f0"
+              },
+              {
+                "text": "c9m2.c9m2-u4-quiz-4.q0.o1",
+                "correct": false,
+                "feedback": "c9m2.c9m2-u4-quiz-4.q0.f1",
+                "misconception": "factor-sign-same"
+              },
+              {
+                "text": "c9m2.c9m2-u4-quiz-4.q0.o2",
+                "correct": false,
+                "feedback": "c9m2.c9m2-u4-quiz-4.q0.f2",
+                "misconception": "zero-must-be-0"
+              }
+            ],
+            "askWhy": true,
+            "why": "c9m2.c9m2-u4-quiz-4.q0.why",
+            "group": "c9m2.part.choose"
+          },
+          {
+            "prompt": "c9m2.c9m2-u4-quiz-4.q1.prompt",
+            "options": [
+              {
+                "text": "c9m2.c9m2-u4-quiz-4.q1.o0",
+                "correct": true,
+                "feedback": "c9m2.c9m2-u4-quiz-4.q1.f0"
+              },
+              {
+                "text": "c9m2.c9m2-u4-quiz-4.q1.o1",
+                "correct": false,
+                "feedback": "c9m2.c9m2-u4-quiz-4.q1.f1",
+                "misconception": "factor-sign-same"
+              },
+              {
+                "text": "c9m2.c9m2-u4-quiz-4.q1.o2",
+                "correct": false,
+                "feedback": "c9m2.c9m2-u4-quiz-4.q1.f2",
+                "misconception": "zero-must-be-0"
+              }
+            ],
+            "group": "c9m2.part.choose"
+          },
+          {
+            "prompt": "c9m2.c9m2-u4-quiz-4.q2.prompt",
+            "options": [
+              {
+                "text": "c9m2.c9m2-u4-quiz-4.q2.o0",
+                "correct": true,
+                "feedback": "c9m2.c9m2-u4-quiz-4.q2.f0"
+              },
+              {
+                "text": "c9m2.c9m2-u4-quiz-4.q2.o1",
+                "correct": false,
+                "feedback": "c9m2.c9m2-u4-quiz-4.q2.f1",
+                "misconception": "one-zero-each"
+              },
+              {
+                "text": "c9m2.c9m2-u4-quiz-4.q2.o2",
+                "correct": false,
+                "feedback": "c9m2.c9m2-u4-quiz-4.q2.f2",
+                "misconception": "factor-sign-same"
+              }
+            ],
+            "askWhy": true,
+            "why": "c9m2.c9m2-u4-quiz-4.q2.why",
+            "group": "c9m2.part.choose"
+          },
+          {
+            "prompt": "c9m2.c9m2-u4-quiz-4.r0.prompt",
+            "answer": "c9m2.c9m2-u4-quiz-4.r0.answer",
+            "why": "c9m2.c9m2-u4-quiz-4.r0.why",
+            "group": "c9m2.part.recall"
+          }
+        ],
+        "shuffleOptions": true,
+        "shuffleQuestions": true
+      },
+      "breaks": [
+        "factor-sign-same",
+        "one-zero-each"
+      ]
+    },
+    {
+      "id": "c9m2-u5-read-1",
+      "type": "explainer",
+      "section": "s.u5",
+      "title": "c9m2.a.c9m2-u5-read-1.title",
+      "minutes": 6,
+      "sourceRef": {
+        "page": 33,
+        "section": "2.4",
+        "label": "Example 8"
+      },
+      "config": {
+        "text": "c9m2.c9m2-u5-read-1.text"
+      },
+      "followUps": [
+        {
+          "question": "c9m2.ask.c9m2-u5-read-1.no-pair.q",
+          "answer": "c9m2.ask.c9m2-u5-read-1.no-pair.a"
+        }
+      ]
+    },
+    {
+      "id": "c9m2-u5-read-2",
+      "type": "explainer",
+      "section": "s.u5",
+      "title": "c9m2.a.c9m2-u5-read-2.title",
+      "minutes": 6,
+      "sourceRef": {
+        "page": 34,
+        "section": "2.4",
+        "label": "Examples 9 and 10"
+      },
+      "config": {
+        "text": "c9m2.c9m2-u5-read-2.text"
+      }
+    },
+    {
+      "id": "c9m2-u5-calc-3",
+      "type": "calculate",
+      "section": "s.u5",
+      "title": "c9m2.a.c9m2-u5-calc-3.title",
+      "minutes": 12,
+      "sourceRef": {
+        "page": 36,
+        "section": "2.4",
+        "label": "Exercise 2.3, Q4 and Q5"
+      },
+      "config": {
+        "items": [
+          {
+            "prompt": "c9m2.c9m2-u5-calc-3.c0.prompt",
+            "given": [
+              "c9m2.c9m2-u5-calc-3.c0.g0"
+            ],
+            "steps": [
+              "c9m2.c9m2-u5-calc-3.c0.s0",
+              "c9m2.c9m2-u5-calc-3.c0.s1"
+            ],
+            "answer": 12,
+            "trap": "c9m2.c9m2-u5-calc-3.c0.trap",
+            "sourceRef": "Exercise 2.3, Q4"
+          },
+          {
+            "prompt": "c9m2.c9m2-u5-calc-3.c1.prompt",
+            "given": [
+              "c9m2.c9m2-u5-calc-3.c1.g0"
+            ],
+            "steps": [
+              "c9m2.c9m2-u5-calc-3.c1.s0",
+              "c9m2.c9m2-u5-calc-3.c1.s1",
+              "c9m2.c9m2-u5-calc-3.c1.s2"
+            ],
+            "answer": 2,
+            "trap": "c9m2.c9m2-u5-calc-3.c1.trap",
+            "sourceRef": "Exercise 2.3, Q4"
+          },
+          {
+            "prompt": "c9m2.c9m2-u5-calc-3.c2.prompt",
+            "given": [
+              "c9m2.c9m2-u5-calc-3.c2.g0",
+              "c9m2.c9m2-u5-calc-3.c2.g1"
+            ],
+            "steps": [
+              "c9m2.c9m2-u5-calc-3.c2.s0",
+              "c9m2.c9m2-u5-calc-3.c2.s1",
+              "c9m2.c9m2-u5-calc-3.c2.s2"
+            ],
+            "answer": "−4",
+            "trap": "c9m2.c9m2-u5-calc-3.c2.trap",
+            "sourceRef": "Exercise 2.3, Q4"
+          },
+          {
+            "prompt": "c9m2.c9m2-u5-calc-3.c3.prompt",
+            "given": [
+              "c9m2.c9m2-u5-calc-3.c3.g0",
+              "c9m2.c9m2-u5-calc-3.c3.g1"
+            ],
+            "steps": [
+              "c9m2.c9m2-u5-calc-3.c3.s0",
+              "c9m2.c9m2-u5-calc-3.c3.s1",
+              "c9m2.c9m2-u5-calc-3.c3.s2"
+            ],
+            "answer": 2,
+            "trap": "c9m2.c9m2-u5-calc-3.c3.trap",
+            "sourceRef": "Exercise 2.3, Q4"
+          },
+          {
+            "prompt": "c9m2.c9m2-u5-calc-3.c4.prompt",
+            "given": [
+              "c9m2.c9m2-u5-calc-3.c4.g0"
+            ],
+            "steps": [
+              "c9m2.c9m2-u5-calc-3.c4.s0",
+              "c9m2.c9m2-u5-calc-3.c4.s1",
+              "c9m2.c9m2-u5-calc-3.c4.s2"
+            ],
+            "answer": 3,
+            "trap": "c9m2.c9m2-u5-calc-3.c4.trap",
+            "sourceRef": "Exercise 2.3, Q5"
+          },
+          {
+            "prompt": "c9m2.c9m2-u5-calc-3.c5.prompt",
+            "given": [
+              "c9m2.c9m2-u5-calc-3.c5.g0"
+            ],
+            "steps": [
+              "c9m2.c9m2-u5-calc-3.c5.s0",
+              "c9m2.c9m2-u5-calc-3.c5.s1",
+              "c9m2.c9m2-u5-calc-3.c5.s2"
+            ],
+            "answer": 3,
+            "trap": "c9m2.c9m2-u5-calc-3.c5.trap",
+            "sourceRef": "Exercise 2.3, Q5"
+          }
+        ]
+      },
+      "breaks": [
+        "split-product-c",
+        "factor-sign-same"
+      ]
+    },
+    {
+      "id": "c9m2-u5-quiz-4",
+      "type": "quiz",
+      "section": "s.u5",
+      "title": "c9m2.a.c9m2-u5-quiz-4.title",
+      "minutes": 6,
+      "sourceRef": {
+        "page": 35,
+        "section": "2.4"
+      },
+      "config": {
+        "questions": [
+          {
+            "prompt": "c9m2.c9m2-u5-quiz-4.q0.prompt",
+            "options": [
+              {
+                "text": "c9m2.c9m2-u5-quiz-4.q0.o0",
+                "correct": true,
+                "feedback": "c9m2.c9m2-u5-quiz-4.q0.f0"
+              },
+              {
+                "text": "c9m2.c9m2-u5-quiz-4.q0.o1",
+                "correct": false,
+                "feedback": "c9m2.c9m2-u5-quiz-4.q0.f1",
+                "misconception": "split-product-c"
+              },
+              {
+                "text": "c9m2.c9m2-u5-quiz-4.q0.o2",
+                "correct": false,
+                "feedback": "c9m2.c9m2-u5-quiz-4.q0.f2",
+                "misconception": "split-product-c"
+              }
+            ],
+            "askWhy": true,
+            "why": "c9m2.c9m2-u5-quiz-4.q0.why",
+            "group": "c9m2.part.choose"
+          },
+          {
+            "prompt": "c9m2.c9m2-u5-quiz-4.q1.prompt",
+            "options": [
+              {
+                "text": "c9m2.c9m2-u5-quiz-4.q1.o0",
+                "correct": true,
+                "feedback": "c9m2.c9m2-u5-quiz-4.q1.f0"
+              },
+              {
+                "text": "c9m2.c9m2-u5-quiz-4.q1.o1",
+                "correct": false,
+                "feedback": "c9m2.c9m2-u5-quiz-4.q1.f1",
+                "misconception": "factor-sign-same"
+              },
+              {
+                "text": "c9m2.c9m2-u5-quiz-4.q1.o2",
+                "correct": false,
+                "feedback": "c9m2.c9m2-u5-quiz-4.q1.f2",
+                "misconception": "one-zero-each"
+              }
+            ],
+            "askWhy": true,
+            "why": "c9m2.c9m2-u5-quiz-4.q1.why",
+            "group": "c9m2.part.choose"
+          },
+          {
+            "prompt": "c9m2.c9m2-u5-quiz-4.q2.prompt",
+            "options": [
+              {
+                "text": "c9m2.c9m2-u5-quiz-4.q2.o0",
+                "correct": true,
+                "feedback": "c9m2.c9m2-u5-quiz-4.q2.f0"
+              },
+              {
+                "text": "c9m2.c9m2-u5-quiz-4.q2.o1",
+                "correct": false,
+                "feedback": "c9m2.c9m2-u5-quiz-4.q2.f1",
+                "misconception": "zero-must-be-0"
+              },
+              {
+                "text": "c9m2.c9m2-u5-quiz-4.q2.o2",
+                "correct": false,
+                "feedback": "c9m2.c9m2-u5-quiz-4.q2.f2",
+                "misconception": "zero-is-constant-term"
+              }
+            ],
+            "group": "c9m2.part.choose"
+          },
+          {
+            "prompt": "c9m2.c9m2-u5-quiz-4.r0.prompt",
+            "answer": "c9m2.c9m2-u5-quiz-4.r0.answer",
+            "why": "c9m2.c9m2-u5-quiz-4.r0.why",
+            "group": "c9m2.part.recall"
+          }
+        ],
+        "shuffleOptions": true,
+        "shuffleQuestions": true
+      },
+      "breaks": [
+        "split-product-c",
+        "factor-sign-same",
+        "zero-is-constant-term"
+      ]
+    },
+    {
+      "id": "c9m2-u6-read-1",
+      "type": "explainer",
+      "section": "s.u6",
+      "title": "c9m2.a.c9m2-u6-read-1.title",
+      "minutes": 5,
+      "sourceRef": {
+        "page": 36,
+        "section": "2.5"
+      },
+      "config": {
+        "text": "c9m2.c9m2-u6-read-1.text"
+      },
+      "breaks": [
+        "square-of-sum",
+        "diff-squares-is-square"
+      ]
+    },
+    {
+      "id": "c9m2-u6-draw-2",
+      "type": "drawAlong",
+      "section": "s.u6",
+      "title": "c9m2.a.c9m2-u6-draw-2.title",
+      "blurb": "c9m2.a.c9m2-u6-draw-2.blurb",
+      "minutes": 8,
+      "sourceRef": {
+        "page": 36,
+        "section": "2.5",
+        "label": "Identity I"
+      },
+      "config": {
+        "caption": "c9m2.c9m2-u6-draw-2.caption",
+        "ratio": 1.43,
+        "viewBox": "0 0 1000 700",
+        "steps": [
+          {
+            "id": "outer",
+            "label": "c9m2.c9m2-u6-draw-2.outer.label",
+            "instruction": "c9m2.c9m2-u6-draw-2.outer.do",
+            "does": "c9m2.c9m2-u6-draw-2.outer.does",
+            "shapes": [
+              {
+                "kind": "rect",
+                "x": 200.0,
+                "y": 50.0,
+                "w": 600.0,
+                "h": 600.0,
+                "tone": "outline",
+                "strokeWidth": 5.0
+              },
+              {
+                "kind": "line",
+                "x": 200.0,
+                "y": 30.0,
+                "w": 360.0,
+                "h": 0.0,
+                "tone": "accent1",
+                "strokeWidth": 6.0
+              },
+              {
+                "kind": "line",
+                "x": 560.0,
+                "y": 30.0,
+                "w": 240.0,
+                "h": 0.0,
+                "tone": "accent2",
+                "strokeWidth": 6.0
+              },
+              {
+                "kind": "line",
+                "x": 180.0,
+                "y": 50.0,
+                "w": 0.0,
+                "h": 360.0,
+                "tone": "accent1",
+                "strokeWidth": 6.0
+              },
+              {
+                "kind": "line",
+                "x": 180.0,
+                "y": 410.0,
+                "w": 0.0,
+                "h": 240.0,
+                "tone": "accent2",
+                "strokeWidth": 6.0
+              }
+            ]
+          },
+          {
+            "id": "asq",
+            "label": "c9m2.c9m2-u6-draw-2.asq.label",
+            "instruction": "c9m2.c9m2-u6-draw-2.asq.do",
+            "does": "c9m2.c9m2-u6-draw-2.asq.does",
+            "shapes": [
+              {
+                "kind": "rect",
+                "x": 200.0,
+                "y": 50.0,
+                "w": 360.0,
+                "h": 360.0,
+                "tone": "accent1",
+                "strokeWidth": 4.0,
+                "filled": true
+              }
+            ]
+          },
+          {
+            "id": "bsq",
+            "label": "c9m2.c9m2-u6-draw-2.bsq.label",
+            "instruction": "c9m2.c9m2-u6-draw-2.bsq.do",
+            "does": "c9m2.c9m2-u6-draw-2.bsq.does",
+            "shapes": [
+              {
+                "kind": "rect",
+                "x": 560.0,
+                "y": 410.0,
+                "w": 240.0,
+                "h": 240.0,
+                "tone": "accent2",
+                "strokeWidth": 4.0,
+                "filled": true
+              }
+            ]
+          },
+          {
+            "id": "rects",
+            "label": "c9m2.c9m2-u6-draw-2.rects.label",
+            "instruction": "c9m2.c9m2-u6-draw-2.rects.do",
+            "does": "c9m2.c9m2-u6-draw-2.rects.does",
+            "shapes": [
+              {
+                "kind": "rect",
+                "x": 560.0,
+                "y": 50.0,
+                "w": 240.0,
+                "h": 360.0,
+                "tone": "accent3",
+                "strokeWidth": 4.0,
+                "filled": true
+              },
+              {
+                "kind": "rect",
+                "x": 200.0,
+                "y": 410.0,
+                "w": 360.0,
+                "h": 240.0,
+                "tone": "accent3",
+                "strokeWidth": 4.0,
+                "filled": true
+              }
+            ]
+          }
+        ]
+      },
+      "wrap": {
+        "predict": {
+          "prompt": "c9m2.c9m2-u6-draw-2.predict.prompt",
+          "options": [
+            "c9m2.c9m2-u6-draw-2.predict.o0",
+            "c9m2.c9m2-u6-draw-2.predict.o1",
+            "c9m2.c9m2-u6-draw-2.predict.o2"
+          ],
+          "correct": 1
+        },
+        "observe": "c9m2.c9m2-u6-draw-2.observe",
+        "explain": "c9m2.c9m2-u6-draw-2.explain"
+      },
+      "breaks": [
+        "square-of-sum"
+      ],
+      "followUps": [
+        {
+          "question": "c9m2.ask.c9m2-u6-draw-2.minus.q",
+          "answer": "c9m2.ask.c9m2-u6-draw-2.minus.a"
+        }
+      ]
+    },
+    {
+      "id": "c9m2-u6-read-3",
+      "type": "explainer",
+      "section": "s.u6",
+      "title": "c9m2.a.c9m2-u6-read-3.title",
+      "minutes": 5,
+      "sourceRef": {
+        "page": 37,
+        "section": "2.5",
+        "label": "Examples 11 to 13"
+      },
+      "config": {
+        "text": "c9m2.c9m2-u6-read-3.text"
+      }
+    },
+    {
+      "id": "c9m2-u6-calc-4",
+      "type": "calculate",
+      "section": "s.u6",
+      "title": "c9m2.a.c9m2-u6-calc-4.title",
+      "minutes": 10,
+      "sourceRef": {
+        "page": 37,
+        "section": "2.5",
+        "label": "Example 12"
+      },
+      "config": {
+        "items": [
+          {
+            "prompt": "c9m2.c9m2-u6-calc-4.c0.prompt",
+            "given": [
+              "c9m2.c9m2-u6-calc-4.c0.g0"
+            ],
+            "steps": [
+              "c9m2.c9m2-u6-calc-4.c0.s0",
+              "c9m2.c9m2-u6-calc-4.c0.s1"
+            ],
+            "answer": 9991,
+            "trap": "c9m2.c9m2-u6-calc-4.c0.trap",
+            "sourceRef": "Exercise 2.4, Q2"
+          },
+          {
+            "prompt": "c9m2.c9m2-u6-calc-4.c1.prompt",
+            "given": [
+              "c9m2.c9m2-u6-calc-4.c1.g0"
+            ],
+            "steps": [
+              "c9m2.c9m2-u6-calc-4.c1.s0",
+              "c9m2.c9m2-u6-calc-4.c1.s1"
+            ],
+            "answer": 10710,
+            "trap": "c9m2.c9m2-u6-calc-4.c1.trap",
+            "sourceRef": "Example 12"
+          },
+          {
+            "prompt": "c9m2.c9m2-u6-calc-4.c2.prompt",
+            "given": [
+              "c9m2.c9m2-u6-calc-4.c2.g0"
+            ],
+            "steps": [
+              "c9m2.c9m2-u6-calc-4.c2.s0",
+              "c9m2.c9m2-u6-calc-4.c2.s1"
+            ],
+            "answer": 9604,
+            "trap": "c9m2.c9m2-u6-calc-4.c2.trap",
+            "sourceRef": "Exercise 2.4, Q2"
+          },
+          {
+            "prompt": "c9m2.c9m2-u6-calc-4.c3.prompt",
+            "given": [
+              "c9m2.c9m2-u6-calc-4.c3.g0"
+            ],
+            "steps": [
+              "c9m2.c9m2-u6-calc-4.c3.s0",
+              "c9m2.c9m2-u6-calc-4.c3.s1"
+            ],
+            "answer": 2,
+            "trap": "c9m2.c9m2-u6-calc-4.c3.trap",
+            "sourceRef": "Exercise 2.4, Q1"
+          },
+          {
+            "prompt": "c9m2.c9m2-u6-calc-4.c4.prompt",
+            "given": [
+              "c9m2.c9m2-u6-calc-4.c4.g0"
+            ],
+            "steps": [
+              "c9m2.c9m2-u6-calc-4.c4.s0",
+              "c9m2.c9m2-u6-calc-4.c4.s1"
+            ],
+            "answer": 20,
+            "trap": "c9m2.c9m2-u6-calc-4.c4.trap",
+            "sourceRef": "Example 11"
+          },
+          {
+            "prompt": "c9m2.c9m2-u6-calc-4.c5.prompt",
+            "given": [
+              "c9m2.c9m2-u6-calc-4.c5.g0"
+            ],
+            "steps": [
+              "c9m2.c9m2-u6-calc-4.c5.s0",
+              "c9m2.c9m2-u6-calc-4.c5.s1"
+            ],
+            "answer": 200,
+            "trap": "c9m2.c9m2-u6-calc-4.c5.trap",
+            "sourceRef": "Section 2.5"
+          }
+        ]
+      },
+      "breaks": [
+        "square-of-sum",
+        "diff-squares-is-square"
+      ]
+    },
+    {
+      "id": "c9m2-u6-quiz-5",
+      "type": "quiz",
+      "section": "s.u6",
+      "title": "c9m2.a.c9m2-u6-quiz-5.title",
+      "minutes": 6,
+      "sourceRef": {
+        "page": 37,
+        "section": "2.5",
+        "label": "Exercise 2.4"
+      },
+      "config": {
+        "questions": [
+          {
+            "prompt": "c9m2.c9m2-u6-quiz-5.q0.prompt",
+            "options": [
+              {
+                "text": "c9m2.c9m2-u6-quiz-5.q0.o0",
+                "correct": true,
+                "feedback": "c9m2.c9m2-u6-quiz-5.q0.f0"
+              },
+              {
+                "text": "c9m2.c9m2-u6-quiz-5.q0.o1",
+                "correct": false,
+                "feedback": "c9m2.c9m2-u6-quiz-5.q0.f1",
+                "misconception": "square-of-sum"
+              },
+              {
+                "text": "c9m2.c9m2-u6-quiz-5.q0.o2",
+                "correct": false,
+                "feedback": "c9m2.c9m2-u6-quiz-5.q0.f2",
+                "misconception": "square-of-sum"
+              }
+            ],
+            "askWhy": true,
+            "why": "c9m2.c9m2-u6-quiz-5.q0.why",
+            "group": "c9m2.part.choose"
+          },
+          {
+            "prompt": "c9m2.c9m2-u6-quiz-5.q1.prompt",
+            "options": [
+              {
+                "text": "c9m2.c9m2-u6-quiz-5.q1.o0",
+                "correct": true,
+                "feedback": "c9m2.c9m2-u6-quiz-5.q1.f0"
+              },
+              {
+                "text": "c9m2.c9m2-u6-quiz-5.q1.o1",
+                "correct": false,
+                "feedback": "c9m2.c9m2-u6-quiz-5.q1.f1",
+                "misconception": "diff-squares-is-square"
+              },
+              {
+                "text": "c9m2.c9m2-u6-quiz-5.q1.o2",
+                "correct": false,
+                "feedback": "c9m2.c9m2-u6-quiz-5.q1.f2",
+                "misconception": "split-product-c"
+              }
+            ],
+            "askWhy": true,
+            "why": "c9m2.c9m2-u6-quiz-5.q1.why",
+            "group": "c9m2.part.choose"
+          },
+          {
+            "prompt": "c9m2.c9m2-u6-quiz-5.q2.prompt",
+            "options": [
+              {
+                "text": "c9m2.c9m2-u6-quiz-5.q2.o0",
+                "correct": true,
+                "feedback": "c9m2.c9m2-u6-quiz-5.q2.f0"
+              },
+              {
+                "text": "c9m2.c9m2-u6-quiz-5.q2.o1",
+                "correct": false,
+                "feedback": "c9m2.c9m2-u6-quiz-5.q2.f1",
+                "misconception": "square-of-sum"
+              },
+              {
+                "text": "c9m2.c9m2-u6-quiz-5.q2.o2",
+                "correct": false,
+                "feedback": "c9m2.c9m2-u6-quiz-5.q2.f2",
+                "misconception": "diff-squares-is-square"
+              }
+            ],
+            "askWhy": true,
+            "why": "c9m2.c9m2-u6-quiz-5.q2.why",
+            "group": "c9m2.part.choose"
+          },
+          {
+            "prompt": "c9m2.c9m2-u6-quiz-5.r0.prompt",
+            "answer": "c9m2.c9m2-u6-quiz-5.r0.answer",
+            "why": "c9m2.c9m2-u6-quiz-5.r0.why",
+            "group": "c9m2.part.recall"
+          }
+        ],
+        "shuffleOptions": true,
+        "shuffleQuestions": true
+      },
+      "breaks": [
+        "square-of-sum",
+        "diff-squares-is-square"
+      ]
+    },
+    {
+      "id": "c9m2-u7-read-1",
+      "type": "explainer",
+      "section": "s.u7",
+      "title": "c9m2.a.c9m2-u7-read-1.title",
+      "minutes": 5,
+      "sourceRef": {
+        "page": 37,
+        "section": "2.5",
+        "label": "Identity V"
+      },
+      "config": {
+        "text": "c9m2.c9m2-u7-read-1.text"
+      },
+      "breaks": [
+        "square-keeps-minus",
+        "square-of-sum"
+      ]
+    },
+    {
+      "id": "c9m2-u7-read-2",
+      "type": "explainer",
+      "section": "s.u7",
+      "title": "c9m2.a.c9m2-u7-read-2.title",
+      "minutes": 5,
+      "sourceRef": {
+        "page": 38,
+        "section": "2.5",
+        "label": "Identities VI and VII"
+      },
+      "config": {
+        "text": "c9m2.c9m2-u7-read-2.text"
+      },
+      "breaks": [
+        "cube-of-sum"
+      ],
+      "followUps": [
+        {
+          "question": "c9m2.ask.c9m2-u7-read-2.pattern.q",
+          "answer": "c9m2.ask.c9m2-u7-read-2.pattern.a"
+        }
+      ]
+    },
+    {
+      "id": "c9m2-u7-read-3",
+      "type": "explainer",
+      "section": "s.u7",
+      "title": "c9m2.a.c9m2-u7-read-3.title",
+      "minutes": 5,
+      "sourceRef": {
+        "page": 40,
+        "section": "2.5",
+        "label": "Identity VIII"
+      },
+      "config": {
+        "text": "c9m2.c9m2-u7-read-3.text"
+      },
+      "followUps": [
+        {
+          "question": "c9m2.ask.c9m2-u7-read-3.two-cubes.q",
+          "answer": "c9m2.ask.c9m2-u7-read-3.two-cubes.a"
+        }
+      ]
+    },
+    {
+      "id": "c9m2-u7-calc-4",
+      "type": "calculate",
+      "section": "s.u7",
+      "title": "c9m2.a.c9m2-u7-calc-4.title",
+      "minutes": 14,
+      "sourceRef": {
+        "page": 41,
+        "section": "2.5",
+        "label": "Exercise 2.4"
+      },
+      "config": {
+        "items": [
+          {
+            "prompt": "c9m2.c9m2-u7-calc-4.c0.prompt",
+            "given": [
+              "c9m2.c9m2-u7-calc-4.c0.g0"
+            ],
+            "steps": [
+              "c9m2.c9m2-u7-calc-4.c0.s0"
+            ],
+            "answer": 12,
+            "trap": "c9m2.c9m2-u7-calc-4.c0.trap",
+            "sourceRef": "Exercise 2.4, Q4"
+          },
+          {
+            "prompt": "c9m2.c9m2-u7-calc-4.c1.prompt",
+            "given": [
+              "c9m2.c9m2-u7-calc-4.c1.g0"
+            ],
+            "steps": [
+              "c9m2.c9m2-u7-calc-4.c1.s0"
+            ],
+            "answer": "−12",
+            "trap": "c9m2.c9m2-u7-calc-4.c1.trap",
+            "sourceRef": "Example 15"
+          },
+          {
+            "prompt": "c9m2.c9m2-u7-calc-4.c2.prompt",
+            "given": [
+              "c9m2.c9m2-u7-calc-4.c2.g0"
+            ],
+            "steps": [
+              "c9m2.c9m2-u7-calc-4.c2.s0"
+            ],
+            "answer": 1,
+            "trap": "c9m2.c9m2-u7-calc-4.c2.trap",
+            "sourceRef": "Exercise 2.4, Q4"
+          },
+          {
+            "prompt": "c9m2.c9m2-u7-calc-4.c3.prompt",
+            "given": [
+              "c9m2.c9m2-u7-calc-4.c3.g0"
+            ],
+            "steps": [
+              "c9m2.c9m2-u7-calc-4.c3.s0",
+              "c9m2.c9m2-u7-calc-4.c3.s1"
+            ],
+            "answer": 6,
+            "trap": "c9m2.c9m2-u7-calc-4.c3.trap",
+            "sourceRef": "Exercise 2.4, Q6"
+          },
+          {
+            "prompt": "c9m2.c9m2-u7-calc-4.c4.prompt",
+            "given": [
+              "c9m2.c9m2-u7-calc-4.c4.g0"
+            ],
+            "steps": [
+              "c9m2.c9m2-u7-calc-4.c4.s0",
+              "c9m2.c9m2-u7-calc-4.c4.s1"
+            ],
+            "answer": 1030301,
+            "trap": "c9m2.c9m2-u7-calc-4.c4.trap",
+            "sourceRef": "Exercise 2.4, Q7"
+          },
+          {
+            "prompt": "c9m2.c9m2-u7-calc-4.c5.prompt",
+            "given": [
+              "c9m2.c9m2-u7-calc-4.c5.g0"
+            ],
+            "steps": [
+              "c9m2.c9m2-u7-calc-4.c5.s0",
+              "c9m2.c9m2-u7-calc-4.c5.s1"
+            ],
+            "answer": 941192,
+            "trap": "c9m2.c9m2-u7-calc-4.c5.trap",
+            "sourceRef": "Example 18"
+          },
+          {
+            "prompt": "c9m2.c9m2-u7-calc-4.c6.prompt",
+            "given": [
+              "c9m2.c9m2-u7-calc-4.c6.g0",
+              "c9m2.c9m2-u7-calc-4.c6.g1"
+            ],
+            "steps": [
+              "c9m2.c9m2-u7-calc-4.c6.s0",
+              "c9m2.c9m2-u7-calc-4.c6.s1"
+            ],
+            "answer": "−630",
+            "trap": "c9m2.c9m2-u7-calc-4.c6.trap",
+            "sourceRef": "Exercise 2.4, Q14"
+          },
+          {
+            "prompt": "c9m2.c9m2-u7-calc-4.c7.prompt",
+            "given": [
+              "c9m2.c9m2-u7-calc-4.c7.g0",
+              "c9m2.c9m2-u7-calc-4.c7.g1"
+            ],
+            "steps": [
+              "c9m2.c9m2-u7-calc-4.c7.s0",
+              "c9m2.c9m2-u7-calc-4.c7.s1"
+            ],
+            "answer": 90,
+            "trap": "c9m2.c9m2-u7-calc-4.c7.trap",
+            "sourceRef": "Identity VIII"
+          }
+        ]
+      },
+      "breaks": [
+        "cube-of-sum",
+        "square-keeps-minus",
+        "square-of-sum"
+      ]
+    },
+    {
+      "id": "c9m2-u7-quiz-5",
+      "type": "quiz",
+      "section": "s.u7",
+      "title": "c9m2.a.c9m2-u7-quiz-5.title",
+      "minutes": 7,
+      "sourceRef": {
+        "page": 41,
+        "section": "2.5",
+        "label": "Exercise 2.4"
+      },
+      "config": {
+        "questions": [
+          {
+            "prompt": "c9m2.c9m2-u7-quiz-5.q0.prompt",
+            "options": [
+              {
+                "text": "c9m2.c9m2-u7-quiz-5.q0.o0",
+                "correct": true,
+                "feedback": "c9m2.c9m2-u7-quiz-5.q0.f0"
+              },
+              {
+                "text": "c9m2.c9m2-u7-quiz-5.q0.o1",
+                "correct": false,
+                "feedback": "c9m2.c9m2-u7-quiz-5.q0.f1",
+                "misconception": "square-of-sum"
+              },
+              {
+                "text": "c9m2.c9m2-u7-quiz-5.q0.o2",
+                "correct": false,
+                "feedback": "c9m2.c9m2-u7-quiz-5.q0.f2",
+                "misconception": "square-of-sum"
+              }
+            ],
+            "askWhy": true,
+            "why": "c9m2.c9m2-u7-quiz-5.q0.why",
+            "group": "c9m2.part.choose"
+          },
+          {
+            "prompt": "c9m2.c9m2-u7-quiz-5.q1.prompt",
+            "options": [
+              {
+                "text": "c9m2.c9m2-u7-quiz-5.q1.o0",
+                "correct": true,
+                "feedback": "c9m2.c9m2-u7-quiz-5.q1.f0"
+              },
+              {
+                "text": "c9m2.c9m2-u7-quiz-5.q1.o1",
+                "correct": false,
+                "feedback": "c9m2.c9m2-u7-quiz-5.q1.f1",
+                "misconception": "cube-of-sum"
+              },
+              {
+                "text": "c9m2.c9m2-u7-quiz-5.q1.o2",
+                "correct": false,
+                "feedback": "c9m2.c9m2-u7-quiz-5.q1.f2",
+                "misconception": "cube-of-sum"
+              }
+            ],
+            "askWhy": true,
+            "why": "c9m2.c9m2-u7-quiz-5.q1.why",
+            "group": "c9m2.part.choose"
+          },
+          {
+            "prompt": "c9m2.c9m2-u7-quiz-5.q2.prompt",
+            "options": [
+              {
+                "text": "c9m2.c9m2-u7-quiz-5.q2.o0",
+                "correct": true,
+                "feedback": "c9m2.c9m2-u7-quiz-5.q2.f0"
+              },
+              {
+                "text": "c9m2.c9m2-u7-quiz-5.q2.o1",
+                "correct": false,
+                "feedback": "c9m2.c9m2-u7-quiz-5.q2.f1",
+                "misconception": "square-keeps-minus"
+              },
+              {
+                "text": "c9m2.c9m2-u7-quiz-5.q2.o2",
+                "correct": false,
+                "feedback": "c9m2.c9m2-u7-quiz-5.q2.f2",
+                "misconception": "square-of-sum"
+              }
+            ],
+            "group": "c9m2.part.choose"
+          },
+          {
+            "prompt": "c9m2.c9m2-u7-quiz-5.q3.prompt",
+            "options": [
+              {
+                "text": "c9m2.c9m2-u7-quiz-5.q3.o0",
+                "correct": true,
+                "feedback": "c9m2.c9m2-u7-quiz-5.q3.f0"
+              },
+              {
+                "text": "c9m2.c9m2-u7-quiz-5.q3.o1",
+                "correct": false,
+                "feedback": "c9m2.c9m2-u7-quiz-5.q3.f1",
+                "misconception": "cube-of-sum"
+              },
+              {
+                "text": "c9m2.c9m2-u7-quiz-5.q3.o2",
+                "correct": false,
+                "feedback": "c9m2.c9m2-u7-quiz-5.q3.f2",
+                "misconception": "cube-of-sum"
+              }
+            ],
+            "askWhy": true,
+            "why": "c9m2.c9m2-u7-quiz-5.q3.why",
+            "group": "c9m2.part.choose"
+          },
+          {
+            "prompt": "c9m2.c9m2-u7-quiz-5.r0.prompt",
+            "answer": "c9m2.c9m2-u7-quiz-5.r0.answer",
+            "why": "c9m2.c9m2-u7-quiz-5.r0.why",
+            "group": "c9m2.part.recall"
+          },
+          {
+            "prompt": "c9m2.c9m2-u7-quiz-5.r1.prompt",
+            "answer": "c9m2.c9m2-u7-quiz-5.r1.answer",
+            "why": "c9m2.c9m2-u7-quiz-5.r1.why",
+            "group": "c9m2.part.recall"
+          }
+        ],
+        "shuffleOptions": true,
+        "shuffleQuestions": true
+      },
+      "breaks": [
+        "square-of-sum",
+        "cube-of-sum",
+        "square-keeps-minus"
+      ]
+    },
+    {
+      "id": "c9m2-riddles",
+      "type": "riddle",
+      "section": "s.u7",
+      "title": "c9m2.a.c9m2-riddles.title",
+      "minutes": 6,
+      "sourceRef": {
+        "page": 42,
+        "section": "2.6",
+        "label": "Summary"
+      },
+      "config": {
+        "riddles": [
+          {
+            "clues": [
+              "c9m2.riddle.r0.c0",
+              "c9m2.riddle.r0.c1",
+              "c9m2.riddle.r0.c2"
+            ],
+            "answer": "c9m2.riddle.r0.answer",
+            "why": "c9m2.riddle.r0.why"
+          },
+          {
+            "clues": [
+              "c9m2.riddle.r1.c0",
+              "c9m2.riddle.r1.c1",
+              "c9m2.riddle.r1.c2"
+            ],
+            "answer": "c9m2.riddle.r1.answer",
+            "why": "c9m2.riddle.r1.why"
+          },
+          {
+            "clues": [
+              "c9m2.riddle.r2.c0",
+              "c9m2.riddle.r2.c1",
+              "c9m2.riddle.r2.c2"
+            ],
+            "answer": "c9m2.riddle.r2.answer",
+            "why": "c9m2.riddle.r2.why"
+          },
+          {
+            "clues": [
+              "c9m2.riddle.r3.c0",
+              "c9m2.riddle.r3.c1",
+              "c9m2.riddle.r3.c2"
+            ],
+            "answer": "c9m2.riddle.r3.answer",
+            "why": "c9m2.riddle.r3.why"
+          },
+          {
+            "clues": [
+              "c9m2.riddle.r4.c0",
+              "c9m2.riddle.r4.c1",
+              "c9m2.riddle.r4.c2"
+            ],
+            "answer": "c9m2.riddle.r4.answer",
+            "why": "c9m2.riddle.r4.why"
+          },
+          {
+            "clues": [
+              "c9m2.riddle.r5.c0",
+              "c9m2.riddle.r5.c1",
+              "c9m2.riddle.r5.c2"
+            ],
+            "answer": "c9m2.riddle.r5.answer",
+            "why": "c9m2.riddle.r5.why"
+          },
+          {
+            "clues": [
+              "c9m2.riddle.r6.c0",
+              "c9m2.riddle.r6.c1",
+              "c9m2.riddle.r6.c2"
+            ],
+            "answer": "c9m2.riddle.r6.answer",
+            "why": "c9m2.riddle.r6.why"
+          }
+        ],
+        "pick": 3
+      }
+    },
+    {
+      "id": "c9m2-make",
+      "type": "makeYourOwn",
+      "section": "s.u7",
+      "title": "c9m2.a.c9m2-make.title",
+      "minutes": 10,
+      "sourceRef": {
+        "page": 42,
+        "section": "2.6",
+        "label": "Summary"
+      },
+      "config": {
+        "tasks": [
+          {
+            "kind": "question",
+            "prompt": "c9m2.make.t0.prompt",
+            "example": "c9m2.make.t0.example",
+            "checklist": [
+              "c9m2.make.t0.c0",
+              "c9m2.make.t0.c1",
+              "c9m2.make.t0.c2"
+            ]
+          },
+          {
+            "kind": "riddle",
+            "prompt": "c9m2.make.t1.prompt",
+            "example": "c9m2.make.t1.example",
+            "checklist": [
+              "c9m2.make.t1.c0",
+              "c9m2.make.t1.c1",
+              "c9m2.make.t1.c2"
+            ]
+          },
+          {
+            "kind": "explain",
+            "prompt": "c9m2.make.t2.prompt",
+            "checklist": [
+              "c9m2.make.t2.c0",
+              "c9m2.make.t2.c1",
+              "c9m2.make.t2.c2"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "paths": [
+    {
+      "id": "guided",
+      "title": "c9m2.path.guided.title",
+      "blurb": "c9m2.path.guided.blurb",
+      "artifacts": [
+        "c9m2-u1-read-1",
+        "c9m2-u1-read-2",
+        "c9m2-u1-sort-3",
+        "c9m2-u1-read-4",
+        "c9m2-u1-sort-5",
+        "c9m2-u1-quiz-6",
+        "c9m2-u2-read-1",
+        "c9m2-u2-read-2",
+        "c9m2-u2-sort-3",
+        "c9m2-u2-calc-4",
+        "c9m2-u2-quiz-5",
+        "c9m2-u3-read-1",
+        "c9m2-u3-calc-2",
+        "c9m2-u3-read-3",
+        "c9m2-u3-calc-4",
+        "c9m2-u3-quiz-5",
+        "c9m2-u4-read-1",
+        "c9m2-u4-read-2",
+        "c9m2-u4-calc-3",
+        "c9m2-u4-quiz-4",
+        "c9m2-u5-read-1",
+        "c9m2-u5-read-2",
+        "c9m2-u5-calc-3",
+        "c9m2-u5-quiz-4",
+        "c9m2-u6-read-1",
+        "c9m2-u6-draw-2",
+        "c9m2-u6-read-3",
+        "c9m2-u6-calc-4",
+        "c9m2-u6-quiz-5",
+        "c9m2-u7-read-1",
+        "c9m2-u7-read-2",
+        "c9m2-u7-read-3",
+        "c9m2-u7-calc-4",
+        "c9m2-u7-quiz-5",
+        "c9m2-riddles",
+        "c9m2-make"
+      ]
+    },
+    {
+      "id": "practice",
+      "title": "c9m2.path.practice.title",
+      "blurb": "c9m2.path.practice.blurb",
+      "artifacts": [
+        "c9m2-u1-sort-3",
+        "c9m2-u1-sort-5",
+        "c9m2-u2-sort-3",
+        "c9m2-u2-calc-4",
+        "c9m2-u3-calc-2",
+        "c9m2-u3-calc-4",
+        "c9m2-u4-calc-3",
+        "c9m2-u5-calc-3",
+        "c9m2-u6-calc-4",
+        "c9m2-u7-calc-4"
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "id": "polynomial",
+      "definition": "gloss.polynomial",
+      "seeAlso": [
+        "term",
+        "degree",
+        "coefficient"
+      ],
+      "hard": true
+    },
+    {
+      "id": "variable",
+      "definition": "gloss.variable",
+      "seeAlso": [
+        "constant"
+      ]
+    },
+    {
+      "id": "constant",
+      "definition": "gloss.constant",
+      "seeAlso": [
+        "variable"
+      ]
+    },
+    {
+      "id": "term",
+      "definition": "gloss.term",
+      "seeAlso": [
+        "coefficient"
+      ]
+    },
+    {
+      "id": "coefficient",
+      "definition": "gloss.coefficient",
+      "seeAlso": [
+        "term"
+      ]
+    },
+    {
+      "id": "degree",
+      "definition": "gloss.degree",
+      "seeAlso": [
+        "polynomial",
+        "linear-polynomial"
+      ],
+      "hard": true
+    },
+    {
+      "id": "monomial",
+      "definition": "gloss.monomial",
+      "seeAlso": [
+        "binomial",
+        "trinomial"
+      ]
+    },
+    {
+      "id": "binomial",
+      "definition": "gloss.binomial",
+      "seeAlso": [
+        "monomial",
+        "trinomial"
+      ]
+    },
+    {
+      "id": "trinomial",
+      "definition": "gloss.trinomial",
+      "seeAlso": [
+        "monomial",
+        "binomial"
+      ]
+    },
+    {
+      "id": "linear-polynomial",
+      "definition": "gloss.linear-polynomial",
+      "seeAlso": [
+        "quadratic-polynomial",
+        "cubic-polynomial"
+      ]
+    },
+    {
+      "id": "quadratic-polynomial",
+      "definition": "gloss.quadratic-polynomial",
+      "seeAlso": [
+        "linear-polynomial",
+        "cubic-polynomial"
+      ]
+    },
+    {
+      "id": "cubic-polynomial",
+      "definition": "gloss.cubic-polynomial",
+      "seeAlso": [
+        "linear-polynomial",
+        "quadratic-polynomial"
+      ]
+    },
+    {
+      "id": "zero-of-polynomial",
+      "definition": "gloss.zero-of-polynomial",
+      "seeAlso": [
+        "root",
+        "zero-polynomial",
+        "factor-theorem"
+      ],
+      "hard": true
+    },
+    {
+      "id": "root",
+      "definition": "gloss.root",
+      "seeAlso": [
+        "zero-of-polynomial"
+      ]
+    },
+    {
+      "id": "zero-polynomial",
+      "definition": "gloss.zero-polynomial",
+      "seeAlso": [
+        "degree",
+        "zero-of-polynomial"
+      ]
+    },
+    {
+      "id": "factor",
+      "definition": "gloss.factor",
+      "seeAlso": [
+        "factor-theorem"
+      ]
+    },
+    {
+      "id": "factor-theorem",
+      "definition": "gloss.factor-theorem",
+      "seeAlso": [
+        "factor",
+        "zero-of-polynomial"
+      ],
+      "hard": true
+    },
+    {
+      "id": "identity",
+      "definition": "gloss.identity",
+      "hard": true
+    }
+  ]
+}
