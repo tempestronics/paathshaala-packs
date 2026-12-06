@@ -1,0 +1,45 @@
+{
+  "format": "paath/1",
+  "id": "ncert.class10.science.ch5",
+  "version": "1.0.0",
+  "title": "Life Processes",
+  "blurb": "You are asleep and perfectly still. What is your body busy doing?",
+  "subject": "Science",
+  "level": "Class 10",
+  "source": "NCERT, Science: Textbook for Class X, 2024-25 reprint",
+  "textbook": {
+    "title": "Class 10 Science",
+    "chapter": 5,
+    "firstPage": 79,
+    "lastPage": 99,
+    "publisher": "NCERT",
+    "edition": "2024-25 reprint"
+  },
+  "author": {
+    "name": "Paathshaala",
+    "url": "https://paathshaala.org"
+  },
+  "licence": "CC-BY-4.0",
+  "languages": [
+    "en",
+    "kn",
+    "hi"
+  ],
+  "defaultLanguage": "en",
+  "estimatedMinutes": 412,
+  "requires": {
+    "minPlayer": 2,
+    "artifactTypes": [
+      "challenge",
+      "classifyTree",
+      "drawAlong",
+      "experiment",
+      "explainer",
+      "lab",
+      "makeYourOwn",
+      "quiz",
+      "riddle",
+      "sortBins"
+    ]
+  }
+}

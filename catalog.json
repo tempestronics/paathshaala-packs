@@ -1562,6 +1562,549 @@
         "kn": 158003,
         "hi": 140470
       }
+    },
+    {
+      "id": "ncert.class10.science.ch1",
+      "dir": "ncert-class10-science-ch1",
+      "version": "1.0.0",
+      "format": "paath/1",
+      "title": "Chemical Reactions and Equations",
+      "blurb": "A shiny magnesium ribbon burns into a pinch of white powder. Where did the metal go, and how do you write down what happened?",
+      "subject": "Science",
+      "level": "Class 10",
+      "chapter": 1,
+      "languages": [
+        "en",
+        "kn",
+        "hi"
+      ],
+      "defaultLanguage": "en",
+      "estimatedMinutes": 410,
+      "requires": {
+        "minPlayer": 2,
+        "artifactTypes": [
+          "calculate",
+          "challenge",
+          "classifyTree",
+          "drawAlong",
+          "experiment",
+          "explainer",
+          "lab",
+          "makeYourOwn",
+          "quiz",
+          "riddle",
+          "sortBins"
+        ]
+      },
+      "audio": null,
+      "sizeBytes": 804741,
+      "textSizeBytes": 804741,
+      "stringsBytes": {
+        "en": 137457,
+        "kn": 282696,
+        "hi": 260744
+      }
+    },
+    {
+      "id": "ncert.class10.science.ch10",
+      "dir": "ncert-class10-science-ch10",
+      "version": "1.0.0",
+      "format": "paath/1",
+      "title": "The Human Eye and the Colourful World",
+      "blurb": "Why does a book held at your nose go blurred, why do stars twinkle when planets do not, and why is the sky blue and not black?",
+      "subject": "Science",
+      "level": "Class 10",
+      "chapter": 10,
+      "languages": [
+        "en",
+        "kn",
+        "hi"
+      ],
+      "defaultLanguage": "en",
+      "estimatedMinutes": 338,
+      "requires": {
+        "minPlayer": 2,
+        "artifactTypes": [
+          "calculate",
+          "drawAlong",
+          "experiment",
+          "explainer",
+          "makeYourOwn",
+          "opticsBench",
+          "quiz",
+          "riddle",
+          "sortBins"
+        ]
+      },
+      "audio": null,
+      "sizeBytes": 745990,
+      "textSizeBytes": 745990,
+      "stringsBytes": {
+        "en": 126877,
+        "kn": 256403,
+        "hi": 247185
+      }
+    },
+    {
+      "id": "ncert.class10.science.ch11",
+      "dir": "ncert-class10-science-ch11",
+      "version": "1.0.0",
+      "format": "paath/1",
+      "title": "Electricity",
+      "blurb": "Three bulbs on one battery: wired one way they glow dimly, wired the other way all three blaze. Nothing else changed. Why?",
+      "subject": "Science",
+      "level": "Class 10",
+      "chapter": 11,
+      "languages": [
+        "en",
+        "kn",
+        "hi"
+      ],
+      "defaultLanguage": "en",
+      "estimatedMinutes": 560,
+      "requires": {
+        "minPlayer": 2,
+        "artifactTypes": [
+          "calculate",
+          "challenge",
+          "circuitLab",
+          "drawAlong",
+          "experiment",
+          "explainer",
+          "makeYourOwn",
+          "quiz",
+          "riddle",
+          "sortBins"
+        ]
+      },
+      "audio": null,
+      "sizeBytes": 1021061,
+      "textSizeBytes": 1021061,
+      "stringsBytes": {
+        "en": 183714,
+        "kn": 345644,
+        "hi": 328360
+      }
+    },
+    {
+      "id": "ncert.class10.science.ch12",
+      "dir": "ncert-class10-science-ch12",
+      "version": "1.0.0",
+      "format": "paath/1",
+      "title": "Magnetic Effects of Electric Current",
+      "blurb": "A copper wire is not magnetic. Pass a current through it and a compass beside it swings round. Where did the magnet come from?",
+      "subject": "Science",
+      "level": "Class 10",
+      "chapter": 12,
+      "languages": [
+        "en",
+        "kn",
+        "hi"
+      ],
+      "defaultLanguage": "en",
+      "estimatedMinutes": 420,
+      "requires": {
+        "minPlayer": 2,
+        "artifactTypes": [
+          "calculate",
+          "challenge",
+          "circuitLab",
+          "drawAlong",
+          "experiment",
+          "explainer",
+          "fieldLab",
+          "makeYourOwn",
+          "quiz",
+          "riddle",
+          "sortBins"
+        ]
+      },
+      "audio": null,
+      "sizeBytes": 775343,
+      "textSizeBytes": 775343,
+      "stringsBytes": {
+        "en": 134531,
+        "kn": 267949,
+        "hi": 253138
+      }
+    },
+    {
+      "id": "ncert.class10.science.ch13",
+      "dir": "ncert-class10-science-ch13",
+      "version": "1.0.0",
+      "format": "paath/1",
+      "title": "Our Environment",
+      "blurb": "A pond needs no cleaning but a fish tank does. What is the pond doing that the tank cannot?",
+      "subject": "Science",
+      "level": "Class 10",
+      "chapter": 13,
+      "languages": [
+        "en",
+        "kn",
+        "hi"
+      ],
+      "defaultLanguage": "en",
+      "estimatedMinutes": 402,
+      "requires": {
+        "minPlayer": 2,
+        "artifactTypes": [
+          "calculate",
+          "challenge",
+          "classifyTree",
+          "drawAlong",
+          "experiment",
+          "explainer",
+          "graphBuilder",
+          "lab",
+          "makeYourOwn",
+          "quiz",
+          "riddle",
+          "sortBins"
+        ]
+      },
+      "audio": null,
+      "sizeBytes": 836535,
+      "textSizeBytes": 836535,
+      "stringsBytes": {
+        "en": 142330,
+        "kn": 295470,
+        "hi": 272957
+      }
+    },
+    {
+      "id": "ncert.class10.science.ch2",
+      "dir": "ncert-class10-science-ch2",
+      "version": "1.0.0",
+      "format": "paath/1",
+      "title": "Acids, Bases and Salts",
+      "blurb": "Your stomach makes hydrochloric acid every day. Why does it not eat itself?",
+      "subject": "Science",
+      "level": "Class 10",
+      "chapter": 2,
+      "languages": [
+        "en",
+        "kn",
+        "hi"
+      ],
+      "defaultLanguage": "en",
+      "estimatedMinutes": 459,
+      "requires": {
+        "minPlayer": 2,
+        "artifactTypes": [
+          "calculate",
+          "challenge",
+          "drawAlong",
+          "experiment",
+          "explainer",
+          "lab",
+          "makeYourOwn",
+          "quiz",
+          "riddle",
+          "sortBins"
+        ]
+      },
+      "audio": null,
+      "sizeBytes": 934865,
+      "textSizeBytes": 934865,
+      "stringsBytes": {
+        "en": 152612,
+        "kn": 326063,
+        "hi": 298150
+      }
+    },
+    {
+      "id": "ncert.class10.science.ch3",
+      "dir": "ncert-class10-science-ch3",
+      "version": "1.0.0",
+      "format": "paath/1",
+      "title": "Metals and Non-metals",
+      "blurb": "Aluminium is a very reactive metal, yet your kitchen pans are made of it. Why do they not burn or dissolve away?",
+      "subject": "Science",
+      "level": "Class 10",
+      "chapter": 3,
+      "languages": [
+        "en",
+        "kn",
+        "hi"
+      ],
+      "defaultLanguage": "en",
+      "estimatedMinutes": 530,
+      "requires": {
+        "minPlayer": 2,
+        "artifactTypes": [
+          "calculate",
+          "challenge",
+          "circuitLab",
+          "classifyTree",
+          "drawAlong",
+          "experiment",
+          "explainer",
+          "lab",
+          "makeYourOwn",
+          "quiz",
+          "riddle",
+          "sortBins",
+          "valencyHands"
+        ]
+      },
+      "audio": null,
+      "sizeBytes": 964470,
+      "textSizeBytes": 964470,
+      "stringsBytes": {
+        "en": 162546,
+        "kn": 329670,
+        "hi": 309925
+      }
+    },
+    {
+      "id": "ncert.class10.science.ch4",
+      "dir": "ncert-class10-science-ch4",
+      "version": "1.0.0",
+      "format": "paath/1",
+      "title": "Carbon and its Compounds",
+      "blurb": "There is very little carbon on Earth, yet it makes more compounds than every other element put together. How?",
+      "subject": "Science",
+      "level": "Class 10",
+      "chapter": 4,
+      "languages": [
+        "en",
+        "kn",
+        "hi"
+      ],
+      "defaultLanguage": "en",
+      "estimatedMinutes": 509,
+      "requires": {
+        "minPlayer": 2,
+        "artifactTypes": [
+          "calculate",
+          "challenge",
+          "classifyTree",
+          "drawAlong",
+          "experiment",
+          "explainer",
+          "graphBuilder",
+          "lab",
+          "makeYourOwn",
+          "quiz",
+          "riddle",
+          "sortBins",
+          "valencyHands"
+        ]
+      },
+      "audio": null,
+      "sizeBytes": 939041,
+      "textSizeBytes": 939041,
+      "stringsBytes": {
+        "en": 161357,
+        "kn": 321143,
+        "hi": 303906
+      }
+    },
+    {
+      "id": "ncert.class10.science.ch5",
+      "dir": "ncert-class10-science-ch5",
+      "version": "1.0.0",
+      "format": "paath/1",
+      "title": "Life Processes",
+      "blurb": "You are asleep and perfectly still. What is your body busy doing?",
+      "subject": "Science",
+      "level": "Class 10",
+      "chapter": 5,
+      "languages": [
+        "en",
+        "kn",
+        "hi"
+      ],
+      "defaultLanguage": "en",
+      "estimatedMinutes": 412,
+      "requires": {
+        "minPlayer": 2,
+        "artifactTypes": [
+          "challenge",
+          "classifyTree",
+          "drawAlong",
+          "experiment",
+          "explainer",
+          "lab",
+          "makeYourOwn",
+          "quiz",
+          "riddle",
+          "sortBins"
+        ]
+      },
+      "audio": null,
+      "sizeBytes": 872888,
+      "textSizeBytes": 872888,
+      "stringsBytes": {
+        "en": 143085,
+        "kn": 315761,
+        "hi": 285560
+      }
+    },
+    {
+      "id": "ncert.class10.science.ch6",
+      "dir": "ncert-class10-science-ch6",
+      "version": "1.0.0",
+      "format": "paath/1",
+      "title": "Control and Coordination",
+      "blurb": "Your hand jumps off a hot pan before you even feel the pain. Who gave the order?",
+      "subject": "Science",
+      "level": "Class 10",
+      "chapter": 6,
+      "languages": [
+        "en",
+        "kn",
+        "hi"
+      ],
+      "defaultLanguage": "en",
+      "estimatedMinutes": 344,
+      "requires": {
+        "minPlayer": 2,
+        "artifactTypes": [
+          "challenge",
+          "classifyTree",
+          "drawAlong",
+          "experiment",
+          "explainer",
+          "lab",
+          "makeYourOwn",
+          "quiz",
+          "riddle",
+          "sortBins"
+        ]
+      },
+      "audio": null,
+      "sizeBytes": 787227,
+      "textSizeBytes": 787227,
+      "stringsBytes": {
+        "en": 129466,
+        "kn": 273051,
+        "hi": 261541
+      }
+    },
+    {
+      "id": "ncert.class10.science.ch7",
+      "dir": "ncert-class10-science-ch7",
+      "version": "1.0.0",
+      "format": "paath/1",
+      "title": "How do Organisms Reproduce?",
+      "blurb": "Two calves from the same cow never look exactly alike. Why does life refuse to make perfect copies?",
+      "subject": "Science",
+      "level": "Class 10",
+      "chapter": 7,
+      "languages": [
+        "en",
+        "kn",
+        "hi"
+      ],
+      "defaultLanguage": "en",
+      "estimatedMinutes": 354,
+      "requires": {
+        "minPlayer": 2,
+        "artifactTypes": [
+          "challenge",
+          "classifyTree",
+          "drawAlong",
+          "experiment",
+          "explainer",
+          "lab",
+          "makeYourOwn",
+          "quiz",
+          "riddle",
+          "sortBins"
+        ]
+      },
+      "audio": null,
+      "sizeBytes": 847286,
+      "textSizeBytes": 847286,
+      "stringsBytes": {
+        "en": 141802,
+        "kn": 295039,
+        "hi": 275143
+      }
+    },
+    {
+      "id": "ncert.class10.science.ch8",
+      "dir": "ncert-class10-science-ch8",
+      "version": "1.0.0",
+      "format": "paath/1",
+      "title": "Heredity",
+      "blurb": "A tall pea plant and a short one have only tall children. Where did the shortness go?",
+      "subject": "Science",
+      "level": "Class 10",
+      "chapter": 8,
+      "languages": [
+        "en",
+        "kn",
+        "hi"
+      ],
+      "defaultLanguage": "en",
+      "estimatedMinutes": 277,
+      "requires": {
+        "minPlayer": 2,
+        "artifactTypes": [
+          "calculate",
+          "challenge",
+          "classifyTree",
+          "drawAlong",
+          "experiment",
+          "explainer",
+          "graphBuilder",
+          "lab",
+          "makeYourOwn",
+          "quiz",
+          "riddle",
+          "sortBins"
+        ]
+      },
+      "audio": null,
+      "sizeBytes": 696991,
+      "textSizeBytes": 696991,
+      "stringsBytes": {
+        "en": 116569,
+        "kn": 234354,
+        "hi": 220430
+      }
+    },
+    {
+      "id": "ncert.class10.science.ch9",
+      "dir": "ncert-class10-science-ch9",
+      "version": "1.0.0",
+      "format": "paath/1",
+      "title": "Light: Reflection and Refraction",
+      "blurb": "Why does a spoon turn your face upside down, and why does a coin rise when water is poured over it?",
+      "subject": "Science",
+      "level": "Class 10",
+      "chapter": 9,
+      "languages": [
+        "en",
+        "kn",
+        "hi"
+      ],
+      "defaultLanguage": "en",
+      "estimatedMinutes": 480,
+      "requires": {
+        "minPlayer": 2,
+        "artifactTypes": [
+          "calculate",
+          "drawAlong",
+          "experiment",
+          "explainer",
+          "makeYourOwn",
+          "opticsBench",
+          "quiz",
+          "riddle",
+          "sortBins"
+        ]
+      },
+      "audio": null,
+      "sizeBytes": 901461,
+      "textSizeBytes": 901461,
+      "stringsBytes": {
+        "en": 158191,
+        "kn": 303706,
+        "hi": 287047
+      }
     }
   ]
 }

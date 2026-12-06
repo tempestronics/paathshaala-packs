@@ -1,0 +1,46 @@
+{
+  "format": "paath/1",
+  "id": "ncert.class10.science.ch12",
+  "version": "1.0.0",
+  "title": "Magnetic Effects of Electric Current",
+  "blurb": "A copper wire is not magnetic. Pass a current through it and a compass beside it swings round. Where did the magnet come from?",
+  "subject": "Science",
+  "level": "Class 10",
+  "source": "NCERT, Science: Textbook for Class X, 2024-25 reprint",
+  "textbook": {
+    "title": "Class 10 Science",
+    "chapter": 12,
+    "firstPage": 195,
+    "lastPage": 207,
+    "publisher": "NCERT",
+    "edition": "2024-25 reprint"
+  },
+  "author": {
+    "name": "Paathshaala",
+    "url": "https://paathshaala.org"
+  },
+  "licence": "CC-BY-4.0",
+  "languages": [
+    "en",
+    "kn",
+    "hi"
+  ],
+  "defaultLanguage": "en",
+  "estimatedMinutes": 420,
+  "requires": {
+    "minPlayer": 2,
+    "artifactTypes": [
+      "calculate",
+      "challenge",
+      "circuitLab",
+      "drawAlong",
+      "experiment",
+      "explainer",
+      "fieldLab",
+      "makeYourOwn",
+      "quiz",
+      "riddle",
+      "sortBins"
+    ]
+  }
+}

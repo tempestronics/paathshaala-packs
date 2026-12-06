@@ -1,0 +1,48 @@
+{
+  "format": "paath/1",
+  "id": "ncert.class10.science.ch3",
+  "version": "1.0.0",
+  "title": "Metals and Non-metals",
+  "blurb": "Aluminium is a very reactive metal, yet your kitchen pans are made of it. Why do they not burn or dissolve away?",
+  "subject": "Science",
+  "level": "Class 10",
+  "source": "NCERT, Science: Textbook for Class X, 2024-25 reprint",
+  "textbook": {
+    "title": "Class 10 Science",
+    "chapter": 3,
+    "firstPage": 37,
+    "lastPage": 57,
+    "publisher": "NCERT",
+    "edition": "2024-25 reprint"
+  },
+  "author": {
+    "name": "Paathshaala",
+    "url": "https://paathshaala.org"
+  },
+  "licence": "CC-BY-4.0",
+  "languages": [
+    "en",
+    "kn",
+    "hi"
+  ],
+  "defaultLanguage": "en",
+  "estimatedMinutes": 530,
+  "requires": {
+    "minPlayer": 2,
+    "artifactTypes": [
+      "calculate",
+      "challenge",
+      "circuitLab",
+      "classifyTree",
+      "drawAlong",
+      "experiment",
+      "explainer",
+      "lab",
+      "makeYourOwn",
+      "quiz",
+      "riddle",
+      "sortBins",
+      "valencyHands"
+    ]
+  }
+}

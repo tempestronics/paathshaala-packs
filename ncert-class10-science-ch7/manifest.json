@@ -1,0 +1,45 @@
+{
+  "format": "paath/1",
+  "id": "ncert.class10.science.ch7",
+  "version": "1.0.0",
+  "title": "How do Organisms Reproduce?",
+  "blurb": "Two calves from the same cow never look exactly alike. Why does life refuse to make perfect copies?",
+  "subject": "Science",
+  "level": "Class 10",
+  "source": "NCERT, Science: Textbook for Class X, 2024-25 reprint",
+  "textbook": {
+    "title": "Class 10 Science",
+    "chapter": 7,
+    "firstPage": 113,
+    "lastPage": 127,
+    "publisher": "NCERT",
+    "edition": "2024-25 reprint"
+  },
+  "author": {
+    "name": "Paathshaala",
+    "url": "https://paathshaala.org"
+  },
+  "licence": "CC-BY-4.0",
+  "languages": [
+    "en",
+    "kn",
+    "hi"
+  ],
+  "defaultLanguage": "en",
+  "estimatedMinutes": 354,
+  "requires": {
+    "minPlayer": 2,
+    "artifactTypes": [
+      "challenge",
+      "classifyTree",
+      "drawAlong",
+      "experiment",
+      "explainer",
+      "lab",
+      "makeYourOwn",
+      "quiz",
+      "riddle",
+      "sortBins"
+    ]
+  }
+}

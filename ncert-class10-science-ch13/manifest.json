@@ -1,0 +1,47 @@
+{
+  "format": "paath/1",
+  "id": "ncert.class10.science.ch13",
+  "version": "1.0.0",
+  "title": "Our Environment",
+  "blurb": "A pond needs no cleaning but a fish tank does. What is the pond doing that the tank cannot?",
+  "subject": "Science",
+  "level": "Class 10",
+  "source": "NCERT, Science: Textbook for Class X, 2024-25 reprint",
+  "textbook": {
+    "title": "Class 10 Science",
+    "chapter": 13,
+    "firstPage": 208,
+    "lastPage": 217,
+    "publisher": "NCERT",
+    "edition": "2024-25 reprint"
+  },
+  "author": {
+    "name": "Paathshaala",
+    "url": "https://paathshaala.org"
+  },
+  "licence": "CC-BY-4.0",
+  "languages": [
+    "en",
+    "kn",
+    "hi"
+  ],
+  "defaultLanguage": "en",
+  "estimatedMinutes": 402,
+  "requires": {
+    "minPlayer": 2,
+    "artifactTypes": [
+      "calculate",
+      "challenge",
+      "classifyTree",
+      "drawAlong",
+      "experiment",
+      "explainer",
+      "graphBuilder",
+      "lab",
+      "makeYourOwn",
+      "quiz",
+      "riddle",
+      "sortBins"
+    ]
+  }
+}

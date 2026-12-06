@@ -1,0 +1,5273 @@
+{
+  "sections": [
+    {
+      "id": "s.u1",
+      "title": "c10s4.s.u1.title",
+      "blurb": "c10s4.s.u1.blurb",
+      "recap": [
+        {
+          "ask": "c10s4.recap.s.u1.q1.ask",
+          "answer": "c10s4.recap.s.u1.q1.answer",
+          "listenFor": "c10s4.recap.s.u1.q1.listenFor",
+          "sourceRef": {
+            "page": 78,
+            "label": "Exercise 4"
+          }
+        },
+        {
+          "ask": "c10s4.recap.s.u1.q2.ask",
+          "answer": "c10s4.recap.s.u1.q2.answer",
+          "listenFor": "c10s4.recap.s.u1.q2.listenFor",
+          "sourceRef": {
+            "page": 60,
+            "section": "4.1"
+          }
+        },
+        {
+          "ask": "c10s4.recap.s.u1.q3.ask",
+          "answer": "c10s4.recap.s.u1.q3.answer",
+          "sourceRef": {
+            "page": 78,
+            "label": "Exercise 5(b)"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s.u2",
+      "title": "c10s4.s.u2.title",
+      "blurb": "c10s4.s.u2.blurb",
+      "recap": [
+        {
+          "ask": "c10s4.recap.s.u2.q1.ask",
+          "answer": "c10s4.recap.s.u2.q1.answer",
+          "listenFor": "c10s4.recap.s.u2.q1.listenFor",
+          "sourceRef": {
+            "page": 61,
+            "section": "4.1"
+          }
+        },
+        {
+          "ask": "c10s4.recap.s.u2.q2.ask",
+          "answer": "c10s4.recap.s.u2.q2.answer",
+          "sourceRef": {
+            "page": 61,
+            "section": "4.1"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s.u3",
+      "title": "c10s4.s.u3.title",
+      "blurb": "c10s4.s.u3.blurb",
+      "recap": [
+        {
+          "ask": "c10s4.recap.s.u3.q1.ask",
+          "answer": "c10s4.recap.s.u3.q1.answer",
+          "listenFor": "c10s4.recap.s.u3.q1.listenFor",
+          "sourceRef": {
+            "page": 68,
+            "label": "Questions, page 68"
+          }
+        },
+        {
+          "ask": "c10s4.recap.s.u3.q2.ask",
+          "answer": "c10s4.recap.s.u3.q2.answer",
+          "listenFor": "c10s4.recap.s.u3.q2.listenFor",
+          "sourceRef": {
+            "page": 62,
+            "section": "4.2"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s.u4",
+      "title": "c10s4.s.u4.title",
+      "blurb": "c10s4.s.u4.blurb",
+      "recap": [
+        {
+          "ask": "c10s4.recap.s.u4.q1.ask",
+          "answer": "c10s4.recap.s.u4.q1.answer",
+          "listenFor": "c10s4.recap.s.u4.q1.listenFor",
+          "sourceRef": {
+            "page": 63,
+            "section": "4.2.1"
+          }
+        },
+        {
+          "ask": "c10s4.recap.s.u4.q2.ask",
+          "answer": "c10s4.recap.s.u4.q2.answer",
+          "listenFor": "c10s4.recap.s.u4.q2.listenFor",
+          "sourceRef": {
+            "page": 65,
+            "section": "4.2.2"
+          }
+        },
+        {
+          "ask": "c10s4.recap.s.u4.q3.ask",
+          "answer": "c10s4.recap.s.u4.q3.answer",
+          "sourceRef": {
+            "page": 77,
+            "label": "Exercise 1"
+          }
+        }
+      ],
+      "memoryAid": {
+        "technique": "acrostic",
+        "word": "MEPBPH",
+        "sentence": "c10s4.aid.s.u4.sentence",
+        "meaning": "c10s4.aid.s.u4.meaning",
+        "letters": [
+          {
+            "letter": "M",
+            "property": "c10s4.aid.s.u4.0.property",
+            "cue": "c10s4.aid.s.u4.0.cue"
+          },
+          {
+            "letter": "E",
+            "property": "c10s4.aid.s.u4.1.property",
+            "cue": "c10s4.aid.s.u4.1.cue"
+          },
+          {
+            "letter": "P",
+            "property": "c10s4.aid.s.u4.2.property",
+            "cue": "c10s4.aid.s.u4.2.cue"
+          },
+          {
+            "letter": "B",
+            "property": "c10s4.aid.s.u4.3.property",
+            "cue": "c10s4.aid.s.u4.3.cue"
+          },
+          {
+            "letter": "P",
+            "property": "c10s4.aid.s.u4.4.property",
+            "cue": "c10s4.aid.s.u4.4.cue"
+          },
+          {
+            "letter": "H",
+            "property": "c10s4.aid.s.u4.5.property",
+            "cue": "c10s4.aid.s.u4.5.cue"
+          }
+        ]
+      }
+    },
+    {
+      "id": "s.u5",
+      "title": "c10s4.s.u5.title",
+      "blurb": "c10s4.s.u5.blurb",
+      "recap": [
+        {
+          "ask": "c10s4.recap.s.u5.q1.ask",
+          "answer": "c10s4.recap.s.u5.q1.answer",
+          "listenFor": "c10s4.recap.s.u5.q1.listenFor",
+          "sourceRef": {
+            "page": 78,
+            "label": "Exercise 6"
+          }
+        },
+        {
+          "ask": "c10s4.recap.s.u5.q2.ask",
+          "answer": "c10s4.recap.s.u5.q2.answer",
+          "listenFor": "c10s4.recap.s.u5.q2.listenFor",
+          "sourceRef": {
+            "page": 67,
+            "section": "4.2.4"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s.u6",
+      "title": "c10s4.s.u6.title",
+      "blurb": "c10s4.s.u6.blurb",
+      "recap": [
+        {
+          "ask": "c10s4.recap.s.u6.q1.ask",
+          "answer": "c10s4.recap.s.u6.q1.answer",
+          "listenFor": "c10s4.recap.s.u6.q1.listenFor",
+          "sourceRef": {
+            "page": 69,
+            "label": "Questions, page 69"
+          }
+        },
+        {
+          "ask": "c10s4.recap.s.u6.q2.ask",
+          "answer": "c10s4.recap.s.u6.q2.answer",
+          "listenFor": "c10s4.recap.s.u6.q2.listenFor",
+          "sourceRef": {
+            "page": 77,
+            "label": "Exercise 2"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s.u7",
+      "title": "c10s4.s.u7.title",
+      "blurb": "c10s4.s.u7.blurb",
+      "recap": [
+        {
+          "ask": "c10s4.recap.s.u7.q1.ask",
+          "answer": "c10s4.recap.s.u7.q1.answer",
+          "listenFor": "c10s4.recap.s.u7.q1.listenFor",
+          "sourceRef": {
+            "page": 78,
+            "label": "Exercise 9"
+          }
+        },
+        {
+          "ask": "c10s4.recap.s.u7.q2.ask",
+          "answer": "c10s4.recap.s.u7.q2.answer",
+          "listenFor": "c10s4.recap.s.u7.q2.listenFor",
+          "sourceRef": {
+            "page": 71,
+            "label": "Questions, page 71"
+          }
+        },
+        {
+          "ask": "c10s4.recap.s.u7.q3.ask",
+          "answer": "c10s4.recap.s.u7.q3.answer",
+          "sourceRef": {
+            "page": 78,
+            "label": "Exercise 14"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s.u8",
+      "title": "c10s4.s.u8.title",
+      "blurb": "c10s4.s.u8.blurb",
+      "recap": [
+        {
+          "ask": "c10s4.recap.s.u8.q1.ask",
+          "answer": "c10s4.recap.s.u8.q1.answer",
+          "listenFor": "c10s4.recap.s.u8.q1.listenFor",
+          "sourceRef": {
+            "page": 78,
+            "label": "Exercise 12"
+          }
+        },
+        {
+          "ask": "c10s4.recap.s.u8.q2.ask",
+          "answer": "c10s4.recap.s.u8.q2.answer",
+          "listenFor": "c10s4.recap.s.u8.q2.listenFor",
+          "sourceRef": {
+            "page": 78,
+            "label": "Exercise 13"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s.u9",
+      "title": "c10s4.s.u9.title",
+      "blurb": "c10s4.s.u9.blurb",
+      "recap": [
+        {
+          "ask": "c10s4.recap.s.u9.q1.ask",
+          "answer": "c10s4.recap.s.u9.q1.answer",
+          "listenFor": "c10s4.recap.s.u9.q1.listenFor",
+          "sourceRef": {
+            "page": 72,
+            "section": "4.4.1"
+          }
+        },
+        {
+          "ask": "c10s4.recap.s.u9.q2.ask",
+          "answer": "c10s4.recap.s.u9.q2.answer",
+          "listenFor": "c10s4.recap.s.u9.q2.listenFor",
+          "sourceRef": {
+            "page": 72,
+            "section": "4.4.1",
+            "label": "Do You Know?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s.u10",
+      "title": "c10s4.s.u10.title",
+      "blurb": "c10s4.s.u10.blurb",
+      "recap": [
+        {
+          "ask": "c10s4.recap.s.u10.q1.ask",
+          "answer": "c10s4.recap.s.u10.q1.answer",
+          "listenFor": "c10s4.recap.s.u10.q1.listenFor",
+          "sourceRef": {
+            "page": 78,
+            "label": "Exercise 7"
+          }
+        },
+        {
+          "ask": "c10s4.recap.s.u10.q2.ask",
+          "answer": "c10s4.recap.s.u10.q2.answer",
+          "listenFor": "c10s4.recap.s.u10.q2.listenFor",
+          "sourceRef": {
+            "page": 74,
+            "section": "4.4.2"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s.u11",
+      "title": "c10s4.s.u11.title",
+      "blurb": "c10s4.s.u11.blurb",
+      "recap": [
+        {
+          "ask": "c10s4.recap.s.u11.q1.ask",
+          "answer": "c10s4.recap.s.u11.q1.answer",
+          "listenFor": "c10s4.recap.s.u11.q1.listenFor",
+          "sourceRef": {
+            "page": 78,
+            "label": "Exercise 8"
+          }
+        },
+        {
+          "ask": "c10s4.recap.s.u11.q2.ask",
+          "answer": "c10s4.recap.s.u11.q2.answer",
+          "listenFor": "c10s4.recap.s.u11.q2.listenFor",
+          "sourceRef": {
+            "page": 78,
+            "label": "Exercise 10"
+          }
+        },
+        {
+          "ask": "c10s4.recap.s.u11.q3.ask",
+          "answer": "c10s4.recap.s.u11.q3.answer",
+          "sourceRef": {
+            "page": 76,
+            "label": "Questions, page 76"
+          }
+        }
+      ]
+    }
+  ],
+  "misconceptions": [
+    {
+      "id": "carbon-forms-ions",
+      "statement": "c10s4.mis.carbon-forms-ions.statement",
+      "correction": "c10s4.mis.carbon-forms-ions.correction"
+    },
+    {
+      "id": "boiling-breaks-bonds",
+      "statement": "c10s4.mis.boiling-breaks-bonds.statement",
+      "correction": "c10s4.mis.boiling-breaks-bonds.correction"
+    },
+    {
+      "id": "double-bond-two-electrons",
+      "statement": "c10s4.mis.double-bond-two-electrons.statement",
+      "correction": "c10s4.mis.double-bond-two-electrons.correction"
+    },
+    {
+      "id": "allotropes-different-atoms",
+      "statement": "c10s4.mis.allotropes-different-atoms.statement",
+      "correction": "c10s4.mis.allotropes-different-atoms.correction"
+    },
+    {
+      "id": "nonmetals-never-conduct",
+      "statement": "c10s4.mis.nonmetals-never-conduct.statement",
+      "correction": "c10s4.mis.nonmetals-never-conduct.correction"
+    },
+    {
+      "id": "carbon-is-abundant",
+      "statement": "c10s4.mis.carbon-is-abundant.statement",
+      "correction": "c10s4.mis.carbon-is-abundant.correction"
+    },
+    {
+      "id": "organic-only-from-living",
+      "statement": "c10s4.mis.organic-only-from-living.statement",
+      "correction": "c10s4.mis.organic-only-from-living.correction"
+    },
+    {
+      "id": "same-formula-same-compound",
+      "statement": "c10s4.mis.same-formula-same-compound.statement",
+      "correction": "c10s4.mis.same-formula-same-compound.correction"
+    },
+    {
+      "id": "ring-means-unsaturated",
+      "statement": "c10s4.mis.ring-means-unsaturated.statement",
+      "correction": "c10s4.mis.ring-means-unsaturated.correction"
+    },
+    {
+      "id": "chain-decides-chemistry",
+      "statement": "c10s4.mis.chain-decides-chemistry.statement",
+      "correction": "c10s4.mis.chain-decides-chemistry.correction"
+    },
+    {
+      "id": "homologues-identical",
+      "statement": "c10s4.mis.homologues-identical.statement",
+      "correction": "c10s4.mis.homologues-identical.correction"
+    },
+    {
+      "id": "series-differ-by-carbon",
+      "statement": "c10s4.mis.series-differ-by-carbon.statement",
+      "correction": "c10s4.mis.series-differ-by-carbon.correction"
+    },
+    {
+      "id": "ending-is-decoration",
+      "statement": "c10s4.mis.ending-is-decoration.statement",
+      "correction": "c10s4.mis.ending-is-decoration.correction"
+    },
+    {
+      "id": "root-names-the-group",
+      "statement": "c10s4.mis.root-names-the-group.statement",
+      "correction": "c10s4.mis.root-names-the-group.correction"
+    },
+    {
+      "id": "sooty-flame-is-better",
+      "statement": "c10s4.mis.sooty-flame-is-better.statement",
+      "correction": "c10s4.mis.sooty-flame-is-better.correction"
+    },
+    {
+      "id": "all-carbon-burns-sooty",
+      "statement": "c10s4.mis.all-carbon-burns-sooty.statement",
+      "correction": "c10s4.mis.all-carbon-burns-sooty.correction"
+    },
+    {
+      "id": "burning-always-flames",
+      "statement": "c10s4.mis.burning-always-flames.statement",
+      "correction": "c10s4.mis.burning-always-flames.correction"
+    },
+    {
+      "id": "oxidation-means-burning",
+      "statement": "c10s4.mis.oxidation-means-burning.statement",
+      "correction": "c10s4.mis.oxidation-means-burning.correction"
+    },
+    {
+      "id": "catalyst-used-up",
+      "statement": "c10s4.mis.catalyst-used-up.statement",
+      "correction": "c10s4.mis.catalyst-used-up.correction"
+    },
+    {
+      "id": "alkanes-add-chlorine",
+      "statement": "c10s4.mis.alkanes-add-chlorine.statement",
+      "correction": "c10s4.mis.alkanes-add-chlorine.correction"
+    },
+    {
+      "id": "hydrogenated-oil-healthier",
+      "statement": "c10s4.mis.hydrogenated-oil-healthier.statement",
+      "correction": "c10s4.mis.hydrogenated-oil-healthier.correction"
+    },
+    {
+      "id": "methanol-is-mild",
+      "statement": "c10s4.mis.methanol-is-mild.statement",
+      "correction": "c10s4.mis.methanol-is-mild.correction"
+    },
+    {
+      "id": "hydrogen-with-sodium-means-acid",
+      "statement": "c10s4.mis.hydrogen-with-sodium-means-acid.statement",
+      "correction": "c10s4.mis.hydrogen-with-sodium-means-acid.correction"
+    },
+    {
+      "id": "all-acids-equally-strong",
+      "statement": "c10s4.mis.all-acids-equally-strong.statement",
+      "correction": "c10s4.mis.all-acids-equally-strong.correction"
+    },
+    {
+      "id": "acids-always-give-hydrogen",
+      "statement": "c10s4.mis.acids-always-give-hydrogen.statement",
+      "correction": "c10s4.mis.acids-always-give-hydrogen.correction"
+    },
+    {
+      "id": "soap-dissolves-oil",
+      "statement": "c10s4.mis.soap-dissolves-oil.statement",
+      "correction": "c10s4.mis.soap-dissolves-oil.correction"
+    },
+    {
+      "id": "hard-water-is-dirty",
+      "statement": "c10s4.mis.hard-water-is-dirty.statement",
+      "correction": "c10s4.mis.hard-water-is-dirty.correction"
+    },
+    {
+      "id": "detergent-same-as-soap",
+      "statement": "c10s4.mis.detergent-same-as-soap.statement",
+      "correction": "c10s4.mis.detergent-same-as-soap.correction"
+    }
+  ],
+  "artifacts": [
+    {
+      "id": "c10s4-u1-do-1",
+      "type": "experiment",
+      "section": "s.u1",
+      "title": "c10s4.a.c10s4-u1-do-1.title",
+      "blurb": "c10s4.a.c10s4-u1-do-1.blurb",
+      "minutes": 10,
+      "sourceRef": {
+        "page": 58,
+        "label": "Activity 4.1"
+      },
+      "config": {
+        "equipment": [
+          "a notebook and a pencil",
+          "a classmate to swap lists with"
+        ],
+        "steps": "c10s4.c10s4-u1-do-1.steps",
+        "watchFor": "c10s4.c10s4-u1-do-1.watch",
+        "supervision": false,
+        "printable": true
+      },
+      "followUps": [
+        {
+          "question": "c10s4.ask.c10s4-u1-do-1.test.q",
+          "answer": "c10s4.ask.c10s4-u1-do-1.test.a"
+        }
+      ]
+    },
+    {
+      "id": "c10s4-u1-read-2",
+      "type": "explainer",
+      "section": "s.u1",
+      "title": "c10s4.a.c10s4-u1-read-2.title",
+      "minutes": 3,
+      "sourceRef": {
+        "page": 58
+      },
+      "config": {
+        "text": "c10s4.c10s4-u1-read-2.text"
+      },
+      "followUps": [
+        {
+          "question": "c10s4.ask.c10s4-u1-read-2.runout.q",
+          "answer": "c10s4.ask.c10s4-u1-read-2.runout.a"
+        }
+      ]
+    },
+    {
+      "id": "c10s4-u1-read-3",
+      "type": "explainer",
+      "section": "s.u1",
+      "title": "c10s4.a.c10s4-u1-read-3.title",
+      "minutes": 4,
+      "sourceRef": {
+        "page": 59,
+        "section": "4.1",
+        "label": "Table 4.1"
+      },
+      "config": {
+        "text": "c10s4.c10s4-u1-read-3.text"
+      },
+      "followUps": [
+        {
+          "question": "c10s4.ask.c10s4-u1-read-3.others.q",
+          "answer": "c10s4.ask.c10s4-u1-read-3.others.a"
+        }
+      ]
+    },
+    {
+      "id": "c10s4-u1-read-4",
+      "type": "explainer",
+      "section": "s.u1",
+      "title": "c10s4.a.c10s4-u1-read-4.title",
+      "minutes": 4,
+      "sourceRef": {
+        "page": 60,
+        "section": "4.1",
+        "label": "Figs. 4.1 to 4.5"
+      },
+      "config": {
+        "text": "c10s4.c10s4-u1-read-4.text"
+      },
+      "followUps": [
+        {
+          "question": "c10s4.ask.c10s4-u1-read-4.water.q",
+          "answer": "c10s4.ask.c10s4-u1-read-4.water.a"
+        }
+      ]
+    },
+    {
+      "id": "c10s4-u1-valency-5",
+      "type": "valencyHands",
+      "section": "s.u1",
+      "title": "c10s4.a.c10s4-u1-valency-5.title",
+      "blurb": "c10s4.a.c10s4-u1-valency-5.blurb",
+      "minutes": 12,
+      "sourceRef": {
+        "page": 60,
+        "section": "4.1",
+        "label": "Fig. 4.5"
+      },
+      "wrap": {
+        "predict": {
+          "prompt": "c10s4.c10s4-u1-valency-5.predict.prompt",
+          "options": [
+            "c10s4.c10s4-u1-valency-5.predict.o0",
+            "c10s4.c10s4-u1-valency-5.predict.o1",
+            "c10s4.c10s4-u1-valency-5.predict.o2",
+            "c10s4.c10s4-u1-valency-5.predict.o3"
+          ],
+          "correct": 1
+        },
+        "observe": "c10s4.c10s4-u1-valency-5.observe",
+        "explain": "c10s4.c10s4-u1-valency-5.explain"
+      },
+      "config": {
+        "atoms": [
+          {
+            "id": "c",
+            "symbol": "C",
+            "label": "c10s4.valency.atom.c",
+            "arms": 4
+          },
+          {
+            "id": "h",
+            "symbol": "H",
+            "label": "c10s4.valency.atom.h",
+            "arms": 1
+          },
+          {
+            "id": "o",
+            "symbol": "O",
+            "label": "c10s4.valency.atom.o",
+            "arms": 2
+          },
+          {
+            "id": "n",
+            "symbol": "N",
+            "label": "c10s4.valency.atom.n",
+            "arms": 3
+          },
+          {
+            "id": "s",
+            "symbol": "S",
+            "label": "c10s4.valency.atom.s",
+            "arms": 2
+          }
+        ],
+        "targets": [
+          {
+            "label": "c10s4.valency.target.h2o",
+            "formula": "H2O",
+            "counts": [
+              {
+                "atom": "h",
+                "n": 2
+              },
+              {
+                "atom": "o",
+                "n": 1
+              }
+            ]
+          },
+          {
+            "label": "c10s4.valency.target.nh3",
+            "formula": "NH3",
+            "counts": [
+              {
+                "atom": "n",
+                "n": 1
+              },
+              {
+                "atom": "h",
+                "n": 3
+              }
+            ]
+          },
+          {
+            "label": "c10s4.valency.target.ch4",
+            "formula": "CH4",
+            "counts": [
+              {
+                "atom": "c",
+                "n": 1
+              },
+              {
+                "atom": "h",
+                "n": 4
+              }
+            ]
+          },
+          {
+            "label": "c10s4.valency.target.co2",
+            "formula": "CO2",
+            "counts": [
+              {
+                "atom": "c",
+                "n": 1
+              },
+              {
+                "atom": "o",
+                "n": 2
+              }
+            ]
+          },
+          {
+            "label": "c10s4.valency.target.h2s",
+            "formula": "H2S",
+            "counts": [
+              {
+                "atom": "h",
+                "n": 2
+              },
+              {
+                "atom": "s",
+                "n": 1
+              }
+            ]
+          }
+        ]
+      },
+      "followUps": [
+        {
+          "question": "c10s4.ask.c10s4-u1-valency-5.co2.q",
+          "answer": "c10s4.ask.c10s4-u1-valency-5.co2.a"
+        }
+      ],
+      "breaks": [
+        "carbon-forms-ions",
+        "double-bond-two-electrons"
+      ]
+    },
+    {
+      "id": "c10s4-u1-calc-6",
+      "type": "calculate",
+      "section": "s.u1",
+      "title": "c10s4.a.c10s4-u1-calc-6.title",
+      "minutes": 8,
+      "sourceRef": {
+        "page": 60,
+        "section": "4.1"
+      },
+      "config": {
+        "items": [
+          {
+            "prompt": "c10s4.c10s4-u1-calc-6.c0.prompt",
+            "given": [
+              "c10s4.c10s4-u1-calc-6.c0.g0"
+            ],
+            "steps": [
+              "c10s4.c10s4-u1-calc-6.c0.s0",
+              "c10s4.c10s4-u1-calc-6.c0.s1",
+              "c10s4.c10s4-u1-calc-6.c0.s2"
+            ],
+            "answer": 3,
+            "tolerance": 0.01,
+            "trap": "c10s4.c10s4-u1-calc-6.c0.trap"
+          },
+          {
+            "prompt": "c10s4.c10s4-u1-calc-6.c1.prompt",
+            "given": [
+              "c10s4.c10s4-u1-calc-6.c1.g0",
+              "c10s4.c10s4-u1-calc-6.c1.g1"
+            ],
+            "steps": [
+              "c10s4.c10s4-u1-calc-6.c1.s0",
+              "c10s4.c10s4-u1-calc-6.c1.s1"
+            ],
+            "answer": 4,
+            "tolerance": 0.01,
+            "trap": "c10s4.c10s4-u1-calc-6.c1.trap"
+          },
+          {
+            "prompt": "c10s4.c10s4-u1-calc-6.c2.prompt",
+            "given": [
+              "c10s4.c10s4-u1-calc-6.c2.g0"
+            ],
+            "steps": [
+              "c10s4.c10s4-u1-calc-6.c2.s0",
+              "c10s4.c10s4-u1-calc-6.c2.s1"
+            ],
+            "answer": 4,
+            "tolerance": 0.01,
+            "trap": "c10s4.c10s4-u1-calc-6.c2.trap",
+            "sourceRef": "Questions, page 61"
+          },
+          {
+            "prompt": "c10s4.c10s4-u1-calc-6.c3.prompt",
+            "given": [
+              "c10s4.c10s4-u1-calc-6.c3.g0"
+            ],
+            "steps": [
+              "c10s4.c10s4-u1-calc-6.c3.s0",
+              "c10s4.c10s4-u1-calc-6.c3.s1"
+            ],
+            "answer": 4,
+            "tolerance": 0.01,
+            "trap": "c10s4.c10s4-u1-calc-6.c3.trap",
+            "sourceRef": "Exercise 4"
+          }
+        ]
+      },
+      "followUps": [
+        {
+          "question": "c10s4.ask.c10s4-u1-calc-6.cl2.q",
+          "answer": "c10s4.ask.c10s4-u1-calc-6.cl2.a"
+        }
+      ]
+    },
+    {
+      "id": "c10s4-u1-sort-7",
+      "type": "sortBins",
+      "section": "s.u1",
+      "title": "c10s4.a.c10s4-u1-sort-7.title",
+      "blurb": "c10s4.a.c10s4-u1-sort-7.blurb",
+      "minutes": 8,
+      "sourceRef": {
+        "page": 59,
+        "section": "4.1",
+        "label": "Table 4.1"
+      },
+      "config": {
+        "bins": [
+          "c10s4.c10s4-u1-sort-7.bin.0",
+          "c10s4.c10s4-u1-sort-7.bin.1"
+        ],
+        "items": [
+          {
+            "label": "c10s4.c10s4-u1-sort-7.i0.label",
+            "bin": "c10s4.c10s4-u1-sort-7.bin.0",
+            "why": "c10s4.c10s4-u1-sort-7.i0.why"
+          },
+          {
+            "label": "c10s4.c10s4-u1-sort-7.i1.label",
+            "bin": "c10s4.c10s4-u1-sort-7.bin.0",
+            "why": "c10s4.c10s4-u1-sort-7.i1.why"
+          },
+          {
+            "label": "c10s4.c10s4-u1-sort-7.i2.label",
+            "bin": "c10s4.c10s4-u1-sort-7.bin.0",
+            "why": "c10s4.c10s4-u1-sort-7.i2.why"
+          },
+          {
+            "label": "c10s4.c10s4-u1-sort-7.i3.label",
+            "bin": "c10s4.c10s4-u1-sort-7.bin.0",
+            "why": "c10s4.c10s4-u1-sort-7.i3.why"
+          },
+          {
+            "label": "c10s4.c10s4-u1-sort-7.i4.label",
+            "bin": "c10s4.c10s4-u1-sort-7.bin.0",
+            "why": "c10s4.c10s4-u1-sort-7.i4.why"
+          },
+          {
+            "label": "c10s4.c10s4-u1-sort-7.i5.label",
+            "bin": "c10s4.c10s4-u1-sort-7.bin.1",
+            "why": "c10s4.c10s4-u1-sort-7.i5.why"
+          },
+          {
+            "label": "c10s4.c10s4-u1-sort-7.i6.label",
+            "bin": "c10s4.c10s4-u1-sort-7.bin.1",
+            "why": "c10s4.c10s4-u1-sort-7.i6.why"
+          },
+          {
+            "label": "c10s4.c10s4-u1-sort-7.i7.label",
+            "bin": "c10s4.c10s4-u1-sort-7.bin.1",
+            "why": "c10s4.c10s4-u1-sort-7.i7.why"
+          },
+          {
+            "label": "c10s4.c10s4-u1-sort-7.i8.label",
+            "bin": "c10s4.c10s4-u1-sort-7.bin.1",
+            "why": "c10s4.c10s4-u1-sort-7.i8.why"
+          },
+          {
+            "label": "c10s4.c10s4-u1-sort-7.i9.label",
+            "bin": "c10s4.c10s4-u1-sort-7.bin.1",
+            "why": "c10s4.c10s4-u1-sort-7.i9.why",
+            "tricky": true
+          },
+          {
+            "label": "c10s4.c10s4-u1-sort-7.i10.label",
+            "bin": "c10s4.c10s4-u1-sort-7.bin.1",
+            "why": "c10s4.c10s4-u1-sort-7.i10.why",
+            "tricky": true
+          },
+          {
+            "label": "c10s4.c10s4-u1-sort-7.i11.label",
+            "bin": "c10s4.c10s4-u1-sort-7.bin.1",
+            "why": "c10s4.c10s4-u1-sort-7.i11.why"
+          }
+        ]
+      },
+      "breaks": [
+        "boiling-breaks-bonds"
+      ]
+    },
+    {
+      "id": "c10s4-u1-quiz-8",
+      "type": "quiz",
+      "section": "s.u1",
+      "title": "c10s4.a.c10s4-u1-quiz-8.title",
+      "minutes": 6,
+      "sourceRef": {
+        "page": 59,
+        "section": "4.1"
+      },
+      "config": {
+        "questions": [
+          {
+            "prompt": "c10s4.c10s4-u1-quiz-8.q0.prompt",
+            "options": [
+              {
+                "text": "c10s4.c10s4-u1-quiz-8.q0.o0",
+                "correct": true,
+                "feedback": "c10s4.c10s4-u1-quiz-8.q0.f0"
+              },
+              {
+                "text": "c10s4.c10s4-u1-quiz-8.q0.o1",
+                "correct": false,
+                "feedback": "c10s4.c10s4-u1-quiz-8.q0.f1",
+                "misconception": "carbon-forms-ions"
+              },
+              {
+                "text": "c10s4.c10s4-u1-quiz-8.q0.o2",
+                "correct": false,
+                "feedback": "c10s4.c10s4-u1-quiz-8.q0.f2",
+                "misconception": "carbon-forms-ions"
+              }
+            ],
+            "askWhy": true,
+            "why": "c10s4.c10s4-u1-quiz-8.q0.why",
+            "group": "c10s4.part.choose"
+          },
+          {
+            "prompt": "c10s4.c10s4-u1-quiz-8.q1.prompt",
+            "options": [
+              {
+                "text": "c10s4.c10s4-u1-quiz-8.q1.o0",
+                "correct": true,
+                "feedback": "c10s4.c10s4-u1-quiz-8.q1.f0"
+              },
+              {
+                "text": "c10s4.c10s4-u1-quiz-8.q1.o1",
+                "correct": false,
+                "feedback": "c10s4.c10s4-u1-quiz-8.q1.f1",
+                "misconception": "boiling-breaks-bonds"
+              },
+              {
+                "text": "c10s4.c10s4-u1-quiz-8.q1.o2",
+                "correct": false,
+                "feedback": "c10s4.c10s4-u1-quiz-8.q1.f2",
+                "misconception": "boiling-breaks-bonds"
+              }
+            ],
+            "askWhy": true,
+            "why": "c10s4.c10s4-u1-quiz-8.q1.why",
+            "group": "c10s4.part.choose"
+          },
+          {
+            "prompt": "c10s4.c10s4-u1-quiz-8.q2.prompt",
+            "options": [
+              {
+                "text": "c10s4.c10s4-u1-quiz-8.q2.o0",
+                "correct": true,
+                "feedback": "c10s4.c10s4-u1-quiz-8.q2.f0"
+              },
+              {
+                "text": "c10s4.c10s4-u1-quiz-8.q2.o1",
+                "correct": false,
+                "feedback": "c10s4.c10s4-u1-quiz-8.q2.f1",
+                "misconception": "double-bond-two-electrons"
+              },
+              {
+                "text": "c10s4.c10s4-u1-quiz-8.q2.o2",
+                "correct": false,
+                "feedback": "c10s4.c10s4-u1-quiz-8.q2.f2",
+                "misconception": "double-bond-two-electrons"
+              }
+            ],
+            "group": "c10s4.part.choose"
+          },
+          {
+            "prompt": "c10s4.c10s4-u1-quiz-8.q3.prompt",
+            "answer": "c10s4.c10s4-u1-quiz-8.q3.answer",
+            "why": "c10s4.c10s4-u1-quiz-8.q3.why",
+            "group": "c10s4.part.recall"
+          },
+          {
+            "prompt": "c10s4.c10s4-u1-quiz-8.q4.prompt",
+            "answer": "c10s4.c10s4-u1-quiz-8.q4.answer",
+            "why": "c10s4.c10s4-u1-quiz-8.q4.why",
+            "group": "c10s4.part.recall"
+          }
+        ],
+        "shuffleOptions": true,
+        "shuffleQuestions": true,
+        "pick": null
+      },
+      "followUps": [
+        {
+          "question": "c10s4.ask.c10s4-u1-quiz-8.graphite.q",
+          "answer": "c10s4.ask.c10s4-u1-quiz-8.graphite.a"
+        }
+      ],
+      "breaks": [
+        "boiling-breaks-bonds",
+        "carbon-forms-ions",
+        "double-bond-two-electrons"
+      ]
+    },
+    {
+      "id": "c10s4-u2-read-1",
+      "type": "explainer",
+      "section": "s.u2",
+      "title": "c10s4.a.c10s4-u2-read-1.title",
+      "minutes": 4,
+      "sourceRef": {
+        "page": 61,
+        "section": "4.1",
+        "label": "Allotropes of carbon"
+      },
+      "config": {
+        "text": "c10s4.c10s4-u2-read-1.text"
+      },
+      "followUps": [
+        {
+          "question": "c10s4.ask.c10s4-u2-read-1.burn.q",
+          "answer": "c10s4.ask.c10s4-u2-read-1.burn.a"
+        }
+      ]
+    },
+    {
+      "id": "c10s4-u2-sort-2",
+      "type": "sortBins",
+      "section": "s.u2",
+      "title": "c10s4.a.c10s4-u2-sort-2.title",
+      "blurb": "c10s4.a.c10s4-u2-sort-2.blurb",
+      "minutes": 7,
+      "sourceRef": {
+        "page": 61,
+        "section": "4.1",
+        "label": "Allotropes of carbon"
+      },
+      "config": {
+        "bins": [
+          "c10s4.c10s4-u2-sort-2.bin.0",
+          "c10s4.c10s4-u2-sort-2.bin.1",
+          "c10s4.c10s4-u2-sort-2.bin.2"
+        ],
+        "items": [
+          {
+            "label": "c10s4.c10s4-u2-sort-2.i0.label",
+            "bin": "c10s4.c10s4-u2-sort-2.bin.0",
+            "why": "c10s4.c10s4-u2-sort-2.i0.why"
+          },
+          {
+            "label": "c10s4.c10s4-u2-sort-2.i1.label",
+            "bin": "c10s4.c10s4-u2-sort-2.bin.0",
+            "why": "c10s4.c10s4-u2-sort-2.i1.why"
+          },
+          {
+            "label": "c10s4.c10s4-u2-sort-2.i2.label",
+            "bin": "c10s4.c10s4-u2-sort-2.bin.0",
+            "why": "c10s4.c10s4-u2-sort-2.i2.why"
+          },
+          {
+            "label": "c10s4.c10s4-u2-sort-2.i3.label",
+            "bin": "c10s4.c10s4-u2-sort-2.bin.0",
+            "why": "c10s4.c10s4-u2-sort-2.i3.why"
+          },
+          {
+            "label": "c10s4.c10s4-u2-sort-2.i4.label",
+            "bin": "c10s4.c10s4-u2-sort-2.bin.1",
+            "why": "c10s4.c10s4-u2-sort-2.i4.why"
+          },
+          {
+            "label": "c10s4.c10s4-u2-sort-2.i5.label",
+            "bin": "c10s4.c10s4-u2-sort-2.bin.1",
+            "why": "c10s4.c10s4-u2-sort-2.i5.why",
+            "tricky": true
+          },
+          {
+            "label": "c10s4.c10s4-u2-sort-2.i6.label",
+            "bin": "c10s4.c10s4-u2-sort-2.bin.1",
+            "why": "c10s4.c10s4-u2-sort-2.i6.why"
+          },
+          {
+            "label": "c10s4.c10s4-u2-sort-2.i7.label",
+            "bin": "c10s4.c10s4-u2-sort-2.bin.1",
+            "why": "c10s4.c10s4-u2-sort-2.i7.why",
+            "tricky": true
+          },
+          {
+            "label": "c10s4.c10s4-u2-sort-2.i8.label",
+            "bin": "c10s4.c10s4-u2-sort-2.bin.2",
+            "why": "c10s4.c10s4-u2-sort-2.i8.why"
+          },
+          {
+            "label": "c10s4.c10s4-u2-sort-2.i9.label",
+            "bin": "c10s4.c10s4-u2-sort-2.bin.2",
+            "why": "c10s4.c10s4-u2-sort-2.i9.why",
+            "tricky": true
+          },
+          {
+            "label": "c10s4.c10s4-u2-sort-2.i10.label",
+            "bin": "c10s4.c10s4-u2-sort-2.bin.2",
+            "why": "c10s4.c10s4-u2-sort-2.i10.why"
+          },
+          {
+            "label": "c10s4.c10s4-u2-sort-2.i11.label",
+            "bin": "c10s4.c10s4-u2-sort-2.bin.2",
+            "why": "c10s4.c10s4-u2-sort-2.i11.why"
+          }
+        ]
+      },
+      "breaks": [
+        "allotropes-different-atoms",
+        "nonmetals-never-conduct"
+      ]
+    },
+    {
+      "id": "c10s4-u2-quiz-3",
+      "type": "quiz",
+      "section": "s.u2",
+      "title": "c10s4.a.c10s4-u2-quiz-3.title",
+      "minutes": 5,
+      "sourceRef": {
+        "page": 61,
+        "section": "4.1",
+        "label": "Allotropes of carbon"
+      },
+      "config": {
+        "questions": [
+          {
+            "prompt": "c10s4.c10s4-u2-quiz-3.q0.prompt",
+            "options": [
+              {
+                "text": "c10s4.c10s4-u2-quiz-3.q0.o0",
+                "correct": true,
+                "feedback": "c10s4.c10s4-u2-quiz-3.q0.f0"
+              },
+              {
+                "text": "c10s4.c10s4-u2-quiz-3.q0.o1",
+                "correct": false,
+                "feedback": "c10s4.c10s4-u2-quiz-3.q0.f1",
+                "misconception": "allotropes-different-atoms"
+              },
+              {
+                "text": "c10s4.c10s4-u2-quiz-3.q0.o2",
+                "correct": false,
+                "feedback": "c10s4.c10s4-u2-quiz-3.q0.f2",
+                "misconception": "allotropes-different-atoms"
+              }
+            ],
+            "askWhy": true,
+            "why": "c10s4.c10s4-u2-quiz-3.q0.why",
+            "group": "c10s4.part.choose"
+          },
+          {
+            "prompt": "c10s4.c10s4-u2-quiz-3.q1.prompt",
+            "options": [
+              {
+                "text": "c10s4.c10s4-u2-quiz-3.q1.o0",
+                "correct": true,
+                "feedback": "c10s4.c10s4-u2-quiz-3.q1.f0"
+              },
+              {
+                "text": "c10s4.c10s4-u2-quiz-3.q1.o1",
+                "correct": false,
+                "feedback": "c10s4.c10s4-u2-quiz-3.q1.f1",
+                "misconception": "nonmetals-never-conduct"
+              },
+              {
+                "text": "c10s4.c10s4-u2-quiz-3.q1.o2",
+                "correct": false,
+                "feedback": "c10s4.c10s4-u2-quiz-3.q1.f2",
+                "misconception": "allotropes-different-atoms"
+              }
+            ],
+            "group": "c10s4.part.choose"
+          },
+          {
+            "prompt": "c10s4.c10s4-u2-quiz-3.q2.prompt",
+            "answer": "c10s4.c10s4-u2-quiz-3.q2.answer",
+            "why": "c10s4.c10s4-u2-quiz-3.q2.why",
+            "group": "c10s4.part.recall"
+          }
+        ],
+        "shuffleOptions": true,
+        "shuffleQuestions": true,
+        "pick": null
+      },
+      "followUps": [
+        {
+          "question": "c10s4.ask.c10s4-u2-quiz-3.pencil.q",
+          "answer": "c10s4.ask.c10s4-u2-quiz-3.pencil.a"
+        }
+      ],
+      "breaks": [
+        "allotropes-different-atoms",
+        "nonmetals-never-conduct"
+      ]
+    },
+    {
+      "id": "c10s4-u3-read-1",
+      "type": "explainer",
+      "section": "s.u3",
+      "title": "c10s4.a.c10s4-u3-read-1.title",
+      "minutes": 4,
+      "sourceRef": {
+        "page": 62,
+        "section": "4.2"
+      },
+      "config": {
+        "text": "c10s4.c10s4-u3-read-1.text"
+      },
+      "followUps": [
+        {
+          "question": "c10s4.ask.c10s4-u3-read-1.silicon.q",
+          "answer": "c10s4.ask.c10s4-u3-read-1.silicon.a"
+        }
+      ]
+    },
+    {
+      "id": "c10s4-u3-read-2",
+      "type": "explainer",
+      "section": "s.u3",
+      "title": "c10s4.a.c10s4-u3-read-2.title",
+      "minutes": 3,
+      "sourceRef": {
+        "page": 63,
+        "section": "4.2",
+        "label": "Organic compounds"
+      },
+      "config": {
+        "text": "c10s4.c10s4-u3-read-2.text"
+      },
+      "followUps": [
+        {
+          "question": "c10s4.ask.c10s4-u3-read-2.co2.q",
+          "answer": "c10s4.ask.c10s4-u3-read-2.co2.a"
+        }
+      ]
+    },
+    {
+      "id": "c10s4-u3-sort-3",
+      "type": "sortBins",
+      "section": "s.u3",
+      "title": "c10s4.a.c10s4-u3-sort-3.title",
+      "blurb": "c10s4.a.c10s4-u3-sort-3.blurb",
+      "minutes": 7,
+      "sourceRef": {
+        "page": 62,
+        "section": "4.2"
+      },
+      "config": {
+        "bins": [
+          "c10s4.c10s4-u3-sort-3.bin.0",
+          "c10s4.c10s4-u3-sort-3.bin.1"
+        ],
+        "items": [
+          {
+            "label": "c10s4.c10s4-u3-sort-3.i0.label",
+            "bin": "c10s4.c10s4-u3-sort-3.bin.0",
+            "why": "c10s4.c10s4-u3-sort-3.i0.why"
+          },
+          {
+            "label": "c10s4.c10s4-u3-sort-3.i1.label",
+            "bin": "c10s4.c10s4-u3-sort-3.bin.0",
+            "why": "c10s4.c10s4-u3-sort-3.i1.why"
+          },
+          {
+            "label": "c10s4.c10s4-u3-sort-3.i2.label",
+            "bin": "c10s4.c10s4-u3-sort-3.bin.0",
+            "why": "c10s4.c10s4-u3-sort-3.i2.why"
+          },
+          {
+            "label": "c10s4.c10s4-u3-sort-3.i3.label",
+            "bin": "c10s4.c10s4-u3-sort-3.bin.0",
+            "why": "c10s4.c10s4-u3-sort-3.i3.why",
+            "tricky": true
+          },
+          {
+            "label": "c10s4.c10s4-u3-sort-3.i4.label",
+            "bin": "c10s4.c10s4-u3-sort-3.bin.0",
+            "why": "c10s4.c10s4-u3-sort-3.i4.why"
+          },
+          {
+            "label": "c10s4.c10s4-u3-sort-3.i5.label",
+            "bin": "c10s4.c10s4-u3-sort-3.bin.1",
+            "why": "c10s4.c10s4-u3-sort-3.i5.why"
+          },
+          {
+            "label": "c10s4.c10s4-u3-sort-3.i6.label",
+            "bin": "c10s4.c10s4-u3-sort-3.bin.1",
+            "why": "c10s4.c10s4-u3-sort-3.i6.why"
+          },
+          {
+            "label": "c10s4.c10s4-u3-sort-3.i7.label",
+            "bin": "c10s4.c10s4-u3-sort-3.bin.1",
+            "why": "c10s4.c10s4-u3-sort-3.i7.why"
+          },
+          {
+            "label": "c10s4.c10s4-u3-sort-3.i8.label",
+            "bin": "c10s4.c10s4-u3-sort-3.bin.1",
+            "why": "c10s4.c10s4-u3-sort-3.i8.why"
+          },
+          {
+            "label": "c10s4.c10s4-u3-sort-3.i9.label",
+            "bin": "c10s4.c10s4-u3-sort-3.bin.1",
+            "why": "c10s4.c10s4-u3-sort-3.i9.why",
+            "tricky": true
+          }
+        ]
+      },
+      "breaks": [
+        "carbon-is-abundant"
+      ]
+    },
+    {
+      "id": "c10s4-u3-quiz-4",
+      "type": "quiz",
+      "section": "s.u3",
+      "title": "c10s4.a.c10s4-u3-quiz-4.title",
+      "minutes": 5,
+      "sourceRef": {
+        "page": 62,
+        "section": "4.2"
+      },
+      "config": {
+        "questions": [
+          {
+            "prompt": "c10s4.c10s4-u3-quiz-4.q0.prompt",
+            "options": [
+              {
+                "text": "c10s4.c10s4-u3-quiz-4.q0.o0",
+                "correct": true,
+                "feedback": "c10s4.c10s4-u3-quiz-4.q0.f0"
+              },
+              {
+                "text": "c10s4.c10s4-u3-quiz-4.q0.o1",
+                "correct": false,
+                "feedback": "c10s4.c10s4-u3-quiz-4.q0.f1",
+                "misconception": "carbon-is-abundant"
+              },
+              {
+                "text": "c10s4.c10s4-u3-quiz-4.q0.o2",
+                "correct": false,
+                "feedback": "c10s4.c10s4-u3-quiz-4.q0.f2",
+                "misconception": "carbon-forms-ions"
+              }
+            ],
+            "askWhy": true,
+            "why": "c10s4.c10s4-u3-quiz-4.q0.why",
+            "group": "c10s4.part.choose"
+          },
+          {
+            "prompt": "c10s4.c10s4-u3-quiz-4.q1.prompt",
+            "options": [
+              {
+                "text": "c10s4.c10s4-u3-quiz-4.q1.o0",
+                "correct": true,
+                "feedback": "c10s4.c10s4-u3-quiz-4.q1.f0"
+              },
+              {
+                "text": "c10s4.c10s4-u3-quiz-4.q1.o1",
+                "correct": false,
+                "feedback": "c10s4.c10s4-u3-quiz-4.q1.f1",
+                "misconception": "carbon-forms-ions"
+              }
+            ],
+            "group": "c10s4.part.choose"
+          },
+          {
+            "prompt": "c10s4.c10s4-u3-quiz-4.q2.prompt",
+            "options": [
+              {
+                "text": "c10s4.c10s4-u3-quiz-4.q2.o0",
+                "correct": true,
+                "feedback": "c10s4.c10s4-u3-quiz-4.q2.f0"
+              },
+              {
+                "text": "c10s4.c10s4-u3-quiz-4.q2.o1",
+                "correct": false,
+                "feedback": "c10s4.c10s4-u3-quiz-4.q2.f1",
+                "misconception": "organic-only-from-living"
+              },
+              {
+                "text": "c10s4.c10s4-u3-quiz-4.q2.o2",
+                "correct": false,
+                "feedback": "c10s4.c10s4-u3-quiz-4.q2.f2",
+                "misconception": "organic-only-from-living"
+              }
+            ],
+            "group": "c10s4.part.choose"
+          },
+          {
+            "prompt": "c10s4.c10s4-u3-quiz-4.q3.prompt",
+            "answer": "c10s4.c10s4-u3-quiz-4.q3.answer",
+            "why": "c10s4.c10s4-u3-quiz-4.q3.why",
+            "group": "c10s4.part.recall"
+          },
+          {
+            "prompt": "c10s4.c10s4-u3-quiz-4.q4.prompt",
+            "answer": "c10s4.c10s4-u3-quiz-4.q4.answer",
+            "why": "c10s4.c10s4-u3-quiz-4.q4.why",
+            "group": "c10s4.part.recall"
+          }
+        ],
+        "shuffleOptions": true,
+        "shuffleQuestions": true,
+        "pick": null
+      },
+      "followUps": [
+        {
+          "question": "c10s4.ask.c10s4-u3-quiz-4.bigger.q",
+          "answer": "c10s4.ask.c10s4-u3-quiz-4.bigger.a"
+        }
+      ],
+      "breaks": [
+        "carbon-forms-ions",
+        "carbon-is-abundant",
+        "organic-only-from-living"
+      ]
+    },
+    {
+      "id": "c10s4-u4-read-1",
+      "type": "explainer",
+      "section": "s.u4",
+      "title": "c10s4.a.c10s4-u4-read-1.title",
+      "minutes": 5,
+      "sourceRef": {
+        "page": 63,
+        "section": "4.2.1",
+        "label": "Fig. 4.6"
+      },
+      "config": {
+        "text": "c10s4.c10s4-u4-read-1.text"
+      },
+      "followUps": [
+        {
+          "question": "c10s4.ask.c10s4-u4-read-1.propane.q",
+          "answer": "c10s4.ask.c10s4-u4-read-1.propane.a"
+        }
+      ]
+    },
+    {
+      "id": "c10s4-u4-read-2",
+      "type": "explainer",
+      "section": "s.u4",
+      "title": "c10s4.a.c10s4-u4-read-2.title",
+      "minutes": 5,
+      "sourceRef": {
+        "page": 64,
+        "section": "4.2.2",
+        "label": "Table 4.2, Figs. 4.8 to 4.10"
+      },
+      "config": {
+        "text": "c10s4.c10s4-u4-read-2.text"
+      },
+      "followUps": [
+        {
+          "question": "c10s4.ask.c10s4-u4-read-2.pentane.q",
+          "answer": "c10s4.ask.c10s4-u4-read-2.pentane.a"
+        }
+      ]
+    },
+    {
+      "id": "c10s4-u4-do-3",
+      "type": "experiment",
+      "section": "s.u4",
+      "title": "c10s4.a.c10s4-u4-do-3.title",
+      "blurb": "c10s4.a.c10s4-u4-do-3.blurb",
+      "minutes": 15,
+      "sourceRef": {
+        "page": 78,
+        "label": "Group Activity I"
+      },
+      "wrap": {
+        "predict": {
+          "prompt": "c10s4.c10s4-u4-do-3.predict.prompt",
+          "options": [
+            "c10s4.c10s4-u4-do-3.predict.o0",
+            "c10s4.c10s4-u4-do-3.predict.o1",
+            "c10s4.c10s4-u4-do-3.predict.o2"
+          ],
+          "correct": 1
+        },
+        "observe": "c10s4.c10s4-u4-do-3.observe",
+        "explain": "c10s4.c10s4-u4-do-3.explain"
+      },
+      "config": {
+        "equipment": [
+          "clay or plasticine in two colours (or small potatoes and peas)",
+          "matchsticks or toothpicks",
+          "a plate to build on"
+        ],
+        "steps": "c10s4.c10s4-u4-do-3.steps",
+        "watchFor": "c10s4.c10s4-u4-do-3.watch",
+        "supervision": false,
+        "printable": true
+      },
+      "followUps": [
+        {
+          "question": "c10s4.ask.c10s4-u4-do-3.ring.q",
+          "answer": "c10s4.ask.c10s4-u4-do-3.ring.a"
+        }
+      ],
+      "breaks": [
+        "same-formula-same-compound"
+      ]
+    },
+    {
+      "id": "c10s4-u4-sort-4",
+      "type": "sortBins",
+      "section": "s.u4",
+      "title": "c10s4.a.c10s4-u4-sort-4.title",
+      "blurb": "c10s4.a.c10s4-u4-sort-4.blurb",
+      "minutes": 8,
+      "sourceRef": {
+        "page": 64,
+        "section": "4.2.1"
+      },
+      "config": {
+        "bins": [
+          "c10s4.c10s4-u4-sort-4.bin.0",
+          "c10s4.c10s4-u4-sort-4.bin.1"
+        ],
+        "items": [
+          {
+            "label": "c10s4.c10s4-u4-sort-4.i0.label",
+            "bin": "c10s4.c10s4-u4-sort-4.bin.0",
+            "why": "c10s4.c10s4-u4-sort-4.i0.why"
+          },
+          {
+            "label": "c10s4.c10s4-u4-sort-4.i1.label",
+            "bin": "c10s4.c10s4-u4-sort-4.bin.0",
+            "why": "c10s4.c10s4-u4-sort-4.i1.why"
+          },
+          {
+            "label": "c10s4.c10s4-u4-sort-4.i2.label",
+            "bin": "c10s4.c10s4-u4-sort-4.bin.0",
+            "why": "c10s4.c10s4-u4-sort-4.i2.why"
+          },
+          {
+            "label": "c10s4.c10s4-u4-sort-4.i3.label",
+            "bin": "c10s4.c10s4-u4-sort-4.bin.0",
+            "why": "c10s4.c10s4-u4-sort-4.i3.why"
+          },
+          {
+            "label": "c10s4.c10s4-u4-sort-4.i4.label",
+            "bin": "c10s4.c10s4-u4-sort-4.bin.0",
+            "why": "c10s4.c10s4-u4-sort-4.i4.why",
+            "tricky": true
+          },
+          {
+            "label": "c10s4.c10s4-u4-sort-4.i5.label",
+            "bin": "c10s4.c10s4-u4-sort-4.bin.0",
+            "why": "c10s4.c10s4-u4-sort-4.i5.why",
+            "tricky": true
+          },
+          {
+            "label": "c10s4.c10s4-u4-sort-4.i6.label",
+            "bin": "c10s4.c10s4-u4-sort-4.bin.1",
+            "why": "c10s4.c10s4-u4-sort-4.i6.why"
+          },
+          {
+            "label": "c10s4.c10s4-u4-sort-4.i7.label",
+            "bin": "c10s4.c10s4-u4-sort-4.bin.1",
+            "why": "c10s4.c10s4-u4-sort-4.i7.why"
+          },
+          {
+            "label": "c10s4.c10s4-u4-sort-4.i8.label",
+            "bin": "c10s4.c10s4-u4-sort-4.bin.1",
+            "why": "c10s4.c10s4-u4-sort-4.i8.why"
+          },
+          {
+            "label": "c10s4.c10s4-u4-sort-4.i9.label",
+            "bin": "c10s4.c10s4-u4-sort-4.bin.1",
+            "why": "c10s4.c10s4-u4-sort-4.i9.why"
+          },
+          {
+            "label": "c10s4.c10s4-u4-sort-4.i10.label",
+            "bin": "c10s4.c10s4-u4-sort-4.bin.1",
+            "why": "c10s4.c10s4-u4-sort-4.i10.why",
+            "tricky": true
+          },
+          {
+            "label": "c10s4.c10s4-u4-sort-4.i11.label",
+            "bin": "c10s4.c10s4-u4-sort-4.bin.1",
+            "why": "c10s4.c10s4-u4-sort-4.i11.why",
+            "tricky": true
+          }
+        ]
+      },
+      "breaks": [
+        "ring-means-unsaturated"
+      ]
+    },
+    {
+      "id": "c10s4-u4-calc-5",
+      "type": "calculate",
+      "section": "s.u4",
+      "title": "c10s4.a.c10s4-u4-calc-5.title",
+      "minutes": 10,
+      "sourceRef": {
+        "page": 63,
+        "section": "4.2.1"
+      },
+      "config": {
+        "items": [
+          {
+            "prompt": "c10s4.c10s4-u4-calc-5.c0.prompt",
+            "given": [
+              "c10s4.c10s4-u4-calc-5.c0.g0"
+            ],
+            "steps": [
+              "c10s4.c10s4-u4-calc-5.c0.s0",
+              "c10s4.c10s4-u4-calc-5.c0.s1",
+              "c10s4.c10s4-u4-calc-5.c0.s2"
+            ],
+            "answer": 7,
+            "tolerance": 0.01,
+            "trap": "c10s4.c10s4-u4-calc-5.c0.trap",
+            "sourceRef": "Exercise 1"
+          },
+          {
+            "prompt": "c10s4.c10s4-u4-calc-5.c1.prompt",
+            "given": [
+              "c10s4.c10s4-u4-calc-5.c1.g0"
+            ],
+            "steps": [
+              "c10s4.c10s4-u4-calc-5.c1.s0",
+              "c10s4.c10s4-u4-calc-5.c1.s1",
+              "c10s4.c10s4-u4-calc-5.c1.s2"
+            ],
+            "answer": 10,
+            "tolerance": 0.01,
+            "trap": "c10s4.c10s4-u4-calc-5.c1.trap"
+          },
+          {
+            "prompt": "c10s4.c10s4-u4-calc-5.c2.prompt",
+            "given": [
+              "c10s4.c10s4-u4-calc-5.c2.g0"
+            ],
+            "steps": [
+              "c10s4.c10s4-u4-calc-5.c2.s0",
+              "c10s4.c10s4-u4-calc-5.c2.s1",
+              "c10s4.c10s4-u4-calc-5.c2.s2"
+            ],
+            "answer": 6,
+            "tolerance": 0.01,
+            "trap": "c10s4.c10s4-u4-calc-5.c2.trap"
+          },
+          {
+            "prompt": "c10s4.c10s4-u4-calc-5.c3.prompt",
+            "given": [
+              "c10s4.c10s4-u4-calc-5.c3.g0"
+            ],
+            "steps": [
+              "c10s4.c10s4-u4-calc-5.c3.s0",
+              "c10s4.c10s4-u4-calc-5.c3.s1",
+              "c10s4.c10s4-u4-calc-5.c3.s2"
+            ],
+            "answer": 5,
+            "tolerance": 0.01,
+            "trap": "c10s4.c10s4-u4-calc-5.c3.trap"
+          },
+          {
+            "prompt": "c10s4.c10s4-u4-calc-5.c4.prompt",
+            "given": [
+              "c10s4.c10s4-u4-calc-5.c4.g0"
+            ],
+            "steps": [
+              "c10s4.c10s4-u4-calc-5.c4.s0",
+              "c10s4.c10s4-u4-calc-5.c4.s1",
+              "c10s4.c10s4-u4-calc-5.c4.s2"
+            ],
+            "answer": 18,
+            "tolerance": 0.01,
+            "trap": "c10s4.c10s4-u4-calc-5.c4.trap"
+          }
+        ]
+      },
+      "followUps": [
+        {
+          "question": "c10s4.ask.c10s4-u4-calc-5.formula.q",
+          "answer": "c10s4.ask.c10s4-u4-calc-5.formula.a"
+        }
+      ]
+    },
+    {
+      "id": "c10s4-u4-quiz-6",
+      "type": "quiz",
+      "section": "s.u4",
+      "title": "c10s4.a.c10s4-u4-quiz-6.title",
+      "minutes": 6,
+      "sourceRef": {
+        "page": 65,
+        "section": "4.2.2"
+      },
+      "config": {
+        "questions": [
+          {
+            "prompt": "c10s4.c10s4-u4-quiz-6.q0.prompt",
+            "options": [
+              {
+                "text": "c10s4.c10s4-u4-quiz-6.q0.o0",
+                "correct": true,
+                "feedback": "c10s4.c10s4-u4-quiz-6.q0.f0"
+              },
+              {
+                "text": "c10s4.c10s4-u4-quiz-6.q0.o1",
+                "correct": false,
+                "feedback": "c10s4.c10s4-u4-quiz-6.q0.f1",
+                "misconception": "same-formula-same-compound"
+              },
+              {
+                "text": "c10s4.c10s4-u4-quiz-6.q0.o2",
+                "correct": false,
+                "feedback": "c10s4.c10s4-u4-quiz-6.q0.f2",
+                "misconception": "same-formula-same-compound"
+              }
+            ],
+            "askWhy": true,
+            "why": "c10s4.c10s4-u4-quiz-6.q0.why",
+            "group": "c10s4.part.choose"
+          },
+          {
+            "prompt": "c10s4.c10s4-u4-quiz-6.q1.prompt",
+            "options": [
+              {
+                "text": "c10s4.c10s4-u4-quiz-6.q1.o0",
+                "correct": true,
+                "feedback": "c10s4.c10s4-u4-quiz-6.q1.f0"
+              },
+              {
+                "text": "c10s4.c10s4-u4-quiz-6.q1.o1",
+                "correct": false,
+                "feedback": "c10s4.c10s4-u4-quiz-6.q1.f1",
+                "misconception": "ring-means-unsaturated"
+              },
+              {
+                "text": "c10s4.c10s4-u4-quiz-6.q1.o2",
+                "correct": false,
+                "feedback": "c10s4.c10s4-u4-quiz-6.q1.f2",
+                "misconception": "ring-means-unsaturated"
+              }
+            ],
+            "askWhy": true,
+            "why": "c10s4.c10s4-u4-quiz-6.q1.why",
+            "group": "c10s4.part.choose"
+          },
+          {
+            "prompt": "c10s4.c10s4-u4-quiz-6.q2.prompt",
+            "answer": "c10s4.c10s4-u4-quiz-6.q2.answer",
+            "why": "c10s4.c10s4-u4-quiz-6.q2.why",
+            "group": "c10s4.part.recall"
+          },
+          {
+            "prompt": "c10s4.c10s4-u4-quiz-6.q3.prompt",
+            "answer": "c10s4.c10s4-u4-quiz-6.q3.answer",
+            "why": "c10s4.c10s4-u4-quiz-6.q3.why",
+            "group": "c10s4.part.recall"
+          }
+        ],
+        "shuffleOptions": true,
+        "shuffleQuestions": true,
+        "pick": null
+      },
+      "followUps": [
+        {
+          "question": "c10s4.ask.c10s4-u4-quiz-6.reactive.q",
+          "answer": "c10s4.ask.c10s4-u4-quiz-6.reactive.a"
+        }
+      ],
+      "breaks": [
+        "ring-means-unsaturated",
+        "same-formula-same-compound"
+      ]
+    },
+    {
+      "id": "c10s4-u5-read-1",
+      "type": "explainer",
+      "section": "s.u5",
+      "title": "c10s4.a.c10s4-u5-read-1.title",
+      "minutes": 5,
+      "sourceRef": {
+        "page": 66,
+        "section": "4.2.3",
+        "label": "Table 4.3"
+      },
+      "config": {
+        "text": "c10s4.c10s4-u5-read-1.text"
+      },
+      "followUps": [
+        {
+          "question": "c10s4.ask.c10s4-u5-read-1.ketone.q",
+          "answer": "c10s4.ask.c10s4-u5-read-1.ketone.a"
+        }
+      ]
+    },
+    {
+      "id": "c10s4-u5-read-2",
+      "type": "explainer",
+      "section": "s.u5",
+      "title": "c10s4.a.c10s4-u5-read-2.title",
+      "minutes": 5,
+      "sourceRef": {
+        "page": 66,
+        "section": "4.2.4"
+      },
+      "config": {
+        "text": "c10s4.c10s4-u5-read-2.text"
+      },
+      "followUps": [
+        {
+          "question": "c10s4.ask.c10s4-u5-read-2.methanol.q",
+          "answer": "c10s4.ask.c10s4-u5-read-2.methanol.a"
+        }
+      ]
+    },
+    {
+      "id": "c10s4-u5-graph-3",
+      "type": "graphBuilder",
+      "section": "s.u5",
+      "title": "c10s4.a.c10s4-u5-graph-3.title",
+      "blurb": "c10s4.a.c10s4-u5-graph-3.blurb",
+      "minutes": 8,
+      "sourceRef": {
+        "page": 64,
+        "section": "4.2.2",
+        "label": "Table 4.2"
+      },
+      "wrap": {
+        "predict": {
+          "prompt": "c10s4.c10s4-u5-graph-3.predict.prompt",
+          "options": [
+            "c10s4.c10s4-u5-graph-3.predict.o0",
+            "c10s4.c10s4-u5-graph-3.predict.o1",
+            "c10s4.c10s4-u5-graph-3.predict.o2",
+            "c10s4.c10s4-u5-graph-3.predict.o3"
+          ],
+          "correct": 0
+        },
+        "observe": "c10s4.c10s4-u5-graph-3.observe",
+        "explain": "c10s4.c10s4-u5-graph-3.explain"
+      },
+      "config": {
+        "kind": "bar",
+        "frequencies": [
+          16,
+          30,
+          44,
+          58,
+          72,
+          86
+        ],
+        "labels": [
+          "c10s4.c10s4-u5-graph-3.l0",
+          "c10s4.c10s4-u5-graph-3.l1",
+          "c10s4.c10s4-u5-graph-3.l2",
+          "c10s4.c10s4-u5-graph-3.l3",
+          "c10s4.c10s4-u5-graph-3.l4",
+          "c10s4.c10s4-u5-graph-3.l5"
+        ],
+        "step": 2,
+        "max": 100,
+        "xTitle": "c10s4.c10s4-u5-graph-3.x",
+        "yTitle": "c10s4.c10s4-u5-graph-3.y",
+        "closing": "c10s4.c10s4-u5-graph-3.closing"
+      },
+      "followUps": [
+        {
+          "question": "c10s4.ask.c10s4-u5-graph-3.boil.q",
+          "answer": "c10s4.ask.c10s4-u5-graph-3.boil.a"
+        }
+      ],
+      "breaks": [
+        "homologues-identical",
+        "series-differ-by-carbon"
+      ]
+    },
+    {
+      "id": "c10s4-u5-calc-4",
+      "type": "calculate",
+      "section": "s.u5",
+      "title": "c10s4.a.c10s4-u5-calc-4.title",
+      "minutes": 12,
+      "sourceRef": {
+        "page": 67,
+        "section": "4.2.4",
+        "label": "Activity 4.2"
+      },
+      "config": {
+        "items": [
+          {
+            "prompt": "c10s4.c10s4-u5-calc-4.c0.prompt",
+            "given": [
+              "c10s4.c10s4-u5-calc-4.c0.g0"
+            ],
+            "steps": [
+              "c10s4.c10s4-u5-calc-4.c0.s0",
+              "c10s4.c10s4-u5-calc-4.c0.s1",
+              "c10s4.c10s4-u5-calc-4.c0.s2"
+            ],
+            "answer": 14,
+            "unit": "u",
+            "tolerance": 0.01,
+            "trap": "c10s4.c10s4-u5-calc-4.c0.trap",
+            "sourceRef": "Activity 4.2"
+          },
+          {
+            "prompt": "c10s4.c10s4-u5-calc-4.c1.prompt",
+            "given": [
+              "c10s4.c10s4-u5-calc-4.c1.g0"
+            ],
+            "steps": [
+              "c10s4.c10s4-u5-calc-4.c1.s0",
+              "c10s4.c10s4-u5-calc-4.c1.s1",
+              "c10s4.c10s4-u5-calc-4.c1.s2"
+            ],
+            "answer": 60,
+            "unit": "u",
+            "tolerance": 0.01,
+            "trap": "c10s4.c10s4-u5-calc-4.c1.trap"
+          },
+          {
+            "prompt": "c10s4.c10s4-u5-calc-4.c2.prompt",
+            "given": [
+              "c10s4.c10s4-u5-calc-4.c2.g0",
+              "c10s4.c10s4-u5-calc-4.c2.g1"
+            ],
+            "steps": [
+              "c10s4.c10s4-u5-calc-4.c2.s0",
+              "c10s4.c10s4-u5-calc-4.c2.s1"
+            ],
+            "answer": 18,
+            "tolerance": 0.01,
+            "trap": "c10s4.c10s4-u5-calc-4.c2.trap"
+          },
+          {
+            "prompt": "c10s4.c10s4-u5-calc-4.c3.prompt",
+            "given": [
+              "c10s4.c10s4-u5-calc-4.c3.g0",
+              "c10s4.c10s4-u5-calc-4.c3.g1"
+            ],
+            "steps": [
+              "c10s4.c10s4-u5-calc-4.c3.s0",
+              "c10s4.c10s4-u5-calc-4.c3.s1"
+            ],
+            "answer": 10,
+            "tolerance": 0.01,
+            "trap": "c10s4.c10s4-u5-calc-4.c3.trap"
+          },
+          {
+            "prompt": "c10s4.c10s4-u5-calc-4.c4.prompt",
+            "given": [
+              "c10s4.c10s4-u5-calc-4.c4.g0",
+              "c10s4.c10s4-u5-calc-4.c4.g1"
+            ],
+            "steps": [
+              "c10s4.c10s4-u5-calc-4.c4.s0",
+              "c10s4.c10s4-u5-calc-4.c4.s1"
+            ],
+            "answer": 6,
+            "tolerance": 0.01,
+            "trap": "c10s4.c10s4-u5-calc-4.c4.trap"
+          },
+          {
+            "prompt": "c10s4.c10s4-u5-calc-4.c5.prompt",
+            "given": [
+              "c10s4.c10s4-u5-calc-4.c5.g0",
+              "c10s4.c10s4-u5-calc-4.c5.g1"
+            ],
+            "steps": [
+              "c10s4.c10s4-u5-calc-4.c5.s0",
+              "c10s4.c10s4-u5-calc-4.c5.s1",
+              "c10s4.c10s4-u5-calc-4.c5.s2"
+            ],
+            "answer": 5,
+            "tolerance": 0.01,
+            "trap": "c10s4.c10s4-u5-calc-4.c5.trap"
+          },
+          {
+            "prompt": "c10s4.c10s4-u5-calc-4.c6.prompt",
+            "given": [
+              "c10s4.c10s4-u5-calc-4.c6.g0"
+            ],
+            "steps": [
+              "c10s4.c10s4-u5-calc-4.c6.s0",
+              "c10s4.c10s4-u5-calc-4.c6.s1",
+              "c10s4.c10s4-u5-calc-4.c6.s2"
+            ],
+            "answer": 58,
+            "unit": "u",
+            "tolerance": 0.01,
+            "trap": "c10s4.c10s4-u5-calc-4.c6.trap"
+          }
+        ]
+      },
+      "followUps": [
+        {
+          "question": "c10s4.ask.c10s4-u5-calc-4.cyclo.q",
+          "answer": "c10s4.ask.c10s4-u5-calc-4.cyclo.a"
+        }
+      ]
+    },
+    {
+      "id": "c10s4-u5-tree-5",
+      "type": "classifyTree",
+      "section": "s.u5",
+      "title": "c10s4.a.c10s4-u5-tree-5.title",
+      "blurb": "c10s4.a.c10s4-u5-tree-5.blurb",
+      "minutes": 10,
+      "sourceRef": {
+        "page": 66,
+        "section": "4.2.3",
+        "label": "Table 4.3"
+      },
+      "config": {
+        "tree": "family",
+        "mode": "forward",
+        "successWhen": "allPlaced",
+        "items": [
+          {
+            "id": "c3h8",
+            "label": "c10s4.tree.item.c3h8",
+            "leaf": "alkane"
+          },
+          {
+            "id": "c4h10",
+            "label": "c10s4.tree.item.c4h10",
+            "leaf": "alkane"
+          },
+          {
+            "id": "c2h4",
+            "label": "c10s4.tree.item.c2h4",
+            "leaf": "alkene"
+          },
+          {
+            "id": "c3h6",
+            "label": "c10s4.tree.item.c3h6",
+            "leaf": "alkene"
+          },
+          {
+            "id": "c2h2",
+            "label": "c10s4.tree.item.c2h2",
+            "leaf": "alkyne"
+          },
+          {
+            "id": "c3h4",
+            "label": "c10s4.tree.item.c3h4",
+            "leaf": "alkyne"
+          },
+          {
+            "id": "etbr",
+            "label": "c10s4.tree.item.etbr",
+            "leaf": "halo"
+          },
+          {
+            "id": "mecl",
+            "label": "c10s4.tree.item.mecl",
+            "leaf": "halo"
+          },
+          {
+            "id": "meoh",
+            "label": "c10s4.tree.item.meoh",
+            "leaf": "alcohol"
+          },
+          {
+            "id": "proh",
+            "label": "c10s4.tree.item.proh",
+            "leaf": "alcohol"
+          },
+          {
+            "id": "etal",
+            "label": "c10s4.tree.item.etal",
+            "leaf": "aldehyde"
+          },
+          {
+            "id": "hexal",
+            "label": "c10s4.tree.item.hexal",
+            "leaf": "aldehyde"
+          },
+          {
+            "id": "prone",
+            "label": "c10s4.tree.item.prone",
+            "leaf": "ketone"
+          },
+          {
+            "id": "butone",
+            "label": "c10s4.tree.item.butone",
+            "leaf": "ketone"
+          },
+          {
+            "id": "etacid",
+            "label": "c10s4.tree.item.etacid",
+            "leaf": "acid"
+          },
+          {
+            "id": "pracid",
+            "label": "c10s4.tree.item.pracid",
+            "leaf": "acid"
+          }
+        ]
+      },
+      "followUps": [
+        {
+          "question": "c10s4.ask.c10s4-u5-tree-5.cooh.q",
+          "answer": "c10s4.ask.c10s4-u5-tree-5.cooh.a"
+        }
+      ]
+    },
+    {
+      "id": "c10s4-u5-quiz-6",
+      "type": "quiz",
+      "section": "s.u5",
+      "title": "c10s4.a.c10s4-u5-quiz-6.title",
+      "minutes": 6,
+      "sourceRef": {
+        "page": 67,
+        "section": "4.2.4"
+      },
+      "config": {
+        "questions": [
+          {
+            "prompt": "c10s4.c10s4-u5-quiz-6.q0.prompt",
+            "options": [
+              {
+                "text": "c10s4.c10s4-u5-quiz-6.q0.o0",
+                "correct": true,
+                "feedback": "c10s4.c10s4-u5-quiz-6.q0.f0"
+              },
+              {
+                "text": "c10s4.c10s4-u5-quiz-6.q0.o1",
+                "correct": false,
+                "feedback": "c10s4.c10s4-u5-quiz-6.q0.f1",
+                "misconception": "chain-decides-chemistry"
+              },
+              {
+                "text": "c10s4.c10s4-u5-quiz-6.q0.o2",
+                "correct": false,
+                "feedback": "c10s4.c10s4-u5-quiz-6.q0.f2",
+                "misconception": "homologues-identical"
+              }
+            ],
+            "askWhy": true,
+            "why": "c10s4.c10s4-u5-quiz-6.q0.why",
+            "group": "c10s4.part.choose"
+          },
+          {
+            "prompt": "c10s4.c10s4-u5-quiz-6.q1.prompt",
+            "options": [
+              {
+                "text": "c10s4.c10s4-u5-quiz-6.q1.o0",
+                "correct": true,
+                "feedback": "c10s4.c10s4-u5-quiz-6.q1.f0"
+              },
+              {
+                "text": "c10s4.c10s4-u5-quiz-6.q1.o1",
+                "correct": false,
+                "feedback": "c10s4.c10s4-u5-quiz-6.q1.f1",
+                "misconception": "series-differ-by-carbon"
+              },
+              {
+                "text": "c10s4.c10s4-u5-quiz-6.q1.o2",
+                "correct": false,
+                "feedback": "c10s4.c10s4-u5-quiz-6.q1.f2",
+                "misconception": "series-differ-by-carbon"
+              }
+            ],
+            "group": "c10s4.part.choose"
+          },
+          {
+            "prompt": "c10s4.c10s4-u5-quiz-6.q2.prompt",
+            "answer": "c10s4.c10s4-u5-quiz-6.q2.answer",
+            "why": "c10s4.c10s4-u5-quiz-6.q2.why",
+            "group": "c10s4.part.recall"
+          },
+          {
+            "prompt": "c10s4.c10s4-u5-quiz-6.q3.prompt",
+            "answer": "c10s4.c10s4-u5-quiz-6.q3.answer",
+            "why": "c10s4.c10s4-u5-quiz-6.q3.why",
+            "group": "c10s4.part.recall"
+          }
+        ],
+        "shuffleOptions": true,
+        "shuffleQuestions": true,
+        "pick": null
+      },
+      "followUps": [
+        {
+          "question": "c10s4.ask.c10s4-u5-quiz-6.same.q",
+          "answer": "c10s4.ask.c10s4-u5-quiz-6.same.a"
+        }
+      ],
+      "breaks": [
+        "chain-decides-chemistry",
+        "homologues-identical",
+        "series-differ-by-carbon"
+      ]
+    },
+    {
+      "id": "c10s4-u6-read-1",
+      "type": "explainer",
+      "section": "s.u6",
+      "title": "c10s4.a.c10s4-u6-read-1.title",
+      "minutes": 6,
+      "sourceRef": {
+        "page": 67,
+        "section": "4.2.5",
+        "label": "Table 4.4"
+      },
+      "config": {
+        "text": "c10s4.c10s4-u6-read-1.text"
+      },
+      "followUps": [
+        {
+          "question": "c10s4.ask.c10s4-u6-read-1.where.q",
+          "answer": "c10s4.ask.c10s4-u6-read-1.where.a"
+        }
+      ]
+    },
+    {
+      "id": "c10s4-u6-sort-2",
+      "type": "sortBins",
+      "section": "s.u6",
+      "title": "c10s4.a.c10s4-u6-sort-2.title",
+      "blurb": "c10s4.a.c10s4-u6-sort-2.blurb",
+      "minutes": 7,
+      "sourceRef": {
+        "page": 68,
+        "section": "4.2.5",
+        "label": "Table 4.4"
+      },
+      "config": {
+        "bins": [
+          "c10s4.c10s4-u6-sort-2.bin.0",
+          "c10s4.c10s4-u6-sort-2.bin.1",
+          "c10s4.c10s4-u6-sort-2.bin.2",
+          "c10s4.c10s4-u6-sort-2.bin.3"
+        ],
+        "items": [
+          {
+            "label": "c10s4.c10s4-u6-sort-2.i0.label",
+            "bin": "c10s4.c10s4-u6-sort-2.bin.0",
+            "why": "c10s4.c10s4-u6-sort-2.i0.why"
+          },
+          {
+            "label": "c10s4.c10s4-u6-sort-2.i1.label",
+            "bin": "c10s4.c10s4-u6-sort-2.bin.0",
+            "why": "c10s4.c10s4-u6-sort-2.i1.why"
+          },
+          {
+            "label": "c10s4.c10s4-u6-sort-2.i2.label",
+            "bin": "c10s4.c10s4-u6-sort-2.bin.0",
+            "why": "c10s4.c10s4-u6-sort-2.i2.why"
+          },
+          {
+            "label": "c10s4.c10s4-u6-sort-2.i3.label",
+            "bin": "c10s4.c10s4-u6-sort-2.bin.1",
+            "why": "c10s4.c10s4-u6-sort-2.i3.why",
+            "tricky": true
+          },
+          {
+            "label": "c10s4.c10s4-u6-sort-2.i4.label",
+            "bin": "c10s4.c10s4-u6-sort-2.bin.1",
+            "why": "c10s4.c10s4-u6-sort-2.i4.why"
+          },
+          {
+            "label": "c10s4.c10s4-u6-sort-2.i5.label",
+            "bin": "c10s4.c10s4-u6-sort-2.bin.1",
+            "why": "c10s4.c10s4-u6-sort-2.i5.why"
+          },
+          {
+            "label": "c10s4.c10s4-u6-sort-2.i6.label",
+            "bin": "c10s4.c10s4-u6-sort-2.bin.2",
+            "why": "c10s4.c10s4-u6-sort-2.i6.why"
+          },
+          {
+            "label": "c10s4.c10s4-u6-sort-2.i7.label",
+            "bin": "c10s4.c10s4-u6-sort-2.bin.2",
+            "why": "c10s4.c10s4-u6-sort-2.i7.why"
+          },
+          {
+            "label": "c10s4.c10s4-u6-sort-2.i8.label",
+            "bin": "c10s4.c10s4-u6-sort-2.bin.2",
+            "why": "c10s4.c10s4-u6-sort-2.i8.why",
+            "tricky": true
+          },
+          {
+            "label": "c10s4.c10s4-u6-sort-2.i9.label",
+            "bin": "c10s4.c10s4-u6-sort-2.bin.3",
+            "why": "c10s4.c10s4-u6-sort-2.i9.why"
+          },
+          {
+            "label": "c10s4.c10s4-u6-sort-2.i10.label",
+            "bin": "c10s4.c10s4-u6-sort-2.bin.3",
+            "why": "c10s4.c10s4-u6-sort-2.i10.why"
+          },
+          {
+            "label": "c10s4.c10s4-u6-sort-2.i11.label",
+            "bin": "c10s4.c10s4-u6-sort-2.bin.3",
+            "why": "c10s4.c10s4-u6-sort-2.i11.why"
+          }
+        ]
+      },
+      "breaks": [
+        "ending-is-decoration"
+      ]
+    },
+    {
+      "id": "c10s4-u6-quiz-3",
+      "type": "quiz",
+      "section": "s.u6",
+      "title": "c10s4.a.c10s4-u6-quiz-3.title",
+      "minutes": 6,
+      "sourceRef": {
+        "page": 68,
+        "section": "4.2.5",
+        "label": "Questions, page 69"
+      },
+      "config": {
+        "questions": [
+          {
+            "prompt": "c10s4.c10s4-u6-quiz-3.q0.prompt",
+            "options": [
+              {
+                "text": "c10s4.c10s4-u6-quiz-3.q0.o0",
+                "correct": true,
+                "feedback": "c10s4.c10s4-u6-quiz-3.q0.f0"
+              },
+              {
+                "text": "c10s4.c10s4-u6-quiz-3.q0.o1",
+                "correct": false,
+                "feedback": "c10s4.c10s4-u6-quiz-3.q0.f1",
+                "misconception": "ending-is-decoration"
+              },
+              {
+                "text": "c10s4.c10s4-u6-quiz-3.q0.o2",
+                "correct": false,
+                "feedback": "c10s4.c10s4-u6-quiz-3.q0.f2",
+                "misconception": "root-names-the-group"
+              }
+            ],
+            "askWhy": true,
+            "why": "c10s4.c10s4-u6-quiz-3.q0.why",
+            "group": "c10s4.part.choose"
+          },
+          {
+            "prompt": "c10s4.c10s4-u6-quiz-3.q1.prompt",
+            "options": [
+              {
+                "text": "c10s4.c10s4-u6-quiz-3.q1.o0",
+                "correct": true,
+                "feedback": "c10s4.c10s4-u6-quiz-3.q1.f0"
+              },
+              {
+                "text": "c10s4.c10s4-u6-quiz-3.q1.o1",
+                "correct": false,
+                "feedback": "c10s4.c10s4-u6-quiz-3.q1.f1",
+                "misconception": "ending-is-decoration"
+              },
+              {
+                "text": "c10s4.c10s4-u6-quiz-3.q1.o2",
+                "correct": false,
+                "feedback": "c10s4.c10s4-u6-quiz-3.q1.f2",
+                "misconception": "ending-is-decoration"
+              }
+            ],
+            "group": "c10s4.part.choose"
+          },
+          {
+            "prompt": "c10s4.c10s4-u6-quiz-3.q2.prompt",
+            "answer": "c10s4.c10s4-u6-quiz-3.q2.answer",
+            "why": "c10s4.c10s4-u6-quiz-3.q2.why",
+            "group": "c10s4.part.recall"
+          },
+          {
+            "prompt": "c10s4.c10s4-u6-quiz-3.q3.prompt",
+            "answer": "c10s4.c10s4-u6-quiz-3.q3.answer",
+            "why": "c10s4.c10s4-u6-quiz-3.q3.why",
+            "group": "c10s4.part.recall"
+          }
+        ],
+        "shuffleOptions": true,
+        "shuffleQuestions": true,
+        "pick": null
+      },
+      "followUps": [
+        {
+          "question": "c10s4.ask.c10s4-u6-quiz-3.cho.q",
+          "answer": "c10s4.ask.c10s4-u6-quiz-3.cho.a"
+        }
+      ],
+      "breaks": [
+        "ending-is-decoration",
+        "root-names-the-group"
+      ]
+    },
+    {
+      "id": "c10s4-u7-read-1",
+      "type": "explainer",
+      "section": "s.u7",
+      "title": "c10s4.a.c10s4-u7-read-1.title",
+      "minutes": 4,
+      "sourceRef": {
+        "page": 69,
+        "section": "4.3.1"
+      },
+      "config": {
+        "text": "c10s4.c10s4-u7-read-1.text"
+      },
+      "followUps": [
+        {
+          "question": "c10s4.ask.c10s4-u7-read-1.fuel.q",
+          "answer": "c10s4.ask.c10s4-u7-read-1.fuel.a"
+        }
+      ]
+    },
+    {
+      "id": "c10s4-u7-lab-2",
+      "type": "lab",
+      "section": "s.u7",
+      "title": "c10s4.a.c10s4-u7-lab-2.title",
+      "blurb": "c10s4.a.c10s4-u7-lab-2.blurb",
+      "minutes": 10,
+      "sourceRef": {
+        "page": 69,
+        "section": "4.3.1",
+        "label": "Activity 4.3"
+      },
+      "wrap": {
+        "predict": {
+          "prompt": "c10s4.c10s4-u7-lab-2.predict.prompt",
+          "options": [
+            "c10s4.c10s4-u7-lab-2.predict.o0",
+            "c10s4.c10s4-u7-lab-2.predict.o1",
+            "c10s4.c10s4-u7-lab-2.predict.o2",
+            "c10s4.c10s4-u7-lab-2.predict.o3"
+          ],
+          "correct": 1
+        },
+        "observe": "c10s4.c10s4-u7-lab-2.observe",
+        "explain": "c10s4.c10s4-u7-lab-2.explain"
+      },
+      "config": {
+        "bench": "matrix",
+        "subjects": [
+          {
+            "id": "naph",
+            "label": "c10s4.c10s4-u7-lab-2.s.naph"
+          },
+          {
+            "id": "camphor",
+            "label": "c10s4.c10s4-u7-lab-2.s.camphor"
+          },
+          {
+            "id": "alcohol",
+            "label": "c10s4.c10s4-u7-lab-2.s.alcohol"
+          },
+          {
+            "id": "lpgopen",
+            "label": "c10s4.c10s4-u7-lab-2.s.lpgopen"
+          },
+          {
+            "id": "lpgshut",
+            "label": "c10s4.c10s4-u7-lab-2.s.lpgshut"
+          }
+        ],
+        "tests": [
+          {
+            "id": "flame",
+            "label": "c10s4.c10s4-u7-lab-2.t.flame"
+          },
+          {
+            "id": "plate",
+            "label": "c10s4.c10s4-u7-lab-2.t.plate"
+          }
+        ],
+        "results": [
+          {
+            "subject": "naph",
+            "test": "flame",
+            "outcome": "c10s4.c10s4-u7-lab-2.r.naph.flame"
+          },
+          {
+            "subject": "naph",
+            "test": "plate",
+            "outcome": "c10s4.c10s4-u7-lab-2.r.naph.plate",
+            "tells": "c10s4.c10s4-u7-lab-2.tells.naph.plate"
+          },
+          {
+            "subject": "camphor",
+            "test": "flame",
+            "outcome": "c10s4.c10s4-u7-lab-2.r.camphor.flame"
+          },
+          {
+            "subject": "camphor",
+            "test": "plate",
+            "outcome": "c10s4.c10s4-u7-lab-2.r.camphor.plate",
+            "tells": "c10s4.c10s4-u7-lab-2.tells.camphor.plate"
+          },
+          {
+            "subject": "alcohol",
+            "test": "flame",
+            "outcome": "c10s4.c10s4-u7-lab-2.r.alcohol.flame"
+          },
+          {
+            "subject": "alcohol",
+            "test": "plate",
+            "outcome": "c10s4.c10s4-u7-lab-2.r.alcohol.plate",
+            "tells": "c10s4.c10s4-u7-lab-2.tells.alcohol.plate"
+          },
+          {
+            "subject": "lpgopen",
+            "test": "flame",
+            "outcome": "c10s4.c10s4-u7-lab-2.r.lpgopen.flame"
+          },
+          {
+            "subject": "lpgopen",
+            "test": "plate",
+            "outcome": "c10s4.c10s4-u7-lab-2.r.lpgopen.plate",
+            "tells": "c10s4.c10s4-u7-lab-2.tells.lpgopen.plate"
+          },
+          {
+            "subject": "lpgshut",
+            "test": "flame",
+            "outcome": "c10s4.c10s4-u7-lab-2.r.lpgshut.flame"
+          },
+          {
+            "subject": "lpgshut",
+            "test": "plate",
+            "outcome": "c10s4.c10s4-u7-lab-2.r.lpgshut.plate",
+            "tells": "c10s4.c10s4-u7-lab-2.tells.lpgshut.plate"
+          }
+        ],
+        "bins": [
+          {
+            "id": "clean",
+            "label": "c10s4.c10s4-u7-lab-2.b.clean"
+          },
+          {
+            "id": "sooty",
+            "label": "c10s4.c10s4-u7-lab-2.b.sooty"
+          }
+        ],
+        "answers": [
+          {
+            "subject": "naph",
+            "bin": "sooty"
+          },
+          {
+            "subject": "camphor",
+            "bin": "sooty"
+          },
+          {
+            "subject": "alcohol",
+            "bin": "clean"
+          },
+          {
+            "subject": "lpgopen",
+            "bin": "clean"
+          },
+          {
+            "subject": "lpgshut",
+            "bin": "sooty"
+          }
+        ],
+        "closing": "c10s4.c10s4-u7-lab-2.closing"
+      },
+      "followUps": [
+        {
+          "question": "c10s4.ask.c10s4-u7-lab-2.candle.q",
+          "answer": "c10s4.ask.c10s4-u7-lab-2.candle.a"
+        }
+      ],
+      "breaks": [
+        "all-carbon-burns-sooty",
+        "sooty-flame-is-better"
+      ]
+    },
+    {
+      "id": "c10s4-u7-do-3",
+      "type": "experiment",
+      "section": "s.u7",
+      "title": "c10s4.a.c10s4-u7-do-3.title",
+      "blurb": "c10s4.a.c10s4-u7-do-3.blurb",
+      "minutes": 12,
+      "sourceRef": {
+        "page": 69,
+        "section": "4.3.1",
+        "label": "Activity 4.3"
+      },
+      "config": {
+        "equipment": [
+          "a small piece of naphthalene (moth ball)",
+          "a small piece of camphor",
+          "a few drops of alcohol (spirit) on a little cotton",
+          "a metal spatula or old steel spoon",
+          "a steel plate",
+          "a candle or spirit lamp to light them",
+          "a bucket of sand nearby"
+        ],
+        "steps": "c10s4.c10s4-u7-do-3.steps",
+        "watchFor": "c10s4.c10s4-u7-do-3.watch",
+        "supervision": true,
+        "printable": true
+      },
+      "followUps": [
+        {
+          "question": "c10s4.ask.c10s4-u7-do-3.water.q",
+          "answer": "c10s4.ask.c10s4-u7-do-3.water.a"
+        }
+      ]
+    },
+    {
+      "id": "c10s4-u7-do-4",
+      "type": "experiment",
+      "section": "s.u7",
+      "title": "c10s4.a.c10s4-u7-do-4.title",
+      "blurb": "c10s4.a.c10s4-u7-do-4.blurb",
+      "minutes": 8,
+      "sourceRef": {
+        "page": 69,
+        "section": "4.3.1",
+        "label": "Activity 4.4"
+      },
+      "wrap": {
+        "predict": {
+          "prompt": "c10s4.c10s4-u7-do-4.predict.prompt",
+          "options": [
+            "c10s4.c10s4-u7-do-4.predict.o0",
+            "c10s4.c10s4-u7-do-4.predict.o1",
+            "c10s4.c10s4-u7-do-4.predict.o2"
+          ],
+          "correct": 1
+        },
+        "observe": "c10s4.c10s4-u7-do-4.observe",
+        "explain": "c10s4.c10s4-u7-do-4.explain"
+      },
+      "config": {
+        "equipment": [
+          "a Bunsen burner, or a camping gas stove with an air collar",
+          "if neither is available: watch the kitchen LPG stove with an adult"
+        ],
+        "steps": "c10s4.c10s4-u7-do-4.steps",
+        "watchFor": "c10s4.c10s4-u7-do-4.watch",
+        "supervision": true,
+        "printable": true
+      },
+      "followUps": [
+        {
+          "question": "c10s4.ask.c10s4-u7-do-4.pots.q",
+          "answer": "c10s4.ask.c10s4-u7-do-4.pots.a"
+        }
+      ],
+      "breaks": [
+        "sooty-flame-is-better"
+      ]
+    },
+    {
+      "id": "c10s4-u7-read-5",
+      "type": "explainer",
+      "section": "s.u7",
+      "title": "c10s4.a.c10s4-u7-read-5.title",
+      "minutes": 5,
+      "sourceRef": {
+        "page": 70,
+        "section": "4.3.1",
+        "label": "Do You Know?, More to Know!"
+      },
+      "config": {
+        "text": "c10s4.c10s4-u7-read-5.text"
+      },
+      "followUps": [
+        {
+          "question": "c10s4.ask.c10s4-u7-read-5.copper.q",
+          "answer": "c10s4.ask.c10s4-u7-read-5.copper.a"
+        }
+      ]
+    },
+    {
+      "id": "c10s4-u7-calc-6",
+      "type": "calculate",
+      "section": "s.u7",
+      "title": "c10s4.a.c10s4-u7-calc-6.title",
+      "minutes": 12,
+      "sourceRef": {
+        "page": 69,
+        "section": "4.3.1"
+      },
+      "config": {
+        "items": [
+          {
+            "prompt": "c10s4.c10s4-u7-calc-6.c0.prompt",
+            "given": [
+              "c10s4.c10s4-u7-calc-6.c0.g0"
+            ],
+            "steps": [
+              "c10s4.c10s4-u7-calc-6.c0.s0",
+              "c10s4.c10s4-u7-calc-6.c0.s1"
+            ],
+            "answer": 2,
+            "tolerance": 0.01,
+            "trap": "c10s4.c10s4-u7-calc-6.c0.trap",
+            "sourceRef": "Section 4.3.1"
+          },
+          {
+            "prompt": "c10s4.c10s4-u7-calc-6.c1.prompt",
+            "given": [
+              "c10s4.c10s4-u7-calc-6.c1.g0"
+            ],
+            "steps": [
+              "c10s4.c10s4-u7-calc-6.c1.s0",
+              "c10s4.c10s4-u7-calc-6.c1.s1",
+              "c10s4.c10s4-u7-calc-6.c1.s2"
+            ],
+            "answer": 3,
+            "tolerance": 0.01,
+            "trap": "c10s4.c10s4-u7-calc-6.c1.trap",
+            "sourceRef": "Section 4.3.1"
+          },
+          {
+            "prompt": "c10s4.c10s4-u7-calc-6.c2.prompt",
+            "given": [
+              "c10s4.c10s4-u7-calc-6.c2.g0"
+            ],
+            "steps": [
+              "c10s4.c10s4-u7-calc-6.c2.s0",
+              "c10s4.c10s4-u7-calc-6.c2.s1"
+            ],
+            "answer": 5,
+            "tolerance": 0.01,
+            "trap": "c10s4.c10s4-u7-calc-6.c2.trap"
+          },
+          {
+            "prompt": "c10s4.c10s4-u7-calc-6.c3.prompt",
+            "given": [
+              "c10s4.c10s4-u7-calc-6.c3.g0"
+            ],
+            "steps": [
+              "c10s4.c10s4-u7-calc-6.c3.s0",
+              "c10s4.c10s4-u7-calc-6.c3.s1"
+            ],
+            "answer": 7,
+            "tolerance": 0.01,
+            "trap": "c10s4.c10s4-u7-calc-6.c3.trap"
+          },
+          {
+            "prompt": "c10s4.c10s4-u7-calc-6.c4.prompt",
+            "given": [
+              "c10s4.c10s4-u7-calc-6.c4.g0"
+            ],
+            "steps": [
+              "c10s4.c10s4-u7-calc-6.c4.s0",
+              "c10s4.c10s4-u7-calc-6.c4.s1"
+            ],
+            "answer": 5,
+            "tolerance": 0.01,
+            "trap": "c10s4.c10s4-u7-calc-6.c4.trap"
+          }
+        ]
+      },
+      "followUps": [
+        {
+          "question": "c10s4.ask.c10s4-u7-calc-6.half.q",
+          "answer": "c10s4.ask.c10s4-u7-calc-6.half.a"
+        }
+      ]
+    },
+    {
+      "id": "c10s4-u7-challenge-7",
+      "type": "challenge",
+      "section": "s.u7",
+      "title": "c10s4.a.c10s4-u7-challenge-7.title",
+      "blurb": "c10s4.a.c10s4-u7-challenge-7.blurb",
+      "minutes": 10,
+      "sourceRef": {
+        "page": 70,
+        "section": "4.3.1"
+      },
+      "config": {
+        "mode": "race",
+        "goal": "c10s4.chal.u7.goal",
+        "target": 10,
+        "unitLabel": "c10s4.chal.u7.unit",
+        "lowerIsBetter": true,
+        "start": 100,
+        "justify": true,
+        "options": [
+          {
+            "id": "holes",
+            "label": "c10s4.chal.u7.holes.label",
+            "effect": -50,
+            "because": "c10s4.chal.u7.holes.because",
+            "wrongBecause": "c10s4.chal.u7.holes.wrong"
+          },
+          {
+            "id": "fuel",
+            "label": "c10s4.chal.u7.fuel.label",
+            "effect": -30,
+            "because": "c10s4.chal.u7.fuel.because",
+            "wrongBecause": "c10s4.chal.u7.fuel.wrong"
+          },
+          {
+            "id": "window",
+            "label": "c10s4.chal.u7.window.label",
+            "effect": -20,
+            "because": "c10s4.chal.u7.window.because",
+            "wrongBecause": "c10s4.chal.u7.window.wrong"
+          },
+          {
+            "id": "close",
+            "label": "c10s4.chal.u7.close.label",
+            "effect": 40,
+            "because": "c10s4.chal.u7.close.because",
+            "wrongBecause": "c10s4.chal.u7.close.wrong"
+          },
+          {
+            "id": "wet",
+            "label": "c10s4.chal.u7.wet.label",
+            "effect": 30,
+            "because": "c10s4.chal.u7.wet.because",
+            "wrongBecause": "c10s4.chal.u7.wet.wrong"
+          }
+        ],
+        "debrief": "c10s4.chal.u7.debrief"
+      },
+      "followUps": [
+        {
+          "question": "c10s4.ask.c10s4-u7-challenge-7.co.q",
+          "answer": "c10s4.ask.c10s4-u7-challenge-7.co.a"
+        }
+      ],
+      "breaks": [
+        "sooty-flame-is-better"
+      ]
+    },
+    {
+      "id": "c10s4-u7-quiz-8",
+      "type": "quiz",
+      "section": "s.u7",
+      "title": "c10s4.a.c10s4-u7-quiz-8.title",
+      "minutes": 6,
+      "sourceRef": {
+        "page": 70,
+        "section": "4.3.1"
+      },
+      "config": {
+        "questions": [
+          {
+            "prompt": "c10s4.c10s4-u7-quiz-8.q0.prompt",
+            "options": [
+              {
+                "text": "c10s4.c10s4-u7-quiz-8.q0.o0",
+                "correct": true,
+                "feedback": "c10s4.c10s4-u7-quiz-8.q0.f0"
+              },
+              {
+                "text": "c10s4.c10s4-u7-quiz-8.q0.o1",
+                "correct": false,
+                "feedback": "c10s4.c10s4-u7-quiz-8.q0.f1",
+                "misconception": "sooty-flame-is-better"
+              },
+              {
+                "text": "c10s4.c10s4-u7-quiz-8.q0.o2",
+                "correct": false,
+                "feedback": "c10s4.c10s4-u7-quiz-8.q0.f2",
+                "misconception": "sooty-flame-is-better"
+              }
+            ],
+            "askWhy": true,
+            "why": "c10s4.c10s4-u7-quiz-8.q0.why",
+            "group": "c10s4.part.choose"
+          },
+          {
+            "prompt": "c10s4.c10s4-u7-quiz-8.q1.prompt",
+            "options": [
+              {
+                "text": "c10s4.c10s4-u7-quiz-8.q1.o0",
+                "correct": true,
+                "feedback": "c10s4.c10s4-u7-quiz-8.q1.f0"
+              },
+              {
+                "text": "c10s4.c10s4-u7-quiz-8.q1.o1",
+                "correct": false,
+                "feedback": "c10s4.c10s4-u7-quiz-8.q1.f1",
+                "misconception": "burning-always-flames"
+              },
+              {
+                "text": "c10s4.c10s4-u7-quiz-8.q1.o2",
+                "correct": false,
+                "feedback": "c10s4.c10s4-u7-quiz-8.q1.f2",
+                "misconception": "burning-always-flames"
+              }
+            ],
+            "askWhy": true,
+            "why": "c10s4.c10s4-u7-quiz-8.q1.why",
+            "group": "c10s4.part.choose"
+          },
+          {
+            "prompt": "c10s4.c10s4-u7-quiz-8.q2.prompt",
+            "options": [
+              {
+                "text": "c10s4.c10s4-u7-quiz-8.q2.o0",
+                "correct": true,
+                "feedback": "c10s4.c10s4-u7-quiz-8.q2.f0"
+              },
+              {
+                "text": "c10s4.c10s4-u7-quiz-8.q2.o1",
+                "correct": false,
+                "feedback": "c10s4.c10s4-u7-quiz-8.q2.f1",
+                "misconception": "all-carbon-burns-sooty"
+              },
+              {
+                "text": "c10s4.c10s4-u7-quiz-8.q2.o2",
+                "correct": false,
+                "feedback": "c10s4.c10s4-u7-quiz-8.q2.f2",
+                "misconception": "all-carbon-burns-sooty"
+              }
+            ],
+            "group": "c10s4.part.choose"
+          },
+          {
+            "prompt": "c10s4.c10s4-u7-quiz-8.q3.prompt",
+            "answer": "c10s4.c10s4-u7-quiz-8.q3.answer",
+            "why": "c10s4.c10s4-u7-quiz-8.q3.why",
+            "group": "c10s4.part.recall"
+          },
+          {
+            "prompt": "c10s4.c10s4-u7-quiz-8.q4.prompt",
+            "answer": "c10s4.c10s4-u7-quiz-8.q4.answer",
+            "why": "c10s4.c10s4-u7-quiz-8.q4.why",
+            "group": "c10s4.part.recall"
+          }
+        ],
+        "shuffleOptions": true,
+        "shuffleQuestions": true,
+        "pick": null
+      },
+      "followUps": [
+        {
+          "question": "c10s4.ask.c10s4-u7-quiz-8.weld.q",
+          "answer": "c10s4.ask.c10s4-u7-quiz-8.weld.a"
+        }
+      ],
+      "breaks": [
+        "all-carbon-burns-sooty",
+        "burning-always-flames",
+        "sooty-flame-is-better"
+      ]
+    },
+    {
+      "id": "c10s4-u8-read-1",
+      "type": "explainer",
+      "section": "s.u8",
+      "title": "c10s4.a.c10s4-u8-read-1.title",
+      "minutes": 4,
+      "sourceRef": {
+        "page": 70,
+        "section": "4.3.2"
+      },
+      "config": {
+        "text": "c10s4.c10s4-u8-read-1.text"
+      },
+      "followUps": [
+        {
+          "question": "c10s4.ask.c10s4-u8-read-1.wine.q",
+          "answer": "c10s4.ask.c10s4-u8-read-1.wine.a"
+        }
+      ]
+    },
+    {
+      "id": "c10s4-u8-do-2",
+      "type": "experiment",
+      "section": "s.u8",
+      "title": "c10s4.a.c10s4-u8-do-2.title",
+      "blurb": "c10s4.a.c10s4-u8-do-2.blurb",
+      "minutes": 10,
+      "sourceRef": {
+        "page": 70,
+        "section": "4.3.2",
+        "label": "Activity 4.5"
+      },
+      "wrap": {
+        "predict": {
+          "prompt": "c10s4.c10s4-u8-do-2.predict.prompt",
+          "options": [
+            "c10s4.c10s4-u8-do-2.predict.o0",
+            "c10s4.c10s4-u8-do-2.predict.o1",
+            "c10s4.c10s4-u8-do-2.predict.o2"
+          ],
+          "correct": 1
+        },
+        "observe": "c10s4.c10s4-u8-do-2.observe",
+        "explain": "c10s4.c10s4-u8-do-2.explain"
+      },
+      "config": {
+        "equipment": [
+          "3 mL of ethanol",
+          "a test tube",
+          "a beaker of warm water as a water bath",
+          "5% alkaline potassium permanganate solution",
+          "a dropper"
+        ],
+        "steps": "c10s4.c10s4-u8-do-2.steps",
+        "watchFor": "c10s4.c10s4-u8-do-2.watch",
+        "supervision": true,
+        "printable": true
+      },
+      "followUps": [
+        {
+          "question": "c10s4.ask.c10s4-u8-do-2.dichromate.q",
+          "answer": "c10s4.ask.c10s4-u8-do-2.dichromate.a"
+        }
+      ],
+      "breaks": [
+        "oxidation-means-burning"
+      ]
+    },
+    {
+      "id": "c10s4-u8-read-3",
+      "type": "explainer",
+      "section": "s.u8",
+      "title": "c10s4.a.c10s4-u8-read-3.title",
+      "minutes": 5,
+      "sourceRef": {
+        "page": 71,
+        "section": "4.3.3",
+        "label": "Sections 4.3.3 and 4.3.4"
+      },
+      "config": {
+        "text": "c10s4.c10s4-u8-read-3.text"
+      },
+      "followUps": [
+        {
+          "question": "c10s4.ask.c10s4-u8-read-3.vanaspati.q",
+          "answer": "c10s4.ask.c10s4-u8-read-3.vanaspati.a"
+        }
+      ]
+    },
+    {
+      "id": "c10s4-u8-sort-4",
+      "type": "sortBins",
+      "section": "s.u8",
+      "title": "c10s4.a.c10s4-u8-sort-4.title",
+      "blurb": "c10s4.a.c10s4-u8-sort-4.blurb",
+      "minutes": 8,
+      "sourceRef": {
+        "page": 71,
+        "section": "4.3"
+      },
+      "config": {
+        "bins": [
+          "c10s4.c10s4-u8-sort-4.bin.0",
+          "c10s4.c10s4-u8-sort-4.bin.1",
+          "c10s4.c10s4-u8-sort-4.bin.2",
+          "c10s4.c10s4-u8-sort-4.bin.3"
+        ],
+        "items": [
+          {
+            "label": "c10s4.c10s4-u8-sort-4.i0.label",
+            "bin": "c10s4.c10s4-u8-sort-4.bin.0",
+            "why": "c10s4.c10s4-u8-sort-4.i0.why"
+          },
+          {
+            "label": "c10s4.c10s4-u8-sort-4.i1.label",
+            "bin": "c10s4.c10s4-u8-sort-4.bin.0",
+            "why": "c10s4.c10s4-u8-sort-4.i1.why"
+          },
+          {
+            "label": "c10s4.c10s4-u8-sort-4.i2.label",
+            "bin": "c10s4.c10s4-u8-sort-4.bin.0",
+            "why": "c10s4.c10s4-u8-sort-4.i2.why"
+          },
+          {
+            "label": "c10s4.c10s4-u8-sort-4.i3.label",
+            "bin": "c10s4.c10s4-u8-sort-4.bin.1",
+            "why": "c10s4.c10s4-u8-sort-4.i3.why"
+          },
+          {
+            "label": "c10s4.c10s4-u8-sort-4.i4.label",
+            "bin": "c10s4.c10s4-u8-sort-4.bin.1",
+            "why": "c10s4.c10s4-u8-sort-4.i4.why"
+          },
+          {
+            "label": "c10s4.c10s4-u8-sort-4.i5.label",
+            "bin": "c10s4.c10s4-u8-sort-4.bin.1",
+            "why": "c10s4.c10s4-u8-sort-4.i5.why",
+            "tricky": true
+          },
+          {
+            "label": "c10s4.c10s4-u8-sort-4.i6.label",
+            "bin": "c10s4.c10s4-u8-sort-4.bin.2",
+            "why": "c10s4.c10s4-u8-sort-4.i6.why"
+          },
+          {
+            "label": "c10s4.c10s4-u8-sort-4.i7.label",
+            "bin": "c10s4.c10s4-u8-sort-4.bin.2",
+            "why": "c10s4.c10s4-u8-sort-4.i7.why"
+          },
+          {
+            "label": "c10s4.c10s4-u8-sort-4.i8.label",
+            "bin": "c10s4.c10s4-u8-sort-4.bin.2",
+            "why": "c10s4.c10s4-u8-sort-4.i8.why"
+          },
+          {
+            "label": "c10s4.c10s4-u8-sort-4.i9.label",
+            "bin": "c10s4.c10s4-u8-sort-4.bin.3",
+            "why": "c10s4.c10s4-u8-sort-4.i9.why"
+          },
+          {
+            "label": "c10s4.c10s4-u8-sort-4.i10.label",
+            "bin": "c10s4.c10s4-u8-sort-4.bin.3",
+            "why": "c10s4.c10s4-u8-sort-4.i10.why",
+            "tricky": true
+          },
+          {
+            "label": "c10s4.c10s4-u8-sort-4.i11.label",
+            "bin": "c10s4.c10s4-u8-sort-4.bin.3",
+            "why": "c10s4.c10s4-u8-sort-4.i11.why",
+            "tricky": true
+          }
+        ]
+      },
+      "breaks": [
+        "alkanes-add-chlorine",
+        "oxidation-means-burning"
+      ]
+    },
+    {
+      "id": "c10s4-u8-quiz-5",
+      "type": "quiz",
+      "section": "s.u8",
+      "title": "c10s4.a.c10s4-u8-quiz-5.title",
+      "minutes": 7,
+      "sourceRef": {
+        "page": 71,
+        "section": "4.3.3"
+      },
+      "config": {
+        "questions": [
+          {
+            "prompt": "c10s4.c10s4-u8-quiz-5.q0.prompt",
+            "options": [
+              {
+                "text": "c10s4.c10s4-u8-quiz-5.q0.o0",
+                "correct": true,
+                "feedback": "c10s4.c10s4-u8-quiz-5.q0.f0"
+              },
+              {
+                "text": "c10s4.c10s4-u8-quiz-5.q0.o1",
+                "correct": false,
+                "feedback": "c10s4.c10s4-u8-quiz-5.q0.f1",
+                "misconception": "catalyst-used-up"
+              },
+              {
+                "text": "c10s4.c10s4-u8-quiz-5.q0.o2",
+                "correct": false,
+                "feedback": "c10s4.c10s4-u8-quiz-5.q0.f2",
+                "misconception": "catalyst-used-up"
+              }
+            ],
+            "askWhy": true,
+            "why": "c10s4.c10s4-u8-quiz-5.q0.why",
+            "group": "c10s4.part.choose"
+          },
+          {
+            "prompt": "c10s4.c10s4-u8-quiz-5.q1.prompt",
+            "options": [
+              {
+                "text": "c10s4.c10s4-u8-quiz-5.q1.o0",
+                "correct": true,
+                "feedback": "c10s4.c10s4-u8-quiz-5.q1.f0"
+              },
+              {
+                "text": "c10s4.c10s4-u8-quiz-5.q1.o1",
+                "correct": false,
+                "feedback": "c10s4.c10s4-u8-quiz-5.q1.f1",
+                "misconception": "alkanes-add-chlorine"
+              }
+            ],
+            "askWhy": true,
+            "why": "c10s4.c10s4-u8-quiz-5.q1.why",
+            "group": "c10s4.part.choose"
+          },
+          {
+            "prompt": "c10s4.c10s4-u8-quiz-5.q2.prompt",
+            "options": [
+              {
+                "text": "c10s4.c10s4-u8-quiz-5.q2.o0",
+                "correct": true,
+                "feedback": "c10s4.c10s4-u8-quiz-5.q2.f0"
+              },
+              {
+                "text": "c10s4.c10s4-u8-quiz-5.q2.o1",
+                "correct": false,
+                "feedback": "c10s4.c10s4-u8-quiz-5.q2.f1",
+                "misconception": "oxidation-means-burning"
+              }
+            ],
+            "group": "c10s4.part.choose"
+          },
+          {
+            "prompt": "c10s4.c10s4-u8-quiz-5.q3.prompt",
+            "options": [
+              {
+                "text": "c10s4.c10s4-u8-quiz-5.q3.o0",
+                "correct": true,
+                "feedback": "c10s4.c10s4-u8-quiz-5.q3.f0"
+              },
+              {
+                "text": "c10s4.c10s4-u8-quiz-5.q3.o1",
+                "correct": false,
+                "feedback": "c10s4.c10s4-u8-quiz-5.q3.f1",
+                "misconception": "hydrogenated-oil-healthier"
+              }
+            ],
+            "group": "c10s4.part.choose"
+          },
+          {
+            "prompt": "c10s4.c10s4-u8-quiz-5.q4.prompt",
+            "answer": "c10s4.c10s4-u8-quiz-5.q4.answer",
+            "why": "c10s4.c10s4-u8-quiz-5.q4.why",
+            "group": "c10s4.part.recall"
+          },
+          {
+            "prompt": "c10s4.c10s4-u8-quiz-5.q5.prompt",
+            "answer": "c10s4.c10s4-u8-quiz-5.q5.answer",
+            "why": "c10s4.c10s4-u8-quiz-5.q5.why",
+            "group": "c10s4.part.recall"
+          }
+        ],
+        "shuffleOptions": true,
+        "shuffleQuestions": true,
+        "pick": null
+      },
+      "followUps": [
+        {
+          "question": "c10s4.ask.c10s4-u8-quiz-5.which.q",
+          "answer": "c10s4.ask.c10s4-u8-quiz-5.which.a"
+        }
+      ],
+      "breaks": [
+        "alkanes-add-chlorine",
+        "catalyst-used-up",
+        "hydrogenated-oil-healthier",
+        "oxidation-means-burning"
+      ]
+    },
+    {
+      "id": "c10s4-u9-read-1",
+      "type": "explainer",
+      "section": "s.u9",
+      "title": "c10s4.a.c10s4-u9-read-1.title",
+      "minutes": 4,
+      "sourceRef": {
+        "page": 72,
+        "section": "4.4.1"
+      },
+      "config": {
+        "text": "c10s4.c10s4-u9-read-1.text"
+      },
+      "followUps": [
+        {
+          "question": "c10s4.ask.c10s4-u9-read-1.sanitiser.q",
+          "answer": "c10s4.ask.c10s4-u9-read-1.sanitiser.a"
+        }
+      ]
+    },
+    {
+      "id": "c10s4-u9-do-2",
+      "type": "experiment",
+      "section": "s.u9",
+      "title": "c10s4.a.c10s4-u9-do-2.title",
+      "blurb": "c10s4.a.c10s4-u9-do-2.blurb",
+      "minutes": 8,
+      "sourceRef": {
+        "page": 72,
+        "section": "4.4.1",
+        "label": "Activity 4.6"
+      },
+      "wrap": {
+        "predict": {
+          "prompt": "c10s4.c10s4-u9-do-2.predict.prompt",
+          "options": [
+            "c10s4.c10s4-u9-do-2.predict.o0",
+            "c10s4.c10s4-u9-do-2.predict.o1",
+            "c10s4.c10s4-u9-do-2.predict.o2"
+          ],
+          "correct": 1
+        },
+        "observe": "c10s4.c10s4-u9-do-2.observe",
+        "explain": "c10s4.c10s4-u9-do-2.explain"
+      },
+      "config": {
+        "equipment": [
+          "absolute alcohol (pure ethanol) in a dry test tube",
+          "sodium metal, a piece the size of two grains of rice",
+          "dry forceps",
+          "a splint and a match",
+          "safety goggles"
+        ],
+        "steps": "c10s4.c10s4-u9-do-2.steps",
+        "watchFor": "c10s4.c10s4-u9-do-2.watch",
+        "supervision": true,
+        "printable": true
+      },
+      "followUps": [
+        {
+          "question": "c10s4.ask.c10s4-u9-do-2.water.q",
+          "answer": "c10s4.ask.c10s4-u9-do-2.water.a"
+        }
+      ],
+      "breaks": [
+        "hydrogen-with-sodium-means-acid"
+      ]
+    },
+    {
+      "id": "c10s4-u9-read-3",
+      "type": "explainer",
+      "section": "s.u9",
+      "title": "c10s4.a.c10s4-u9-read-3.title",
+      "minutes": 4,
+      "sourceRef": {
+        "page": 72,
+        "section": "4.4.1",
+        "label": "Reactions of Ethanol"
+      },
+      "config": {
+        "text": "c10s4.c10s4-u9-read-3.text"
+      },
+      "followUps": [
+        {
+          "question": "c10s4.ask.c10s4-u9-read-3.count.q",
+          "answer": "c10s4.ask.c10s4-u9-read-3.count.a"
+        }
+      ]
+    },
+    {
+      "id": "c10s4-u9-read-4",
+      "type": "explainer",
+      "section": "s.u9",
+      "title": "c10s4.a.c10s4-u9-read-4.title",
+      "minutes": 5,
+      "sourceRef": {
+        "page": 72,
+        "section": "4.4.1",
+        "label": "Do You Know?, More to Know!"
+      },
+      "config": {
+        "text": "c10s4.c10s4-u9-read-4.text"
+      },
+      "followUps": [
+        {
+          "question": "c10s4.ask.c10s4-u9-read-4.hooch.q",
+          "answer": "c10s4.ask.c10s4-u9-read-4.hooch.a"
+        }
+      ]
+    },
+    {
+      "id": "c10s4-u9-quiz-5",
+      "type": "quiz",
+      "section": "s.u9",
+      "title": "c10s4.a.c10s4-u9-quiz-5.title",
+      "minutes": 6,
+      "sourceRef": {
+        "page": 72,
+        "section": "4.4.1"
+      },
+      "config": {
+        "questions": [
+          {
+            "prompt": "c10s4.c10s4-u9-quiz-5.q0.prompt",
+            "options": [
+              {
+                "text": "c10s4.c10s4-u9-quiz-5.q0.o0",
+                "correct": true,
+                "feedback": "c10s4.c10s4-u9-quiz-5.q0.f0"
+              },
+              {
+                "text": "c10s4.c10s4-u9-quiz-5.q0.o1",
+                "correct": false,
+                "feedback": "c10s4.c10s4-u9-quiz-5.q0.f1",
+                "misconception": "methanol-is-mild"
+              },
+              {
+                "text": "c10s4.c10s4-u9-quiz-5.q0.o2",
+                "correct": false,
+                "feedback": "c10s4.c10s4-u9-quiz-5.q0.f2",
+                "misconception": "methanol-is-mild"
+              }
+            ],
+            "askWhy": true,
+            "why": "c10s4.c10s4-u9-quiz-5.q0.why",
+            "group": "c10s4.part.choose"
+          },
+          {
+            "prompt": "c10s4.c10s4-u9-quiz-5.q1.prompt",
+            "options": [
+              {
+                "text": "c10s4.c10s4-u9-quiz-5.q1.o0",
+                "correct": true,
+                "feedback": "c10s4.c10s4-u9-quiz-5.q1.f0"
+              },
+              {
+                "text": "c10s4.c10s4-u9-quiz-5.q1.o1",
+                "correct": false,
+                "feedback": "c10s4.c10s4-u9-quiz-5.q1.f1",
+                "misconception": "hydrogen-with-sodium-means-acid"
+              }
+            ],
+            "askWhy": true,
+            "why": "c10s4.c10s4-u9-quiz-5.q1.why",
+            "group": "c10s4.part.choose"
+          },
+          {
+            "prompt": "c10s4.c10s4-u9-quiz-5.q2.prompt",
+            "options": [
+              {
+                "text": "c10s4.c10s4-u9-quiz-5.q2.o0",
+                "correct": true,
+                "feedback": "c10s4.c10s4-u9-quiz-5.q2.f0"
+              },
+              {
+                "text": "c10s4.c10s4-u9-quiz-5.q2.o1",
+                "correct": false,
+                "feedback": "c10s4.c10s4-u9-quiz-5.q2.f1",
+                "misconception": "methanol-is-mild"
+              }
+            ],
+            "group": "c10s4.part.choose"
+          },
+          {
+            "prompt": "c10s4.c10s4-u9-quiz-5.q3.prompt",
+            "answer": "c10s4.c10s4-u9-quiz-5.q3.answer",
+            "why": "c10s4.c10s4-u9-quiz-5.q3.why",
+            "group": "c10s4.part.recall"
+          },
+          {
+            "prompt": "c10s4.c10s4-u9-quiz-5.q4.prompt",
+            "answer": "c10s4.c10s4-u9-quiz-5.q4.answer",
+            "why": "c10s4.c10s4-u9-quiz-5.q4.why",
+            "group": "c10s4.part.recall"
+          }
+        ],
+        "shuffleOptions": true,
+        "shuffleQuestions": true,
+        "pick": null
+      },
+      "followUps": [
+        {
+          "question": "c10s4.ask.c10s4-u9-quiz-5.petrol.q",
+          "answer": "c10s4.ask.c10s4-u9-quiz-5.petrol.a"
+        }
+      ],
+      "breaks": [
+        "hydrogen-with-sodium-means-acid",
+        "methanol-is-mild"
+      ]
+    },
+    {
+      "id": "c10s4-u10-read-1",
+      "type": "explainer",
+      "section": "s.u10",
+      "title": "c10s4.a.c10s4-u10-read-1.title",
+      "minutes": 4,
+      "sourceRef": {
+        "page": 73,
+        "section": "4.4.2"
+      },
+      "config": {
+        "text": "c10s4.c10s4-u10-read-1.text"
+      },
+      "followUps": [
+        {
+          "question": "c10s4.ask.c10s4-u10-read-1.pickle.q",
+          "answer": "c10s4.ask.c10s4-u10-read-1.pickle.a"
+        }
+      ]
+    },
+    {
+      "id": "c10s4-u10-lab-2",
+      "type": "lab",
+      "section": "s.u10",
+      "title": "c10s4.a.c10s4-u10-lab-2.title",
+      "blurb": "c10s4.a.c10s4-u10-lab-2.blurb",
+      "minutes": 12,
+      "sourceRef": {
+        "page": 73,
+        "section": "4.4.2",
+        "label": "Activities 4.7 and 4.9"
+      },
+      "wrap": {
+        "predict": {
+          "prompt": "c10s4.c10s4-u10-lab-2.predict.prompt",
+          "options": [
+            "c10s4.c10s4-u10-lab-2.predict.o0",
+            "c10s4.c10s4-u10-lab-2.predict.o1",
+            "c10s4.c10s4-u10-lab-2.predict.o2",
+            "c10s4.c10s4-u10-lab-2.predict.o3"
+          ],
+          "correct": 1
+        },
+        "observe": "c10s4.c10s4-u10-lab-2.observe",
+        "explain": "c10s4.c10s4-u10-lab-2.explain"
+      },
+      "config": {
+        "bench": "matrix",
+        "subjects": [
+          {
+            "id": "ethanol",
+            "label": "c10s4.c10s4-u10-lab-2.s.ethanol"
+          },
+          {
+            "id": "acetic",
+            "label": "c10s4.c10s4-u10-lab-2.s.acetic"
+          },
+          {
+            "id": "hcl",
+            "label": "c10s4.c10s4-u10-lab-2.s.hcl"
+          },
+          {
+            "id": "water",
+            "label": "c10s4.c10s4-u10-lab-2.s.water"
+          }
+        ],
+        "tests": [
+          {
+            "id": "litmus",
+            "label": "c10s4.c10s4-u10-lab-2.t.litmus"
+          },
+          {
+            "id": "ui",
+            "label": "c10s4.c10s4-u10-lab-2.t.ui"
+          },
+          {
+            "id": "nahco3",
+            "label": "c10s4.c10s4-u10-lab-2.t.nahco3"
+          },
+          {
+            "id": "smell",
+            "label": "c10s4.c10s4-u10-lab-2.t.smell"
+          }
+        ],
+        "results": [
+          {
+            "subject": "ethanol",
+            "test": "litmus",
+            "outcome": "c10s4.c10s4-u10-lab-2.r.ethanol.litmus"
+          },
+          {
+            "subject": "ethanol",
+            "test": "ui",
+            "outcome": "c10s4.c10s4-u10-lab-2.r.ethanol.ui"
+          },
+          {
+            "subject": "ethanol",
+            "test": "nahco3",
+            "outcome": "c10s4.c10s4-u10-lab-2.r.ethanol.nahco3"
+          },
+          {
+            "subject": "ethanol",
+            "test": "smell",
+            "outcome": "c10s4.c10s4-u10-lab-2.r.ethanol.smell",
+            "tells": "c10s4.c10s4-u10-lab-2.tells.ethanol.smell"
+          },
+          {
+            "subject": "acetic",
+            "test": "litmus",
+            "outcome": "c10s4.c10s4-u10-lab-2.r.acetic.litmus"
+          },
+          {
+            "subject": "acetic",
+            "test": "ui",
+            "outcome": "c10s4.c10s4-u10-lab-2.r.acetic.ui"
+          },
+          {
+            "subject": "acetic",
+            "test": "nahco3",
+            "outcome": "c10s4.c10s4-u10-lab-2.r.acetic.nahco3"
+          },
+          {
+            "subject": "acetic",
+            "test": "smell",
+            "outcome": "c10s4.c10s4-u10-lab-2.r.acetic.smell",
+            "tells": "c10s4.c10s4-u10-lab-2.tells.acetic.smell"
+          },
+          {
+            "subject": "hcl",
+            "test": "litmus",
+            "outcome": "c10s4.c10s4-u10-lab-2.r.hcl.litmus"
+          },
+          {
+            "subject": "hcl",
+            "test": "ui",
+            "outcome": "c10s4.c10s4-u10-lab-2.r.hcl.ui"
+          },
+          {
+            "subject": "hcl",
+            "test": "nahco3",
+            "outcome": "c10s4.c10s4-u10-lab-2.r.hcl.nahco3"
+          },
+          {
+            "subject": "hcl",
+            "test": "smell",
+            "outcome": "c10s4.c10s4-u10-lab-2.r.hcl.smell",
+            "tells": "c10s4.c10s4-u10-lab-2.tells.hcl.smell"
+          },
+          {
+            "subject": "water",
+            "test": "litmus",
+            "outcome": "c10s4.c10s4-u10-lab-2.r.water.litmus"
+          },
+          {
+            "subject": "water",
+            "test": "ui",
+            "outcome": "c10s4.c10s4-u10-lab-2.r.water.ui"
+          },
+          {
+            "subject": "water",
+            "test": "nahco3",
+            "outcome": "c10s4.c10s4-u10-lab-2.r.water.nahco3"
+          },
+          {
+            "subject": "water",
+            "test": "smell",
+            "outcome": "c10s4.c10s4-u10-lab-2.r.water.smell",
+            "tells": "c10s4.c10s4-u10-lab-2.tells.water.smell"
+          }
+        ],
+        "bins": [
+          {
+            "id": "strong",
+            "label": "c10s4.c10s4-u10-lab-2.b.strong"
+          },
+          {
+            "id": "weak",
+            "label": "c10s4.c10s4-u10-lab-2.b.weak"
+          },
+          {
+            "id": "neutral",
+            "label": "c10s4.c10s4-u10-lab-2.b.neutral"
+          }
+        ],
+        "answers": [
+          {
+            "subject": "ethanol",
+            "bin": "neutral"
+          },
+          {
+            "subject": "acetic",
+            "bin": "weak"
+          },
+          {
+            "subject": "hcl",
+            "bin": "strong"
+          },
+          {
+            "subject": "water",
+            "bin": "neutral"
+          }
+        ],
+        "closing": "c10s4.c10s4-u10-lab-2.closing"
+      },
+      "followUps": [
+        {
+          "question": "c10s4.ask.c10s4-u10-lab-2.dilute.q",
+          "answer": "c10s4.ask.c10s4-u10-lab-2.dilute.a"
+        }
+      ],
+      "breaks": [
+        "all-acids-equally-strong",
+        "hydrogen-with-sodium-means-acid"
+      ]
+    },
+    {
+      "id": "c10s4-u10-do-3",
+      "type": "experiment",
+      "section": "s.u10",
+      "title": "c10s4.a.c10s4-u10-do-3.title",
+      "blurb": "c10s4.a.c10s4-u10-do-3.blurb",
+      "minutes": 8,
+      "sourceRef": {
+        "page": 73,
+        "section": "4.4.2",
+        "label": "Activity 4.7"
+      },
+      "config": {
+        "equipment": [
+          "dilute acetic acid (or white vinegar)",
+          "dilute hydrochloric acid of about the same strength",
+          "blue litmus paper",
+          "universal indicator paper or solution with its colour chart",
+          "two clean glass rods or droppers"
+        ],
+        "steps": "c10s4.c10s4-u10-do-3.steps",
+        "watchFor": "c10s4.c10s4-u10-do-3.watch",
+        "supervision": true,
+        "printable": true
+      },
+      "followUps": [
+        {
+          "question": "c10s4.ask.c10s4-u10-do-3.litmus.q",
+          "answer": "c10s4.ask.c10s4-u10-do-3.litmus.a"
+        }
+      ]
+    },
+    {
+      "id": "c10s4-u10-read-4",
+      "type": "explainer",
+      "section": "s.u10",
+      "title": "c10s4.a.c10s4-u10-read-4.title",
+      "minutes": 6,
+      "sourceRef": {
+        "page": 73,
+        "section": "4.4.2",
+        "label": "Reactions of ethanoic acid"
+      },
+      "config": {
+        "text": "c10s4.c10s4-u10-read-4.text"
+      },
+      "followUps": [
+        {
+          "question": "c10s4.ask.c10s4-u10-read-4.fruit.q",
+          "answer": "c10s4.ask.c10s4-u10-read-4.fruit.a"
+        }
+      ]
+    },
+    {
+      "id": "c10s4-u10-do-5",
+      "type": "experiment",
+      "section": "s.u10",
+      "title": "c10s4.a.c10s4-u10-do-5.title",
+      "blurb": "c10s4.a.c10s4-u10-do-5.blurb",
+      "minutes": 12,
+      "sourceRef": {
+        "page": 73,
+        "section": "4.4.2",
+        "label": "Activity 4.8, Fig. 4.11"
+      },
+      "wrap": {
+        "predict": {
+          "prompt": "c10s4.c10s4-u10-do-5.predict.prompt",
+          "options": [
+            "c10s4.c10s4-u10-do-5.predict.o0",
+            "c10s4.c10s4-u10-do-5.predict.o1",
+            "c10s4.c10s4-u10-do-5.predict.o2"
+          ],
+          "correct": 1
+        },
+        "observe": "c10s4.c10s4-u10-do-5.observe",
+        "explain": "c10s4.c10s4-u10-do-5.explain"
+      },
+      "config": {
+        "equipment": [
+          "1 mL absolute ethanol",
+          "1 mL glacial acetic acid",
+          "a few drops of concentrated sulphuric acid (teacher only)",
+          "a test tube",
+          "a beaker of hot water as a water bath",
+          "a beaker with 20 to 50 mL of water"
+        ],
+        "steps": "c10s4.c10s4-u10-do-5.steps",
+        "watchFor": "c10s4.c10s4-u10-do-5.watch",
+        "supervision": true,
+        "printable": true
+      },
+      "followUps": [
+        {
+          "question": "c10s4.ask.c10s4-u10-do-5.catalyst.q",
+          "answer": "c10s4.ask.c10s4-u10-do-5.catalyst.a"
+        }
+      ]
+    },
+    {
+      "id": "c10s4-u10-do-6",
+      "type": "experiment",
+      "section": "s.u10",
+      "title": "c10s4.a.c10s4-u10-do-6.title",
+      "blurb": "c10s4.a.c10s4-u10-do-6.blurb",
+      "minutes": 10,
+      "sourceRef": {
+        "page": 74,
+        "section": "4.4.2",
+        "label": "Activity 4.9"
+      },
+      "config": {
+        "equipment": [
+          "a spatula of sodium carbonate (washing soda)",
+          "a spatula of sodium hydrogencarbonate (baking soda)",
+          "2 mL dilute ethanoic acid (or vinegar)",
+          "a test tube fitted with a cork and delivery tube",
+          "freshly made lime water in a second test tube"
+        ],
+        "steps": "c10s4.c10s4-u10-do-6.steps",
+        "watchFor": "c10s4.c10s4-u10-do-6.watch",
+        "supervision": false,
+        "printable": true
+      },
+      "followUps": [
+        {
+          "question": "c10s4.ask.c10s4-u10-do-6.hydrogen.q",
+          "answer": "c10s4.ask.c10s4-u10-do-6.hydrogen.a"
+        }
+      ],
+      "breaks": [
+        "acids-always-give-hydrogen"
+      ]
+    },
+    {
+      "id": "c10s4-u10-sort-7",
+      "type": "sortBins",
+      "section": "s.u10",
+      "title": "c10s4.a.c10s4-u10-sort-7.title",
+      "blurb": "c10s4.a.c10s4-u10-sort-7.blurb",
+      "minutes": 8,
+      "sourceRef": {
+        "page": 73,
+        "section": "4.4",
+        "label": "Exercise 7"
+      },
+      "config": {
+        "bins": [
+          "c10s4.c10s4-u10-sort-7.bin.0",
+          "c10s4.c10s4-u10-sort-7.bin.1",
+          "c10s4.c10s4-u10-sort-7.bin.2"
+        ],
+        "items": [
+          {
+            "label": "c10s4.c10s4-u10-sort-7.i0.label",
+            "bin": "c10s4.c10s4-u10-sort-7.bin.0",
+            "why": "c10s4.c10s4-u10-sort-7.i0.why"
+          },
+          {
+            "label": "c10s4.c10s4-u10-sort-7.i1.label",
+            "bin": "c10s4.c10s4-u10-sort-7.bin.0",
+            "why": "c10s4.c10s4-u10-sort-7.i1.why"
+          },
+          {
+            "label": "c10s4.c10s4-u10-sort-7.i2.label",
+            "bin": "c10s4.c10s4-u10-sort-7.bin.0",
+            "why": "c10s4.c10s4-u10-sort-7.i2.why"
+          },
+          {
+            "label": "c10s4.c10s4-u10-sort-7.i3.label",
+            "bin": "c10s4.c10s4-u10-sort-7.bin.0",
+            "why": "c10s4.c10s4-u10-sort-7.i3.why"
+          },
+          {
+            "label": "c10s4.c10s4-u10-sort-7.i4.label",
+            "bin": "c10s4.c10s4-u10-sort-7.bin.1",
+            "why": "c10s4.c10s4-u10-sort-7.i4.why"
+          },
+          {
+            "label": "c10s4.c10s4-u10-sort-7.i5.label",
+            "bin": "c10s4.c10s4-u10-sort-7.bin.1",
+            "why": "c10s4.c10s4-u10-sort-7.i5.why"
+          },
+          {
+            "label": "c10s4.c10s4-u10-sort-7.i6.label",
+            "bin": "c10s4.c10s4-u10-sort-7.bin.1",
+            "why": "c10s4.c10s4-u10-sort-7.i6.why"
+          },
+          {
+            "label": "c10s4.c10s4-u10-sort-7.i7.label",
+            "bin": "c10s4.c10s4-u10-sort-7.bin.1",
+            "why": "c10s4.c10s4-u10-sort-7.i7.why"
+          },
+          {
+            "label": "c10s4.c10s4-u10-sort-7.i8.label",
+            "bin": "c10s4.c10s4-u10-sort-7.bin.1",
+            "why": "c10s4.c10s4-u10-sort-7.i8.why",
+            "tricky": true
+          },
+          {
+            "label": "c10s4.c10s4-u10-sort-7.i9.label",
+            "bin": "c10s4.c10s4-u10-sort-7.bin.2",
+            "why": "c10s4.c10s4-u10-sort-7.i9.why"
+          },
+          {
+            "label": "c10s4.c10s4-u10-sort-7.i10.label",
+            "bin": "c10s4.c10s4-u10-sort-7.bin.2",
+            "why": "c10s4.c10s4-u10-sort-7.i10.why",
+            "tricky": true
+          },
+          {
+            "label": "c10s4.c10s4-u10-sort-7.i11.label",
+            "bin": "c10s4.c10s4-u10-sort-7.bin.2",
+            "why": "c10s4.c10s4-u10-sort-7.i11.why",
+            "tricky": true
+          }
+        ]
+      },
+      "breaks": [
+        "hydrogen-with-sodium-means-acid"
+      ]
+    },
+    {
+      "id": "c10s4-u10-calc-8",
+      "type": "calculate",
+      "section": "s.u10",
+      "title": "c10s4.a.c10s4-u10-calc-8.title",
+      "minutes": 8,
+      "sourceRef": {
+        "page": 74,
+        "section": "4.4.2"
+      },
+      "config": {
+        "items": [
+          {
+            "prompt": "c10s4.c10s4-u10-calc-8.c0.prompt",
+            "given": [
+              "c10s4.c10s4-u10-calc-8.c0.g0"
+            ],
+            "steps": [
+              "c10s4.c10s4-u10-calc-8.c0.s0",
+              "c10s4.c10s4-u10-calc-8.c0.s1",
+              "c10s4.c10s4-u10-calc-8.c0.s2"
+            ],
+            "answer": 2,
+            "tolerance": 0.01,
+            "trap": "c10s4.c10s4-u10-calc-8.c0.trap",
+            "sourceRef": "Section 4.4.2"
+          },
+          {
+            "prompt": "c10s4.c10s4-u10-calc-8.c1.prompt",
+            "given": [
+              "c10s4.c10s4-u10-calc-8.c1.g0"
+            ],
+            "steps": [
+              "c10s4.c10s4-u10-calc-8.c1.s0",
+              "c10s4.c10s4-u10-calc-8.c1.s1"
+            ],
+            "answer": 60,
+            "unit": "u",
+            "tolerance": 0.01,
+            "trap": "c10s4.c10s4-u10-calc-8.c1.trap"
+          },
+          {
+            "prompt": "c10s4.c10s4-u10-calc-8.c2.prompt",
+            "given": [
+              "c10s4.c10s4-u10-calc-8.c2.g0"
+            ],
+            "steps": [
+              "c10s4.c10s4-u10-calc-8.c2.s0",
+              "c10s4.c10s4-u10-calc-8.c2.s1"
+            ],
+            "answer": 88,
+            "unit": "u",
+            "tolerance": 0.01,
+            "trap": "c10s4.c10s4-u10-calc-8.c2.trap"
+          },
+          {
+            "prompt": "c10s4.c10s4-u10-calc-8.c3.prompt",
+            "given": [
+              "c10s4.c10s4-u10-calc-8.c3.g0"
+            ],
+            "steps": [
+              "c10s4.c10s4-u10-calc-8.c3.s0",
+              "c10s4.c10s4-u10-calc-8.c3.s1"
+            ],
+            "answer": 7,
+            "tolerance": 0.01,
+            "trap": "c10s4.c10s4-u10-calc-8.c3.trap"
+          }
+        ]
+      },
+      "followUps": [
+        {
+          "question": "c10s4.ask.c10s4-u10-calc-8.baking.q",
+          "answer": "c10s4.ask.c10s4-u10-calc-8.baking.a"
+        }
+      ]
+    },
+    {
+      "id": "c10s4-u10-quiz-9",
+      "type": "quiz",
+      "section": "s.u10",
+      "title": "c10s4.a.c10s4-u10-quiz-9.title",
+      "minutes": 6,
+      "sourceRef": {
+        "page": 73,
+        "section": "4.4.2"
+      },
+      "config": {
+        "questions": [
+          {
+            "prompt": "c10s4.c10s4-u10-quiz-9.q0.prompt",
+            "options": [
+              {
+                "text": "c10s4.c10s4-u10-quiz-9.q0.o0",
+                "correct": true,
+                "feedback": "c10s4.c10s4-u10-quiz-9.q0.f0"
+              },
+              {
+                "text": "c10s4.c10s4-u10-quiz-9.q0.o1",
+                "correct": false,
+                "feedback": "c10s4.c10s4-u10-quiz-9.q0.f1",
+                "misconception": "all-acids-equally-strong"
+              },
+              {
+                "text": "c10s4.c10s4-u10-quiz-9.q0.o2",
+                "correct": false,
+                "feedback": "c10s4.c10s4-u10-quiz-9.q0.f2",
+                "misconception": "all-acids-equally-strong"
+              }
+            ],
+            "askWhy": true,
+            "why": "c10s4.c10s4-u10-quiz-9.q0.why",
+            "group": "c10s4.part.choose"
+          },
+          {
+            "prompt": "c10s4.c10s4-u10-quiz-9.q1.prompt",
+            "options": [
+              {
+                "text": "c10s4.c10s4-u10-quiz-9.q1.o0",
+                "correct": true,
+                "feedback": "c10s4.c10s4-u10-quiz-9.q1.f0"
+              },
+              {
+                "text": "c10s4.c10s4-u10-quiz-9.q1.o1",
+                "correct": false,
+                "feedback": "c10s4.c10s4-u10-quiz-9.q1.f1",
+                "misconception": "acids-always-give-hydrogen"
+              },
+              {
+                "text": "c10s4.c10s4-u10-quiz-9.q1.o2",
+                "correct": false,
+                "feedback": "c10s4.c10s4-u10-quiz-9.q1.f2",
+                "misconception": "acids-always-give-hydrogen"
+              }
+            ],
+            "group": "c10s4.part.choose"
+          },
+          {
+            "prompt": "c10s4.c10s4-u10-quiz-9.q2.prompt",
+            "answer": "c10s4.c10s4-u10-quiz-9.q2.answer",
+            "why": "c10s4.c10s4-u10-quiz-9.q2.why",
+            "group": "c10s4.part.recall"
+          },
+          {
+            "prompt": "c10s4.c10s4-u10-quiz-9.q3.prompt",
+            "answer": "c10s4.c10s4-u10-quiz-9.q3.answer",
+            "why": "c10s4.c10s4-u10-quiz-9.q3.why",
+            "group": "c10s4.part.recall"
+          },
+          {
+            "prompt": "c10s4.c10s4-u10-quiz-9.q4.prompt",
+            "answer": "c10s4.c10s4-u10-quiz-9.q4.answer",
+            "why": "c10s4.c10s4-u10-quiz-9.q4.why",
+            "group": "c10s4.part.recall"
+          }
+        ],
+        "shuffleOptions": true,
+        "shuffleQuestions": true,
+        "pick": null
+      },
+      "followUps": [
+        {
+          "question": "c10s4.ask.c10s4-u10-quiz-9.esterweak.q",
+          "answer": "c10s4.ask.c10s4-u10-quiz-9.esterweak.a"
+        }
+      ],
+      "breaks": [
+        "acids-always-give-hydrogen",
+        "all-acids-equally-strong"
+      ]
+    },
+    {
+      "id": "c10s4-u11-do-1",
+      "type": "experiment",
+      "section": "s.u11",
+      "title": "c10s4.a.c10s4-u11-do-1.title",
+      "blurb": "c10s4.a.c10s4-u11-do-1.blurb",
+      "minutes": 10,
+      "sourceRef": {
+        "page": 74,
+        "section": "4.5",
+        "label": "Activity 4.10"
+      },
+      "wrap": {
+        "predict": {
+          "prompt": "c10s4.c10s4-u11-do-1.predict.prompt",
+          "options": [
+            "c10s4.c10s4-u11-do-1.predict.o0",
+            "c10s4.c10s4-u11-do-1.predict.o1",
+            "c10s4.c10s4-u11-do-1.predict.o2"
+          ],
+          "correct": 0
+        },
+        "observe": "c10s4.c10s4-u11-do-1.observe",
+        "explain": "c10s4.c10s4-u11-do-1.explain"
+      },
+      "config": {
+        "equipment": [
+          "two test tubes or small clear bottles with lids, labelled A and B",
+          "water",
+          "cooking oil",
+          "soap solution (soap shaken in water)"
+        ],
+        "steps": "c10s4.c10s4-u11-do-1.steps",
+        "watchFor": "c10s4.c10s4-u11-do-1.watch",
+        "supervision": false,
+        "printable": true
+      },
+      "followUps": [
+        {
+          "question": "c10s4.ask.c10s4-u11-do-1.dish.q",
+          "answer": "c10s4.ask.c10s4-u11-do-1.dish.a"
+        }
+      ],
+      "breaks": [
+        "soap-dissolves-oil"
+      ]
+    },
+    {
+      "id": "c10s4-u11-read-2",
+      "type": "explainer",
+      "section": "s.u11",
+      "title": "c10s4.a.c10s4-u11-read-2.title",
+      "minutes": 5,
+      "sourceRef": {
+        "page": 75,
+        "section": "4.5",
+        "label": "Micelles, Fig. 4.13"
+      },
+      "config": {
+        "text": "c10s4.c10s4-u11-read-2.text"
+      },
+      "followUps": [
+        {
+          "question": "c10s4.ask.c10s4-u11-read-2.beat.q",
+          "answer": "c10s4.ask.c10s4-u11-read-2.beat.a"
+        }
+      ]
+    },
+    {
+      "id": "c10s4-u11-draw-3",
+      "type": "drawAlong",
+      "section": "s.u11",
+      "title": "c10s4.a.c10s4-u11-draw-3.title",
+      "blurb": "c10s4.a.c10s4-u11-draw-3.blurb",
+      "minutes": 10,
+      "sourceRef": {
+        "page": 74,
+        "section": "4.5",
+        "label": "Fig. 4.12"
+      },
+      "config": {
+        "caption": "c10s4.c10s4-u11-draw-3.caption",
+        "ratio": 1.0,
+        "viewBox": "0 0 600 600",
+        "steps": [
+          {
+            "id": "water",
+            "label": "c10s4.c10s4-u11-draw-3.water.label",
+            "instruction": "c10s4.c10s4-u11-draw-3.water.do",
+            "does": "c10s4.c10s4-u11-draw-3.water.does",
+            "shapes": [
+              {
+                "kind": "rect",
+                "x": 20.0,
+                "y": 20.0,
+                "w": 560.0,
+                "h": 560.0,
+                "tone": "surface",
+                "filled": true
+              },
+              {
+                "kind": "rect",
+                "x": 20.0,
+                "y": 20.0,
+                "w": 560.0,
+                "h": 560.0,
+                "tone": "outline",
+                "strokeWidth": 3.0
+              }
+            ]
+          },
+          {
+            "id": "oil",
+            "label": "c10s4.c10s4-u11-draw-3.oil.label",
+            "instruction": "c10s4.c10s4-u11-draw-3.oil.do",
+            "does": "c10s4.c10s4-u11-draw-3.oil.does",
+            "shapes": [
+              {
+                "kind": "ellipse",
+                "x": 195.0,
+                "y": 195.0,
+                "w": 210.0,
+                "h": 210.0,
+                "tone": "accent1",
+                "filled": true
+              }
+            ]
+          },
+          {
+            "id": "tails",
+            "label": "c10s4.c10s4-u11-draw-3.tails.label",
+            "instruction": "c10s4.c10s4-u11-draw-3.tails.do",
+            "does": "c10s4.c10s4-u11-draw-3.tails.does",
+            "detail": {
+              "points": [
+                "c10s4.c10s4-u11-draw-3.tails.p0",
+                "c10s4.c10s4-u11-draw-3.tails.p1"
+              ]
+            },
+            "shapes": [
+              {
+                "kind": "path",
+                "d": "M370.0,300.0 L465.0,300.0 M360.6,335.0 L442.9,382.5 M335.0,360.6 L382.5,442.9 M300.0,370.0 L300.0,465.0 M265.0,360.6 L217.5,442.9 M239.4,335.0 L157.1,382.5 M230.0,300.0 L135.0,300.0 M239.4,265.0 L157.1,217.5 M265.0,239.4 L217.5,157.1 M300.0,230.0 L300.0,135.0 M335.0,239.4 L382.5,157.1 M360.6,265.0 L442.9,217.5",
+                "tone": "outline"
+              }
+            ]
+          },
+          {
+            "id": "heads",
+            "label": "c10s4.c10s4-u11-draw-3.heads.label",
+            "instruction": "c10s4.c10s4-u11-draw-3.heads.do",
+            "does": "c10s4.c10s4-u11-draw-3.heads.does",
+            "detail": {
+              "points": [
+                "c10s4.c10s4-u11-draw-3.heads.p0",
+                "c10s4.c10s4-u11-draw-3.heads.p1"
+              ]
+            },
+            "shapes": [
+              {
+                "kind": "ellipse",
+                "x": 465.0,
+                "y": 283.0,
+                "w": 34.0,
+                "h": 34.0,
+                "tone": "accent3",
+                "filled": true
+              },
+              {
+                "kind": "ellipse",
+                "x": 440.6,
+                "y": 374.0,
+                "w": 34.0,
+                "h": 34.0,
+                "tone": "accent3",
+                "filled": true
+              },
+              {
+                "kind": "ellipse",
+                "x": 374.0,
+                "y": 440.6,
+                "w": 34.0,
+                "h": 34.0,
+                "tone": "accent3",
+                "filled": true
+              },
+              {
+                "kind": "ellipse",
+                "x": 283.0,
+                "y": 465.0,
+                "w": 34.0,
+                "h": 34.0,
+                "tone": "accent3",
+                "filled": true
+              },
+              {
+                "kind": "ellipse",
+                "x": 192.0,
+                "y": 440.6,
+                "w": 34.0,
+                "h": 34.0,
+                "tone": "accent3",
+                "filled": true
+              },
+              {
+                "kind": "ellipse",
+                "x": 125.4,
+                "y": 374.0,
+                "w": 34.0,
+                "h": 34.0,
+                "tone": "accent3",
+                "filled": true
+              },
+              {
+                "kind": "ellipse",
+                "x": 101.0,
+                "y": 283.0,
+                "w": 34.0,
+                "h": 34.0,
+                "tone": "accent3",
+                "filled": true
+              },
+              {
+                "kind": "ellipse",
+                "x": 125.4,
+                "y": 192.0,
+                "w": 34.0,
+                "h": 34.0,
+                "tone": "accent3",
+                "filled": true
+              },
+              {
+                "kind": "ellipse",
+                "x": 192.0,
+                "y": 125.4,
+                "w": 34.0,
+                "h": 34.0,
+                "tone": "accent3",
+                "filled": true
+              },
+              {
+                "kind": "ellipse",
+                "x": 283.0,
+                "y": 101.0,
+                "w": 34.0,
+                "h": 34.0,
+                "tone": "accent3",
+                "filled": true
+              },
+              {
+                "kind": "ellipse",
+                "x": 374.0,
+                "y": 125.4,
+                "w": 34.0,
+                "h": 34.0,
+                "tone": "accent3",
+                "filled": true
+              },
+              {
+                "kind": "ellipse",
+                "x": 440.6,
+                "y": 192.0,
+                "w": 34.0,
+                "h": 34.0,
+                "tone": "accent3",
+                "filled": true
+              }
+            ]
+          }
+        ]
+      },
+      "followUps": [
+        {
+          "question": "c10s4.ask.c10s4-u11-draw-3.ethanol.q",
+          "answer": "c10s4.ask.c10s4-u11-draw-3.ethanol.a"
+        }
+      ],
+      "breaks": [
+        "soap-dissolves-oil"
+      ]
+    },
+    {
+      "id": "c10s4-u11-read-4",
+      "type": "explainer",
+      "section": "s.u11",
+      "title": "c10s4.a.c10s4-u11-read-4.title",
+      "minutes": 5,
+      "sourceRef": {
+        "page": 76,
+        "section": "4.5",
+        "label": "Activities 4.11 and 4.12"
+      },
+      "config": {
+        "text": "c10s4.c10s4-u11-read-4.text"
+      },
+      "followUps": [
+        {
+          "question": "c10s4.ask.c10s4-u11-read-4.rain.q",
+          "answer": "c10s4.ask.c10s4-u11-read-4.rain.a"
+        }
+      ]
+    },
+    {
+      "id": "c10s4-u11-lab-5",
+      "type": "lab",
+      "section": "s.u11",
+      "title": "c10s4.a.c10s4-u11-lab-5.title",
+      "blurb": "c10s4.a.c10s4-u11-lab-5.blurb",
+      "minutes": 10,
+      "sourceRef": {
+        "page": 76,
+        "section": "4.5",
+        "label": "Activities 4.11 and 4.12"
+      },
+      "wrap": {
+        "predict": {
+          "prompt": "c10s4.c10s4-u11-lab-5.predict.prompt",
+          "options": [
+            "c10s4.c10s4-u11-lab-5.predict.o0",
+            "c10s4.c10s4-u11-lab-5.predict.o1",
+            "c10s4.c10s4-u11-lab-5.predict.o2"
+          ],
+          "correct": 0
+        },
+        "observe": "c10s4.c10s4-u11-lab-5.observe",
+        "explain": "c10s4.c10s4-u11-lab-5.explain"
+      },
+      "config": {
+        "bench": "matrix",
+        "subjects": [
+          {
+            "id": "softsoap",
+            "label": "c10s4.c10s4-u11-lab-5.s.softsoap"
+          },
+          {
+            "id": "hardsoap",
+            "label": "c10s4.c10s4-u11-lab-5.s.hardsoap"
+          },
+          {
+            "id": "harddet",
+            "label": "c10s4.c10s4-u11-lab-5.s.harddet"
+          },
+          {
+            "id": "softdet",
+            "label": "c10s4.c10s4-u11-lab-5.s.softdet"
+          }
+        ],
+        "tests": [
+          {
+            "id": "foam",
+            "label": "c10s4.c10s4-u11-lab-5.t.foam"
+          },
+          {
+            "id": "scum",
+            "label": "c10s4.c10s4-u11-lab-5.t.scum"
+          }
+        ],
+        "results": [
+          {
+            "subject": "softsoap",
+            "test": "foam",
+            "outcome": "c10s4.c10s4-u11-lab-5.r.softsoap.foam"
+          },
+          {
+            "subject": "softsoap",
+            "test": "scum",
+            "outcome": "c10s4.c10s4-u11-lab-5.r.softsoap.scum",
+            "tells": "c10s4.c10s4-u11-lab-5.tells.softsoap.scum"
+          },
+          {
+            "subject": "hardsoap",
+            "test": "foam",
+            "outcome": "c10s4.c10s4-u11-lab-5.r.hardsoap.foam"
+          },
+          {
+            "subject": "hardsoap",
+            "test": "scum",
+            "outcome": "c10s4.c10s4-u11-lab-5.r.hardsoap.scum",
+            "tells": "c10s4.c10s4-u11-lab-5.tells.hardsoap.scum"
+          },
+          {
+            "subject": "harddet",
+            "test": "foam",
+            "outcome": "c10s4.c10s4-u11-lab-5.r.harddet.foam"
+          },
+          {
+            "subject": "harddet",
+            "test": "scum",
+            "outcome": "c10s4.c10s4-u11-lab-5.r.harddet.scum",
+            "tells": "c10s4.c10s4-u11-lab-5.tells.harddet.scum"
+          },
+          {
+            "subject": "softdet",
+            "test": "foam",
+            "outcome": "c10s4.c10s4-u11-lab-5.r.softdet.foam"
+          },
+          {
+            "subject": "softdet",
+            "test": "scum",
+            "outcome": "c10s4.c10s4-u11-lab-5.r.softdet.scum",
+            "tells": "c10s4.c10s4-u11-lab-5.tells.softdet.scum"
+          }
+        ],
+        "bins": [
+          {
+            "id": "cleans",
+            "label": "c10s4.c10s4-u11-lab-5.b.cleans"
+          },
+          {
+            "id": "wasted",
+            "label": "c10s4.c10s4-u11-lab-5.b.wasted"
+          }
+        ],
+        "answers": [
+          {
+            "subject": "softsoap",
+            "bin": "cleans"
+          },
+          {
+            "subject": "hardsoap",
+            "bin": "wasted"
+          },
+          {
+            "subject": "harddet",
+            "bin": "cleans"
+          },
+          {
+            "subject": "softdet",
+            "bin": "cleans"
+          }
+        ],
+        "closing": "c10s4.c10s4-u11-lab-5.closing"
+      },
+      "followUps": [
+        {
+          "question": "c10s4.ask.c10s4-u11-lab-5.test.q",
+          "answer": "c10s4.ask.c10s4-u11-lab-5.test.a"
+        }
+      ],
+      "breaks": [
+        "detergent-same-as-soap",
+        "hard-water-is-dirty"
+      ]
+    },
+    {
+      "id": "c10s4-u11-do-6",
+      "type": "experiment",
+      "section": "s.u11",
+      "title": "c10s4.a.c10s4-u11-do-6.title",
+      "blurb": "c10s4.a.c10s4-u11-do-6.blurb",
+      "minutes": 10,
+      "sourceRef": {
+        "page": 76,
+        "section": "4.5",
+        "label": "Activities 4.11 and 4.12"
+      },
+      "config": {
+        "equipment": [
+          "four clear bottles or test tubes with lids",
+          "rain water or distilled water",
+          "water from a tubewell or hand-pump (or water with a pinch of calcium or magnesium salt dissolved in it)",
+          "soap solution",
+          "detergent solution",
+          "a dropper"
+        ],
+        "steps": "c10s4.c10s4-u11-do-6.steps",
+        "watchFor": "c10s4.c10s4-u11-do-6.watch",
+        "supervision": false,
+        "printable": true
+      },
+      "followUps": [
+        {
+          "question": "c10s4.ask.c10s4-u11-do-6.more.q",
+          "answer": "c10s4.ask.c10s4-u11-do-6.more.a"
+        }
+      ]
+    },
+    {
+      "id": "c10s4-u11-do-7",
+      "type": "experiment",
+      "section": "s.u11",
+      "title": "c10s4.a.c10s4-u11-do-7.title",
+      "blurb": "c10s4.a.c10s4-u11-do-7.blurb",
+      "minutes": 30,
+      "sourceRef": {
+        "page": 78,
+        "label": "Group Activity II"
+      },
+      "config": {
+        "equipment": [
+          "20 mL castor, cottonseed, linseed or soyabean oil",
+          "30 mL of 20% sodium hydroxide solution (made up by the teacher)",
+          "a heat-proof beaker and a stirring rod",
+          "a burner or stove",
+          "5 to 10 g common salt",
+          "a small tray or mould",
+          "safety goggles and gloves"
+        ],
+        "steps": "c10s4.c10s4-u11-do-7.steps",
+        "watchFor": "c10s4.c10s4-u11-do-7.watch",
+        "supervision": true,
+        "printable": true
+      },
+      "followUps": [
+        {
+          "question": "c10s4.ask.c10s4-u11-do-7.salt.q",
+          "answer": "c10s4.ask.c10s4-u11-do-7.salt.a"
+        }
+      ]
+    },
+    {
+      "id": "c10s4-u11-quiz-8",
+      "type": "quiz",
+      "section": "s.u11",
+      "title": "c10s4.a.c10s4-u11-quiz-8.title",
+      "minutes": 7,
+      "sourceRef": {
+        "page": 75,
+        "section": "4.5"
+      },
+      "config": {
+        "questions": [
+          {
+            "prompt": "c10s4.c10s4-u11-quiz-8.q0.prompt",
+            "options": [
+              {
+                "text": "c10s4.c10s4-u11-quiz-8.q0.o0",
+                "correct": true,
+                "feedback": "c10s4.c10s4-u11-quiz-8.q0.f0"
+              },
+              {
+                "text": "c10s4.c10s4-u11-quiz-8.q0.o1",
+                "correct": false,
+                "feedback": "c10s4.c10s4-u11-quiz-8.q0.f1",
+                "misconception": "soap-dissolves-oil"
+              },
+              {
+                "text": "c10s4.c10s4-u11-quiz-8.q0.o2",
+                "correct": false,
+                "feedback": "c10s4.c10s4-u11-quiz-8.q0.f2",
+                "misconception": "soap-dissolves-oil"
+              }
+            ],
+            "askWhy": true,
+            "why": "c10s4.c10s4-u11-quiz-8.q0.why",
+            "group": "c10s4.part.choose"
+          },
+          {
+            "prompt": "c10s4.c10s4-u11-quiz-8.q1.prompt",
+            "options": [
+              {
+                "text": "c10s4.c10s4-u11-quiz-8.q1.o0",
+                "correct": true,
+                "feedback": "c10s4.c10s4-u11-quiz-8.q1.f0"
+              },
+              {
+                "text": "c10s4.c10s4-u11-quiz-8.q1.o1",
+                "correct": false,
+                "feedback": "c10s4.c10s4-u11-quiz-8.q1.f1",
+                "misconception": "hard-water-is-dirty"
+              },
+              {
+                "text": "c10s4.c10s4-u11-quiz-8.q1.o2",
+                "correct": false,
+                "feedback": "c10s4.c10s4-u11-quiz-8.q1.f2",
+                "misconception": "hard-water-is-dirty"
+              }
+            ],
+            "askWhy": true,
+            "why": "c10s4.c10s4-u11-quiz-8.q1.why",
+            "group": "c10s4.part.choose"
+          },
+          {
+            "prompt": "c10s4.c10s4-u11-quiz-8.q2.prompt",
+            "options": [
+              {
+                "text": "c10s4.c10s4-u11-quiz-8.q2.o0",
+                "correct": true,
+                "feedback": "c10s4.c10s4-u11-quiz-8.q2.f0"
+              },
+              {
+                "text": "c10s4.c10s4-u11-quiz-8.q2.o1",
+                "correct": false,
+                "feedback": "c10s4.c10s4-u11-quiz-8.q2.f1",
+                "misconception": "detergent-same-as-soap"
+              }
+            ],
+            "group": "c10s4.part.choose"
+          },
+          {
+            "prompt": "c10s4.c10s4-u11-quiz-8.q3.prompt",
+            "answer": "c10s4.c10s4-u11-quiz-8.q3.answer",
+            "why": "c10s4.c10s4-u11-quiz-8.q3.why",
+            "group": "c10s4.part.recall"
+          },
+          {
+            "prompt": "c10s4.c10s4-u11-quiz-8.q4.prompt",
+            "answer": "c10s4.c10s4-u11-quiz-8.q4.answer",
+            "why": "c10s4.c10s4-u11-quiz-8.q4.why",
+            "group": "c10s4.part.recall"
+          }
+        ],
+        "shuffleOptions": true,
+        "shuffleQuestions": true,
+        "pick": null
+      },
+      "followUps": [
+        {
+          "question": "c10s4.ask.c10s4-u11-quiz-8.cloudy.q",
+          "answer": "c10s4.ask.c10s4-u11-quiz-8.cloudy.a"
+        }
+      ],
+      "breaks": [
+        "detergent-same-as-soap",
+        "hard-water-is-dirty",
+        "soap-dissolves-oil"
+      ]
+    },
+    {
+      "id": "c10s4-riddles",
+      "type": "riddle",
+      "section": "s.u11",
+      "title": "c10s4.a.c10s4-riddles.title",
+      "minutes": 6,
+      "sourceRef": {
+        "page": 77,
+        "label": "What you have learnt"
+      },
+      "config": {
+        "riddles": [
+          {
+            "clues": [
+              "c10s4.riddle.r0.c0",
+              "c10s4.riddle.r0.c1",
+              "c10s4.riddle.r0.c2"
+            ],
+            "answer": "c10s4.riddle.r0.answer",
+            "why": "c10s4.riddle.r0.why"
+          },
+          {
+            "clues": [
+              "c10s4.riddle.r1.c0",
+              "c10s4.riddle.r1.c1",
+              "c10s4.riddle.r1.c2"
+            ],
+            "answer": "c10s4.riddle.r1.answer",
+            "why": "c10s4.riddle.r1.why"
+          },
+          {
+            "clues": [
+              "c10s4.riddle.r2.c0",
+              "c10s4.riddle.r2.c1",
+              "c10s4.riddle.r2.c2"
+            ],
+            "answer": "c10s4.riddle.r2.answer",
+            "why": "c10s4.riddle.r2.why"
+          },
+          {
+            "clues": [
+              "c10s4.riddle.r3.c0",
+              "c10s4.riddle.r3.c1",
+              "c10s4.riddle.r3.c2"
+            ],
+            "answer": "c10s4.riddle.r3.answer",
+            "why": "c10s4.riddle.r3.why"
+          },
+          {
+            "clues": [
+              "c10s4.riddle.r4.c0",
+              "c10s4.riddle.r4.c1",
+              "c10s4.riddle.r4.c2"
+            ],
+            "answer": "c10s4.riddle.r4.answer",
+            "why": "c10s4.riddle.r4.why"
+          },
+          {
+            "clues": [
+              "c10s4.riddle.r5.c0",
+              "c10s4.riddle.r5.c1",
+              "c10s4.riddle.r5.c2"
+            ],
+            "answer": "c10s4.riddle.r5.answer",
+            "why": "c10s4.riddle.r5.why"
+          },
+          {
+            "clues": [
+              "c10s4.riddle.r6.c0",
+              "c10s4.riddle.r6.c1",
+              "c10s4.riddle.r6.c2"
+            ],
+            "answer": "c10s4.riddle.r6.answer",
+            "why": "c10s4.riddle.r6.why"
+          },
+          {
+            "clues": [
+              "c10s4.riddle.r7.c0",
+              "c10s4.riddle.r7.c1",
+              "c10s4.riddle.r7.c2"
+            ],
+            "answer": "c10s4.riddle.r7.answer",
+            "why": "c10s4.riddle.r7.why"
+          }
+        ],
+        "pick": 4
+      }
+    },
+    {
+      "id": "c10s4-make",
+      "type": "makeYourOwn",
+      "section": "s.u11",
+      "title": "c10s4.a.c10s4-make.title",
+      "minutes": 10,
+      "sourceRef": {
+        "page": 77,
+        "label": "What you have learnt"
+      },
+      "config": {
+        "tasks": [
+          {
+            "kind": "riddle",
+            "prompt": "c10s4.make.t0.prompt",
+            "example": "c10s4.make.t0.example",
+            "checklist": [
+              "c10s4.make.t0.c0",
+              "c10s4.make.t0.c1",
+              "c10s4.make.t0.c2"
+            ]
+          },
+          {
+            "kind": "question",
+            "prompt": "c10s4.make.t1.prompt",
+            "example": "c10s4.make.t1.example",
+            "checklist": [
+              "c10s4.make.t1.c0",
+              "c10s4.make.t1.c1",
+              "c10s4.make.t1.c2"
+            ]
+          },
+          {
+            "kind": "explain",
+            "prompt": "c10s4.make.t2.prompt",
+            "checklist": [
+              "c10s4.make.t2.c0",
+              "c10s4.make.t2.c1",
+              "c10s4.make.t2.c2"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "paths": [
+    {
+      "id": "guided",
+      "title": "c10s4.path.guided.title",
+      "blurb": "c10s4.path.guided.blurb",
+      "artifacts": [
+        "c10s4-u1-do-1",
+        "c10s4-u1-read-2",
+        "c10s4-u1-read-3",
+        "c10s4-u1-read-4",
+        "c10s4-u1-valency-5",
+        "c10s4-u1-calc-6",
+        "c10s4-u1-sort-7",
+        "c10s4-u1-quiz-8",
+        "c10s4-u2-read-1",
+        "c10s4-u2-sort-2",
+        "c10s4-u2-quiz-3",
+        "c10s4-u3-read-1",
+        "c10s4-u3-read-2",
+        "c10s4-u3-sort-3",
+        "c10s4-u3-quiz-4",
+        "c10s4-u4-read-1",
+        "c10s4-u4-read-2",
+        "c10s4-u4-do-3",
+        "c10s4-u4-sort-4",
+        "c10s4-u4-calc-5",
+        "c10s4-u4-quiz-6",
+        "c10s4-u5-read-1",
+        "c10s4-u5-read-2",
+        "c10s4-u5-graph-3",
+        "c10s4-u5-calc-4",
+        "c10s4-u5-tree-5",
+        "c10s4-u5-quiz-6",
+        "c10s4-u6-read-1",
+        "c10s4-u6-sort-2",
+        "c10s4-u6-quiz-3",
+        "c10s4-u7-read-1",
+        "c10s4-u7-lab-2",
+        "c10s4-u7-do-3",
+        "c10s4-u7-do-4",
+        "c10s4-u7-read-5",
+        "c10s4-u7-calc-6",
+        "c10s4-u7-challenge-7",
+        "c10s4-u7-quiz-8",
+        "c10s4-u8-read-1",
+        "c10s4-u8-do-2",
+        "c10s4-u8-read-3",
+        "c10s4-u8-sort-4",
+        "c10s4-u8-quiz-5",
+        "c10s4-u9-read-1",
+        "c10s4-u9-do-2",
+        "c10s4-u9-read-3",
+        "c10s4-u9-read-4",
+        "c10s4-u9-quiz-5",
+        "c10s4-u10-read-1",
+        "c10s4-u10-lab-2",
+        "c10s4-u10-do-3",
+        "c10s4-u10-read-4",
+        "c10s4-u10-do-5",
+        "c10s4-u10-do-6",
+        "c10s4-u10-sort-7",
+        "c10s4-u10-calc-8",
+        "c10s4-u10-quiz-9",
+        "c10s4-u11-do-1",
+        "c10s4-u11-read-2",
+        "c10s4-u11-draw-3",
+        "c10s4-u11-read-4",
+        "c10s4-u11-lab-5",
+        "c10s4-u11-do-6",
+        "c10s4-u11-do-7",
+        "c10s4-u11-quiz-8",
+        "c10s4-riddles",
+        "c10s4-make"
+      ]
+    },
+    {
+      "id": "revise",
+      "title": "c10s4.path.revise.title",
+      "blurb": "c10s4.path.revise.blurb",
+      "artifacts": [
+        "c10s4-u1-valency-5",
+        "c10s4-u1-calc-6",
+        "c10s4-u1-sort-7",
+        "c10s4-u1-quiz-8",
+        "c10s4-u2-sort-2",
+        "c10s4-u2-quiz-3",
+        "c10s4-u3-sort-3",
+        "c10s4-u3-quiz-4",
+        "c10s4-u4-sort-4",
+        "c10s4-u4-calc-5",
+        "c10s4-u4-quiz-6",
+        "c10s4-u5-graph-3",
+        "c10s4-u5-calc-4",
+        "c10s4-u5-tree-5",
+        "c10s4-u5-quiz-6",
+        "c10s4-u6-sort-2",
+        "c10s4-u6-quiz-3",
+        "c10s4-u7-calc-6",
+        "c10s4-u7-quiz-8",
+        "c10s4-u8-sort-4",
+        "c10s4-u8-quiz-5",
+        "c10s4-u9-quiz-5",
+        "c10s4-u10-sort-7",
+        "c10s4-u10-calc-8",
+        "c10s4-u10-quiz-9",
+        "c10s4-u11-quiz-8",
+        "c10s4-riddles"
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "id": "covalent-bond",
+      "definition": "gloss.covalent-bond",
+      "seeAlso": [
+        "double-bond",
+        "catenation"
+      ],
+      "hard": true
+    },
+    {
+      "id": "double-bond",
+      "definition": "gloss.double-bond",
+      "seeAlso": [
+        "covalent-bond",
+        "unsaturated"
+      ],
+      "hard": true
+    },
+    {
+      "id": "allotrope",
+      "definition": "gloss.allotrope",
+      "seeAlso": [
+        "catenation"
+      ],
+      "hard": true
+    },
+    {
+      "id": "catenation",
+      "definition": "gloss.catenation",
+      "seeAlso": [
+        "tetravalency"
+      ],
+      "hard": true
+    },
+    {
+      "id": "tetravalency",
+      "definition": "gloss.tetravalency",
+      "seeAlso": [
+        "catenation",
+        "covalent-bond"
+      ],
+      "hard": true
+    },
+    {
+      "id": "saturated",
+      "definition": "gloss.saturated",
+      "seeAlso": [
+        "unsaturated",
+        "alkane"
+      ],
+      "hard": true
+    },
+    {
+      "id": "unsaturated",
+      "definition": "gloss.unsaturated",
+      "seeAlso": [
+        "saturated",
+        "double-bond"
+      ],
+      "hard": true
+    },
+    {
+      "id": "hydrocarbon",
+      "definition": "gloss.hydrocarbon",
+      "seeAlso": [
+        "alkane",
+        "alkene",
+        "alkyne"
+      ],
+      "hard": true
+    },
+    {
+      "id": "alkane",
+      "definition": "gloss.alkane",
+      "seeAlso": [
+        "hydrocarbon",
+        "saturated"
+      ]
+    },
+    {
+      "id": "alkene",
+      "definition": "gloss.alkene",
+      "seeAlso": [
+        "hydrocarbon",
+        "unsaturated"
+      ]
+    },
+    {
+      "id": "alkyne",
+      "definition": "gloss.alkyne",
+      "seeAlso": [
+        "hydrocarbon",
+        "unsaturated"
+      ]
+    },
+    {
+      "id": "structural-isomer",
+      "definition": "gloss.structural-isomer",
+      "seeAlso": [
+        "hydrocarbon"
+      ],
+      "hard": true
+    },
+    {
+      "id": "heteroatom",
+      "definition": "gloss.heteroatom",
+      "seeAlso": [
+        "functional-group"
+      ],
+      "hard": true
+    },
+    {
+      "id": "functional-group",
+      "definition": "gloss.functional-group",
+      "seeAlso": [
+        "heteroatom",
+        "homologous-series"
+      ],
+      "hard": true
+    },
+    {
+      "id": "homologous-series",
+      "definition": "gloss.homologous-series",
+      "seeAlso": [
+        "functional-group"
+      ],
+      "hard": true
+    },
+    {
+      "id": "combustion",
+      "definition": "gloss.combustion",
+      "seeAlso": [
+        "fossil-fuel"
+      ]
+    },
+    {
+      "id": "fossil-fuel",
+      "definition": "gloss.fossil-fuel",
+      "seeAlso": [
+        "combustion"
+      ],
+      "hard": true
+    },
+    {
+      "id": "oxidising-agent",
+      "definition": "gloss.oxidising-agent",
+      "seeAlso": [
+        "combustion"
+      ],
+      "hard": true
+    },
+    {
+      "id": "catalyst",
+      "definition": "gloss.catalyst",
+      "seeAlso": [
+        "hydrogenation"
+      ],
+      "hard": true
+    },
+    {
+      "id": "hydrogenation",
+      "definition": "gloss.hydrogenation",
+      "seeAlso": [
+        "catalyst",
+        "unsaturated"
+      ],
+      "hard": true
+    },
+    {
+      "id": "substitution-reaction",
+      "definition": "gloss.substitution-reaction",
+      "seeAlso": [
+        "alkane"
+      ],
+      "hard": true
+    },
+    {
+      "id": "ester",
+      "definition": "gloss.ester",
+      "seeAlso": [
+        "saponification"
+      ],
+      "hard": true
+    },
+    {
+      "id": "saponification",
+      "definition": "gloss.saponification",
+      "seeAlso": [
+        "ester",
+        "micelle"
+      ],
+      "hard": true
+    },
+    {
+      "id": "micelle",
+      "definition": "gloss.micelle",
+      "seeAlso": [
+        "hydrophilic",
+        "hydrophobic"
+      ],
+      "hard": true
+    },
+    {
+      "id": "hydrophilic",
+      "definition": "gloss.hydrophilic",
+      "seeAlso": [
+        "hydrophobic",
+        "micelle"
+      ],
+      "hard": true
+    },
+    {
+      "id": "hydrophobic",
+      "definition": "gloss.hydrophobic",
+      "seeAlso": [
+        "hydrophilic",
+        "micelle"
+      ],
+      "hard": true
+    },
+    {
+      "id": "detergent",
+      "definition": "gloss.detergent",
+      "seeAlso": [
+        "hard-water",
+        "micelle"
+      ]
+    },
+    {
+      "id": "hard-water",
+      "definition": "gloss.hard-water",
+      "seeAlso": [
+        "detergent"
+      ],
+      "hard": true
+    }
+  ],
+  "trees": [
+    {
+      "id": "family",
+      "root": "start",
+      "nodes": [
+        {
+          "id": "start",
+          "label": "c10s4.tree.fam.start.label",
+          "question": "c10s4.tree.fam.start.q",
+          "options": [
+            {
+              "label": "c10s4.tree.fam.start.o0",
+              "goes": "hc"
+            },
+            {
+              "label": "c10s4.tree.fam.start.o1",
+              "goes": "group"
+            }
+          ]
+        },
+        {
+          "id": "hc",
+          "label": "c10s4.tree.fam.hc.label",
+          "question": "c10s4.tree.fam.hc.q",
+          "options": [
+            {
+              "label": "c10s4.tree.fam.hc.o0",
+              "goes": "alkane"
+            },
+            {
+              "label": "c10s4.tree.fam.hc.o1",
+              "goes": "alkene"
+            },
+            {
+              "label": "c10s4.tree.fam.hc.o2",
+              "goes": "alkyne"
+            }
+          ]
+        },
+        {
+          "id": "group",
+          "label": "c10s4.tree.fam.group.label",
+          "question": "c10s4.tree.fam.group.q",
+          "options": [
+            {
+              "label": "c10s4.tree.fam.group.o0",
+              "goes": "halo"
+            },
+            {
+              "label": "c10s4.tree.fam.group.o1",
+              "goes": "alcohol"
+            },
+            {
+              "label": "c10s4.tree.fam.group.o2",
+              "goes": "carbonyl"
+            },
+            {
+              "label": "c10s4.tree.fam.group.o3",
+              "goes": "acid"
+            }
+          ]
+        },
+        {
+          "id": "carbonyl",
+          "label": "c10s4.tree.fam.carbonyl.label",
+          "question": "c10s4.tree.fam.carbonyl.q",
+          "options": [
+            {
+              "label": "c10s4.tree.fam.carbonyl.o0",
+              "goes": "aldehyde"
+            },
+            {
+              "label": "c10s4.tree.fam.carbonyl.o1",
+              "goes": "ketone"
+            }
+          ]
+        },
+        {
+          "id": "alkane",
+          "label": "c10s4.tree.fam.alkane.label"
+        },
+        {
+          "id": "alkene",
+          "label": "c10s4.tree.fam.alkene.label"
+        },
+        {
+          "id": "alkyne",
+          "label": "c10s4.tree.fam.alkyne.label"
+        },
+        {
+          "id": "halo",
+          "label": "c10s4.tree.fam.halo.label"
+        },
+        {
+          "id": "alcohol",
+          "label": "c10s4.tree.fam.alcohol.label"
+        },
+        {
+          "id": "aldehyde",
+          "label": "c10s4.tree.fam.aldehyde.label"
+        },
+        {
+          "id": "ketone",
+          "label": "c10s4.tree.fam.ketone.label"
+        },
+        {
+          "id": "acid",
+          "label": "c10s4.tree.fam.acid.label"
+        }
+      ]
+    }
+  ]
+}

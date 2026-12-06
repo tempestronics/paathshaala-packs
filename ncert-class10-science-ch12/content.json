@@ -1,0 +1,3789 @@
+{
+  "sections": [
+    {
+      "id": "s.u1",
+      "title": "c10s12.s.u1.title",
+      "blurb": "c10s12.s.u1.blurb",
+      "recap": [
+        {
+          "ask": "c10s12.recap.s.u1.q1.ask",
+          "answer": "c10s12.recap.s.u1.q1.answer",
+          "listenFor": "c10s12.recap.s.u1.q1.listenFor",
+          "sourceRef": {
+            "page": 196,
+            "section": "12.1",
+            "label": "Questions, page 196"
+          }
+        },
+        {
+          "ask": "c10s12.recap.s.u1.q2.ask",
+          "answer": "c10s12.recap.s.u1.q2.answer",
+          "listenFor": "c10s12.recap.s.u1.q2.listenFor",
+          "sourceRef": {
+            "page": 200,
+            "section": "12.2.2",
+            "label": "Questions, page 200"
+          }
+        },
+        {
+          "ask": "c10s12.recap.s.u1.q3.ask",
+          "answer": "c10s12.recap.s.u1.q3.answer",
+          "sourceRef": {
+            "page": 200,
+            "section": "12.2.2",
+            "label": "Questions, page 200"
+          }
+        }
+      ],
+      "memoryAid": {
+        "technique": "acronym",
+        "word": "COIL",
+        "meaning": "c10s12.aid.s.u1.meaning",
+        "letters": [
+          {
+            "letter": "C",
+            "property": "c10s12.aid.s.u1.C.property"
+          },
+          {
+            "letter": "O",
+            "property": "c10s12.aid.s.u1.O.property"
+          },
+          {
+            "letter": "I",
+            "property": "c10s12.aid.s.u1.I.property"
+          },
+          {
+            "letter": "L",
+            "property": "c10s12.aid.s.u1.L.property"
+          }
+        ]
+      }
+    },
+    {
+      "id": "s.u2",
+      "title": "c10s12.s.u2.title",
+      "blurb": "c10s12.s.u2.blurb",
+      "recap": [
+        {
+          "ask": "c10s12.recap.s.u2.q1.ask",
+          "answer": "c10s12.recap.s.u2.q1.answer",
+          "listenFor": "c10s12.recap.s.u2.q1.listenFor",
+          "sourceRef": {
+            "page": 207,
+            "label": "Exercise 1"
+          }
+        },
+        {
+          "ask": "c10s12.recap.s.u2.q2.ask",
+          "answer": "c10s12.recap.s.u2.q2.answer",
+          "listenFor": "c10s12.recap.s.u2.q2.listenFor",
+          "sourceRef": {
+            "page": 200,
+            "section": "12.2.2",
+            "label": "Example 12.1"
+          }
+        },
+        {
+          "ask": "c10s12.recap.s.u2.q3.ask",
+          "answer": "c10s12.recap.s.u2.q3.answer",
+          "sourceRef": {
+            "page": 207,
+            "label": "Exercise 4"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s.u3",
+      "title": "c10s12.s.u3.title",
+      "blurb": "c10s12.s.u3.blurb",
+      "recap": [
+        {
+          "ask": "c10s12.recap.s.u3.q1.ask",
+          "answer": "c10s12.recap.s.u3.q1.answer",
+          "listenFor": "c10s12.recap.s.u3.q1.listenFor",
+          "sourceRef": {
+            "page": 201,
+            "section": "12.2.4",
+            "label": "Questions, page 201"
+          }
+        },
+        {
+          "ask": "c10s12.recap.s.u3.q2.ask",
+          "answer": "c10s12.recap.s.u3.q2.answer",
+          "listenFor": "c10s12.recap.s.u3.q2.listenFor",
+          "sourceRef": {
+            "page": 201,
+            "section": "12.2.4",
+            "label": "Questions, page 201"
+          }
+        },
+        {
+          "ask": "c10s12.recap.s.u3.q3.ask",
+          "answer": "c10s12.recap.s.u3.q3.answer",
+          "sourceRef": {
+            "page": 207,
+            "label": "Exercise 3(a)"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s.u4",
+      "title": "c10s12.s.u4.title",
+      "blurb": "c10s12.s.u4.blurb",
+      "recap": [
+        {
+          "ask": "c10s12.recap.s.u4.q1.ask",
+          "answer": "c10s12.recap.s.u4.q1.answer",
+          "listenFor": "c10s12.recap.s.u4.q1.listenFor",
+          "sourceRef": {
+            "page": 203,
+            "section": "12.3",
+            "label": "Questions, page 203"
+          }
+        },
+        {
+          "ask": "c10s12.recap.s.u4.q2.ask",
+          "answer": "c10s12.recap.s.u4.q2.answer",
+          "listenFor": "c10s12.recap.s.u4.q2.listenFor",
+          "sourceRef": {
+            "page": 204,
+            "section": "12.3",
+            "label": "Questions, page 204"
+          }
+        },
+        {
+          "ask": "c10s12.recap.s.u4.q3.ask",
+          "answer": "c10s12.recap.s.u4.q3.answer",
+          "sourceRef": {
+            "page": 207,
+            "label": "Exercise 5"
+          }
+        },
+        {
+          "ask": "c10s12.recap.s.u4.q4.ask",
+          "answer": "c10s12.recap.s.u4.q4.answer",
+          "listenFor": "c10s12.recap.s.u4.q4.listenFor",
+          "sourceRef": {
+            "page": 207,
+            "label": "Exercise 6"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s.u5",
+      "title": "c10s12.s.u5.title",
+      "blurb": "c10s12.s.u5.blurb",
+      "recap": [
+        {
+          "ask": "c10s12.recap.s.u5.q1.ask",
+          "answer": "c10s12.recap.s.u5.q1.answer",
+          "listenFor": "c10s12.recap.s.u5.q1.listenFor",
+          "sourceRef": {
+            "page": 205,
+            "section": "12.4",
+            "label": "Questions, page 205"
+          }
+        },
+        {
+          "ask": "c10s12.recap.s.u5.q2.ask",
+          "answer": "c10s12.recap.s.u5.q2.answer",
+          "listenFor": "c10s12.recap.s.u5.q2.listenFor",
+          "sourceRef": {
+            "page": 205,
+            "section": "12.4",
+            "label": "Questions, page 205"
+          }
+        },
+        {
+          "ask": "c10s12.recap.s.u5.q3.ask",
+          "answer": "c10s12.recap.s.u5.q3.answer",
+          "sourceRef": {
+            "page": 207,
+            "label": "Exercise 8, and Questions, page 205"
+          }
+        },
+        {
+          "ask": "c10s12.recap.s.u5.q4.ask",
+          "answer": "c10s12.recap.s.u5.q4.answer",
+          "listenFor": "c10s12.recap.s.u5.q4.listenFor",
+          "sourceRef": {
+            "page": 207,
+            "label": "Exercise 9"
+          }
+        }
+      ]
+    }
+  ],
+  "misconceptions": [
+    {
+      "id": "compass-north-seeks-north",
+      "statement": "c10s12.mis.compass-north-seeks-north.statement",
+      "correction": "c10s12.mis.compass-north-seeks-north.correction"
+    },
+    {
+      "id": "field-lines-are-real",
+      "statement": "c10s12.mis.field-lines-are-real.statement",
+      "correction": "c10s12.mis.field-lines-are-real.correction"
+    },
+    {
+      "id": "field-lines-end-at-poles",
+      "statement": "c10s12.mis.field-lines-end-at-poles.statement",
+      "correction": "c10s12.mis.field-lines-end-at-poles.correction"
+    },
+    {
+      "id": "field-lines-can-cross",
+      "statement": "c10s12.mis.field-lines-can-cross.statement",
+      "correction": "c10s12.mis.field-lines-can-cross.correction"
+    },
+    {
+      "id": "field-same-at-any-distance",
+      "statement": "c10s12.mis.field-same-at-any-distance.statement",
+      "correction": "c10s12.mis.field-same-at-any-distance.correction"
+    },
+    {
+      "id": "only-magnets-make-fields",
+      "statement": "c10s12.mis.only-magnets-make-fields.statement",
+      "correction": "c10s12.mis.only-magnets-make-fields.correction"
+    },
+    {
+      "id": "wire-field-straight-lines",
+      "statement": "c10s12.mis.wire-field-straight-lines.statement",
+      "correction": "c10s12.mis.wire-field-straight-lines.correction"
+    },
+    {
+      "id": "thumb-points-along-field",
+      "statement": "c10s12.mis.thumb-points-along-field.statement",
+      "correction": "c10s12.mis.thumb-points-along-field.correction"
+    },
+    {
+      "id": "field-does-not-depend-on-current",
+      "statement": "c10s12.mis.field-does-not-depend-on-current.statement",
+      "correction": "c10s12.mis.field-does-not-depend-on-current.correction"
+    },
+    {
+      "id": "loop-sides-cancel",
+      "statement": "c10s12.mis.loop-sides-cancel.statement",
+      "correction": "c10s12.mis.loop-sides-cancel.correction"
+    },
+    {
+      "id": "more-turns-no-stronger",
+      "statement": "c10s12.mis.more-turns-no-stronger.statement",
+      "correction": "c10s12.mis.more-turns-no-stronger.correction"
+    },
+    {
+      "id": "solenoid-field-not-uniform",
+      "statement": "c10s12.mis.solenoid-field-not-uniform.statement",
+      "correction": "c10s12.mis.solenoid-field-not-uniform.correction"
+    },
+    {
+      "id": "solenoid-poles-fixed",
+      "statement": "c10s12.mis.solenoid-poles-fixed.statement",
+      "correction": "c10s12.mis.solenoid-poles-fixed.correction"
+    },
+    {
+      "id": "force-along-field",
+      "statement": "c10s12.mis.force-along-field.statement",
+      "correction": "c10s12.mis.force-along-field.correction"
+    },
+    {
+      "id": "force-direction-fixed",
+      "statement": "c10s12.mis.force-direction-fixed.statement",
+      "correction": "c10s12.mis.force-direction-fixed.correction"
+    },
+    {
+      "id": "fleming-fingers-mixed",
+      "statement": "c10s12.mis.fleming-fingers-mixed.statement",
+      "correction": "c10s12.mis.fleming-fingers-mixed.correction"
+    },
+    {
+      "id": "right-hand-for-force",
+      "statement": "c10s12.mis.right-hand-for-force.statement",
+      "correction": "c10s12.mis.right-hand-for-force.correction"
+    },
+    {
+      "id": "electrons-are-current",
+      "statement": "c10s12.mis.electrons-are-current.statement",
+      "correction": "c10s12.mis.electrons-are-current.correction"
+    },
+    {
+      "id": "house-wired-in-series",
+      "statement": "c10s12.mis.house-wired-in-series.statement",
+      "correction": "c10s12.mis.house-wired-in-series.correction"
+    },
+    {
+      "id": "short-circuit-less-current",
+      "statement": "c10s12.mis.short-circuit-less-current.statement",
+      "correction": "c10s12.mis.short-circuit-less-current.correction"
+    },
+    {
+      "id": "earth-wire-is-return",
+      "statement": "c10s12.mis.earth-wire-is-return.statement",
+      "correction": "c10s12.mis.earth-wire-is-return.correction"
+    },
+    {
+      "id": "fuse-stops-shocks",
+      "statement": "c10s12.mis.fuse-stops-shocks.statement",
+      "correction": "c10s12.mis.fuse-stops-shocks.correction"
+    },
+    {
+      "id": "any-socket-any-appliance",
+      "statement": "c10s12.mis.any-socket-any-appliance.statement",
+      "correction": "c10s12.mis.any-socket-any-appliance.correction"
+    }
+  ],
+  "artifacts": [
+    {
+      "id": "c10s12-u1-read-1",
+      "type": "explainer",
+      "section": "s.u1",
+      "title": "c10s12.a.c10s12-u1-read-1.title",
+      "minutes": 3,
+      "sourceRef": {
+        "page": 195,
+        "label": "Hans Christian Oersted"
+      },
+      "breaks": [
+        "only-magnets-make-fields"
+      ],
+      "config": {
+        "text": "c10s12.c10s12-u1-read-1.text"
+      },
+      "followUps": [
+        {
+          "question": "c10s12.ask.c10s12-u1-read-1.north.q",
+          "answer": "c10s12.ask.c10s12-u1-read-1.north.a"
+        }
+      ]
+    },
+    {
+      "id": "c10s12-u1-do-2",
+      "type": "experiment",
+      "section": "s.u1",
+      "title": "c10s12.a.c10s12-u1-do-2.title",
+      "blurb": "c10s12.a.c10s12-u1-do-2.blurb",
+      "minutes": 10,
+      "sourceRef": {
+        "page": 195,
+        "label": "Activity 12.1"
+      },
+      "breaks": [
+        "only-magnets-make-fields"
+      ],
+      "wrap": {
+        "predict": {
+          "prompt": "c10s12.c10s12-u1-do-2.predict.prompt",
+          "options": [
+            "c10s12.c10s12-u1-do-2.predict.o0",
+            "c10s12.c10s12-u1-do-2.predict.o1",
+            "c10s12.c10s12-u1-do-2.predict.o2"
+          ],
+          "correct": 1
+        },
+        "observe": "c10s12.c10s12-u1-do-2.observe",
+        "explain": "c10s12.c10s12-u1-do-2.explain"
+      },
+      "config": {
+        "equipment": [
+          "a thick copper wire, about 30 cm",
+          "two or three 1.5 V cells in a holder",
+          "a plug key or any switch",
+          "a small resistor or a torch bulb, to limit the current",
+          "connecting wires",
+          "a small compass",
+          "a stand or a lump of clay to hold the wire upright"
+        ],
+        "steps": "c10s12.c10s12-u1-do-2.steps",
+        "watchFor": "c10s12.c10s12-u1-do-2.watch",
+        "supervision": true,
+        "printable": true
+      },
+      "followUps": [
+        {
+          "question": "c10s12.ask.c10s12-u1-do-2.far.q",
+          "answer": "c10s12.ask.c10s12-u1-do-2.far.a"
+        }
+      ]
+    },
+    {
+      "id": "c10s12-u1-read-3",
+      "type": "explainer",
+      "section": "s.u1",
+      "title": "c10s12.a.c10s12-u1-read-3.title",
+      "minutes": 4,
+      "sourceRef": {
+        "page": 196,
+        "section": "12.1"
+      },
+      "breaks": [
+        "compass-north-seeks-north",
+        "field-lines-are-real"
+      ],
+      "config": {
+        "text": "c10s12.c10s12-u1-read-3.text"
+      },
+      "followUps": [
+        {
+          "question": "c10s12.ask.c10s12-u1-read-3.between.q",
+          "answer": "c10s12.ask.c10s12-u1-read-3.between.a"
+        }
+      ]
+    },
+    {
+      "id": "c10s12-u1-do-4",
+      "type": "experiment",
+      "section": "s.u1",
+      "title": "c10s12.a.c10s12-u1-do-4.title",
+      "minutes": 8,
+      "sourceRef": {
+        "page": 196,
+        "section": "12.1",
+        "label": "Activity 12.2"
+      },
+      "breaks": [
+        "field-lines-are-real"
+      ],
+      "config": {
+        "equipment": [
+          "a bar magnet",
+          "a sheet of white paper or thin card",
+          "a drawing board or a flat book",
+          "iron filings (scrape a nail with a file, or pull them from sand with a magnet wrapped in plastic)",
+          "a salt sprinkler or a paper cone",
+          "tape"
+        ],
+        "steps": "c10s12.c10s12-u1-do-4.steps",
+        "watchFor": "c10s12.c10s12-u1-do-4.watch",
+        "supervision": false,
+        "printable": true
+      },
+      "followUps": [
+        {
+          "question": "c10s12.ask.c10s12-u1-do-4.why.q",
+          "answer": "c10s12.ask.c10s12-u1-do-4.why.a"
+        }
+      ]
+    },
+    {
+      "id": "c10s12-u1-do-5",
+      "type": "experiment",
+      "section": "s.u1",
+      "title": "c10s12.a.c10s12-u1-do-5.title",
+      "minutes": 15,
+      "sourceRef": {
+        "page": 196,
+        "section": "12.1",
+        "label": "Activity 12.3"
+      },
+      "breaks": [
+        "compass-north-seeks-north",
+        "field-lines-end-at-poles"
+      ],
+      "config": {
+        "equipment": [
+          "a bar magnet",
+          "a small compass",
+          "a sheet of white paper",
+          "a drawing board or a flat table",
+          "a sharp pencil",
+          "tape"
+        ],
+        "steps": "c10s12.c10s12-u1-do-5.steps",
+        "watchFor": "c10s12.c10s12-u1-do-5.watch",
+        "supervision": false,
+        "printable": true
+      },
+      "followUps": [
+        {
+          "question": "c10s12.ask.c10s12-u1-do-5.inside.q",
+          "answer": "c10s12.ask.c10s12-u1-do-5.inside.a"
+        }
+      ]
+    },
+    {
+      "id": "c10s12-u1-field-6",
+      "type": "fieldLab",
+      "section": "s.u1",
+      "title": "c10s12.a.c10s12-u1-field-6.title",
+      "blurb": "c10s12.a.c10s12-u1-field-6.blurb",
+      "minutes": 10,
+      "sourceRef": {
+        "page": 197,
+        "section": "12.1",
+        "label": "Activity 12.3, Fig. 12.4"
+      },
+      "breaks": [
+        "compass-north-seeks-north",
+        "field-same-at-any-distance",
+        "field-lines-end-at-poles"
+      ],
+      "wrap": {
+        "predict": {
+          "prompt": "c10s12.c10s12-u1-field-6.predict.prompt",
+          "options": [
+            "c10s12.c10s12-u1-field-6.predict.o0",
+            "c10s12.c10s12-u1-field-6.predict.o1",
+            "c10s12.c10s12-u1-field-6.predict.o2",
+            "c10s12.c10s12-u1-field-6.predict.o3"
+          ],
+          "correct": 2
+        },
+        "observe": "c10s12.c10s12-u1-field-6.observe",
+        "explain": "c10s12.c10s12-u1-field-6.explain"
+      },
+      "config": {
+        "mode": "magnet",
+        "compass": true,
+        "filings": true,
+        "flippable": true,
+        "tasks": [
+          {
+            "id": "four",
+            "label": "c10s12.c10s12-u1-field-6.task.four.label",
+            "asks": "c10s12.c10s12-u1-field-6.task.four.asks",
+            "compassPlaces": 4
+          },
+          {
+            "id": "flip",
+            "label": "c10s12.c10s12-u1-field-6.task.flip.label",
+            "asks": "c10s12.c10s12-u1-field-6.task.flip.asks",
+            "northEnd": "left"
+          },
+          {
+            "id": "eight",
+            "label": "c10s12.c10s12-u1-field-6.task.eight.label",
+            "asks": "c10s12.c10s12-u1-field-6.task.eight.asks",
+            "compassPlaces": 8
+          }
+        ],
+        "closing": "c10s12.c10s12-u1-field-6.closing"
+      },
+      "followUps": [
+        {
+          "question": "c10s12.ask.c10s12-u1-field-6.middle.q",
+          "answer": "c10s12.ask.c10s12-u1-field-6.middle.a"
+        }
+      ]
+    },
+    {
+      "id": "c10s12-u1-draw-7",
+      "type": "drawAlong",
+      "section": "s.u1",
+      "title": "c10s12.a.c10s12-u1-draw-7.title",
+      "blurb": "c10s12.a.c10s12-u1-draw-7.blurb",
+      "minutes": 8,
+      "sourceRef": {
+        "page": 197,
+        "section": "12.1",
+        "label": "Fig. 12.4"
+      },
+      "breaks": [
+        "field-lines-end-at-poles",
+        "field-lines-can-cross"
+      ],
+      "config": {
+        "caption": "c10s12.c10s12-u1-draw-7.caption",
+        "ratio": 1.6,
+        "viewBox": "0 0 800 500",
+        "steps": [
+          {
+            "id": "magnet",
+            "label": "c10s12.c10s12-u1-draw-7.magnet.label",
+            "instruction": "c10s12.c10s12-u1-draw-7.magnet.do",
+            "does": "c10s12.c10s12-u1-draw-7.magnet.does",
+            "shapes": [
+              {
+                "kind": "rect",
+                "x": 300,
+                "y": 225,
+                "w": 100,
+                "h": 50,
+                "tone": "accent3",
+                "filled": true
+              },
+              {
+                "kind": "rect",
+                "x": 400,
+                "y": 225,
+                "w": 100,
+                "h": 50,
+                "tone": "accent4",
+                "filled": true
+              }
+            ]
+          },
+          {
+            "id": "axis",
+            "label": "c10s12.c10s12-u1-draw-7.axis.label",
+            "instruction": "c10s12.c10s12-u1-draw-7.axis.do",
+            "does": "c10s12.c10s12-u1-draw-7.axis.does",
+            "shapes": [
+              {
+                "kind": "line",
+                "x": 500,
+                "y": 250,
+                "w": 270,
+                "h": 0,
+                "tone": "accent3",
+                "strokeWidth": 3
+              },
+              {
+                "kind": "line",
+                "x": 30,
+                "y": 250,
+                "w": 270,
+                "h": 0,
+                "tone": "accent3",
+                "strokeWidth": 3
+              }
+            ]
+          },
+          {
+            "id": "near",
+            "label": "c10s12.c10s12-u1-draw-7.near.label",
+            "instruction": "c10s12.c10s12-u1-draw-7.near.do",
+            "does": "c10s12.c10s12-u1-draw-7.near.does",
+            "shapes": [
+              {
+                "kind": "path",
+                "d": "M 500 228 C 620 150, 180 150, 300 228",
+                "tone": "accent3"
+              },
+              {
+                "kind": "path",
+                "d": "M 500 272 C 620 350, 180 350, 300 272",
+                "tone": "accent3"
+              },
+              {
+                "kind": "path",
+                "d": "M 500 238 C 800 60, 0 60, 300 238",
+                "tone": "accent3"
+              },
+              {
+                "kind": "path",
+                "d": "M 500 262 C 800 440, 0 440, 300 262",
+                "tone": "accent3"
+              }
+            ]
+          },
+          {
+            "id": "far",
+            "label": "c10s12.c10s12-u1-draw-7.far.label",
+            "instruction": "c10s12.c10s12-u1-draw-7.far.do",
+            "does": "c10s12.c10s12-u1-draw-7.far.does",
+            "shapes": [
+              {
+                "kind": "path",
+                "d": "M 500 246 C 1100 -40, -300 -40, 300 246",
+                "tone": "accent3"
+              },
+              {
+                "kind": "path",
+                "d": "M 500 254 C 1100 540, -300 540, 300 254",
+                "tone": "accent3"
+              }
+            ]
+          },
+          {
+            "id": "arrows",
+            "label": "c10s12.c10s12-u1-draw-7.arrows.label",
+            "instruction": "c10s12.c10s12-u1-draw-7.arrows.do",
+            "does": "c10s12.c10s12-u1-draw-7.arrows.does",
+            "shapes": [
+              {
+                "kind": "path",
+                "d": "M 412 160.5 L 396 169.5 L 412 178.5",
+                "tone": "outline"
+              },
+              {
+                "kind": "path",
+                "d": "M 412 95.5 L 396 104.5 L 412 113.5",
+                "tone": "outline"
+              },
+              {
+                "kind": "path",
+                "d": "M 412 22.5 L 396 31.5 L 412 40.5",
+                "tone": "outline"
+              },
+              {
+                "kind": "path",
+                "d": "M 412 321.5 L 396 330.5 L 412 339.5",
+                "tone": "outline"
+              },
+              {
+                "kind": "path",
+                "d": "M 412 386.5 L 396 395.5 L 412 404.5",
+                "tone": "outline"
+              },
+              {
+                "kind": "path",
+                "d": "M 412 459.5 L 396 468.5 L 412 477.5",
+                "tone": "outline"
+              },
+              {
+                "kind": "path",
+                "d": "M 648 241 L 664 250 L 648 259",
+                "tone": "outline"
+              },
+              {
+                "kind": "path",
+                "d": "M 138 241 L 154 250 L 138 259",
+                "tone": "outline"
+              }
+            ]
+          },
+          {
+            "id": "inside",
+            "label": "c10s12.c10s12-u1-draw-7.inside.label",
+            "instruction": "c10s12.c10s12-u1-draw-7.inside.do",
+            "does": "c10s12.c10s12-u1-draw-7.inside.does",
+            "shapes": [
+              {
+                "kind": "line",
+                "x": 340,
+                "y": 250,
+                "w": 120,
+                "h": 0,
+                "tone": "outline",
+                "strokeWidth": 4
+              },
+              {
+                "kind": "path",
+                "d": "M 448 241 L 464 250 L 448 259",
+                "tone": "outline"
+              }
+            ]
+          }
+        ]
+      },
+      "followUps": [
+        {
+          "question": "c10s12.ask.c10s12-u1-draw-7.count.q",
+          "answer": "c10s12.ask.c10s12-u1-draw-7.count.a"
+        }
+      ]
+    },
+    {
+      "id": "c10s12-u1-sort-8",
+      "type": "sortBins",
+      "section": "s.u1",
+      "title": "c10s12.a.c10s12-u1-sort-8.title",
+      "blurb": "c10s12.a.c10s12-u1-sort-8.blurb",
+      "minutes": 8,
+      "sourceRef": {
+        "page": 197,
+        "section": "12.1"
+      },
+      "breaks": [
+        "field-lines-can-cross",
+        "field-lines-end-at-poles",
+        "field-lines-are-real"
+      ],
+      "config": {
+        "bins": [
+          "c10s12.c10s12-u1-sort-8.bin.true",
+          "c10s12.c10s12-u1-sort-8.bin.false"
+        ],
+        "items": [
+          {
+            "label": "c10s12.c10s12-u1-sort-8.item.leave",
+            "bin": "c10s12.c10s12-u1-sort-8.bin.true",
+            "why": "c10s12.c10s12-u1-sort-8.item.leave.why"
+          },
+          {
+            "label": "c10s12.c10s12-u1-sort-8.item.closed",
+            "bin": "c10s12.c10s12-u1-sort-8.bin.true",
+            "why": "c10s12.c10s12-u1-sort-8.item.closed.why"
+          },
+          {
+            "label": "c10s12.c10s12-u1-sort-8.item.inside",
+            "bin": "c10s12.c10s12-u1-sort-8.bin.true",
+            "why": "c10s12.c10s12-u1-sort-8.item.inside.why",
+            "tricky": true
+          },
+          {
+            "label": "c10s12.c10s12-u1-sort-8.item.crowd",
+            "bin": "c10s12.c10s12-u1-sort-8.bin.true",
+            "why": "c10s12.c10s12-u1-sort-8.item.crowd.why"
+          },
+          {
+            "label": "c10s12.c10s12-u1-sort-8.item.tangent",
+            "bin": "c10s12.c10s12-u1-sort-8.bin.true",
+            "why": "c10s12.c10s12-u1-sort-8.item.tangent.why"
+          },
+          {
+            "label": "c10s12.c10s12-u1-sort-8.item.drawing",
+            "bin": "c10s12.c10s12-u1-sort-8.bin.true",
+            "why": "c10s12.c10s12-u1-sort-8.item.drawing.why",
+            "tricky": true
+          },
+          {
+            "label": "c10s12.c10s12-u1-sort-8.item.cross",
+            "bin": "c10s12.c10s12-u1-sort-8.bin.false",
+            "why": "c10s12.c10s12-u1-sort-8.item.cross.why",
+            "tricky": true
+          },
+          {
+            "label": "c10s12.c10s12-u1-sort-8.item.stop",
+            "bin": "c10s12.c10s12-u1-sort-8.bin.false",
+            "why": "c10s12.c10s12-u1-sort-8.item.stop.why"
+          },
+          {
+            "label": "c10s12.c10s12-u1-sort-8.item.spread",
+            "bin": "c10s12.c10s12-u1-sort-8.bin.false",
+            "why": "c10s12.c10s12-u1-sort-8.item.spread.why"
+          },
+          {
+            "label": "c10s12.c10s12-u1-sort-8.item.atnorth",
+            "bin": "c10s12.c10s12-u1-sort-8.bin.false",
+            "why": "c10s12.c10s12-u1-sort-8.item.atnorth.why",
+            "tricky": true
+          },
+          {
+            "label": "c10s12.c10s12-u1-sort-8.item.gaps",
+            "bin": "c10s12.c10s12-u1-sort-8.bin.false",
+            "why": "c10s12.c10s12-u1-sort-8.item.gaps.why",
+            "tricky": true
+          },
+          {
+            "label": "c10s12.c10s12-u1-sort-8.item.straight",
+            "bin": "c10s12.c10s12-u1-sort-8.bin.false",
+            "why": "c10s12.c10s12-u1-sort-8.item.straight.why"
+          }
+        ]
+      }
+    },
+    {
+      "id": "c10s12-u1-quiz-9",
+      "type": "quiz",
+      "section": "s.u1",
+      "title": "c10s12.a.c10s12-u1-quiz-9.title",
+      "minutes": 8,
+      "sourceRef": {
+        "page": 200,
+        "section": "12.1",
+        "label": "Questions, page 200"
+      },
+      "breaks": [
+        "compass-north-seeks-north",
+        "field-lines-can-cross",
+        "field-lines-end-at-poles"
+      ],
+      "config": {
+        "questions": [
+          {
+            "prompt": "c10s12.c10s12-u1-quiz-9.q0.prompt",
+            "options": [
+              {
+                "text": "c10s12.c10s12-u1-quiz-9.q0.o0",
+                "correct": true,
+                "feedback": "c10s12.c10s12-u1-quiz-9.q0.f0"
+              },
+              {
+                "text": "c10s12.c10s12-u1-quiz-9.q0.o1",
+                "correct": false,
+                "feedback": "c10s12.c10s12-u1-quiz-9.q0.f1",
+                "misconception": "compass-north-seeks-north"
+              },
+              {
+                "text": "c10s12.c10s12-u1-quiz-9.q0.o2",
+                "correct": false,
+                "feedback": "c10s12.c10s12-u1-quiz-9.q0.f2",
+                "misconception": "field-same-at-any-distance"
+              }
+            ],
+            "askWhy": true,
+            "why": "c10s12.c10s12-u1-quiz-9.q0.why",
+            "group": "c10s12.part.choose"
+          },
+          {
+            "prompt": "c10s12.c10s12-u1-quiz-9.q1.prompt",
+            "options": [
+              {
+                "text": "c10s12.c10s12-u1-quiz-9.q1.o0",
+                "correct": true,
+                "feedback": "c10s12.c10s12-u1-quiz-9.q1.f0"
+              },
+              {
+                "text": "c10s12.c10s12-u1-quiz-9.q1.o1",
+                "correct": false,
+                "feedback": "c10s12.c10s12-u1-quiz-9.q1.f1",
+                "misconception": "field-lines-can-cross"
+              },
+              {
+                "text": "c10s12.c10s12-u1-quiz-9.q1.o2",
+                "correct": false,
+                "feedback": "c10s12.c10s12-u1-quiz-9.q1.f2",
+                "misconception": "field-lines-are-real"
+              }
+            ],
+            "askWhy": true,
+            "why": "c10s12.c10s12-u1-quiz-9.q1.why",
+            "group": "c10s12.part.choose"
+          },
+          {
+            "prompt": "c10s12.c10s12-u1-quiz-9.q2.prompt",
+            "options": [
+              {
+                "text": "c10s12.c10s12-u1-quiz-9.q2.o0",
+                "correct": true,
+                "feedback": "c10s12.c10s12-u1-quiz-9.q2.f0"
+              },
+              {
+                "text": "c10s12.c10s12-u1-quiz-9.q2.o1",
+                "correct": false,
+                "feedback": "c10s12.c10s12-u1-quiz-9.q2.f1",
+                "misconception": "field-same-at-any-distance"
+              },
+              {
+                "text": "c10s12.c10s12-u1-quiz-9.q2.o2",
+                "correct": false,
+                "feedback": "c10s12.c10s12-u1-quiz-9.q2.f2",
+                "misconception": "field-same-at-any-distance"
+              }
+            ],
+            "askWhy": true,
+            "why": "c10s12.c10s12-u1-quiz-9.q2.why",
+            "group": "c10s12.part.choose"
+          },
+          {
+            "prompt": "c10s12.c10s12-u1-quiz-9.q3.prompt",
+            "options": [
+              {
+                "text": "c10s12.c10s12-u1-quiz-9.q3.o0",
+                "correct": true,
+                "feedback": "c10s12.c10s12-u1-quiz-9.q3.f0"
+              },
+              {
+                "text": "c10s12.c10s12-u1-quiz-9.q3.o1",
+                "correct": false,
+                "feedback": "c10s12.c10s12-u1-quiz-9.q3.f1",
+                "misconception": "field-lines-end-at-poles"
+              },
+              {
+                "text": "c10s12.c10s12-u1-quiz-9.q3.o2",
+                "correct": false,
+                "feedback": "c10s12.c10s12-u1-quiz-9.q3.f2",
+                "misconception": "field-lines-end-at-poles"
+              }
+            ],
+            "askWhy": true,
+            "why": "c10s12.c10s12-u1-quiz-9.q3.why",
+            "group": "c10s12.part.choose"
+          },
+          {
+            "prompt": "c10s12.c10s12-u1-quiz-9.q4.prompt",
+            "options": [
+              {
+                "text": "c10s12.c10s12-u1-quiz-9.q4.o0",
+                "correct": true,
+                "feedback": "c10s12.c10s12-u1-quiz-9.q4.f0"
+              },
+              {
+                "text": "c10s12.c10s12-u1-quiz-9.q4.o1",
+                "correct": false,
+                "feedback": "c10s12.c10s12-u1-quiz-9.q4.f1",
+                "misconception": "field-lines-are-real"
+              },
+              {
+                "text": "c10s12.c10s12-u1-quiz-9.q4.o2",
+                "correct": false,
+                "feedback": "c10s12.c10s12-u1-quiz-9.q4.f2",
+                "misconception": "field-lines-are-real"
+              }
+            ],
+            "askWhy": true,
+            "why": "c10s12.c10s12-u1-quiz-9.q4.why",
+            "group": "c10s12.part.choose"
+          },
+          {
+            "prompt": "c10s12.c10s12-u1-quiz-9.q5.prompt",
+            "options": [
+              {
+                "text": "c10s12.c10s12-u1-quiz-9.q5.o0",
+                "correct": true,
+                "feedback": "c10s12.c10s12-u1-quiz-9.q5.f0"
+              },
+              {
+                "text": "c10s12.c10s12-u1-quiz-9.q5.o1",
+                "correct": false,
+                "feedback": "c10s12.c10s12-u1-quiz-9.q5.f1",
+                "misconception": "field-same-at-any-distance"
+              },
+              {
+                "text": "c10s12.c10s12-u1-quiz-9.q5.o2",
+                "correct": false,
+                "feedback": "c10s12.c10s12-u1-quiz-9.q5.f2",
+                "misconception": "field-lines-are-real"
+              }
+            ],
+            "askWhy": true,
+            "why": "c10s12.c10s12-u1-quiz-9.q5.why",
+            "group": "c10s12.part.choose"
+          },
+          {
+            "prompt": "c10s12.c10s12-u1-quiz-9.q6.prompt",
+            "answer": "c10s12.c10s12-u1-quiz-9.q6.answer",
+            "why": "c10s12.c10s12-u1-quiz-9.q6.why",
+            "group": "c10s12.part.recall"
+          },
+          {
+            "prompt": "c10s12.c10s12-u1-quiz-9.q7.prompt",
+            "answer": "c10s12.c10s12-u1-quiz-9.q7.answer",
+            "why": "c10s12.c10s12-u1-quiz-9.q7.why",
+            "group": "c10s12.part.recall"
+          },
+          {
+            "prompt": "c10s12.c10s12-u1-quiz-9.q8.prompt",
+            "answer": "c10s12.c10s12-u1-quiz-9.q8.answer",
+            "why": "c10s12.c10s12-u1-quiz-9.q8.why",
+            "group": "c10s12.part.recall"
+          }
+        ],
+        "shuffleOptions": true,
+        "shuffleQuestions": true,
+        "pick": null
+      }
+    },
+    {
+      "id": "c10s12-u2-read-1",
+      "type": "explainer",
+      "section": "s.u2",
+      "title": "c10s12.a.c10s12-u2-read-1.title",
+      "minutes": 3,
+      "sourceRef": {
+        "page": 198,
+        "section": "12.2",
+        "label": "Activity 12.4"
+      },
+      "breaks": [
+        "field-does-not-depend-on-current"
+      ],
+      "config": {
+        "text": "c10s12.c10s12-u2-read-1.text"
+      },
+      "followUps": [
+        {
+          "question": "c10s12.ask.c10s12-u2-read-1.under.q",
+          "answer": "c10s12.ask.c10s12-u2-read-1.under.a"
+        }
+      ]
+    },
+    {
+      "id": "c10s12-u2-do-2",
+      "type": "experiment",
+      "section": "s.u2",
+      "title": "c10s12.a.c10s12-u2-do-2.title",
+      "minutes": 10,
+      "sourceRef": {
+        "page": 198,
+        "section": "12.2",
+        "label": "Activity 12.4"
+      },
+      "breaks": [
+        "field-does-not-depend-on-current",
+        "only-magnets-make-fields"
+      ],
+      "wrap": {
+        "predict": {
+          "prompt": "c10s12.c10s12-u2-do-2.predict.prompt",
+          "options": [
+            "c10s12.c10s12-u2-do-2.predict.o0",
+            "c10s12.c10s12-u2-do-2.predict.o1",
+            "c10s12.c10s12-u2-do-2.predict.o2"
+          ],
+          "correct": 1
+        },
+        "observe": "c10s12.c10s12-u2-do-2.observe",
+        "explain": "c10s12.c10s12-u2-do-2.explain"
+      },
+      "config": {
+        "equipment": [
+          "a long straight copper wire",
+          "two or three 1.5 V cells in a holder",
+          "a plug key or any switch",
+          "connecting wires",
+          "a small compass"
+        ],
+        "steps": "c10s12.c10s12-u2-do-2.steps",
+        "watchFor": "c10s12.c10s12-u2-do-2.watch",
+        "supervision": true,
+        "printable": true
+      },
+      "followUps": [
+        {
+          "question": "c10s12.ask.c10s12-u2-do-2.east.q",
+          "answer": "c10s12.ask.c10s12-u2-do-2.east.a"
+        }
+      ]
+    },
+    {
+      "id": "c10s12-u2-do-3",
+      "type": "experiment",
+      "section": "s.u2",
+      "title": "c10s12.a.c10s12-u2-do-3.title",
+      "minutes": 15,
+      "sourceRef": {
+        "page": 198,
+        "section": "12.2.1",
+        "label": "Activity 12.5"
+      },
+      "breaks": [
+        "wire-field-straight-lines",
+        "field-same-at-any-distance"
+      ],
+      "config": {
+        "equipment": [
+          "a 12 V battery or power supply",
+          "a rheostat (variable resistance)",
+          "an ammeter (0 to 5 A)",
+          "a plug key",
+          "a long, thick, straight copper wire",
+          "a rectangular piece of stiff cardboard with a hole in the middle",
+          "iron filings and a salt sprinkler",
+          "a small compass",
+          "connecting wires"
+        ],
+        "steps": "c10s12.c10s12-u2-do-3.steps",
+        "watchFor": "c10s12.c10s12-u2-do-3.watch",
+        "supervision": true,
+        "printable": true
+      },
+      "followUps": [
+        {
+          "question": "c10s12.ask.c10s12-u2-do-3.rheostat.q",
+          "answer": "c10s12.ask.c10s12-u2-do-3.rheostat.a"
+        }
+      ]
+    },
+    {
+      "id": "c10s12-u2-field-4",
+      "type": "fieldLab",
+      "section": "s.u2",
+      "title": "c10s12.a.c10s12-u2-field-4.title",
+      "blurb": "c10s12.a.c10s12-u2-field-4.blurb",
+      "minutes": 10,
+      "sourceRef": {
+        "page": 199,
+        "section": "12.2.1",
+        "label": "Activity 12.5, Fig. 12.6"
+      },
+      "breaks": [
+        "wire-field-straight-lines",
+        "field-does-not-depend-on-current",
+        "field-same-at-any-distance"
+      ],
+      "wrap": {
+        "predict": {
+          "prompt": "c10s12.c10s12-u2-field-4.predict.prompt",
+          "options": [
+            "c10s12.c10s12-u2-field-4.predict.o0",
+            "c10s12.c10s12-u2-field-4.predict.o1",
+            "c10s12.c10s12-u2-field-4.predict.o2"
+          ],
+          "correct": 2
+        },
+        "observe": "c10s12.c10s12-u2-field-4.observe",
+        "explain": "c10s12.c10s12-u2-field-4.explain"
+      },
+      "config": {
+        "mode": "wire",
+        "currentA": 2.0,
+        "maxCurrentA": 5.0,
+        "reversible": true,
+        "compass": true,
+        "filings": false,
+        "tasks": [
+          {
+            "id": "round",
+            "label": "c10s12.c10s12-u2-field-4.task.round.label",
+            "asks": "c10s12.c10s12-u2-field-4.task.round.asks",
+            "compassPlaces": 3
+          },
+          {
+            "id": "reverse",
+            "label": "c10s12.c10s12-u2-field-4.task.reverse.label",
+            "asks": "c10s12.c10s12-u2-field-4.task.reverse.asks",
+            "currentDirection": "in"
+          },
+          {
+            "id": "strong",
+            "label": "c10s12.c10s12-u2-field-4.task.strong.label",
+            "asks": "c10s12.c10s12-u2-field-4.task.strong.asks",
+            "minCurrentA": 4.5
+          },
+          {
+            "id": "off",
+            "label": "c10s12.c10s12-u2-field-4.task.off.label",
+            "asks": "c10s12.c10s12-u2-field-4.task.off.asks",
+            "maxCurrentA": 0.0
+          }
+        ],
+        "closing": "c10s12.c10s12-u2-field-4.closing"
+      },
+      "followUps": [
+        {
+          "question": "c10s12.ask.c10s12-u2-field-4.long.q",
+          "answer": "c10s12.ask.c10s12-u2-field-4.long.a"
+        }
+      ]
+    },
+    {
+      "id": "c10s12-u2-read-5",
+      "type": "explainer",
+      "section": "s.u2",
+      "title": "c10s12.a.c10s12-u2-read-5.title",
+      "minutes": 4,
+      "sourceRef": {
+        "page": 200,
+        "section": "12.2.2",
+        "label": "Fig. 12.7, Example 12.1"
+      },
+      "breaks": [
+        "thumb-points-along-field"
+      ],
+      "config": {
+        "text": "c10s12.c10s12-u2-read-5.text"
+      },
+      "followUps": [
+        {
+          "question": "c10s12.ask.c10s12-u2-read-5.left.q",
+          "answer": "c10s12.ask.c10s12-u2-read-5.left.a"
+        }
+      ]
+    },
+    {
+      "id": "c10s12-u2-sort-6",
+      "type": "sortBins",
+      "section": "s.u2",
+      "title": "c10s12.a.c10s12-u2-sort-6.title",
+      "blurb": "c10s12.a.c10s12-u2-sort-6.blurb",
+      "minutes": 8,
+      "sourceRef": {
+        "page": 200,
+        "section": "12.2.2",
+        "label": "Example 12.1"
+      },
+      "breaks": [
+        "thumb-points-along-field"
+      ],
+      "config": {
+        "bins": [
+          "c10s12.c10s12-u2-sort-6.bin.cw",
+          "c10s12.c10s12-u2-sort-6.bin.acw"
+        ],
+        "items": [
+          {
+            "label": "c10s12.c10s12-u2-sort-6.item.away",
+            "bin": "c10s12.c10s12-u2-sort-6.bin.cw",
+            "why": "c10s12.c10s12-u2-sort-6.item.away.why"
+          },
+          {
+            "label": "c10s12.c10s12-u2-sort-6.item.towards",
+            "bin": "c10s12.c10s12-u2-sort-6.bin.acw",
+            "why": "c10s12.c10s12-u2-sort-6.item.towards.why"
+          },
+          {
+            "label": "c10s12.c10s12-u2-sort-6.item.upabove",
+            "bin": "c10s12.c10s12-u2-sort-6.bin.acw",
+            "why": "c10s12.c10s12-u2-sort-6.item.upabove.why"
+          },
+          {
+            "label": "c10s12.c10s12-u2-sort-6.item.downabove",
+            "bin": "c10s12.c10s12-u2-sort-6.bin.cw",
+            "why": "c10s12.c10s12-u2-sort-6.item.downabove.why"
+          },
+          {
+            "label": "c10s12.c10s12-u2-sort-6.item.upbelow",
+            "bin": "c10s12.c10s12-u2-sort-6.bin.cw",
+            "why": "c10s12.c10s12-u2-sort-6.item.upbelow.why",
+            "tricky": true
+          },
+          {
+            "label": "c10s12.c10s12-u2-sort-6.item.eastend",
+            "bin": "c10s12.c10s12-u2-sort-6.bin.cw",
+            "why": "c10s12.c10s12-u2-sort-6.item.eastend.why"
+          },
+          {
+            "label": "c10s12.c10s12-u2-sort-6.item.westend",
+            "bin": "c10s12.c10s12-u2-sort-6.bin.acw",
+            "why": "c10s12.c10s12-u2-sort-6.item.westend.why",
+            "tricky": true
+          },
+          {
+            "label": "c10s12.c10s12-u2-sort-6.item.electronsaway",
+            "bin": "c10s12.c10s12-u2-sort-6.bin.acw",
+            "why": "c10s12.c10s12-u2-sort-6.item.electronsaway.why",
+            "tricky": true
+          },
+          {
+            "label": "c10s12.c10s12-u2-sort-6.item.electronstowards",
+            "bin": "c10s12.c10s12-u2-sort-6.bin.cw",
+            "why": "c10s12.c10s12-u2-sort-6.item.electronstowards.why",
+            "tricky": true
+          },
+          {
+            "label": "c10s12.c10s12-u2-sort-6.item.cross",
+            "bin": "c10s12.c10s12-u2-sort-6.bin.cw",
+            "why": "c10s12.c10s12-u2-sort-6.item.cross.why"
+          },
+          {
+            "label": "c10s12.c10s12-u2-sort-6.item.dot",
+            "bin": "c10s12.c10s12-u2-sort-6.bin.acw",
+            "why": "c10s12.c10s12-u2-sort-6.item.dot.why"
+          },
+          {
+            "label": "c10s12.c10s12-u2-sort-6.item.doubled",
+            "bin": "c10s12.c10s12-u2-sort-6.bin.cw",
+            "why": "c10s12.c10s12-u2-sort-6.item.doubled.why",
+            "tricky": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "c10s12-u2-calc-7",
+      "type": "calculate",
+      "section": "s.u2",
+      "title": "c10s12.a.c10s12-u2-calc-7.title",
+      "minutes": 10,
+      "sourceRef": {
+        "page": 200,
+        "section": "12.2.3"
+      },
+      "config": {
+        "items": [
+          {
+            "prompt": "c10s12.c10s12-u2-calc-7.c0.prompt",
+            "given": [
+              "c10s12.c10s12-u2-calc-7.c0.g0",
+              "c10s12.c10s12-u2-calc-7.c0.g1"
+            ],
+            "steps": [
+              "c10s12.c10s12-u2-calc-7.c0.s0",
+              "c10s12.c10s12-u2-calc-7.c0.s1"
+            ],
+            "answer": 3,
+            "unit": "×",
+            "tolerance": 0.01,
+            "trap": "c10s12.c10s12-u2-calc-7.c0.trap"
+          },
+          {
+            "prompt": "c10s12.c10s12-u2-calc-7.c1.prompt",
+            "given": [
+              "c10s12.c10s12-u2-calc-7.c1.g0",
+              "c10s12.c10s12-u2-calc-7.c1.g1"
+            ],
+            "steps": [
+              "c10s12.c10s12-u2-calc-7.c1.s0",
+              "c10s12.c10s12-u2-calc-7.c1.s1"
+            ],
+            "answer": 3,
+            "unit": "×",
+            "tolerance": 0.01,
+            "trap": "c10s12.c10s12-u2-calc-7.c1.trap"
+          },
+          {
+            "prompt": "c10s12.c10s12-u2-calc-7.c2.prompt",
+            "given": [
+              "c10s12.c10s12-u2-calc-7.c2.g0",
+              "c10s12.c10s12-u2-calc-7.c2.g1"
+            ],
+            "steps": [
+              "c10s12.c10s12-u2-calc-7.c2.s0",
+              "c10s12.c10s12-u2-calc-7.c2.s1"
+            ],
+            "answer": 3,
+            "unit": "A",
+            "tolerance": 0.01,
+            "trap": "c10s12.c10s12-u2-calc-7.c2.trap"
+          },
+          {
+            "prompt": "c10s12.c10s12-u2-calc-7.c3.prompt",
+            "given": [
+              "c10s12.c10s12-u2-calc-7.c3.g0",
+              "c10s12.c10s12-u2-calc-7.c3.g1"
+            ],
+            "steps": [
+              "c10s12.c10s12-u2-calc-7.c3.s0",
+              "c10s12.c10s12-u2-calc-7.c3.s1"
+            ],
+            "answer": 2.5,
+            "unit": "×",
+            "tolerance": 0.01,
+            "trap": "c10s12.c10s12-u2-calc-7.c3.trap"
+          }
+        ]
+      },
+      "followUps": [
+        {
+          "question": "c10s12.ask.c10s12-u2-calc-7.zero.q",
+          "answer": "c10s12.ask.c10s12-u2-calc-7.zero.a"
+        }
+      ]
+    },
+    {
+      "id": "c10s12-u2-quiz-8",
+      "type": "quiz",
+      "section": "s.u2",
+      "title": "c10s12.a.c10s12-u2-quiz-8.title",
+      "minutes": 8,
+      "sourceRef": {
+        "page": 207,
+        "label": "Exercises 1 and 4"
+      },
+      "breaks": [
+        "wire-field-straight-lines",
+        "thumb-points-along-field",
+        "field-same-at-any-distance"
+      ],
+      "config": {
+        "questions": [
+          {
+            "prompt": "c10s12.c10s12-u2-quiz-8.q0.prompt",
+            "options": [
+              {
+                "text": "c10s12.c10s12-u2-quiz-8.q0.o0",
+                "correct": true,
+                "feedback": "c10s12.c10s12-u2-quiz-8.q0.f0"
+              },
+              {
+                "text": "c10s12.c10s12-u2-quiz-8.q0.o1",
+                "correct": false,
+                "feedback": "c10s12.c10s12-u2-quiz-8.q0.f1",
+                "misconception": "wire-field-straight-lines"
+              },
+              {
+                "text": "c10s12.c10s12-u2-quiz-8.q0.o2",
+                "correct": false,
+                "feedback": "c10s12.c10s12-u2-quiz-8.q0.f2",
+                "misconception": "wire-field-straight-lines"
+              }
+            ],
+            "askWhy": true,
+            "why": "c10s12.c10s12-u2-quiz-8.q0.why",
+            "group": "c10s12.part.choose"
+          },
+          {
+            "prompt": "c10s12.c10s12-u2-quiz-8.q1.prompt",
+            "options": [
+              {
+                "text": "c10s12.c10s12-u2-quiz-8.q1.o0",
+                "correct": true,
+                "feedback": "c10s12.c10s12-u2-quiz-8.q1.f0"
+              },
+              {
+                "text": "c10s12.c10s12-u2-quiz-8.q1.o1",
+                "correct": false,
+                "feedback": "c10s12.c10s12-u2-quiz-8.q1.f1",
+                "misconception": "field-does-not-depend-on-current"
+              },
+              {
+                "text": "c10s12.c10s12-u2-quiz-8.q1.o2",
+                "correct": false,
+                "feedback": "c10s12.c10s12-u2-quiz-8.q1.f2",
+                "misconception": "field-does-not-depend-on-current"
+              }
+            ],
+            "askWhy": true,
+            "why": "c10s12.c10s12-u2-quiz-8.q1.why",
+            "group": "c10s12.part.choose"
+          },
+          {
+            "prompt": "c10s12.c10s12-u2-quiz-8.q2.prompt",
+            "options": [
+              {
+                "text": "c10s12.c10s12-u2-quiz-8.q2.o0",
+                "correct": true,
+                "feedback": "c10s12.c10s12-u2-quiz-8.q2.f0"
+              },
+              {
+                "text": "c10s12.c10s12-u2-quiz-8.q2.o1",
+                "correct": false,
+                "feedback": "c10s12.c10s12-u2-quiz-8.q2.f1",
+                "misconception": "field-same-at-any-distance"
+              },
+              {
+                "text": "c10s12.c10s12-u2-quiz-8.q2.o2",
+                "correct": false,
+                "feedback": "c10s12.c10s12-u2-quiz-8.q2.f2",
+                "misconception": "field-same-at-any-distance"
+              }
+            ],
+            "askWhy": true,
+            "why": "c10s12.c10s12-u2-quiz-8.q2.why",
+            "group": "c10s12.part.choose"
+          },
+          {
+            "prompt": "c10s12.c10s12-u2-quiz-8.q3.prompt",
+            "options": [
+              {
+                "text": "c10s12.c10s12-u2-quiz-8.q3.o0",
+                "correct": true,
+                "feedback": "c10s12.c10s12-u2-quiz-8.q3.f0"
+              },
+              {
+                "text": "c10s12.c10s12-u2-quiz-8.q3.o1",
+                "correct": false,
+                "feedback": "c10s12.c10s12-u2-quiz-8.q3.f1",
+                "misconception": "right-hand-for-force"
+              },
+              {
+                "text": "c10s12.c10s12-u2-quiz-8.q3.o2",
+                "correct": false,
+                "feedback": "c10s12.c10s12-u2-quiz-8.q3.f2",
+                "misconception": "thumb-points-along-field"
+              }
+            ],
+            "askWhy": true,
+            "why": "c10s12.c10s12-u2-quiz-8.q3.why",
+            "group": "c10s12.part.choose"
+          },
+          {
+            "prompt": "c10s12.c10s12-u2-quiz-8.q4.prompt",
+            "options": [
+              {
+                "text": "c10s12.c10s12-u2-quiz-8.q4.o0",
+                "correct": true,
+                "feedback": "c10s12.c10s12-u2-quiz-8.q4.f0"
+              },
+              {
+                "text": "c10s12.c10s12-u2-quiz-8.q4.o1",
+                "correct": false,
+                "feedback": "c10s12.c10s12-u2-quiz-8.q4.f1",
+                "misconception": "field-does-not-depend-on-current"
+              },
+              {
+                "text": "c10s12.c10s12-u2-quiz-8.q4.o2",
+                "correct": false,
+                "feedback": "c10s12.c10s12-u2-quiz-8.q4.f2",
+                "misconception": "wire-field-straight-lines"
+              }
+            ],
+            "askWhy": true,
+            "why": "c10s12.c10s12-u2-quiz-8.q4.why",
+            "group": "c10s12.part.choose"
+          },
+          {
+            "prompt": "c10s12.c10s12-u2-quiz-8.q5.prompt",
+            "options": [
+              {
+                "text": "c10s12.c10s12-u2-quiz-8.q5.o0",
+                "correct": true,
+                "feedback": "c10s12.c10s12-u2-quiz-8.q5.f0"
+              },
+              {
+                "text": "c10s12.c10s12-u2-quiz-8.q5.o1",
+                "correct": false,
+                "feedback": "c10s12.c10s12-u2-quiz-8.q5.f1",
+                "misconception": "only-magnets-make-fields"
+              },
+              {
+                "text": "c10s12.c10s12-u2-quiz-8.q5.o2",
+                "correct": false,
+                "feedback": "c10s12.c10s12-u2-quiz-8.q5.f2",
+                "misconception": "only-magnets-make-fields"
+              }
+            ],
+            "askWhy": true,
+            "why": "c10s12.c10s12-u2-quiz-8.q5.why",
+            "group": "c10s12.part.choose"
+          },
+          {
+            "prompt": "c10s12.c10s12-u2-quiz-8.q6.prompt",
+            "answer": "c10s12.c10s12-u2-quiz-8.q6.answer",
+            "why": "c10s12.c10s12-u2-quiz-8.q6.why",
+            "group": "c10s12.part.recall"
+          },
+          {
+            "prompt": "c10s12.c10s12-u2-quiz-8.q7.prompt",
+            "answer": "c10s12.c10s12-u2-quiz-8.q7.answer",
+            "why": "c10s12.c10s12-u2-quiz-8.q7.why",
+            "group": "c10s12.part.recall"
+          },
+          {
+            "prompt": "c10s12.c10s12-u2-quiz-8.q8.prompt",
+            "answer": "c10s12.c10s12-u2-quiz-8.q8.answer",
+            "why": "c10s12.c10s12-u2-quiz-8.q8.why",
+            "group": "c10s12.part.recall"
+          }
+        ],
+        "shuffleOptions": true,
+        "shuffleQuestions": true,
+        "pick": null
+      }
+    },
+    {
+      "id": "c10s12-u3-read-1",
+      "type": "explainer",
+      "section": "s.u3",
+      "title": "c10s12.a.c10s12-u3-read-1.title",
+      "minutes": 4,
+      "sourceRef": {
+        "page": 200,
+        "section": "12.2.3",
+        "label": "Fig. 12.8"
+      },
+      "breaks": [
+        "loop-sides-cancel",
+        "more-turns-no-stronger"
+      ],
+      "config": {
+        "text": "c10s12.c10s12-u3-read-1.text"
+      },
+      "followUps": [
+        {
+          "question": "c10s12.ask.c10s12-u3-read-1.outside.q",
+          "answer": "c10s12.ask.c10s12-u3-read-1.outside.a"
+        }
+      ]
+    },
+    {
+      "id": "c10s12-u3-field-2",
+      "type": "fieldLab",
+      "section": "s.u3",
+      "title": "c10s12.a.c10s12-u3-field-2.title",
+      "blurb": "c10s12.a.c10s12-u3-field-2.blurb",
+      "minutes": 8,
+      "sourceRef": {
+        "page": 200,
+        "section": "12.2.3",
+        "label": "Fig. 12.8"
+      },
+      "breaks": [
+        "loop-sides-cancel"
+      ],
+      "wrap": {
+        "predict": {
+          "prompt": "c10s12.c10s12-u3-field-2.predict.prompt",
+          "options": [
+            "c10s12.c10s12-u3-field-2.predict.o0",
+            "c10s12.c10s12-u3-field-2.predict.o1",
+            "c10s12.c10s12-u3-field-2.predict.o2"
+          ],
+          "correct": 1
+        },
+        "observe": "c10s12.c10s12-u3-field-2.observe",
+        "explain": "c10s12.c10s12-u3-field-2.explain"
+      },
+      "config": {
+        "mode": "loop",
+        "currentA": 2.0,
+        "maxCurrentA": 5.0,
+        "reversible": true,
+        "compass": true,
+        "filings": false,
+        "tasks": [
+          {
+            "id": "inout",
+            "label": "c10s12.c10s12-u3-field-2.task.inout.label",
+            "asks": "c10s12.c10s12-u3-field-2.task.inout.asks",
+            "compassPlaces": 2
+          },
+          {
+            "id": "reverse",
+            "label": "c10s12.c10s12-u3-field-2.task.reverse.label",
+            "asks": "c10s12.c10s12-u3-field-2.task.reverse.asks",
+            "currentDirection": "in"
+          },
+          {
+            "id": "strong",
+            "label": "c10s12.c10s12-u3-field-2.task.strong.label",
+            "asks": "c10s12.c10s12-u3-field-2.task.strong.asks",
+            "minCurrentA": 4.0
+          }
+        ],
+        "closing": "c10s12.c10s12-u3-field-2.closing"
+      },
+      "followUps": [
+        {
+          "question": "c10s12.ask.c10s12-u3-field-2.table.q",
+          "answer": "c10s12.ask.c10s12-u3-field-2.table.a"
+        }
+      ]
+    },
+    {
+      "id": "c10s12-u3-do-3",
+      "type": "experiment",
+      "section": "s.u3",
+      "title": "c10s12.a.c10s12-u3-do-3.title",
+      "minutes": 12,
+      "sourceRef": {
+        "page": 201,
+        "section": "12.2.3",
+        "label": "Activity 12.6"
+      },
+      "breaks": [
+        "loop-sides-cancel",
+        "more-turns-no-stronger"
+      ],
+      "config": {
+        "equipment": [
+          "a rectangular piece of cardboard with two holes about 5 cm apart",
+          "insulated copper wire, enough for 20 to 30 turns",
+          "a battery",
+          "a plug key",
+          "a rheostat",
+          "iron filings and a salt sprinkler",
+          "connecting wires"
+        ],
+        "steps": "c10s12.c10s12-u3-do-3.steps",
+        "watchFor": "c10s12.c10s12-u3-do-3.watch",
+        "supervision": true,
+        "printable": true
+      },
+      "followUps": [
+        {
+          "question": "c10s12.ask.c10s12-u3-do-3.insulated.q",
+          "answer": "c10s12.ask.c10s12-u3-do-3.insulated.a"
+        }
+      ]
+    },
+    {
+      "id": "c10s12-u3-read-4",
+      "type": "explainer",
+      "section": "s.u3",
+      "title": "c10s12.a.c10s12-u3-read-4.title",
+      "minutes": 4,
+      "sourceRef": {
+        "page": 201,
+        "section": "12.2.4",
+        "label": "Fig. 12.10, Fig. 12.11"
+      },
+      "breaks": [
+        "solenoid-field-not-uniform",
+        "solenoid-poles-fixed"
+      ],
+      "config": {
+        "text": "c10s12.c10s12-u3-read-4.text"
+      },
+      "followUps": [
+        {
+          "question": "c10s12.ask.c10s12-u3-read-4.ends.q",
+          "answer": "c10s12.ask.c10s12-u3-read-4.ends.a"
+        }
+      ]
+    },
+    {
+      "id": "c10s12-u3-field-5",
+      "type": "fieldLab",
+      "section": "s.u3",
+      "title": "c10s12.a.c10s12-u3-field-5.title",
+      "blurb": "c10s12.a.c10s12-u3-field-5.blurb",
+      "minutes": 10,
+      "sourceRef": {
+        "page": 201,
+        "section": "12.2.4",
+        "label": "Fig. 12.10"
+      },
+      "breaks": [
+        "solenoid-field-not-uniform",
+        "solenoid-poles-fixed"
+      ],
+      "wrap": {
+        "predict": {
+          "prompt": "c10s12.c10s12-u3-field-5.predict.prompt",
+          "options": [
+            "c10s12.c10s12-u3-field-5.predict.o0",
+            "c10s12.c10s12-u3-field-5.predict.o1",
+            "c10s12.c10s12-u3-field-5.predict.o2"
+          ],
+          "correct": 1
+        },
+        "observe": "c10s12.c10s12-u3-field-5.observe",
+        "explain": "c10s12.c10s12-u3-field-5.explain"
+      },
+      "config": {
+        "mode": "solenoid",
+        "currentA": 2.0,
+        "maxCurrentA": 5.0,
+        "reversible": true,
+        "compass": true,
+        "filings": true,
+        "tasks": [
+          {
+            "id": "inside",
+            "label": "c10s12.c10s12-u3-field-5.task.inside.label",
+            "asks": "c10s12.c10s12-u3-field-5.task.inside.asks",
+            "compassPlaces": 3
+          },
+          {
+            "id": "swap",
+            "label": "c10s12.c10s12-u3-field-5.task.swap.label",
+            "asks": "c10s12.c10s12-u3-field-5.task.swap.asks",
+            "northEnd": "left"
+          },
+          {
+            "id": "strong",
+            "label": "c10s12.c10s12-u3-field-5.task.strong.label",
+            "asks": "c10s12.c10s12-u3-field-5.task.strong.asks",
+            "minCurrentA": 4.5
+          },
+          {
+            "id": "off",
+            "label": "c10s12.c10s12-u3-field-5.task.off.label",
+            "asks": "c10s12.c10s12-u3-field-5.task.off.asks",
+            "maxCurrentA": 0.0
+          }
+        ],
+        "closing": "c10s12.c10s12-u3-field-5.closing"
+      },
+      "followUps": [
+        {
+          "question": "c10s12.ask.c10s12-u3-field-5.which.q",
+          "answer": "c10s12.ask.c10s12-u3-field-5.which.a"
+        }
+      ]
+    },
+    {
+      "id": "c10s12-u3-sort-6",
+      "type": "sortBins",
+      "section": "s.u3",
+      "title": "c10s12.a.c10s12-u3-sort-6.title",
+      "blurb": "c10s12.a.c10s12-u3-sort-6.blurb",
+      "minutes": 8,
+      "sourceRef": {
+        "page": 201,
+        "section": "12.2.4"
+      },
+      "breaks": [
+        "solenoid-poles-fixed",
+        "solenoid-field-not-uniform"
+      ],
+      "config": {
+        "bins": [
+          "c10s12.c10s12-u3-sort-6.bin.magnet",
+          "c10s12.c10s12-u3-sort-6.bin.solenoid",
+          "c10s12.c10s12-u3-sort-6.bin.both"
+        ],
+        "items": [
+          {
+            "label": "c10s12.c10s12-u3-sort-6.item.poles",
+            "bin": "c10s12.c10s12-u3-sort-6.bin.both",
+            "why": "c10s12.c10s12-u3-sort-6.item.poles.why"
+          },
+          {
+            "label": "c10s12.c10s12-u3-sort-6.item.shape",
+            "bin": "c10s12.c10s12-u3-sort-6.bin.both",
+            "why": "c10s12.c10s12-u3-sort-6.item.shape.why"
+          },
+          {
+            "label": "c10s12.c10s12-u3-sort-6.item.closed",
+            "bin": "c10s12.c10s12-u3-sort-6.bin.both",
+            "why": "c10s12.c10s12-u3-sort-6.item.closed.why"
+          },
+          {
+            "label": "c10s12.c10s12-u3-sort-6.item.filings",
+            "bin": "c10s12.c10s12-u3-sort-6.bin.both",
+            "why": "c10s12.c10s12-u3-sort-6.item.filings.why"
+          },
+          {
+            "label": "c10s12.c10s12-u3-sort-6.item.repel",
+            "bin": "c10s12.c10s12-u3-sort-6.bin.both",
+            "why": "c10s12.c10s12-u3-sort-6.item.repel.why",
+            "tricky": true
+          },
+          {
+            "label": "c10s12.c10s12-u3-sort-6.item.swap",
+            "bin": "c10s12.c10s12-u3-sort-6.bin.solenoid",
+            "why": "c10s12.c10s12-u3-sort-6.item.swap.why"
+          },
+          {
+            "label": "c10s12.c10s12-u3-sort-6.item.switch",
+            "bin": "c10s12.c10s12-u3-sort-6.bin.solenoid",
+            "why": "c10s12.c10s12-u3-sort-6.item.switch.why"
+          },
+          {
+            "label": "c10s12.c10s12-u3-sort-6.item.current",
+            "bin": "c10s12.c10s12-u3-sort-6.bin.solenoid",
+            "why": "c10s12.c10s12-u3-sort-6.item.current.why"
+          },
+          {
+            "label": "c10s12.c10s12-u3-sort-6.item.turns",
+            "bin": "c10s12.c10s12-u3-sort-6.bin.solenoid",
+            "why": "c10s12.c10s12-u3-sort-6.item.turns.why"
+          },
+          {
+            "label": "c10s12.c10s12-u3-sort-6.item.wire",
+            "bin": "c10s12.c10s12-u3-sort-6.bin.solenoid",
+            "why": "c10s12.c10s12-u3-sort-6.item.wire.why"
+          },
+          {
+            "label": "c10s12.c10s12-u3-sort-6.item.nobattery",
+            "bin": "c10s12.c10s12-u3-sort-6.bin.magnet",
+            "why": "c10s12.c10s12-u3-sort-6.item.nobattery.why"
+          },
+          {
+            "label": "c10s12.c10s12-u3-sort-6.item.hollow",
+            "bin": "c10s12.c10s12-u3-sort-6.bin.solenoid",
+            "why": "c10s12.c10s12-u3-sort-6.item.hollow.why",
+            "tricky": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "c10s12-u3-calc-7",
+      "type": "calculate",
+      "section": "s.u3",
+      "title": "c10s12.a.c10s12-u3-calc-7.title",
+      "minutes": 8,
+      "sourceRef": {
+        "page": 201,
+        "section": "12.2.3"
+      },
+      "breaks": [
+        "more-turns-no-stronger"
+      ],
+      "config": {
+        "items": [
+          {
+            "prompt": "c10s12.c10s12-u3-calc-7.c0.prompt",
+            "given": [
+              "c10s12.c10s12-u3-calc-7.c0.g0",
+              "c10s12.c10s12-u3-calc-7.c0.g1"
+            ],
+            "steps": [
+              "c10s12.c10s12-u3-calc-7.c0.s0",
+              "c10s12.c10s12-u3-calc-7.c0.s1"
+            ],
+            "answer": 40,
+            "unit": "×",
+            "tolerance": 0.01,
+            "trap": "c10s12.c10s12-u3-calc-7.c0.trap"
+          },
+          {
+            "prompt": "c10s12.c10s12-u3-calc-7.c1.prompt",
+            "given": [
+              "c10s12.c10s12-u3-calc-7.c1.g0",
+              "c10s12.c10s12-u3-calc-7.c1.g1"
+            ],
+            "steps": [
+              "c10s12.c10s12-u3-calc-7.c1.s0",
+              "c10s12.c10s12-u3-calc-7.c1.s1",
+              "c10s12.c10s12-u3-calc-7.c1.s2"
+            ],
+            "answer": 3,
+            "unit": "×",
+            "tolerance": 0.01,
+            "trap": "c10s12.c10s12-u3-calc-7.c1.trap"
+          },
+          {
+            "prompt": "c10s12.c10s12-u3-calc-7.c2.prompt",
+            "given": [
+              "c10s12.c10s12-u3-calc-7.c2.g0",
+              "c10s12.c10s12-u3-calc-7.c2.g1"
+            ],
+            "steps": [
+              "c10s12.c10s12-u3-calc-7.c2.s0",
+              "c10s12.c10s12-u3-calc-7.c2.s1"
+            ],
+            "answer": 2,
+            "unit": "A",
+            "tolerance": 0.01,
+            "trap": "c10s12.c10s12-u3-calc-7.c2.trap"
+          }
+        ]
+      },
+      "followUps": [
+        {
+          "question": "c10s12.ask.c10s12-u3-calc-7.limit.q",
+          "answer": "c10s12.ask.c10s12-u3-calc-7.limit.a"
+        }
+      ]
+    },
+    {
+      "id": "c10s12-u3-quiz-8",
+      "type": "quiz",
+      "section": "s.u3",
+      "title": "c10s12.a.c10s12-u3-quiz-8.title",
+      "minutes": 8,
+      "sourceRef": {
+        "page": 202,
+        "section": "12.2.4",
+        "label": "Questions, pages 201 and 202"
+      },
+      "breaks": [
+        "loop-sides-cancel",
+        "more-turns-no-stronger",
+        "solenoid-field-not-uniform",
+        "solenoid-poles-fixed"
+      ],
+      "config": {
+        "questions": [
+          {
+            "prompt": "c10s12.c10s12-u3-quiz-8.q0.prompt",
+            "options": [
+              {
+                "text": "c10s12.c10s12-u3-quiz-8.q0.o0",
+                "correct": true,
+                "feedback": "c10s12.c10s12-u3-quiz-8.q0.f0"
+              },
+              {
+                "text": "c10s12.c10s12-u3-quiz-8.q0.o1",
+                "correct": false,
+                "feedback": "c10s12.c10s12-u3-quiz-8.q0.f1",
+                "misconception": "loop-sides-cancel"
+              },
+              {
+                "text": "c10s12.c10s12-u3-quiz-8.q0.o2",
+                "correct": false,
+                "feedback": "c10s12.c10s12-u3-quiz-8.q0.f2",
+                "misconception": "wire-field-straight-lines"
+              }
+            ],
+            "askWhy": true,
+            "why": "c10s12.c10s12-u3-quiz-8.q0.why",
+            "group": "c10s12.part.choose"
+          },
+          {
+            "prompt": "c10s12.c10s12-u3-quiz-8.q1.prompt",
+            "options": [
+              {
+                "text": "c10s12.c10s12-u3-quiz-8.q1.o0",
+                "correct": true,
+                "feedback": "c10s12.c10s12-u3-quiz-8.q1.f0"
+              },
+              {
+                "text": "c10s12.c10s12-u3-quiz-8.q1.o1",
+                "correct": false,
+                "feedback": "c10s12.c10s12-u3-quiz-8.q1.f1",
+                "misconception": "more-turns-no-stronger"
+              },
+              {
+                "text": "c10s12.c10s12-u3-quiz-8.q1.o2",
+                "correct": false,
+                "feedback": "c10s12.c10s12-u3-quiz-8.q1.f2",
+                "misconception": "more-turns-no-stronger"
+              }
+            ],
+            "askWhy": true,
+            "why": "c10s12.c10s12-u3-quiz-8.q1.why",
+            "group": "c10s12.part.choose"
+          },
+          {
+            "prompt": "c10s12.c10s12-u3-quiz-8.q2.prompt",
+            "options": [
+              {
+                "text": "c10s12.c10s12-u3-quiz-8.q2.o0",
+                "correct": true,
+                "feedback": "c10s12.c10s12-u3-quiz-8.q2.f0"
+              },
+              {
+                "text": "c10s12.c10s12-u3-quiz-8.q2.o1",
+                "correct": false,
+                "feedback": "c10s12.c10s12-u3-quiz-8.q2.f1",
+                "misconception": "solenoid-field-not-uniform"
+              },
+              {
+                "text": "c10s12.c10s12-u3-quiz-8.q2.o2",
+                "correct": false,
+                "feedback": "c10s12.c10s12-u3-quiz-8.q2.f2",
+                "misconception": "solenoid-field-not-uniform"
+              }
+            ],
+            "askWhy": true,
+            "why": "c10s12.c10s12-u3-quiz-8.q2.why",
+            "group": "c10s12.part.choose"
+          },
+          {
+            "prompt": "c10s12.c10s12-u3-quiz-8.q3.prompt",
+            "options": [
+              {
+                "text": "c10s12.c10s12-u3-quiz-8.q3.o0",
+                "correct": true,
+                "feedback": "c10s12.c10s12-u3-quiz-8.q3.f0"
+              },
+              {
+                "text": "c10s12.c10s12-u3-quiz-8.q3.o1",
+                "correct": false,
+                "feedback": "c10s12.c10s12-u3-quiz-8.q3.f1",
+                "misconception": "solenoid-poles-fixed"
+              },
+              {
+                "text": "c10s12.c10s12-u3-quiz-8.q3.o2",
+                "correct": false,
+                "feedback": "c10s12.c10s12-u3-quiz-8.q3.f2",
+                "misconception": "solenoid-poles-fixed"
+              }
+            ],
+            "askWhy": true,
+            "why": "c10s12.c10s12-u3-quiz-8.q3.why",
+            "group": "c10s12.part.choose"
+          },
+          {
+            "prompt": "c10s12.c10s12-u3-quiz-8.q4.prompt",
+            "options": [
+              {
+                "text": "c10s12.c10s12-u3-quiz-8.q4.o0",
+                "correct": true,
+                "feedback": "c10s12.c10s12-u3-quiz-8.q4.f0"
+              },
+              {
+                "text": "c10s12.c10s12-u3-quiz-8.q4.o1",
+                "correct": false,
+                "feedback": "c10s12.c10s12-u3-quiz-8.q4.f1",
+                "misconception": "only-magnets-make-fields"
+              },
+              {
+                "text": "c10s12.c10s12-u3-quiz-8.q4.o2",
+                "correct": false,
+                "feedback": "c10s12.c10s12-u3-quiz-8.q4.f2",
+                "misconception": "only-magnets-make-fields"
+              }
+            ],
+            "askWhy": true,
+            "why": "c10s12.c10s12-u3-quiz-8.q4.why",
+            "group": "c10s12.part.choose"
+          },
+          {
+            "prompt": "c10s12.c10s12-u3-quiz-8.q5.prompt",
+            "options": [
+              {
+                "text": "c10s12.c10s12-u3-quiz-8.q5.o0",
+                "correct": true,
+                "feedback": "c10s12.c10s12-u3-quiz-8.q5.f0"
+              },
+              {
+                "text": "c10s12.c10s12-u3-quiz-8.q5.o1",
+                "correct": false,
+                "feedback": "c10s12.c10s12-u3-quiz-8.q5.f1",
+                "misconception": "wire-field-straight-lines"
+              },
+              {
+                "text": "c10s12.c10s12-u3-quiz-8.q5.o2",
+                "correct": false,
+                "feedback": "c10s12.c10s12-u3-quiz-8.q5.f2",
+                "misconception": "loop-sides-cancel"
+              }
+            ],
+            "askWhy": true,
+            "why": "c10s12.c10s12-u3-quiz-8.q5.why",
+            "group": "c10s12.part.choose"
+          },
+          {
+            "prompt": "c10s12.c10s12-u3-quiz-8.q6.prompt",
+            "answer": "c10s12.c10s12-u3-quiz-8.q6.answer",
+            "why": "c10s12.c10s12-u3-quiz-8.q6.why",
+            "group": "c10s12.part.recall"
+          },
+          {
+            "prompt": "c10s12.c10s12-u3-quiz-8.q7.prompt",
+            "answer": "c10s12.c10s12-u3-quiz-8.q7.answer",
+            "why": "c10s12.c10s12-u3-quiz-8.q7.why",
+            "group": "c10s12.part.recall"
+          },
+          {
+            "prompt": "c10s12.c10s12-u3-quiz-8.q8.prompt",
+            "answer": "c10s12.c10s12-u3-quiz-8.q8.answer",
+            "why": "c10s12.c10s12-u3-quiz-8.q8.why",
+            "group": "c10s12.part.recall"
+          }
+        ],
+        "shuffleOptions": true,
+        "shuffleQuestions": true,
+        "pick": null
+      }
+    },
+    {
+      "id": "c10s12-u4-read-1",
+      "type": "explainer",
+      "section": "s.u4",
+      "title": "c10s12.a.c10s12-u4-read-1.title",
+      "minutes": 3,
+      "sourceRef": {
+        "page": 202,
+        "section": "12.3"
+      },
+      "breaks": [
+        "only-magnets-make-fields"
+      ],
+      "config": {
+        "text": "c10s12.c10s12-u4-read-1.text"
+      },
+      "followUps": [
+        {
+          "question": "c10s12.ask.c10s12-u4-read-1.pair.q",
+          "answer": "c10s12.ask.c10s12-u4-read-1.pair.a"
+        }
+      ]
+    },
+    {
+      "id": "c10s12-u4-do-2",
+      "type": "experiment",
+      "section": "s.u4",
+      "title": "c10s12.a.c10s12-u4-do-2.title",
+      "minutes": 12,
+      "sourceRef": {
+        "page": 202,
+        "section": "12.3",
+        "label": "Activity 12.7"
+      },
+      "breaks": [
+        "force-along-field",
+        "force-direction-fixed",
+        "only-magnets-make-fields"
+      ],
+      "wrap": {
+        "predict": {
+          "prompt": "c10s12.c10s12-u4-do-2.predict.prompt",
+          "options": [
+            "c10s12.c10s12-u4-do-2.predict.o0",
+            "c10s12.c10s12-u4-do-2.predict.o1",
+            "c10s12.c10s12-u4-do-2.predict.o2"
+          ],
+          "correct": 2
+        },
+        "observe": "c10s12.c10s12-u4-do-2.observe",
+        "explain": "c10s12.c10s12-u4-do-2.explain"
+      },
+      "config": {
+        "equipment": [
+          "a light aluminium rod or tube, about 5 cm (a piece of foil rolled tight will do)",
+          "two connecting wires to hang it from",
+          "a stand",
+          "a strong horseshoe magnet",
+          "a battery",
+          "a plug key",
+          "a rheostat"
+        ],
+        "steps": "c10s12.c10s12-u4-do-2.steps",
+        "watchFor": "c10s12.c10s12-u4-do-2.watch",
+        "supervision": true,
+        "printable": true
+      },
+      "followUps": [
+        {
+          "question": "c10s12.ask.c10s12-u4-do-2.angle.q",
+          "answer": "c10s12.ask.c10s12-u4-do-2.angle.a"
+        }
+      ]
+    },
+    {
+      "id": "c10s12-u4-field-3",
+      "type": "fieldLab",
+      "section": "s.u4",
+      "title": "c10s12.a.c10s12-u4-field-3.title",
+      "blurb": "c10s12.a.c10s12-u4-field-3.blurb",
+      "minutes": 10,
+      "sourceRef": {
+        "page": 202,
+        "section": "12.3",
+        "label": "Activity 12.7, Fig. 12.12"
+      },
+      "breaks": [
+        "force-along-field",
+        "force-direction-fixed",
+        "right-hand-for-force"
+      ],
+      "wrap": {
+        "predict": {
+          "prompt": "c10s12.c10s12-u4-field-3.predict.prompt",
+          "options": [
+            "c10s12.c10s12-u4-field-3.predict.o0",
+            "c10s12.c10s12-u4-field-3.predict.o1",
+            "c10s12.c10s12-u4-field-3.predict.o2",
+            "c10s12.c10s12-u4-field-3.predict.o3"
+          ],
+          "correct": 1
+        },
+        "observe": "c10s12.c10s12-u4-field-3.observe",
+        "explain": "c10s12.c10s12-u4-field-3.explain"
+      },
+      "config": {
+        "mode": "force",
+        "currentA": 2.0,
+        "maxCurrentA": 5.0,
+        "reversible": true,
+        "flippable": true,
+        "tasks": [
+          {
+            "id": "left",
+            "label": "c10s12.c10s12-u4-field-3.task.left.label",
+            "asks": "c10s12.c10s12-u4-field-3.task.left.asks",
+            "forceDirection": "left"
+          },
+          {
+            "id": "both",
+            "label": "c10s12.c10s12-u4-field-3.task.both.label",
+            "asks": "c10s12.c10s12-u4-field-3.task.both.asks",
+            "currentDirection": "in",
+            "forceDirection": "right"
+          },
+          {
+            "id": "bigger",
+            "label": "c10s12.c10s12-u4-field-3.task.bigger.label",
+            "asks": "c10s12.c10s12-u4-field-3.task.bigger.asks",
+            "minCurrentA": 4.5
+          },
+          {
+            "id": "none",
+            "label": "c10s12.c10s12-u4-field-3.task.none.label",
+            "asks": "c10s12.c10s12-u4-field-3.task.none.asks",
+            "maxCurrentA": 0.0
+          }
+        ],
+        "closing": "c10s12.c10s12-u4-field-3.closing"
+      },
+      "followUps": [
+        {
+          "question": "c10s12.ask.c10s12-u4-field-3.motor.q",
+          "answer": "c10s12.ask.c10s12-u4-field-3.motor.a"
+        }
+      ]
+    },
+    {
+      "id": "c10s12-u4-read-4",
+      "type": "explainer",
+      "section": "s.u4",
+      "title": "c10s12.a.c10s12-u4-read-4.title",
+      "minutes": 4,
+      "sourceRef": {
+        "page": 203,
+        "section": "12.3",
+        "label": "Fig. 12.13, Example 12.2"
+      },
+      "breaks": [
+        "fleming-fingers-mixed",
+        "right-hand-for-force",
+        "electrons-are-current",
+        "force-along-field"
+      ],
+      "config": {
+        "text": "c10s12.c10s12-u4-read-4.text"
+      },
+      "followUps": [
+        {
+          "question": "c10s12.ask.c10s12-u4-read-4.hands.q",
+          "answer": "c10s12.ask.c10s12-u4-read-4.hands.a"
+        }
+      ]
+    },
+    {
+      "id": "c10s12-u4-sort-5",
+      "type": "sortBins",
+      "section": "s.u4",
+      "title": "c10s12.a.c10s12-u4-sort-5.title",
+      "blurb": "c10s12.a.c10s12-u4-sort-5.blurb",
+      "minutes": 8,
+      "sourceRef": {
+        "page": 204,
+        "section": "12.3",
+        "label": "Questions, page 204"
+      },
+      "breaks": [
+        "force-direction-fixed",
+        "force-along-field"
+      ],
+      "config": {
+        "bins": [
+          "c10s12.c10s12-u4-sort-5.bin.bigger",
+          "c10s12.c10s12-u4-sort-5.bin.reversed",
+          "c10s12.c10s12-u4-sort-5.bin.smaller",
+          "c10s12.c10s12-u4-sort-5.bin.same"
+        ],
+        "items": [
+          {
+            "label": "c10s12.c10s12-u4-sort-5.item.morecurrent",
+            "bin": "c10s12.c10s12-u4-sort-5.bin.bigger",
+            "why": "c10s12.c10s12-u4-sort-5.item.morecurrent.why"
+          },
+          {
+            "label": "c10s12.c10s12-u4-sort-5.item.strongmagnet",
+            "bin": "c10s12.c10s12-u4-sort-5.bin.bigger",
+            "why": "c10s12.c10s12-u4-sort-5.item.strongmagnet.why"
+          },
+          {
+            "label": "c10s12.c10s12-u4-sort-5.item.longer",
+            "bin": "c10s12.c10s12-u4-sort-5.bin.bigger",
+            "why": "c10s12.c10s12-u4-sort-5.item.longer.why",
+            "tricky": true
+          },
+          {
+            "label": "c10s12.c10s12-u4-sort-5.item.reversecurrent",
+            "bin": "c10s12.c10s12-u4-sort-5.bin.reversed",
+            "why": "c10s12.c10s12-u4-sort-5.item.reversecurrent.why"
+          },
+          {
+            "label": "c10s12.c10s12-u4-sort-5.item.swappoles",
+            "bin": "c10s12.c10s12-u4-sort-5.bin.reversed",
+            "why": "c10s12.c10s12-u4-sort-5.item.swappoles.why"
+          },
+          {
+            "label": "c10s12.c10s12-u4-sort-5.item.battery",
+            "bin": "c10s12.c10s12-u4-sort-5.bin.reversed",
+            "why": "c10s12.c10s12-u4-sort-5.item.battery.why"
+          },
+          {
+            "label": "c10s12.c10s12-u4-sort-5.item.both",
+            "bin": "c10s12.c10s12-u4-sort-5.bin.same",
+            "why": "c10s12.c10s12-u4-sort-5.item.both.why",
+            "tricky": true
+          },
+          {
+            "label": "c10s12.c10s12-u4-sort-5.item.copper",
+            "bin": "c10s12.c10s12-u4-sort-5.bin.same",
+            "why": "c10s12.c10s12-u4-sort-5.item.copper.why",
+            "tricky": true
+          },
+          {
+            "label": "c10s12.c10s12-u4-sort-5.item.along",
+            "bin": "c10s12.c10s12-u4-sort-5.bin.smaller",
+            "why": "c10s12.c10s12-u4-sort-5.item.along.why",
+            "tricky": true
+          },
+          {
+            "label": "c10s12.c10s12-u4-sort-5.item.off",
+            "bin": "c10s12.c10s12-u4-sort-5.bin.smaller",
+            "why": "c10s12.c10s12-u4-sort-5.item.off.why"
+          },
+          {
+            "label": "c10s12.c10s12-u4-sort-5.item.weak",
+            "bin": "c10s12.c10s12-u4-sort-5.bin.smaller",
+            "why": "c10s12.c10s12-u4-sort-5.item.weak.why"
+          },
+          {
+            "label": "c10s12.c10s12-u4-sort-5.item.out",
+            "bin": "c10s12.c10s12-u4-sort-5.bin.smaller",
+            "why": "c10s12.c10s12-u4-sort-5.item.out.why"
+          }
+        ]
+      }
+    },
+    {
+      "id": "c10s12-u4-read-6",
+      "type": "explainer",
+      "section": "s.u4",
+      "title": "c10s12.a.c10s12-u4-read-6.title",
+      "minutes": 2,
+      "sourceRef": {
+        "page": 204,
+        "label": "More to Know: Magnetism in medicine"
+      },
+      "breaks": [
+        "only-magnets-make-fields"
+      ],
+      "config": {
+        "text": "c10s12.c10s12-u4-read-6.text"
+      },
+      "followUps": [
+        {
+          "question": "c10s12.ask.c10s12-u4-read-6.metal.q",
+          "answer": "c10s12.ask.c10s12-u4-read-6.metal.a"
+        }
+      ]
+    },
+    {
+      "id": "c10s12-u4-quiz-7",
+      "type": "quiz",
+      "section": "s.u4",
+      "title": "c10s12.a.c10s12-u4-quiz-7.title",
+      "minutes": 9,
+      "sourceRef": {
+        "page": 203,
+        "section": "12.3",
+        "label": "Questions, pages 203 and 204"
+      },
+      "breaks": [
+        "force-along-field",
+        "fleming-fingers-mixed",
+        "electrons-are-current",
+        "force-direction-fixed",
+        "right-hand-for-force"
+      ],
+      "config": {
+        "questions": [
+          {
+            "prompt": "c10s12.c10s12-u4-quiz-7.q0.prompt",
+            "options": [
+              {
+                "text": "c10s12.c10s12-u4-quiz-7.q0.o0",
+                "correct": true,
+                "feedback": "c10s12.c10s12-u4-quiz-7.q0.f0"
+              },
+              {
+                "text": "c10s12.c10s12-u4-quiz-7.q0.o1",
+                "correct": false,
+                "feedback": "c10s12.c10s12-u4-quiz-7.q0.f1",
+                "misconception": "force-direction-fixed"
+              },
+              {
+                "text": "c10s12.c10s12-u4-quiz-7.q0.o2",
+                "correct": false,
+                "feedback": "c10s12.c10s12-u4-quiz-7.q0.f2",
+                "misconception": "force-along-field"
+              }
+            ],
+            "askWhy": true,
+            "why": "c10s12.c10s12-u4-quiz-7.q0.why",
+            "group": "c10s12.part.choose"
+          },
+          {
+            "prompt": "c10s12.c10s12-u4-quiz-7.q1.prompt",
+            "options": [
+              {
+                "text": "c10s12.c10s12-u4-quiz-7.q1.o0",
+                "correct": true,
+                "feedback": "c10s12.c10s12-u4-quiz-7.q1.f0"
+              },
+              {
+                "text": "c10s12.c10s12-u4-quiz-7.q1.o1",
+                "correct": false,
+                "feedback": "c10s12.c10s12-u4-quiz-7.q1.f1",
+                "misconception": "fleming-fingers-mixed"
+              },
+              {
+                "text": "c10s12.c10s12-u4-quiz-7.q1.o2",
+                "correct": false,
+                "feedback": "c10s12.c10s12-u4-quiz-7.q1.f2",
+                "misconception": "fleming-fingers-mixed"
+              }
+            ],
+            "askWhy": true,
+            "why": "c10s12.c10s12-u4-quiz-7.q1.why",
+            "group": "c10s12.part.choose"
+          },
+          {
+            "prompt": "c10s12.c10s12-u4-quiz-7.q2.prompt",
+            "options": [
+              {
+                "text": "c10s12.c10s12-u4-quiz-7.q2.o0",
+                "correct": true,
+                "feedback": "c10s12.c10s12-u4-quiz-7.q2.f0"
+              },
+              {
+                "text": "c10s12.c10s12-u4-quiz-7.q2.o1",
+                "correct": false,
+                "feedback": "c10s12.c10s12-u4-quiz-7.q2.f1",
+                "misconception": "force-along-field"
+              },
+              {
+                "text": "c10s12.c10s12-u4-quiz-7.q2.o2",
+                "correct": false,
+                "feedback": "c10s12.c10s12-u4-quiz-7.q2.f2",
+                "misconception": "force-along-field"
+              }
+            ],
+            "askWhy": true,
+            "why": "c10s12.c10s12-u4-quiz-7.q2.why",
+            "group": "c10s12.part.choose"
+          },
+          {
+            "prompt": "c10s12.c10s12-u4-quiz-7.q3.prompt",
+            "options": [
+              {
+                "text": "c10s12.c10s12-u4-quiz-7.q3.o0",
+                "correct": true,
+                "feedback": "c10s12.c10s12-u4-quiz-7.q3.f0"
+              },
+              {
+                "text": "c10s12.c10s12-u4-quiz-7.q3.o1",
+                "correct": false,
+                "feedback": "c10s12.c10s12-u4-quiz-7.q3.f1",
+                "misconception": "force-along-field"
+              },
+              {
+                "text": "c10s12.c10s12-u4-quiz-7.q3.o2",
+                "correct": false,
+                "feedback": "c10s12.c10s12-u4-quiz-7.q3.f2",
+                "misconception": "force-along-field"
+              }
+            ],
+            "askWhy": true,
+            "why": "c10s12.c10s12-u4-quiz-7.q3.why",
+            "group": "c10s12.part.choose"
+          },
+          {
+            "prompt": "c10s12.c10s12-u4-quiz-7.q4.prompt",
+            "options": [
+              {
+                "text": "c10s12.c10s12-u4-quiz-7.q4.o0",
+                "correct": true,
+                "feedback": "c10s12.c10s12-u4-quiz-7.q4.f0"
+              },
+              {
+                "text": "c10s12.c10s12-u4-quiz-7.q4.o1",
+                "correct": false,
+                "feedback": "c10s12.c10s12-u4-quiz-7.q4.f1",
+                "misconception": "electrons-are-current"
+              },
+              {
+                "text": "c10s12.c10s12-u4-quiz-7.q4.o2",
+                "correct": false,
+                "feedback": "c10s12.c10s12-u4-quiz-7.q4.f2",
+                "misconception": "fleming-fingers-mixed"
+              }
+            ],
+            "askWhy": true,
+            "why": "c10s12.c10s12-u4-quiz-7.q4.why",
+            "group": "c10s12.part.choose"
+          },
+          {
+            "prompt": "c10s12.c10s12-u4-quiz-7.q5.prompt",
+            "options": [
+              {
+                "text": "c10s12.c10s12-u4-quiz-7.q5.o0",
+                "correct": true,
+                "feedback": "c10s12.c10s12-u4-quiz-7.q5.f0"
+              },
+              {
+                "text": "c10s12.c10s12-u4-quiz-7.q5.o1",
+                "correct": false,
+                "feedback": "c10s12.c10s12-u4-quiz-7.q5.f1",
+                "misconception": "right-hand-for-force"
+              },
+              {
+                "text": "c10s12.c10s12-u4-quiz-7.q5.o2",
+                "correct": false,
+                "feedback": "c10s12.c10s12-u4-quiz-7.q5.f2",
+                "misconception": "force-along-field"
+              }
+            ],
+            "askWhy": true,
+            "why": "c10s12.c10s12-u4-quiz-7.q5.why",
+            "group": "c10s12.part.choose"
+          },
+          {
+            "prompt": "c10s12.c10s12-u4-quiz-7.q6.prompt",
+            "options": [
+              {
+                "text": "c10s12.c10s12-u4-quiz-7.q6.o0",
+                "correct": true,
+                "feedback": "c10s12.c10s12-u4-quiz-7.q6.f0"
+              },
+              {
+                "text": "c10s12.c10s12-u4-quiz-7.q6.o1",
+                "correct": false,
+                "feedback": "c10s12.c10s12-u4-quiz-7.q6.f1",
+                "misconception": "force-direction-fixed"
+              },
+              {
+                "text": "c10s12.c10s12-u4-quiz-7.q6.o2",
+                "correct": false,
+                "feedback": "c10s12.c10s12-u4-quiz-7.q6.f2",
+                "misconception": "force-direction-fixed"
+              }
+            ],
+            "askWhy": true,
+            "why": "c10s12.c10s12-u4-quiz-7.q6.why",
+            "group": "c10s12.part.choose"
+          },
+          {
+            "prompt": "c10s12.c10s12-u4-quiz-7.q7.prompt",
+            "answer": "c10s12.c10s12-u4-quiz-7.q7.answer",
+            "why": "c10s12.c10s12-u4-quiz-7.q7.why",
+            "group": "c10s12.part.recall"
+          },
+          {
+            "prompt": "c10s12.c10s12-u4-quiz-7.q8.prompt",
+            "answer": "c10s12.c10s12-u4-quiz-7.q8.answer",
+            "why": "c10s12.c10s12-u4-quiz-7.q8.why",
+            "group": "c10s12.part.recall"
+          },
+          {
+            "prompt": "c10s12.c10s12-u4-quiz-7.q9.prompt",
+            "answer": "c10s12.c10s12-u4-quiz-7.q9.answer",
+            "why": "c10s12.c10s12-u4-quiz-7.q9.why",
+            "group": "c10s12.part.recall"
+          }
+        ],
+        "shuffleOptions": true,
+        "shuffleQuestions": true,
+        "pick": null
+      }
+    },
+    {
+      "id": "c10s12-u5-read-1",
+      "type": "explainer",
+      "section": "s.u5",
+      "title": "c10s12.a.c10s12-u5-read-1.title",
+      "minutes": 4,
+      "sourceRef": {
+        "page": 204,
+        "section": "12.4"
+      },
+      "breaks": [
+        "earth-wire-is-return"
+      ],
+      "config": {
+        "text": "c10s12.c10s12-u5-read-1.text"
+      },
+      "followUps": [
+        {
+          "question": "c10s12.ask.c10s12-u5-read-1.ac.q",
+          "answer": "c10s12.ask.c10s12-u5-read-1.ac.a"
+        }
+      ]
+    },
+    {
+      "id": "c10s12-u5-read-2",
+      "type": "explainer",
+      "section": "s.u5",
+      "title": "c10s12.a.c10s12-u5-read-2.title",
+      "minutes": 4,
+      "sourceRef": {
+        "page": 205,
+        "section": "12.4",
+        "label": "Fig. 12.15"
+      },
+      "breaks": [
+        "house-wired-in-series",
+        "short-circuit-less-current",
+        "fuse-stops-shocks"
+      ],
+      "config": {
+        "text": "c10s12.c10s12-u5-read-2.text"
+      },
+      "followUps": [
+        {
+          "question": "c10s12.ask.c10s12-u5-read-2.copper.q",
+          "answer": "c10s12.ask.c10s12-u5-read-2.copper.a"
+        }
+      ]
+    },
+    {
+      "id": "c10s12-u5-circuit-3",
+      "type": "circuitLab",
+      "section": "s.u5",
+      "title": "c10s12.a.c10s12-u5-circuit-3.title",
+      "blurb": "c10s12.a.c10s12-u5-circuit-3.blurb",
+      "minutes": 10,
+      "sourceRef": {
+        "page": 205,
+        "section": "12.4",
+        "label": "Fig. 12.15"
+      },
+      "breaks": [
+        "house-wired-in-series"
+      ],
+      "wrap": {
+        "predict": {
+          "prompt": "c10s12.c10s12-u5-circuit-3.predict.prompt",
+          "options": [
+            "c10s12.c10s12-u5-circuit-3.predict.o0",
+            "c10s12.c10s12-u5-circuit-3.predict.o1",
+            "c10s12.c10s12-u5-circuit-3.predict.o2"
+          ],
+          "correct": 2
+        },
+        "observe": "c10s12.c10s12-u5-circuit-3.observe",
+        "explain": "c10s12.c10s12-u5-circuit-3.explain"
+      },
+      "config": {
+        "mode": "network",
+        "ohms": [
+          36.0,
+          18.0,
+          6.0
+        ],
+        "labels": [
+          "c10s12.c10s12-u5-circuit-3.label.0",
+          "c10s12.c10s12-u5-circuit-3.label.1",
+          "c10s12.c10s12-u5-circuit-3.label.2"
+        ],
+        "cells": 2,
+        "maxCells": 4,
+        "arrangement": "parallel",
+        "switchable": true,
+        "switches": true,
+        "showPower": true,
+        "tasks": [
+          {
+            "id": "full",
+            "label": "c10s12.c10s12-u5-circuit-3.task.full.label",
+            "asks": "c10s12.c10s12-u5-circuit-3.task.full.asks",
+            "arrangement": "parallel",
+            "cells": 4,
+            "lit": 3
+          },
+          {
+            "id": "heateroff",
+            "label": "c10s12.c10s12-u5-circuit-3.task.heateroff.label",
+            "asks": "c10s12.c10s12-u5-circuit-3.task.heateroff.asks",
+            "arrangement": "parallel",
+            "cells": 4,
+            "lit": 2,
+            "currentA": 0.5
+          },
+          {
+            "id": "heateronly",
+            "label": "c10s12.c10s12-u5-circuit-3.task.heateronly.label",
+            "asks": "c10s12.c10s12-u5-circuit-3.task.heateronly.asks",
+            "arrangement": "parallel",
+            "cells": 4,
+            "lit": 1,
+            "currentA": 1.0
+          },
+          {
+            "id": "series",
+            "label": "c10s12.c10s12-u5-circuit-3.task.series.label",
+            "asks": "c10s12.c10s12-u5-circuit-3.task.series.asks",
+            "arrangement": "series",
+            "cells": 4,
+            "lit": 3
+          }
+        ],
+        "closing": "c10s12.c10s12-u5-circuit-3.closing"
+      },
+      "followUps": [
+        {
+          "question": "c10s12.ask.c10s12-u5-circuit-3.more.q",
+          "answer": "c10s12.ask.c10s12-u5-circuit-3.more.a"
+        }
+      ]
+    },
+    {
+      "id": "c10s12-u5-sort-4",
+      "type": "sortBins",
+      "section": "s.u5",
+      "title": "c10s12.a.c10s12-u5-sort-4.title",
+      "blurb": "c10s12.a.c10s12-u5-sort-4.blurb",
+      "minutes": 7,
+      "sourceRef": {
+        "page": 204,
+        "section": "12.4"
+      },
+      "breaks": [
+        "earth-wire-is-return"
+      ],
+      "config": {
+        "bins": [
+          "c10s12.c10s12-u5-sort-4.bin.live",
+          "c10s12.c10s12-u5-sort-4.bin.neutral",
+          "c10s12.c10s12-u5-sort-4.bin.earth"
+        ],
+        "items": [
+          {
+            "label": "c10s12.c10s12-u5-sort-4.item.red",
+            "bin": "c10s12.c10s12-u5-sort-4.bin.live",
+            "why": "c10s12.c10s12-u5-sort-4.item.red.why"
+          },
+          {
+            "label": "c10s12.c10s12-u5-sort-4.item.black",
+            "bin": "c10s12.c10s12-u5-sort-4.bin.neutral",
+            "why": "c10s12.c10s12-u5-sort-4.item.black.why"
+          },
+          {
+            "label": "c10s12.c10s12-u5-sort-4.item.green",
+            "bin": "c10s12.c10s12-u5-sort-4.bin.earth",
+            "why": "c10s12.c10s12-u5-sort-4.item.green.why"
+          },
+          {
+            "label": "c10s12.c10s12-u5-sort-4.item.positive",
+            "bin": "c10s12.c10s12-u5-sort-4.bin.live",
+            "why": "c10s12.c10s12-u5-sort-4.item.positive.why"
+          },
+          {
+            "label": "c10s12.c10s12-u5-sort-4.item.negative",
+            "bin": "c10s12.c10s12-u5-sort-4.bin.neutral",
+            "why": "c10s12.c10s12-u5-sort-4.item.negative.why"
+          },
+          {
+            "label": "c10s12.c10s12-u5-sort-4.item.plate",
+            "bin": "c10s12.c10s12-u5-sort-4.bin.earth",
+            "why": "c10s12.c10s12-u5-sort-4.item.plate.why"
+          },
+          {
+            "label": "c10s12.c10s12-u5-sort-4.item.body",
+            "bin": "c10s12.c10s12-u5-sort-4.bin.earth",
+            "why": "c10s12.c10s12-u5-sort-4.item.body.why"
+          },
+          {
+            "label": "c10s12.c10s12-u5-sort-4.item.nocurrent",
+            "bin": "c10s12.c10s12-u5-sort-4.bin.earth",
+            "why": "c10s12.c10s12-u5-sort-4.item.nocurrent.why",
+            "tricky": true
+          },
+          {
+            "label": "c10s12.c10s12-u5-sort-4.item.220",
+            "bin": "c10s12.c10s12-u5-sort-4.bin.live",
+            "why": "c10s12.c10s12-u5-sort-4.item.220.why",
+            "tricky": true
+          },
+          {
+            "label": "c10s12.c10s12-u5-sort-4.item.pole",
+            "bin": "c10s12.c10s12-u5-sort-4.bin.neutral",
+            "why": "c10s12.c10s12-u5-sort-4.item.pole.why",
+            "tricky": true
+          },
+          {
+            "label": "c10s12.c10s12-u5-sort-4.item.lowres",
+            "bin": "c10s12.c10s12-u5-sort-4.bin.earth",
+            "why": "c10s12.c10s12-u5-sort-4.item.lowres.why"
+          }
+        ]
+      }
+    },
+    {
+      "id": "c10s12-u5-sort-5",
+      "type": "sortBins",
+      "section": "s.u5",
+      "title": "c10s12.a.c10s12-u5-sort-5.title",
+      "blurb": "c10s12.a.c10s12-u5-sort-5.blurb",
+      "minutes": 7,
+      "sourceRef": {
+        "page": 205,
+        "section": "12.4"
+      },
+      "breaks": [
+        "any-socket-any-appliance",
+        "short-circuit-less-current"
+      ],
+      "config": {
+        "bins": [
+          "c10s12.c10s12-u5-sort-5.bin.over",
+          "c10s12.c10s12-u5-sort-5.bin.safe"
+        ],
+        "items": [
+          {
+            "label": "c10s12.c10s12-u5-sort-5.item.touch",
+            "bin": "c10s12.c10s12-u5-sort-5.bin.over",
+            "why": "c10s12.c10s12-u5-sort-5.item.touch.why"
+          },
+          {
+            "label": "c10s12.c10s12-u5-sort-5.item.fault",
+            "bin": "c10s12.c10s12-u5-sort-5.bin.over",
+            "why": "c10s12.c10s12-u5-sort-5.item.fault.why"
+          },
+          {
+            "label": "c10s12.c10s12-u5-sort-5.item.spike",
+            "bin": "c10s12.c10s12-u5-sort-5.bin.over",
+            "why": "c10s12.c10s12-u5-sort-5.item.spike.why"
+          },
+          {
+            "label": "c10s12.c10s12-u5-sort-5.item.multiplug",
+            "bin": "c10s12.c10s12-u5-sort-5.bin.over",
+            "why": "c10s12.c10s12-u5-sort-5.item.multiplug.why"
+          },
+          {
+            "label": "c10s12.c10s12-u5-sort-5.item.geyser5",
+            "bin": "c10s12.c10s12-u5-sort-5.bin.over",
+            "why": "c10s12.c10s12-u5-sort-5.item.geyser5.why",
+            "tricky": true
+          },
+          {
+            "label": "c10s12.c10s12-u5-sort-5.item.bulb",
+            "bin": "c10s12.c10s12-u5-sort-5.bin.safe",
+            "why": "c10s12.c10s12-u5-sort-5.item.bulb.why"
+          },
+          {
+            "label": "c10s12.c10s12-u5-sort-5.item.switchoff",
+            "bin": "c10s12.c10s12-u5-sort-5.bin.safe",
+            "why": "c10s12.c10s12-u5-sort-5.item.switchoff.why"
+          },
+          {
+            "label": "c10s12.c10s12-u5-sort-5.item.earth",
+            "bin": "c10s12.c10s12-u5-sort-5.bin.safe",
+            "why": "c10s12.c10s12-u5-sort-5.item.earth.why",
+            "tricky": true
+          },
+          {
+            "label": "c10s12.c10s12-u5-sort-5.item.geyser15",
+            "bin": "c10s12.c10s12-u5-sort-5.bin.safe",
+            "why": "c10s12.c10s12-u5-sort-5.item.geyser15.why"
+          },
+          {
+            "label": "c10s12.c10s12-u5-sort-5.item.rightfuse",
+            "bin": "c10s12.c10s12-u5-sort-5.bin.safe",
+            "why": "c10s12.c10s12-u5-sort-5.item.rightfuse.why"
+          },
+          {
+            "label": "c10s12.c10s12-u5-sort-5.item.brighter",
+            "bin": "c10s12.c10s12-u5-sort-5.bin.safe",
+            "why": "c10s12.c10s12-u5-sort-5.item.brighter.why",
+            "tricky": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "c10s12-u5-calc-6",
+      "type": "calculate",
+      "section": "s.u5",
+      "title": "c10s12.a.c10s12-u5-calc-6.title",
+      "minutes": 14,
+      "sourceRef": {
+        "page": 205,
+        "section": "12.4",
+        "label": "Questions, page 205"
+      },
+      "breaks": [
+        "any-socket-any-appliance"
+      ],
+      "config": {
+        "items": [
+          {
+            "prompt": "c10s12.c10s12-u5-calc-6.c0.prompt",
+            "given": [
+              "c10s12.c10s12-u5-calc-6.c0.g0",
+              "c10s12.c10s12-u5-calc-6.c0.g1"
+            ],
+            "steps": [
+              "c10s12.c10s12-u5-calc-6.c0.s0",
+              "c10s12.c10s12-u5-calc-6.c0.s1"
+            ],
+            "answer": 5,
+            "unit": "A",
+            "tolerance": 0.01,
+            "trap": "c10s12.c10s12-u5-calc-6.c0.trap"
+          },
+          {
+            "prompt": "c10s12.c10s12-u5-calc-6.c1.prompt",
+            "given": [
+              "c10s12.c10s12-u5-calc-6.c1.g0",
+              "c10s12.c10s12-u5-calc-6.c1.g1"
+            ],
+            "steps": [
+              "c10s12.c10s12-u5-calc-6.c1.s0",
+              "c10s12.c10s12-u5-calc-6.c1.s1",
+              "c10s12.c10s12-u5-calc-6.c1.s2"
+            ],
+            "answer": 10,
+            "unit": "A",
+            "tolerance": 0.01,
+            "trap": "c10s12.c10s12-u5-calc-6.c1.trap"
+          },
+          {
+            "prompt": "c10s12.c10s12-u5-calc-6.c2.prompt",
+            "given": [
+              "c10s12.c10s12-u5-calc-6.c2.g0",
+              "c10s12.c10s12-u5-calc-6.c2.g1",
+              "c10s12.c10s12-u5-calc-6.c2.g2"
+            ],
+            "steps": [
+              "c10s12.c10s12-u5-calc-6.c2.s0",
+              "c10s12.c10s12-u5-calc-6.c2.s1"
+            ],
+            "answer": 11,
+            "unit": "",
+            "tolerance": 0.01,
+            "trap": "c10s12.c10s12-u5-calc-6.c2.trap"
+          },
+          {
+            "prompt": "c10s12.c10s12-u5-calc-6.c3.prompt",
+            "given": [
+              "c10s12.c10s12-u5-calc-6.c3.g0",
+              "c10s12.c10s12-u5-calc-6.c3.g1"
+            ],
+            "steps": [
+              "c10s12.c10s12-u5-calc-6.c3.s0",
+              "c10s12.c10s12-u5-calc-6.c3.s1"
+            ],
+            "answer": 3300,
+            "unit": "W",
+            "tolerance": 1,
+            "trap": "c10s12.c10s12-u5-calc-6.c3.trap"
+          },
+          {
+            "prompt": "c10s12.c10s12-u5-calc-6.c4.prompt",
+            "given": [
+              "c10s12.c10s12-u5-calc-6.c4.g0",
+              "c10s12.c10s12-u5-calc-6.c4.g1",
+              "c10s12.c10s12-u5-calc-6.c4.g2"
+            ],
+            "steps": [
+              "c10s12.c10s12-u5-calc-6.c4.s0",
+              "c10s12.c10s12-u5-calc-6.c4.s1"
+            ],
+            "answer": 1.5,
+            "unit": "A",
+            "tolerance": 0.01,
+            "trap": "c10s12.c10s12-u5-calc-6.c4.trap"
+          },
+          {
+            "prompt": "c10s12.c10s12-u5-calc-6.c5.prompt",
+            "given": [
+              "c10s12.c10s12-u5-calc-6.c5.g0",
+              "c10s12.c10s12-u5-calc-6.c5.g1",
+              "c10s12.c10s12-u5-calc-6.c5.g2",
+              "c10s12.c10s12-u5-calc-6.c5.g3"
+            ],
+            "steps": [
+              "c10s12.c10s12-u5-calc-6.c5.s0",
+              "c10s12.c10s12-u5-calc-6.c5.s1"
+            ],
+            "answer": 12,
+            "unit": "A",
+            "tolerance": 0.01,
+            "trap": "c10s12.c10s12-u5-calc-6.c5.trap"
+          },
+          {
+            "prompt": "c10s12.c10s12-u5-calc-6.c6.prompt",
+            "given": [
+              "c10s12.c10s12-u5-calc-6.c6.g0",
+              "c10s12.c10s12-u5-calc-6.c6.g1"
+            ],
+            "steps": [
+              "c10s12.c10s12-u5-calc-6.c6.s0",
+              "c10s12.c10s12-u5-calc-6.c6.s1"
+            ],
+            "answer": 0.2,
+            "unit": "A",
+            "tolerance": 0.01,
+            "trap": "c10s12.c10s12-u5-calc-6.c6.trap"
+          },
+          {
+            "prompt": "c10s12.c10s12-u5-calc-6.c7.prompt",
+            "given": [
+              "c10s12.c10s12-u5-calc-6.c7.g0",
+              "c10s12.c10s12-u5-calc-6.c7.g1",
+              "c10s12.c10s12-u5-calc-6.c7.g2"
+            ],
+            "steps": [
+              "c10s12.c10s12-u5-calc-6.c7.s0",
+              "c10s12.c10s12-u5-calc-6.c7.s1"
+            ],
+            "answer": 440,
+            "unit": "W",
+            "tolerance": 1,
+            "trap": "c10s12.c10s12-u5-calc-6.c7.trap"
+          },
+          {
+            "prompt": "c10s12.c10s12-u5-calc-6.c8.prompt",
+            "given": [
+              "c10s12.c10s12-u5-calc-6.c8.g0",
+              "c10s12.c10s12-u5-calc-6.c8.g1"
+            ],
+            "steps": [
+              "c10s12.c10s12-u5-calc-6.c8.s0",
+              "c10s12.c10s12-u5-calc-6.c8.s1"
+            ],
+            "answer": 1980,
+            "unit": "W",
+            "tolerance": 1,
+            "trap": "c10s12.c10s12-u5-calc-6.c8.trap"
+          }
+        ]
+      },
+      "followUps": [
+        {
+          "question": "c10s12.ask.c10s12-u5-calc-6.fuserating.q",
+          "answer": "c10s12.ask.c10s12-u5-calc-6.fuserating.a"
+        }
+      ]
+    },
+    {
+      "id": "c10s12-u5-challenge-7",
+      "type": "challenge",
+      "section": "s.u5",
+      "title": "c10s12.a.c10s12-u5-challenge-7.title",
+      "blurb": "c10s12.a.c10s12-u5-challenge-7.blurb",
+      "minutes": 10,
+      "sourceRef": {
+        "page": 205,
+        "section": "12.4",
+        "label": "Questions, page 205"
+      },
+      "breaks": [
+        "fuse-stops-shocks",
+        "earth-wire-is-return",
+        "any-socket-any-appliance"
+      ],
+      "config": {
+        "mode": "race",
+        "goal": "c10s12.chal.c10s12-u5-challenge-7.goal",
+        "target": 15,
+        "unitLabel": "c10s12.chal.c10s12-u5-challenge-7.unit",
+        "lowerIsBetter": true,
+        "start": 100,
+        "justify": true,
+        "options": [
+          {
+            "id": "earth",
+            "label": "c10s12.chal.c10s12-u5-challenge-7.earth.label",
+            "effect": -30,
+            "because": "c10s12.chal.c10s12-u5-challenge-7.earth.because",
+            "wrongBecause": "c10s12.chal.c10s12-u5-challenge-7.earth.wrong"
+          },
+          {
+            "id": "fuse",
+            "label": "c10s12.chal.c10s12-u5-challenge-7.fuse.label",
+            "effect": -25,
+            "because": "c10s12.chal.c10s12-u5-challenge-7.fuse.because",
+            "wrongBecause": "c10s12.chal.c10s12-u5-challenge-7.fuse.wrong"
+          },
+          {
+            "id": "geyser",
+            "label": "c10s12.chal.c10s12-u5-challenge-7.geyser.label",
+            "effect": -20,
+            "because": "c10s12.chal.c10s12-u5-challenge-7.geyser.because",
+            "wrongBecause": "c10s12.chal.c10s12-u5-challenge-7.geyser.wrong"
+          },
+          {
+            "id": "insulation",
+            "label": "c10s12.chal.c10s12-u5-challenge-7.insulation.label",
+            "effect": -20,
+            "because": "c10s12.chal.c10s12-u5-challenge-7.insulation.because",
+            "wrongBecause": "c10s12.chal.c10s12-u5-challenge-7.insulation.wrong"
+          },
+          {
+            "id": "socket",
+            "label": "c10s12.chal.c10s12-u5-challenge-7.socket.label",
+            "effect": -15,
+            "because": "c10s12.chal.c10s12-u5-challenge-7.socket.because",
+            "wrongBecause": "c10s12.chal.c10s12-u5-challenge-7.socket.wrong"
+          },
+          {
+            "id": "paint",
+            "label": "c10s12.chal.c10s12-u5-challenge-7.paint.label",
+            "effect": 0,
+            "because": "c10s12.chal.c10s12-u5-challenge-7.paint.because",
+            "wrongBecause": "c10s12.chal.c10s12-u5-challenge-7.paint.wrong"
+          }
+        ],
+        "debrief": "c10s12.chal.c10s12-u5-challenge-7.debrief"
+      },
+      "followUps": [
+        {
+          "question": "c10s12.ask.c10s12-u5-challenge-7.mcb.q",
+          "answer": "c10s12.ask.c10s12-u5-challenge-7.mcb.a"
+        }
+      ]
+    },
+    {
+      "id": "c10s12-u5-quiz-8",
+      "type": "quiz",
+      "section": "s.u5",
+      "title": "c10s12.a.c10s12-u5-quiz-8.title",
+      "minutes": 9,
+      "sourceRef": {
+        "page": 207,
+        "label": "Exercises 2, 3(b), 8 and 9"
+      },
+      "breaks": [
+        "house-wired-in-series",
+        "short-circuit-less-current",
+        "earth-wire-is-return",
+        "fuse-stops-shocks",
+        "any-socket-any-appliance"
+      ],
+      "config": {
+        "questions": [
+          {
+            "prompt": "c10s12.c10s12-u5-quiz-8.q0.prompt",
+            "options": [
+              {
+                "text": "c10s12.c10s12-u5-quiz-8.q0.o0",
+                "correct": true,
+                "feedback": "c10s12.c10s12-u5-quiz-8.q0.f0"
+              },
+              {
+                "text": "c10s12.c10s12-u5-quiz-8.q0.o1",
+                "correct": false,
+                "feedback": "c10s12.c10s12-u5-quiz-8.q0.f1",
+                "misconception": "house-wired-in-series"
+              },
+              {
+                "text": "c10s12.c10s12-u5-quiz-8.q0.o2",
+                "correct": false,
+                "feedback": "c10s12.c10s12-u5-quiz-8.q0.f2",
+                "misconception": "house-wired-in-series"
+              }
+            ],
+            "askWhy": true,
+            "why": "c10s12.c10s12-u5-quiz-8.q0.why",
+            "group": "c10s12.part.choose"
+          },
+          {
+            "prompt": "c10s12.c10s12-u5-quiz-8.q1.prompt",
+            "options": [
+              {
+                "text": "c10s12.c10s12-u5-quiz-8.q1.o0",
+                "correct": true,
+                "feedback": "c10s12.c10s12-u5-quiz-8.q1.f0"
+              },
+              {
+                "text": "c10s12.c10s12-u5-quiz-8.q1.o1",
+                "correct": false,
+                "feedback": "c10s12.c10s12-u5-quiz-8.q1.f1",
+                "misconception": "short-circuit-less-current"
+              },
+              {
+                "text": "c10s12.c10s12-u5-quiz-8.q1.o2",
+                "correct": false,
+                "feedback": "c10s12.c10s12-u5-quiz-8.q1.f2",
+                "misconception": "short-circuit-less-current"
+              }
+            ],
+            "askWhy": true,
+            "why": "c10s12.c10s12-u5-quiz-8.q1.why",
+            "group": "c10s12.part.choose"
+          },
+          {
+            "prompt": "c10s12.c10s12-u5-quiz-8.q2.prompt",
+            "options": [
+              {
+                "text": "c10s12.c10s12-u5-quiz-8.q2.o0",
+                "correct": true,
+                "feedback": "c10s12.c10s12-u5-quiz-8.q2.f0"
+              },
+              {
+                "text": "c10s12.c10s12-u5-quiz-8.q2.o1",
+                "correct": false,
+                "feedback": "c10s12.c10s12-u5-quiz-8.q2.f1",
+                "misconception": "earth-wire-is-return"
+              },
+              {
+                "text": "c10s12.c10s12-u5-quiz-8.q2.o2",
+                "correct": false,
+                "feedback": "c10s12.c10s12-u5-quiz-8.q2.f2",
+                "misconception": "fuse-stops-shocks"
+              }
+            ],
+            "askWhy": true,
+            "why": "c10s12.c10s12-u5-quiz-8.q2.why",
+            "group": "c10s12.part.choose"
+          },
+          {
+            "prompt": "c10s12.c10s12-u5-quiz-8.q3.prompt",
+            "options": [
+              {
+                "text": "c10s12.c10s12-u5-quiz-8.q3.o0",
+                "correct": true,
+                "feedback": "c10s12.c10s12-u5-quiz-8.q3.f0"
+              },
+              {
+                "text": "c10s12.c10s12-u5-quiz-8.q3.o1",
+                "correct": false,
+                "feedback": "c10s12.c10s12-u5-quiz-8.q3.f1",
+                "misconception": "fuse-stops-shocks"
+              },
+              {
+                "text": "c10s12.c10s12-u5-quiz-8.q3.o2",
+                "correct": false,
+                "feedback": "c10s12.c10s12-u5-quiz-8.q3.f2",
+                "misconception": "any-socket-any-appliance"
+              }
+            ],
+            "askWhy": true,
+            "why": "c10s12.c10s12-u5-quiz-8.q3.why",
+            "group": "c10s12.part.choose"
+          },
+          {
+            "prompt": "c10s12.c10s12-u5-quiz-8.q4.prompt",
+            "options": [
+              {
+                "text": "c10s12.c10s12-u5-quiz-8.q4.o0",
+                "correct": true,
+                "feedback": "c10s12.c10s12-u5-quiz-8.q4.f0"
+              },
+              {
+                "text": "c10s12.c10s12-u5-quiz-8.q4.o1",
+                "correct": false,
+                "feedback": "c10s12.c10s12-u5-quiz-8.q4.f1",
+                "misconception": "any-socket-any-appliance"
+              },
+              {
+                "text": "c10s12.c10s12-u5-quiz-8.q4.o2",
+                "correct": false,
+                "feedback": "c10s12.c10s12-u5-quiz-8.q4.f2",
+                "misconception": "any-socket-any-appliance"
+              }
+            ],
+            "askWhy": true,
+            "why": "c10s12.c10s12-u5-quiz-8.q4.why",
+            "group": "c10s12.part.choose"
+          },
+          {
+            "prompt": "c10s12.c10s12-u5-quiz-8.q5.prompt",
+            "options": [
+              {
+                "text": "c10s12.c10s12-u5-quiz-8.q5.o0",
+                "correct": true,
+                "feedback": "c10s12.c10s12-u5-quiz-8.q5.f0"
+              },
+              {
+                "text": "c10s12.c10s12-u5-quiz-8.q5.o1",
+                "correct": false,
+                "feedback": "c10s12.c10s12-u5-quiz-8.q5.f1",
+                "misconception": "any-socket-any-appliance"
+              },
+              {
+                "text": "c10s12.c10s12-u5-quiz-8.q5.o2",
+                "correct": false,
+                "feedback": "c10s12.c10s12-u5-quiz-8.q5.f2",
+                "misconception": "house-wired-in-series"
+              }
+            ],
+            "askWhy": true,
+            "why": "c10s12.c10s12-u5-quiz-8.q5.why",
+            "group": "c10s12.part.choose"
+          },
+          {
+            "prompt": "c10s12.c10s12-u5-quiz-8.q6.prompt",
+            "answer": "c10s12.c10s12-u5-quiz-8.q6.answer",
+            "why": "c10s12.c10s12-u5-quiz-8.q6.why",
+            "group": "c10s12.part.recall"
+          },
+          {
+            "prompt": "c10s12.c10s12-u5-quiz-8.q7.prompt",
+            "answer": "c10s12.c10s12-u5-quiz-8.q7.answer",
+            "why": "c10s12.c10s12-u5-quiz-8.q7.why",
+            "group": "c10s12.part.recall"
+          },
+          {
+            "prompt": "c10s12.c10s12-u5-quiz-8.q8.prompt",
+            "answer": "c10s12.c10s12-u5-quiz-8.q8.answer",
+            "why": "c10s12.c10s12-u5-quiz-8.q8.why",
+            "group": "c10s12.part.recall"
+          },
+          {
+            "prompt": "c10s12.c10s12-u5-quiz-8.q9.prompt",
+            "answer": "c10s12.c10s12-u5-quiz-8.q9.answer",
+            "why": "c10s12.c10s12-u5-quiz-8.q9.why",
+            "group": "c10s12.part.recall"
+          }
+        ],
+        "shuffleOptions": true,
+        "shuffleQuestions": true,
+        "pick": null
+      }
+    },
+    {
+      "id": "c10s12-riddles",
+      "type": "riddle",
+      "section": "s.u5",
+      "title": "c10s12.a.c10s12-riddles.title",
+      "minutes": 7,
+      "sourceRef": {
+        "page": 206,
+        "label": "What you have learnt"
+      },
+      "config": {
+        "riddles": [
+          {
+            "clues": [
+              "c10s12.riddle.r0.c0",
+              "c10s12.riddle.r0.c1",
+              "c10s12.riddle.r0.c2"
+            ],
+            "answer": "c10s12.riddle.r0.answer",
+            "why": "c10s12.riddle.r0.why"
+          },
+          {
+            "clues": [
+              "c10s12.riddle.r1.c0",
+              "c10s12.riddle.r1.c1",
+              "c10s12.riddle.r1.c2"
+            ],
+            "answer": "c10s12.riddle.r1.answer",
+            "why": "c10s12.riddle.r1.why"
+          },
+          {
+            "clues": [
+              "c10s12.riddle.r2.c0",
+              "c10s12.riddle.r2.c1",
+              "c10s12.riddle.r2.c2"
+            ],
+            "answer": "c10s12.riddle.r2.answer",
+            "why": "c10s12.riddle.r2.why"
+          },
+          {
+            "clues": [
+              "c10s12.riddle.r3.c0",
+              "c10s12.riddle.r3.c1",
+              "c10s12.riddle.r3.c2"
+            ],
+            "answer": "c10s12.riddle.r3.answer",
+            "why": "c10s12.riddle.r3.why"
+          },
+          {
+            "clues": [
+              "c10s12.riddle.r4.c0",
+              "c10s12.riddle.r4.c1",
+              "c10s12.riddle.r4.c2"
+            ],
+            "answer": "c10s12.riddle.r4.answer",
+            "why": "c10s12.riddle.r4.why"
+          },
+          {
+            "clues": [
+              "c10s12.riddle.r5.c0",
+              "c10s12.riddle.r5.c1",
+              "c10s12.riddle.r5.c2"
+            ],
+            "answer": "c10s12.riddle.r5.answer",
+            "why": "c10s12.riddle.r5.why"
+          },
+          {
+            "clues": [
+              "c10s12.riddle.r6.c0",
+              "c10s12.riddle.r6.c1",
+              "c10s12.riddle.r6.c2"
+            ],
+            "answer": "c10s12.riddle.r6.answer",
+            "why": "c10s12.riddle.r6.why"
+          },
+          {
+            "clues": [
+              "c10s12.riddle.r7.c0",
+              "c10s12.riddle.r7.c1",
+              "c10s12.riddle.r7.c2"
+            ],
+            "answer": "c10s12.riddle.r7.answer",
+            "why": "c10s12.riddle.r7.why"
+          }
+        ],
+        "pick": 4
+      }
+    },
+    {
+      "id": "c10s12-make",
+      "type": "makeYourOwn",
+      "section": "s.u5",
+      "title": "c10s12.a.c10s12-make.title",
+      "blurb": "c10s12.a.c10s12-make.blurb",
+      "minutes": 10,
+      "sourceRef": {
+        "page": 206,
+        "label": "What you have learnt"
+      },
+      "config": {
+        "tasks": [
+          {
+            "kind": "riddle",
+            "prompt": "c10s12.make.t0.prompt",
+            "example": "c10s12.make.t0.example",
+            "checklist": [
+              "c10s12.make.t0.c0",
+              "c10s12.make.t0.c1",
+              "c10s12.make.t0.c2"
+            ]
+          },
+          {
+            "kind": "question",
+            "prompt": "c10s12.make.t1.prompt",
+            "example": "c10s12.make.t1.example",
+            "checklist": [
+              "c10s12.make.t1.c0",
+              "c10s12.make.t1.c1",
+              "c10s12.make.t1.c2"
+            ]
+          },
+          {
+            "kind": "explain",
+            "prompt": "c10s12.make.t2.prompt",
+            "checklist": [
+              "c10s12.make.t2.c0",
+              "c10s12.make.t2.c1",
+              "c10s12.make.t2.c2"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "paths": [
+    {
+      "id": "guided",
+      "title": "c10s12.path.guided.title",
+      "blurb": "c10s12.path.guided.blurb",
+      "artifacts": [
+        "c10s12-u1-read-1",
+        "c10s12-u1-do-2",
+        "c10s12-u1-read-3",
+        "c10s12-u1-do-4",
+        "c10s12-u1-do-5",
+        "c10s12-u1-field-6",
+        "c10s12-u1-draw-7",
+        "c10s12-u1-sort-8",
+        "c10s12-u1-quiz-9",
+        "c10s12-u2-read-1",
+        "c10s12-u2-do-2",
+        "c10s12-u2-do-3",
+        "c10s12-u2-field-4",
+        "c10s12-u2-read-5",
+        "c10s12-u2-sort-6",
+        "c10s12-u2-calc-7",
+        "c10s12-u2-quiz-8",
+        "c10s12-u3-read-1",
+        "c10s12-u3-field-2",
+        "c10s12-u3-do-3",
+        "c10s12-u3-read-4",
+        "c10s12-u3-field-5",
+        "c10s12-u3-sort-6",
+        "c10s12-u3-calc-7",
+        "c10s12-u3-quiz-8",
+        "c10s12-u4-read-1",
+        "c10s12-u4-do-2",
+        "c10s12-u4-field-3",
+        "c10s12-u4-read-4",
+        "c10s12-u4-sort-5",
+        "c10s12-u4-read-6",
+        "c10s12-u4-quiz-7",
+        "c10s12-u5-read-1",
+        "c10s12-u5-read-2",
+        "c10s12-u5-circuit-3",
+        "c10s12-u5-sort-4",
+        "c10s12-u5-sort-5",
+        "c10s12-u5-calc-6",
+        "c10s12-u5-challenge-7",
+        "c10s12-u5-quiz-8",
+        "c10s12-riddles",
+        "c10s12-make"
+      ]
+    },
+    {
+      "id": "revise",
+      "title": "c10s12.path.revise.title",
+      "blurb": "c10s12.path.revise.blurb",
+      "artifacts": [
+        "c10s12-u1-sort-8",
+        "c10s12-u1-quiz-9",
+        "c10s12-u2-sort-6",
+        "c10s12-u2-calc-7",
+        "c10s12-u2-quiz-8",
+        "c10s12-u3-sort-6",
+        "c10s12-u3-calc-7",
+        "c10s12-u3-quiz-8",
+        "c10s12-u4-sort-5",
+        "c10s12-u4-quiz-7",
+        "c10s12-u5-sort-4",
+        "c10s12-u5-sort-5",
+        "c10s12-u5-calc-6",
+        "c10s12-u5-quiz-8",
+        "c10s12-riddles"
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "id": "magnetic-field",
+      "definition": "gloss.magnetic-field",
+      "hard": true,
+      "seeAlso": [
+        "field-line",
+        "compass"
+      ]
+    },
+    {
+      "id": "field-line",
+      "definition": "gloss.field-line",
+      "hard": true,
+      "seeAlso": [
+        "magnetic-field"
+      ]
+    },
+    {
+      "id": "compass",
+      "definition": "gloss.compass",
+      "hard": false,
+      "seeAlso": [
+        "magnetic-field"
+      ]
+    },
+    {
+      "id": "iron-filings",
+      "definition": "gloss.iron-filings",
+      "hard": false,
+      "seeAlso": [
+        "field-line"
+      ]
+    },
+    {
+      "id": "concentric-circles",
+      "definition": "gloss.concentric-circles",
+      "hard": true,
+      "seeAlso": [
+        "right-hand-thumb-rule"
+      ]
+    },
+    {
+      "id": "right-hand-thumb-rule",
+      "definition": "gloss.right-hand-thumb-rule",
+      "hard": true,
+      "seeAlso": [
+        "flemings-left-hand-rule"
+      ]
+    },
+    {
+      "id": "solenoid",
+      "definition": "gloss.solenoid",
+      "hard": true,
+      "seeAlso": [
+        "electromagnet"
+      ]
+    },
+    {
+      "id": "uniform-field",
+      "definition": "gloss.uniform-field",
+      "hard": true,
+      "seeAlso": [
+        "solenoid"
+      ]
+    },
+    {
+      "id": "electromagnet",
+      "definition": "gloss.electromagnet",
+      "hard": true,
+      "seeAlso": [
+        "solenoid"
+      ]
+    },
+    {
+      "id": "flemings-left-hand-rule",
+      "definition": "gloss.flemings-left-hand-rule",
+      "hard": true,
+      "seeAlso": [
+        "right-hand-thumb-rule"
+      ]
+    },
+    {
+      "id": "horseshoe-magnet",
+      "definition": "gloss.horseshoe-magnet",
+      "hard": false
+    },
+    {
+      "id": "live-wire",
+      "definition": "gloss.live-wire",
+      "hard": true,
+      "seeAlso": [
+        "neutral-wire",
+        "earth-wire"
+      ]
+    },
+    {
+      "id": "neutral-wire",
+      "definition": "gloss.neutral-wire",
+      "hard": true,
+      "seeAlso": [
+        "live-wire"
+      ]
+    },
+    {
+      "id": "earth-wire",
+      "definition": "gloss.earth-wire",
+      "hard": true,
+      "seeAlso": [
+        "live-wire"
+      ]
+    },
+    {
+      "id": "short-circuit",
+      "definition": "gloss.short-circuit",
+      "hard": true,
+      "seeAlso": [
+        "overloading"
+      ]
+    },
+    {
+      "id": "overloading",
+      "definition": "gloss.overloading",
+      "hard": true,
+      "seeAlso": [
+        "short-circuit",
+        "current-rating"
+      ]
+    },
+    {
+      "id": "current-rating",
+      "definition": "gloss.current-rating",
+      "hard": true,
+      "seeAlso": [
+        "overloading"
+      ]
+    }
+  ]
+}

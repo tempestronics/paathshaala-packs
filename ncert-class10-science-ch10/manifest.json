@@ -1,0 +1,44 @@
+{
+  "format": "paath/1",
+  "id": "ncert.class10.science.ch10",
+  "version": "1.0.0",
+  "title": "The Human Eye and the Colourful World",
+  "blurb": "Why does a book held at your nose go blurred, why do stars twinkle when planets do not, and why is the sky blue and not black?",
+  "subject": "Science",
+  "level": "Class 10",
+  "source": "NCERT, Science: Textbook for Class X, 2024-25 reprint",
+  "textbook": {
+    "title": "Class 10 Science",
+    "chapter": 10,
+    "firstPage": 161,
+    "lastPage": 170,
+    "publisher": "NCERT",
+    "edition": "2024-25 reprint"
+  },
+  "author": {
+    "name": "Paathshaala",
+    "url": "https://paathshaala.org"
+  },
+  "licence": "CC-BY-4.0",
+  "languages": [
+    "en",
+    "kn",
+    "hi"
+  ],
+  "defaultLanguage": "en",
+  "estimatedMinutes": 338,
+  "requires": {
+    "minPlayer": 2,
+    "artifactTypes": [
+      "calculate",
+      "drawAlong",
+      "experiment",
+      "explainer",
+      "makeYourOwn",
+      "opticsBench",
+      "quiz",
+      "riddle",
+      "sortBins"
+    ]
+  }
+}

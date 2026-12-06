@@ -1,0 +1,5198 @@
+{
+  "sections": [
+    {
+      "id": "s.u1",
+      "title": "c10s11.s.u1.title",
+      "blurb": "c10s11.s.u1.blurb",
+      "recap": [
+        {
+          "ask": "c10s11.recap.s.u1.q1.ask",
+          "answer": "c10s11.recap.s.u1.q1.answer",
+          "listenFor": "c10s11.recap.s.u1.q1.listenFor",
+          "sourceRef": {
+            "page": 172,
+            "section": "11.1",
+            "label": "Questions, page 172"
+          }
+        },
+        {
+          "ask": "c10s11.recap.s.u1.q2.ask",
+          "answer": "c10s11.recap.s.u1.q2.answer",
+          "listenFor": "c10s11.recap.s.u1.q2.listenFor",
+          "sourceRef": {
+            "page": 172,
+            "section": "11.1",
+            "label": "Questions, page 172"
+          }
+        },
+        {
+          "ask": "c10s11.recap.s.u1.q3.ask",
+          "answer": "c10s11.recap.s.u1.q3.answer",
+          "sourceRef": {
+            "page": 172,
+            "section": "11.1",
+            "label": "Questions, page 172"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s.u2",
+      "title": "c10s11.s.u2.title",
+      "blurb": "c10s11.s.u2.blurb",
+      "recap": [
+        {
+          "ask": "c10s11.recap.s.u2.q1.ask",
+          "answer": "c10s11.recap.s.u2.q1.answer",
+          "listenFor": "c10s11.recap.s.u2.q1.listenFor",
+          "sourceRef": {
+            "page": 173,
+            "section": "11.2"
+          }
+        },
+        {
+          "ask": "c10s11.recap.s.u2.q2.ask",
+          "answer": "c10s11.recap.s.u2.q2.answer",
+          "listenFor": "c10s11.recap.s.u2.q2.listenFor",
+          "sourceRef": {
+            "page": 174,
+            "section": "11.2",
+            "label": "Questions, page 174"
+          }
+        },
+        {
+          "ask": "c10s11.recap.s.u2.q3.ask",
+          "answer": "c10s11.recap.s.u2.q3.answer",
+          "sourceRef": {
+            "page": 193,
+            "label": "Exercise 5"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s.u3",
+      "title": "c10s11.s.u3.title",
+      "blurb": "c10s11.s.u3.blurb",
+      "recap": [
+        {
+          "ask": "c10s11.recap.s.u3.q1.ask",
+          "answer": "c10s11.recap.s.u3.q1.answer",
+          "listenFor": "c10s11.recap.s.u3.q1.listenFor",
+          "sourceRef": {
+            "page": 174,
+            "section": "11.3",
+            "label": "Table 11.1"
+          }
+        },
+        {
+          "ask": "c10s11.recap.s.u3.q2.ask",
+          "answer": "c10s11.recap.s.u3.q2.answer",
+          "listenFor": "c10s11.recap.s.u3.q2.listenFor",
+          "sourceRef": {
+            "page": 174,
+            "section": "11.3",
+            "label": "Table 11.1"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s.u4",
+      "title": "c10s11.s.u4.title",
+      "blurb": "c10s11.s.u4.blurb",
+      "recap": [
+        {
+          "ask": "c10s11.recap.s.u4.q1.ask",
+          "answer": "c10s11.recap.s.u4.q1.answer",
+          "listenFor": "c10s11.recap.s.u4.q1.listenFor",
+          "sourceRef": {
+            "page": 176,
+            "section": "11.4"
+          }
+        },
+        {
+          "ask": "c10s11.recap.s.u4.q2.ask",
+          "answer": "c10s11.recap.s.u4.q2.answer",
+          "listenFor": "c10s11.recap.s.u4.q2.listenFor",
+          "sourceRef": {
+            "page": 181,
+            "section": "11.5",
+            "label": "Questions, page 181"
+          }
+        },
+        {
+          "ask": "c10s11.recap.s.u4.q3.ask",
+          "answer": "c10s11.recap.s.u4.q3.answer",
+          "sourceRef": {
+            "page": 193,
+            "label": "Exercise 7"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s.u5",
+      "title": "c10s11.s.u5.title",
+      "blurb": "c10s11.s.u5.blurb",
+      "recap": [
+        {
+          "ask": "c10s11.recap.s.u5.q1.ask",
+          "answer": "c10s11.recap.s.u5.q1.answer",
+          "listenFor": "c10s11.recap.s.u5.q1.listenFor",
+          "sourceRef": {
+            "page": 181,
+            "section": "11.5",
+            "label": "Questions, page 181"
+          }
+        },
+        {
+          "ask": "c10s11.recap.s.u5.q2.ask",
+          "answer": "c10s11.recap.s.u5.q2.answer",
+          "listenFor": "c10s11.recap.s.u5.q2.listenFor",
+          "sourceRef": {
+            "page": 194,
+            "label": "Exercise 18"
+          }
+        },
+        {
+          "ask": "c10s11.recap.s.u5.q3.ask",
+          "answer": "c10s11.recap.s.u5.q3.answer",
+          "sourceRef": {
+            "page": 193,
+            "label": "Exercise 6"
+          }
+        }
+      ],
+      "memoryAid": {
+        "technique": "acronym",
+        "word": "LAST",
+        "meaning": "c10s11.aid.s.u5.meaning",
+        "letters": [
+          {
+            "letter": "L",
+            "property": "c10s11.aid.s.u5.L.property"
+          },
+          {
+            "letter": "A",
+            "property": "c10s11.aid.s.u5.A.property"
+          },
+          {
+            "letter": "S",
+            "property": "c10s11.aid.s.u5.S.property"
+          },
+          {
+            "letter": "T",
+            "property": "c10s11.aid.s.u5.T.property"
+          }
+        ]
+      }
+    },
+    {
+      "id": "s.u6",
+      "title": "c10s11.s.u6.title",
+      "blurb": "c10s11.s.u6.blurb",
+      "recap": [
+        {
+          "ask": "c10s11.recap.s.u6.q1.ask",
+          "answer": "c10s11.recap.s.u6.q1.answer",
+          "listenFor": "c10s11.recap.s.u6.q1.listenFor",
+          "sourceRef": {
+            "page": 185,
+            "section": "11.6.1",
+            "label": "Questions, page 185"
+          }
+        },
+        {
+          "ask": "c10s11.recap.s.u6.q2.ask",
+          "answer": "c10s11.recap.s.u6.q2.answer",
+          "sourceRef": {
+            "page": 184,
+            "section": "11.6.1"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s.u7",
+      "title": "c10s11.s.u7.title",
+      "blurb": "c10s11.s.u7.blurb",
+      "recap": [
+        {
+          "ask": "c10s11.recap.s.u7.q1.ask",
+          "answer": "c10s11.recap.s.u7.q1.answer",
+          "listenFor": "c10s11.recap.s.u7.q1.listenFor",
+          "sourceRef": {
+            "page": 188,
+            "section": "11.6.2",
+            "label": "Questions, page 188"
+          }
+        },
+        {
+          "ask": "c10s11.recap.s.u7.q2.ask",
+          "answer": "c10s11.recap.s.u7.q2.answer",
+          "listenFor": "c10s11.recap.s.u7.q2.listenFor",
+          "sourceRef": {
+            "page": 193,
+            "label": "Exercise 11"
+          }
+        },
+        {
+          "ask": "c10s11.recap.s.u7.q3.ask",
+          "answer": "c10s11.recap.s.u7.q3.answer",
+          "sourceRef": {
+            "page": 194,
+            "label": "Exercise 18"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s.u8",
+      "title": "c10s11.s.u8.title",
+      "blurb": "c10s11.s.u8.blurb",
+      "recap": [
+        {
+          "ask": "c10s11.recap.s.u8.q1.ask",
+          "answer": "c10s11.recap.s.u8.q1.answer",
+          "listenFor": "c10s11.recap.s.u8.q1.listenFor",
+          "sourceRef": {
+            "page": 190,
+            "section": "11.7",
+            "label": "Questions, page 190"
+          }
+        },
+        {
+          "ask": "c10s11.recap.s.u8.q2.ask",
+          "answer": "c10s11.recap.s.u8.q2.answer",
+          "listenFor": "c10s11.recap.s.u8.q2.listenFor",
+          "sourceRef": {
+            "page": 193,
+            "label": "Exercise 4"
+          }
+        },
+        {
+          "ask": "c10s11.recap.s.u8.q3.ask",
+          "answer": "c10s11.recap.s.u8.q3.answer",
+          "sourceRef": {
+            "page": 194,
+            "label": "Exercise 18"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s.u9",
+      "title": "c10s11.s.u9.title",
+      "blurb": "c10s11.s.u9.blurb",
+      "recap": [
+        {
+          "ask": "c10s11.recap.s.u9.q1.ask",
+          "answer": "c10s11.recap.s.u9.q1.answer",
+          "listenFor": "c10s11.recap.s.u9.q1.listenFor",
+          "sourceRef": {
+            "page": 192,
+            "section": "11.8",
+            "label": "Questions, page 192"
+          }
+        },
+        {
+          "ask": "c10s11.recap.s.u9.q2.ask",
+          "answer": "c10s11.recap.s.u9.q2.answer",
+          "listenFor": "c10s11.recap.s.u9.q2.listenFor",
+          "sourceRef": {
+            "page": 194,
+            "label": "Exercise 16"
+          }
+        },
+        {
+          "ask": "c10s11.recap.s.u9.q3.ask",
+          "answer": "c10s11.recap.s.u9.q3.answer",
+          "sourceRef": {
+            "page": 191,
+            "section": "11.8"
+          }
+        }
+      ]
+    }
+  ],
+  "misconceptions": [
+    {
+      "id": "current-used-up",
+      "statement": "c10s11.mis.current-used-up.statement",
+      "correction": "c10s11.mis.current-used-up.correction"
+    },
+    {
+      "id": "electrons-are-consumed",
+      "statement": "c10s11.mis.electrons-are-consumed.statement",
+      "correction": "c10s11.mis.electrons-are-consumed.correction"
+    },
+    {
+      "id": "current-goes-with-electrons",
+      "statement": "c10s11.mis.current-goes-with-electrons.statement",
+      "correction": "c10s11.mis.current-goes-with-electrons.correction"
+    },
+    {
+      "id": "cell-is-a-box-of-charge",
+      "statement": "c10s11.mis.cell-is-a-box-of-charge.statement",
+      "correction": "c10s11.mis.cell-is-a-box-of-charge.correction"
+    },
+    {
+      "id": "meters-connect-the-same-way",
+      "statement": "c10s11.mis.meters-connect-the-same-way.statement",
+      "correction": "c10s11.mis.meters-connect-the-same-way.correction"
+    },
+    {
+      "id": "resistance-changes-with-voltage",
+      "statement": "c10s11.mis.resistance-changes-with-voltage.statement",
+      "correction": "c10s11.mis.resistance-changes-with-voltage.correction"
+    },
+    {
+      "id": "steeper-line-smaller-resistance",
+      "statement": "c10s11.mis.steeper-line-smaller-resistance.statement",
+      "correction": "c10s11.mis.steeper-line-smaller-resistance.correction"
+    },
+    {
+      "id": "thick-wire-more-resistance",
+      "statement": "c10s11.mis.thick-wire-more-resistance.statement",
+      "correction": "c10s11.mis.thick-wire-more-resistance.correction"
+    },
+    {
+      "id": "resistivity-depends-on-shape",
+      "statement": "c10s11.mis.resistivity-depends-on-shape.statement",
+      "correction": "c10s11.mis.resistivity-depends-on-shape.correction"
+    },
+    {
+      "id": "more-resistors-more-resistance",
+      "statement": "c10s11.mis.more-resistors-more-resistance.statement",
+      "correction": "c10s11.mis.more-resistors-more-resistance.correction"
+    },
+    {
+      "id": "first-bulb-gets-more",
+      "statement": "c10s11.mis.first-bulb-gets-more.statement",
+      "correction": "c10s11.mis.first-bulb-gets-more.correction"
+    },
+    {
+      "id": "series-each-gets-full-voltage",
+      "statement": "c10s11.mis.series-each-gets-full-voltage.statement",
+      "correction": "c10s11.mis.series-each-gets-full-voltage.correction"
+    },
+    {
+      "id": "parallel-bulbs-dimmer",
+      "statement": "c10s11.mis.parallel-bulbs-dimmer.statement",
+      "correction": "c10s11.mis.parallel-bulbs-dimmer.correction"
+    },
+    {
+      "id": "fuse-goes-anywhere",
+      "statement": "c10s11.mis.fuse-goes-anywhere.statement",
+      "correction": "c10s11.mis.fuse-goes-anywhere.correction"
+    },
+    {
+      "id": "bigger-fuse-safer",
+      "statement": "c10s11.mis.bigger-fuse-safer.statement",
+      "correction": "c10s11.mis.bigger-fuse-safer.correction"
+    },
+    {
+      "id": "heat-doubles-with-current",
+      "statement": "c10s11.mis.heat-doubles-with-current.statement",
+      "correction": "c10s11.mis.heat-doubles-with-current.correction"
+    },
+    {
+      "id": "cord-heats-like-element",
+      "statement": "c10s11.mis.cord-heats-like-element.statement",
+      "correction": "c10s11.mis.cord-heats-like-element.correction"
+    },
+    {
+      "id": "higher-watt-higher-resistance",
+      "statement": "c10s11.mis.higher-watt-higher-resistance.statement",
+      "correction": "c10s11.mis.higher-watt-higher-resistance.correction"
+    },
+    {
+      "id": "rated-power-is-fixed",
+      "statement": "c10s11.mis.rated-power-is-fixed.statement",
+      "correction": "c10s11.mis.rated-power-is-fixed.correction"
+    },
+    {
+      "id": "kwh-is-power",
+      "statement": "c10s11.mis.kwh-is-power.statement",
+      "correction": "c10s11.mis.kwh-is-power.correction"
+    },
+    {
+      "id": "pd-is-current",
+      "statement": "c10s11.mis.pd-is-current.statement",
+      "correction": "c10s11.mis.pd-is-current.correction"
+    },
+    {
+      "id": "cell-symbol-long-line-negative",
+      "statement": "c10s11.mis.cell-symbol-long-line-negative.statement",
+      "correction": "c10s11.mis.cell-symbol-long-line-negative.correction"
+    },
+    {
+      "id": "crossing-wires-are-joined",
+      "statement": "c10s11.mis.crossing-wires-are-joined.statement",
+      "correction": "c10s11.mis.crossing-wires-are-joined.correction"
+    },
+    {
+      "id": "diagram-is-a-picture",
+      "statement": "c10s11.mis.diagram-is-a-picture.statement",
+      "correction": "c10s11.mis.diagram-is-a-picture.correction"
+    },
+    {
+      "id": "more-resistance-more-current",
+      "statement": "c10s11.mis.more-resistance-more-current.statement",
+      "correction": "c10s11.mis.more-resistance-more-current.correction"
+    },
+    {
+      "id": "resistance-is-the-material",
+      "statement": "c10s11.mis.resistance-is-the-material.statement",
+      "correction": "c10s11.mis.resistance-is-the-material.correction"
+    },
+    {
+      "id": "alloy-conducts-better",
+      "statement": "c10s11.mis.alloy-conducts-better.statement",
+      "correction": "c10s11.mis.alloy-conducts-better.correction"
+    },
+    {
+      "id": "series-bulb-independent",
+      "statement": "c10s11.mis.series-bulb-independent.statement",
+      "correction": "c10s11.mis.series-bulb-independent.correction"
+    }
+  ],
+  "artifacts": [
+    {
+      "id": "c10s11-u1-read-1",
+      "type": "explainer",
+      "section": "s.u1",
+      "title": "c10s11.a.c10s11-u1-read-1.title",
+      "minutes": 3,
+      "sourceRef": {
+        "page": 171,
+        "section": "11.1"
+      },
+      "config": {
+        "text": "c10s11.c10s11-u1-read-1.text"
+      },
+      "breaks": [
+        "current-goes-with-electrons"
+      ],
+      "followUps": [
+        {
+          "question": "c10s11.ask.c10s11-u1-read-1.instant.q",
+          "answer": "c10s11.ask.c10s11-u1-read-1.instant.a"
+        }
+      ]
+    },
+    {
+      "id": "c10s11-u1-do-2",
+      "type": "experiment",
+      "section": "s.u1",
+      "title": "c10s11.a.c10s11-u1-do-2.title",
+      "blurb": "c10s11.a.c10s11-u1-do-2.blurb",
+      "minutes": 12,
+      "sourceRef": {
+        "page": 172,
+        "section": "11.1",
+        "label": "Fig. 11.1"
+      },
+      "breaks": [
+        "current-used-up"
+      ],
+      "wrap": {
+        "predict": {
+          "prompt": "c10s11.c10s11-u1-do-2.predict.prompt",
+          "options": [
+            "c10s11.c10s11-u1-do-2.predict.o0",
+            "c10s11.c10s11-u1-do-2.predict.o1",
+            "c10s11.c10s11-u1-do-2.predict.o2"
+          ],
+          "correct": 2
+        },
+        "observe": "c10s11.c10s11-u1-do-2.observe",
+        "explain": "c10s11.c10s11-u1-do-2.explain"
+      },
+      "config": {
+        "equipment": [
+          "one or two 1.5 V torch cells (a cell holder helps)",
+          "a torch bulb in a holder",
+          "a plug key or any switch (a drawing pin and a paper clip on cardboard will do)",
+          "four pieces of connecting wire with bare ends",
+          "an ammeter (0 to 1 A), if the centre has one"
+        ],
+        "steps": "c10s11.c10s11-u1-do-2.steps",
+        "watchFor": "c10s11.c10s11-u1-do-2.watch",
+        "supervision": true,
+        "printable": true
+      },
+      "followUps": [
+        {
+          "question": "c10s11.ask.c10s11-u1-do-2.reverse.q",
+          "answer": "c10s11.ask.c10s11-u1-do-2.reverse.a"
+        }
+      ]
+    },
+    {
+      "id": "c10s11-u1-sort-3",
+      "type": "sortBins",
+      "section": "s.u1",
+      "title": "c10s11.a.c10s11-u1-sort-3.title",
+      "blurb": "c10s11.a.c10s11-u1-sort-3.blurb",
+      "minutes": 8,
+      "sourceRef": {
+        "page": 171,
+        "section": "11.1"
+      },
+      "config": {
+        "bins": [
+          "c10s11.c10s11-u1-sort-3.bin.glow",
+          "c10s11.c10s11-u1-sort-3.bin.dark"
+        ],
+        "items": [
+          {
+            "label": "c10s11.c10s11-u1-sort-3.item.loop",
+            "bin": "c10s11.c10s11-u1-sort-3.bin.glow",
+            "why": "c10s11.c10s11-u1-sort-3.item.loop.why"
+          },
+          {
+            "label": "c10s11.c10s11-u1-sort-3.item.open",
+            "bin": "c10s11.c10s11-u1-sort-3.bin.dark",
+            "why": "c10s11.c10s11-u1-sort-3.item.open.why"
+          },
+          {
+            "label": "c10s11.c10s11-u1-sort-3.item.onewire",
+            "bin": "c10s11.c10s11-u1-sort-3.bin.dark",
+            "why": "c10s11.c10s11-u1-sort-3.item.onewire.why"
+          },
+          {
+            "label": "c10s11.c10s11-u1-sort-3.item.reversed",
+            "bin": "c10s11.c10s11-u1-sort-3.bin.glow",
+            "why": "c10s11.c10s11-u1-sort-3.item.reversed.why",
+            "tricky": true
+          },
+          {
+            "label": "c10s11.c10s11-u1-sort-3.item.bothplus",
+            "bin": "c10s11.c10s11-u1-sort-3.bin.dark",
+            "why": "c10s11.c10s11-u1-sort-3.item.bothplus.why",
+            "tricky": true
+          },
+          {
+            "label": "c10s11.c10s11-u1-sort-3.item.thread",
+            "bin": "c10s11.c10s11-u1-sort-3.bin.dark",
+            "why": "c10s11.c10s11-u1-sort-3.item.thread.why"
+          },
+          {
+            "label": "c10s11.c10s11-u1-sort-3.item.pin",
+            "bin": "c10s11.c10s11-u1-sort-3.bin.glow",
+            "why": "c10s11.c10s11-u1-sort-3.item.pin.why"
+          },
+          {
+            "label": "c10s11.c10s11-u1-sort-3.item.loose",
+            "bin": "c10s11.c10s11-u1-sort-3.bin.dark",
+            "why": "c10s11.c10s11-u1-sort-3.item.loose.why"
+          },
+          {
+            "label": "c10s11.c10s11-u1-sort-3.item.foil",
+            "bin": "c10s11.c10s11-u1-sort-3.bin.glow",
+            "why": "c10s11.c10s11-u1-sort-3.item.foil.why"
+          },
+          {
+            "label": "c10s11.c10s11-u1-sort-3.item.broken",
+            "bin": "c10s11.c10s11-u1-sort-3.bin.dark",
+            "why": "c10s11.c10s11-u1-sort-3.item.broken.why",
+            "tricky": true
+          },
+          {
+            "label": "c10s11.c10s11-u1-sort-3.item.long",
+            "bin": "c10s11.c10s11-u1-sort-3.bin.glow",
+            "why": "c10s11.c10s11-u1-sort-3.item.long.why",
+            "tricky": true
+          },
+          {
+            "label": "c10s11.c10s11-u1-sort-3.item.rubber",
+            "bin": "c10s11.c10s11-u1-sort-3.bin.dark",
+            "why": "c10s11.c10s11-u1-sort-3.item.rubber.why"
+          }
+        ]
+      },
+      "followUps": [
+        {
+          "question": "c10s11.ask.c10s11-u1-sort-3.water.q",
+          "answer": "c10s11.ask.c10s11-u1-sort-3.water.a"
+        }
+      ]
+    },
+    {
+      "id": "c10s11-u1-read-4",
+      "type": "explainer",
+      "section": "s.u1",
+      "title": "c10s11.a.c10s11-u1-read-4.title",
+      "minutes": 4,
+      "sourceRef": {
+        "page": 172,
+        "section": "11.1"
+      },
+      "config": {
+        "text": "c10s11.c10s11-u1-read-4.text"
+      },
+      "followUps": [
+        {
+          "question": "c10s11.ask.c10s11-u1-read-4.count.q",
+          "answer": "c10s11.ask.c10s11-u1-read-4.count.a"
+        }
+      ]
+    },
+    {
+      "id": "c10s11-u1-calc-5",
+      "type": "calculate",
+      "section": "s.u1",
+      "title": "c10s11.a.c10s11-u1-calc-5.title",
+      "minutes": 12,
+      "sourceRef": {
+        "page": 172,
+        "section": "11.1",
+        "label": "Example 11.1"
+      },
+      "config": {
+        "items": [
+          {
+            "prompt": "c10s11.c10s11-u1-calc-5.c0.prompt",
+            "given": [
+              "c10s11.c10s11-u1-calc-5.c0.g0",
+              "c10s11.c10s11-u1-calc-5.c0.g1"
+            ],
+            "steps": [
+              "c10s11.c10s11-u1-calc-5.c0.s0",
+              "c10s11.c10s11-u1-calc-5.c0.s1",
+              "c10s11.c10s11-u1-calc-5.c0.s2"
+            ],
+            "answer": 120,
+            "unit": "C",
+            "tolerance": 0.01,
+            "trap": "c10s11.c10s11-u1-calc-5.c0.trap",
+            "sourceRef": "Example 11.1"
+          },
+          {
+            "prompt": "c10s11.c10s11-u1-calc-5.c1.prompt",
+            "given": [
+              "c10s11.c10s11-u1-calc-5.c1.g0",
+              "c10s11.c10s11-u1-calc-5.c1.g1"
+            ],
+            "steps": [
+              "c10s11.c10s11-u1-calc-5.c1.s0",
+              "c10s11.c10s11-u1-calc-5.c1.s1"
+            ],
+            "answer": 1,
+            "unit": "A",
+            "tolerance": 0.01,
+            "trap": "c10s11.c10s11-u1-calc-5.c1.trap"
+          },
+          {
+            "prompt": "c10s11.c10s11-u1-calc-5.c2.prompt",
+            "given": [
+              "c10s11.c10s11-u1-calc-5.c2.g0",
+              "c10s11.c10s11-u1-calc-5.c2.g1"
+            ],
+            "steps": [
+              "c10s11.c10s11-u1-calc-5.c2.s0",
+              "c10s11.c10s11-u1-calc-5.c2.s1",
+              "c10s11.c10s11-u1-calc-5.c2.s2"
+            ],
+            "answer": 30,
+            "unit": "C",
+            "tolerance": 0.01,
+            "trap": "c10s11.c10s11-u1-calc-5.c2.trap"
+          },
+          {
+            "prompt": "c10s11.c10s11-u1-calc-5.c3.prompt",
+            "given": [
+              "c10s11.c10s11-u1-calc-5.c3.g0",
+              "c10s11.c10s11-u1-calc-5.c3.g1",
+              "c10s11.c10s11-u1-calc-5.c3.g2"
+            ],
+            "steps": [
+              "c10s11.c10s11-u1-calc-5.c3.s0",
+              "c10s11.c10s11-u1-calc-5.c3.s1",
+              "c10s11.c10s11-u1-calc-5.c3.s2"
+            ],
+            "answer": 12.5,
+            "unit": "× 10¹⁸",
+            "tolerance": 0.05,
+            "trap": "c10s11.c10s11-u1-calc-5.c3.trap",
+            "sourceRef": "Questions, page 172"
+          },
+          {
+            "prompt": "c10s11.c10s11-u1-calc-5.c4.prompt",
+            "given": [
+              "c10s11.c10s11-u1-calc-5.c4.g0",
+              "c10s11.c10s11-u1-calc-5.c4.g1"
+            ],
+            "steps": [
+              "c10s11.c10s11-u1-calc-5.c4.s0",
+              "c10s11.c10s11-u1-calc-5.c4.s1"
+            ],
+            "answer": 3,
+            "unit": "× 10¹⁹",
+            "tolerance": 0.01,
+            "trap": "c10s11.c10s11-u1-calc-5.c4.trap"
+          },
+          {
+            "prompt": "c10s11.c10s11-u1-calc-5.c5.prompt",
+            "given": [
+              "c10s11.c10s11-u1-calc-5.c5.g0",
+              "c10s11.c10s11-u1-calc-5.c5.g1"
+            ],
+            "steps": [
+              "c10s11.c10s11-u1-calc-5.c5.s0",
+              "c10s11.c10s11-u1-calc-5.c5.s1"
+            ],
+            "answer": 2,
+            "unit": "h",
+            "tolerance": 0.01,
+            "trap": "c10s11.c10s11-u1-calc-5.c5.trap"
+          }
+        ]
+      },
+      "followUps": [
+        {
+          "question": "c10s11.ask.c10s11-u1-calc-5.flat.q",
+          "answer": "c10s11.ask.c10s11-u1-calc-5.flat.a"
+        }
+      ]
+    },
+    {
+      "id": "c10s11-u1-quiz-6",
+      "type": "quiz",
+      "section": "s.u1",
+      "title": "c10s11.a.c10s11-u1-quiz-6.title",
+      "minutes": 7,
+      "sourceRef": {
+        "page": 172,
+        "section": "11.1",
+        "label": "Questions, page 172"
+      },
+      "config": {
+        "questions": [
+          {
+            "prompt": "c10s11.c10s11-u1-quiz-6.q0.prompt",
+            "options": [
+              {
+                "text": "c10s11.c10s11-u1-quiz-6.q0.o0",
+                "correct": true,
+                "feedback": "c10s11.c10s11-u1-quiz-6.q0.f0"
+              },
+              {
+                "text": "c10s11.c10s11-u1-quiz-6.q0.o1",
+                "correct": false,
+                "feedback": "c10s11.c10s11-u1-quiz-6.q0.f1",
+                "misconception": "current-used-up"
+              },
+              {
+                "text": "c10s11.c10s11-u1-quiz-6.q0.o2",
+                "correct": false,
+                "feedback": "c10s11.c10s11-u1-quiz-6.q0.f2",
+                "misconception": "current-used-up"
+              }
+            ],
+            "askWhy": true,
+            "why": "c10s11.c10s11-u1-quiz-6.q0.why",
+            "group": "c10s11.part.choose"
+          },
+          {
+            "prompt": "c10s11.c10s11-u1-quiz-6.q1.prompt",
+            "options": [
+              {
+                "text": "c10s11.c10s11-u1-quiz-6.q1.o0",
+                "correct": true,
+                "feedback": "c10s11.c10s11-u1-quiz-6.q1.f0"
+              },
+              {
+                "text": "c10s11.c10s11-u1-quiz-6.q1.o1",
+                "correct": false,
+                "feedback": "c10s11.c10s11-u1-quiz-6.q1.f1",
+                "misconception": "current-goes-with-electrons"
+              },
+              {
+                "text": "c10s11.c10s11-u1-quiz-6.q1.o2",
+                "correct": false,
+                "feedback": "c10s11.c10s11-u1-quiz-6.q1.f2",
+                "misconception": "current-used-up"
+              }
+            ],
+            "askWhy": true,
+            "why": "c10s11.c10s11-u1-quiz-6.q1.why",
+            "group": "c10s11.part.choose"
+          },
+          {
+            "prompt": "c10s11.c10s11-u1-quiz-6.q2.prompt",
+            "options": [
+              {
+                "text": "c10s11.c10s11-u1-quiz-6.q2.o0",
+                "correct": true,
+                "feedback": "c10s11.c10s11-u1-quiz-6.q2.f0"
+              },
+              {
+                "text": "c10s11.c10s11-u1-quiz-6.q2.o1",
+                "correct": false,
+                "feedback": "c10s11.c10s11-u1-quiz-6.q2.f1",
+                "misconception": "cell-is-a-box-of-charge"
+              },
+              {
+                "text": "c10s11.c10s11-u1-quiz-6.q2.o2",
+                "correct": false,
+                "feedback": "c10s11.c10s11-u1-quiz-6.q2.f2",
+                "misconception": "cell-is-a-box-of-charge"
+              }
+            ],
+            "askWhy": true,
+            "why": "c10s11.c10s11-u1-quiz-6.q2.why",
+            "group": "c10s11.part.choose"
+          },
+          {
+            "prompt": "c10s11.c10s11-u1-quiz-6.q3.prompt",
+            "options": [
+              {
+                "text": "c10s11.c10s11-u1-quiz-6.q3.o0",
+                "correct": true,
+                "feedback": "c10s11.c10s11-u1-quiz-6.q3.f0"
+              },
+              {
+                "text": "c10s11.c10s11-u1-quiz-6.q3.o1",
+                "correct": false,
+                "feedback": "c10s11.c10s11-u1-quiz-6.q3.f1",
+                "misconception": "meters-connect-the-same-way"
+              },
+              {
+                "text": "c10s11.c10s11-u1-quiz-6.q3.o2",
+                "correct": false,
+                "feedback": "c10s11.c10s11-u1-quiz-6.q3.f2",
+                "misconception": "meters-connect-the-same-way"
+              }
+            ],
+            "askWhy": true,
+            "why": "c10s11.c10s11-u1-quiz-6.q3.why",
+            "group": "c10s11.part.choose"
+          },
+          {
+            "prompt": "c10s11.c10s11-u1-quiz-6.q4.prompt",
+            "answer": "c10s11.c10s11-u1-quiz-6.q4.answer",
+            "why": "c10s11.c10s11-u1-quiz-6.q4.why",
+            "group": "c10s11.part.recall"
+          },
+          {
+            "prompt": "c10s11.c10s11-u1-quiz-6.q5.prompt",
+            "answer": "c10s11.c10s11-u1-quiz-6.q5.answer",
+            "why": "c10s11.c10s11-u1-quiz-6.q5.why",
+            "group": "c10s11.part.recall"
+          }
+        ],
+        "shuffleOptions": true,
+        "shuffleQuestions": true,
+        "pick": null
+      },
+      "breaks": [
+        "current-used-up",
+        "current-goes-with-electrons",
+        "cell-is-a-box-of-charge",
+        "meters-connect-the-same-way"
+      ]
+    },
+    {
+      "id": "c10s11-u2-read-1",
+      "type": "explainer",
+      "section": "s.u2",
+      "title": "c10s11.a.c10s11-u2-read-1.title",
+      "minutes": 3,
+      "sourceRef": {
+        "page": 173,
+        "section": "11.2"
+      },
+      "config": {
+        "text": "c10s11.c10s11-u2-read-1.text"
+      },
+      "breaks": [
+        "cell-is-a-box-of-charge",
+        "pd-is-current"
+      ],
+      "followUps": [
+        {
+          "question": "c10s11.ask.c10s11-u2-read-1.drawer.q",
+          "answer": "c10s11.ask.c10s11-u2-read-1.drawer.a"
+        }
+      ]
+    },
+    {
+      "id": "c10s11-u2-read-2",
+      "type": "explainer",
+      "section": "s.u2",
+      "title": "c10s11.a.c10s11-u2-read-2.title",
+      "minutes": 4,
+      "sourceRef": {
+        "page": 173,
+        "section": "11.2"
+      },
+      "config": {
+        "text": "c10s11.c10s11-u2-read-2.text"
+      },
+      "followUps": [
+        {
+          "question": "c10s11.ask.c10s11-u2-read-2.bird.q",
+          "answer": "c10s11.ask.c10s11-u2-read-2.bird.a"
+        }
+      ]
+    },
+    {
+      "id": "c10s11-u2-sort-3",
+      "type": "sortBins",
+      "section": "s.u2",
+      "title": "c10s11.a.c10s11-u2-sort-3.title",
+      "blurb": "c10s11.a.c10s11-u2-sort-3.blurb",
+      "minutes": 8,
+      "sourceRef": {
+        "page": 173,
+        "section": "11.2"
+      },
+      "config": {
+        "bins": [
+          "c10s11.c10s11-u2-sort-3.bin.amm",
+          "c10s11.c10s11-u2-sort-3.bin.volt"
+        ],
+        "items": [
+          {
+            "label": "c10s11.c10s11-u2-sort-3.item.series",
+            "bin": "c10s11.c10s11-u2-sort-3.bin.amm",
+            "why": "c10s11.c10s11-u2-sort-3.item.series.why"
+          },
+          {
+            "label": "c10s11.c10s11-u2-sort-3.item.parallel",
+            "bin": "c10s11.c10s11-u2-sort-3.bin.volt",
+            "why": "c10s11.c10s11-u2-sort-3.item.parallel.why"
+          },
+          {
+            "label": "c10s11.c10s11-u2-sort-3.item.amps",
+            "bin": "c10s11.c10s11-u2-sort-3.bin.amm",
+            "why": "c10s11.c10s11-u2-sort-3.item.amps.why"
+          },
+          {
+            "label": "c10s11.c10s11-u2-sort-3.item.volts",
+            "bin": "c10s11.c10s11-u2-sort-3.bin.volt",
+            "why": "c10s11.c10s11-u2-sort-3.item.volts.why"
+          },
+          {
+            "label": "c10s11.c10s11-u2-sort-3.item.rate",
+            "bin": "c10s11.c10s11-u2-sort-3.bin.amm",
+            "why": "c10s11.c10s11-u2-sort-3.item.rate.why"
+          },
+          {
+            "label": "c10s11.c10s11-u2-sort-3.item.work",
+            "bin": "c10s11.c10s11-u2-sort-3.bin.volt",
+            "why": "c10s11.c10s11-u2-sort-3.item.work.why"
+          },
+          {
+            "label": "c10s11.c10s11-u2-sort-3.item.cellalone",
+            "bin": "c10s11.c10s11-u2-sort-3.bin.volt",
+            "why": "c10s11.c10s11-u2-sort-3.item.cellalone.why",
+            "tricky": true
+          },
+          {
+            "label": "c10s11.c10s11-u2-sort-3.item.samebefore",
+            "bin": "c10s11.c10s11-u2-sort-3.bin.amm",
+            "why": "c10s11.c10s11-u2-sort-3.item.samebefore.why",
+            "tricky": true
+          },
+          {
+            "label": "c10s11.c10s11-u2-sort-3.item.twoleads",
+            "bin": "c10s11.c10s11-u2-sort-3.bin.volt",
+            "why": "c10s11.c10s11-u2-sort-3.item.twoleads.why"
+          },
+          {
+            "label": "c10s11.c10s11-u2-sort-3.item.breakwire",
+            "bin": "c10s11.c10s11-u2-sort-3.bin.amm",
+            "why": "c10s11.c10s11-u2-sort-3.item.breakwire.why",
+            "tricky": true
+          },
+          {
+            "label": "c10s11.c10s11-u2-sort-3.item.milli",
+            "bin": "c10s11.c10s11-u2-sort-3.bin.amm",
+            "why": "c10s11.c10s11-u2-sort-3.item.milli.why"
+          },
+          {
+            "label": "c10s11.c10s11-u2-sort-3.item.jc",
+            "bin": "c10s11.c10s11-u2-sort-3.bin.volt",
+            "why": "c10s11.c10s11-u2-sort-3.item.jc.why"
+          }
+        ]
+      },
+      "followUps": [
+        {
+          "question": "c10s11.ask.c10s11-u2-sort-3.swap.q",
+          "answer": "c10s11.ask.c10s11-u2-sort-3.swap.a"
+        }
+      ]
+    },
+    {
+      "id": "c10s11-u2-calc-4",
+      "type": "calculate",
+      "section": "s.u2",
+      "title": "c10s11.a.c10s11-u2-calc-4.title",
+      "minutes": 10,
+      "sourceRef": {
+        "page": 173,
+        "section": "11.2",
+        "label": "Example 11.2"
+      },
+      "config": {
+        "items": [
+          {
+            "prompt": "c10s11.c10s11-u2-calc-4.c0.prompt",
+            "given": [
+              "c10s11.c10s11-u2-calc-4.c0.g0",
+              "c10s11.c10s11-u2-calc-4.c0.g1"
+            ],
+            "steps": [
+              "c10s11.c10s11-u2-calc-4.c0.s0",
+              "c10s11.c10s11-u2-calc-4.c0.s1"
+            ],
+            "answer": 27,
+            "unit": "J",
+            "tolerance": 0.01,
+            "trap": "c10s11.c10s11-u2-calc-4.c0.trap",
+            "sourceRef": "Example 11.2"
+          },
+          {
+            "prompt": "c10s11.c10s11-u2-calc-4.c1.prompt",
+            "given": [
+              "c10s11.c10s11-u2-calc-4.c1.g0",
+              "c10s11.c10s11-u2-calc-4.c1.g1"
+            ],
+            "steps": [
+              "c10s11.c10s11-u2-calc-4.c1.s0",
+              "c10s11.c10s11-u2-calc-4.c1.s1"
+            ],
+            "answer": 12,
+            "unit": "V",
+            "tolerance": 0.01,
+            "trap": "c10s11.c10s11-u2-calc-4.c1.trap"
+          },
+          {
+            "prompt": "c10s11.c10s11-u2-calc-4.c2.prompt",
+            "given": [
+              "c10s11.c10s11-u2-calc-4.c2.g0",
+              "c10s11.c10s11-u2-calc-4.c2.g1"
+            ],
+            "steps": [
+              "c10s11.c10s11-u2-calc-4.c2.s0"
+            ],
+            "answer": 12,
+            "unit": "J",
+            "tolerance": 0.01,
+            "trap": "c10s11.c10s11-u2-calc-4.c2.trap",
+            "sourceRef": "Questions, page 174"
+          },
+          {
+            "prompt": "c10s11.c10s11-u2-calc-4.c3.prompt",
+            "given": [
+              "c10s11.c10s11-u2-calc-4.c3.g0",
+              "c10s11.c10s11-u2-calc-4.c3.g1"
+            ],
+            "steps": [
+              "c10s11.c10s11-u2-calc-4.c3.s0",
+              "c10s11.c10s11-u2-calc-4.c3.s1"
+            ],
+            "answer": 200,
+            "unit": "C",
+            "tolerance": 0.01,
+            "trap": "c10s11.c10s11-u2-calc-4.c3.trap"
+          },
+          {
+            "prompt": "c10s11.c10s11-u2-calc-4.c4.prompt",
+            "given": [
+              "c10s11.c10s11-u2-calc-4.c4.g0",
+              "c10s11.c10s11-u2-calc-4.c4.g1",
+              "c10s11.c10s11-u2-calc-4.c4.g2"
+            ],
+            "steps": [
+              "c10s11.c10s11-u2-calc-4.c4.s0",
+              "c10s11.c10s11-u2-calc-4.c4.s1",
+              "c10s11.c10s11-u2-calc-4.c4.s2"
+            ],
+            "answer": 360,
+            "unit": "J",
+            "tolerance": 0.01,
+            "trap": "c10s11.c10s11-u2-calc-4.c4.trap"
+          }
+        ]
+      },
+      "followUps": [
+        {
+          "question": "c10s11.ask.c10s11-u2-calc-4.where.q",
+          "answer": "c10s11.ask.c10s11-u2-calc-4.where.a"
+        }
+      ]
+    },
+    {
+      "id": "c10s11-u2-quiz-5",
+      "type": "quiz",
+      "section": "s.u2",
+      "title": "c10s11.a.c10s11-u2-quiz-5.title",
+      "minutes": 6,
+      "sourceRef": {
+        "page": 174,
+        "section": "11.2",
+        "label": "Questions, page 174"
+      },
+      "config": {
+        "questions": [
+          {
+            "prompt": "c10s11.c10s11-u2-quiz-5.q0.prompt",
+            "options": [
+              {
+                "text": "c10s11.c10s11-u2-quiz-5.q0.o0",
+                "correct": true,
+                "feedback": "c10s11.c10s11-u2-quiz-5.q0.f0"
+              },
+              {
+                "text": "c10s11.c10s11-u2-quiz-5.q0.o1",
+                "correct": false,
+                "feedback": "c10s11.c10s11-u2-quiz-5.q0.f1",
+                "misconception": "cell-is-a-box-of-charge"
+              },
+              {
+                "text": "c10s11.c10s11-u2-quiz-5.q0.o2",
+                "correct": false,
+                "feedback": "c10s11.c10s11-u2-quiz-5.q0.f2",
+                "misconception": "pd-is-current"
+              }
+            ],
+            "askWhy": true,
+            "why": "c10s11.c10s11-u2-quiz-5.q0.why",
+            "group": "c10s11.part.choose"
+          },
+          {
+            "prompt": "c10s11.c10s11-u2-quiz-5.q1.prompt",
+            "options": [
+              {
+                "text": "c10s11.c10s11-u2-quiz-5.q1.o0",
+                "correct": true,
+                "feedback": "c10s11.c10s11-u2-quiz-5.q1.f0"
+              },
+              {
+                "text": "c10s11.c10s11-u2-quiz-5.q1.o1",
+                "correct": false,
+                "feedback": "c10s11.c10s11-u2-quiz-5.q1.f1",
+                "misconception": "meters-connect-the-same-way"
+              },
+              {
+                "text": "c10s11.c10s11-u2-quiz-5.q1.o2",
+                "correct": false,
+                "feedback": "c10s11.c10s11-u2-quiz-5.q1.f2",
+                "misconception": "meters-connect-the-same-way"
+              }
+            ],
+            "askWhy": true,
+            "why": "c10s11.c10s11-u2-quiz-5.q1.why",
+            "group": "c10s11.part.choose"
+          },
+          {
+            "prompt": "c10s11.c10s11-u2-quiz-5.q2.prompt",
+            "options": [
+              {
+                "text": "c10s11.c10s11-u2-quiz-5.q2.o0",
+                "correct": true,
+                "feedback": "c10s11.c10s11-u2-quiz-5.q2.f0"
+              },
+              {
+                "text": "c10s11.c10s11-u2-quiz-5.q2.o1",
+                "correct": false,
+                "feedback": "c10s11.c10s11-u2-quiz-5.q2.f1",
+                "misconception": "pd-is-current"
+              },
+              {
+                "text": "c10s11.c10s11-u2-quiz-5.q2.o2",
+                "correct": false,
+                "feedback": "c10s11.c10s11-u2-quiz-5.q2.f2",
+                "misconception": "pd-is-current"
+              }
+            ],
+            "askWhy": true,
+            "why": "c10s11.c10s11-u2-quiz-5.q2.why",
+            "group": "c10s11.part.choose"
+          },
+          {
+            "prompt": "c10s11.c10s11-u2-quiz-5.q3.prompt",
+            "answer": "c10s11.c10s11-u2-quiz-5.q3.answer",
+            "why": "c10s11.c10s11-u2-quiz-5.q3.why",
+            "group": "c10s11.part.recall"
+          },
+          {
+            "prompt": "c10s11.c10s11-u2-quiz-5.q4.prompt",
+            "answer": "c10s11.c10s11-u2-quiz-5.q4.answer",
+            "why": "c10s11.c10s11-u2-quiz-5.q4.why",
+            "group": "c10s11.part.recall"
+          }
+        ],
+        "shuffleOptions": true,
+        "shuffleQuestions": true,
+        "pick": null
+      },
+      "breaks": [
+        "cell-is-a-box-of-charge",
+        "pd-is-current",
+        "meters-connect-the-same-way"
+      ]
+    },
+    {
+      "id": "c10s11-u3-read-1",
+      "type": "explainer",
+      "section": "s.u3",
+      "title": "c10s11.a.c10s11-u3-read-1.title",
+      "minutes": 4,
+      "sourceRef": {
+        "page": 174,
+        "section": "11.3",
+        "label": "Table 11.1"
+      },
+      "config": {
+        "text": "c10s11.c10s11-u3-read-1.text"
+      },
+      "followUps": [
+        {
+          "question": "c10s11.ask.c10s11-u3-read-1.long.q",
+          "answer": "c10s11.ask.c10s11-u3-read-1.long.a"
+        }
+      ]
+    },
+    {
+      "id": "c10s11-u3-draw-2",
+      "type": "drawAlong",
+      "section": "s.u3",
+      "title": "c10s11.a.c10s11-u3-draw-2.title",
+      "blurb": "c10s11.a.c10s11-u3-draw-2.blurb",
+      "minutes": 8,
+      "sourceRef": {
+        "page": 172,
+        "section": "11.1",
+        "label": "Fig. 11.1"
+      },
+      "config": {
+        "caption": "c10s11.c10s11-u3-draw-2.caption",
+        "ratio": 1.6,
+        "viewBox": "0 0 800 500",
+        "steps": [
+          {
+            "id": "cell",
+            "label": "c10s11.c10s11-u3-draw-2.cell.label",
+            "instruction": "c10s11.c10s11-u3-draw-2.cell.do",
+            "does": "c10s11.c10s11-u3-draw-2.cell.does",
+            "shapes": [
+              {
+                "kind": "line",
+                "x": 385.0,
+                "y": 50.0,
+                "w": 0.0,
+                "h": 100.0,
+                "tone": "outline",
+                "strokeWidth": 5.0
+              },
+              {
+                "kind": "line",
+                "x": 415.0,
+                "y": 75.0,
+                "w": 0.0,
+                "h": 50.0,
+                "tone": "outline",
+                "strokeWidth": 14.0
+              }
+            ]
+          },
+          {
+            "id": "wires",
+            "label": "c10s11.c10s11-u3-draw-2.wires.label",
+            "instruction": "c10s11.c10s11-u3-draw-2.wires.do",
+            "does": "c10s11.c10s11-u3-draw-2.wires.does",
+            "shapes": [
+              {
+                "kind": "line",
+                "x": 100.0,
+                "y": 100.0,
+                "w": 285.0,
+                "h": 0.0,
+                "tone": "outline",
+                "strokeWidth": 6.0
+              },
+              {
+                "kind": "line",
+                "x": 415.0,
+                "y": 100.0,
+                "w": 285.0,
+                "h": 0.0,
+                "tone": "outline",
+                "strokeWidth": 6.0
+              },
+              {
+                "kind": "line",
+                "x": 100.0,
+                "y": 100.0,
+                "w": 0.0,
+                "h": 112.0,
+                "tone": "outline",
+                "strokeWidth": 6.0
+              },
+              {
+                "kind": "line",
+                "x": 100.0,
+                "y": 288.0,
+                "w": 0.0,
+                "h": 112.0,
+                "tone": "outline",
+                "strokeWidth": 6.0
+              },
+              {
+                "kind": "line",
+                "x": 100.0,
+                "y": 400.0,
+                "w": 260.0,
+                "h": 0.0,
+                "tone": "outline",
+                "strokeWidth": 6.0
+              },
+              {
+                "kind": "line",
+                "x": 440.0,
+                "y": 400.0,
+                "w": 260.0,
+                "h": 0.0,
+                "tone": "outline",
+                "strokeWidth": 6.0
+              },
+              {
+                "kind": "line",
+                "x": 700.0,
+                "y": 100.0,
+                "w": 0.0,
+                "h": 110.0,
+                "tone": "outline",
+                "strokeWidth": 6.0
+              },
+              {
+                "kind": "line",
+                "x": 700.0,
+                "y": 290.0,
+                "w": 0.0,
+                "h": 110.0,
+                "tone": "outline",
+                "strokeWidth": 6.0
+              }
+            ]
+          },
+          {
+            "id": "key",
+            "label": "c10s11.c10s11-u3-draw-2.key.label",
+            "instruction": "c10s11.c10s11-u3-draw-2.key.do",
+            "does": "c10s11.c10s11-u3-draw-2.key.does",
+            "shapes": [
+              {
+                "kind": "ellipse",
+                "x": 88.0,
+                "y": 212.0,
+                "w": 24.0,
+                "h": 24.0,
+                "tone": "outline",
+                "strokeWidth": 4.0
+              },
+              {
+                "kind": "ellipse",
+                "x": 88.0,
+                "y": 264.0,
+                "w": 24.0,
+                "h": 24.0,
+                "tone": "outline",
+                "strokeWidth": 4.0
+              },
+              {
+                "kind": "line",
+                "x": 100.0,
+                "y": 236.0,
+                "w": 0.0,
+                "h": 28.0,
+                "tone": "accent3",
+                "strokeWidth": 8.0
+              }
+            ]
+          },
+          {
+            "id": "bulb",
+            "label": "c10s11.c10s11-u3-draw-2.bulb.label",
+            "instruction": "c10s11.c10s11-u3-draw-2.bulb.do",
+            "does": "c10s11.c10s11-u3-draw-2.bulb.does",
+            "shapes": [
+              {
+                "kind": "ellipse",
+                "x": 360.0,
+                "y": 360.0,
+                "w": 80.0,
+                "h": 80.0,
+                "tone": "accent1",
+                "filled": true
+              },
+              {
+                "kind": "ellipse",
+                "x": 360.0,
+                "y": 360.0,
+                "w": 80.0,
+                "h": 80.0,
+                "tone": "outline",
+                "strokeWidth": 5.0
+              },
+              {
+                "kind": "line",
+                "x": 372.0,
+                "y": 372.0,
+                "w": 56.0,
+                "h": 56.0,
+                "tone": "outline",
+                "strokeWidth": 4.0
+              },
+              {
+                "kind": "line",
+                "x": 372.0,
+                "y": 428.0,
+                "w": 56.0,
+                "h": -56.0,
+                "tone": "outline",
+                "strokeWidth": 4.0
+              }
+            ]
+          },
+          {
+            "id": "ammeter",
+            "label": "c10s11.c10s11-u3-draw-2.ammeter.label",
+            "instruction": "c10s11.c10s11-u3-draw-2.ammeter.do",
+            "does": "c10s11.c10s11-u3-draw-2.ammeter.does",
+            "shapes": [
+              {
+                "kind": "ellipse",
+                "x": 660.0,
+                "y": 210.0,
+                "w": 80.0,
+                "h": 80.0,
+                "tone": "surface",
+                "filled": true
+              },
+              {
+                "kind": "ellipse",
+                "x": 660.0,
+                "y": 210.0,
+                "w": 80.0,
+                "h": 80.0,
+                "tone": "outline",
+                "strokeWidth": 5.0
+              },
+              {
+                "kind": "path",
+                "d": "M682,272 L700,226 L718,272 M688,257 L712,257",
+                "tone": "outline",
+                "strokeWidth": 5.0
+              }
+            ]
+          },
+          {
+            "id": "arrow",
+            "label": "c10s11.c10s11-u3-draw-2.arrow.label",
+            "instruction": "c10s11.c10s11-u3-draw-2.arrow.do",
+            "does": "c10s11.c10s11-u3-draw-2.arrow.does",
+            "shapes": [
+              {
+                "kind": "path",
+                "d": "M190,400 L270,400 M248,384 L272,400 L248,416",
+                "tone": "accent3",
+                "strokeWidth": 7.0
+              }
+            ]
+          }
+        ]
+      },
+      "followUps": [
+        {
+          "question": "c10s11.ask.c10s11-u3-draw-2.where.q",
+          "answer": "c10s11.ask.c10s11-u3-draw-2.where.a"
+        }
+      ]
+    },
+    {
+      "id": "c10s11-u3-quiz-3",
+      "type": "quiz",
+      "section": "s.u3",
+      "title": "c10s11.a.c10s11-u3-quiz-3.title",
+      "minutes": 6,
+      "sourceRef": {
+        "page": 175,
+        "section": "11.3",
+        "label": "Table 11.1"
+      },
+      "config": {
+        "questions": [
+          {
+            "prompt": "c10s11.c10s11-u3-quiz-3.q0.prompt",
+            "options": [
+              {
+                "text": "c10s11.c10s11-u3-quiz-3.q0.o0",
+                "correct": true,
+                "feedback": "c10s11.c10s11-u3-quiz-3.q0.f0"
+              },
+              {
+                "text": "c10s11.c10s11-u3-quiz-3.q0.o1",
+                "correct": false,
+                "feedback": "c10s11.c10s11-u3-quiz-3.q0.f1",
+                "misconception": "cell-symbol-long-line-negative"
+              },
+              {
+                "text": "c10s11.c10s11-u3-quiz-3.q0.o2",
+                "correct": false,
+                "feedback": "c10s11.c10s11-u3-quiz-3.q0.f2",
+                "misconception": "cell-symbol-long-line-negative"
+              }
+            ],
+            "askWhy": true,
+            "why": "c10s11.c10s11-u3-quiz-3.q0.why",
+            "group": "c10s11.part.choose"
+          },
+          {
+            "prompt": "c10s11.c10s11-u3-quiz-3.q1.prompt",
+            "options": [
+              {
+                "text": "c10s11.c10s11-u3-quiz-3.q1.o0",
+                "correct": true,
+                "feedback": "c10s11.c10s11-u3-quiz-3.q1.f0"
+              },
+              {
+                "text": "c10s11.c10s11-u3-quiz-3.q1.o1",
+                "correct": false,
+                "feedback": "c10s11.c10s11-u3-quiz-3.q1.f1",
+                "misconception": "crossing-wires-are-joined"
+              },
+              {
+                "text": "c10s11.c10s11-u3-quiz-3.q1.o2",
+                "correct": false,
+                "feedback": "c10s11.c10s11-u3-quiz-3.q1.f2",
+                "misconception": "crossing-wires-are-joined"
+              }
+            ],
+            "askWhy": true,
+            "why": "c10s11.c10s11-u3-quiz-3.q1.why",
+            "group": "c10s11.part.choose"
+          },
+          {
+            "prompt": "c10s11.c10s11-u3-quiz-3.q2.prompt",
+            "options": [
+              {
+                "text": "c10s11.c10s11-u3-quiz-3.q2.o0",
+                "correct": true,
+                "feedback": "c10s11.c10s11-u3-quiz-3.q2.f0"
+              },
+              {
+                "text": "c10s11.c10s11-u3-quiz-3.q2.o1",
+                "correct": false,
+                "feedback": "c10s11.c10s11-u3-quiz-3.q2.f1",
+                "misconception": "diagram-is-a-picture"
+              },
+              {
+                "text": "c10s11.c10s11-u3-quiz-3.q2.o2",
+                "correct": false,
+                "feedback": "c10s11.c10s11-u3-quiz-3.q2.f2",
+                "misconception": "first-bulb-gets-more"
+              }
+            ],
+            "askWhy": true,
+            "why": "c10s11.c10s11-u3-quiz-3.q2.why",
+            "group": "c10s11.part.choose"
+          },
+          {
+            "prompt": "c10s11.c10s11-u3-quiz-3.q3.prompt",
+            "answer": "c10s11.c10s11-u3-quiz-3.q3.answer",
+            "why": "c10s11.c10s11-u3-quiz-3.q3.why",
+            "group": "c10s11.part.recall"
+          },
+          {
+            "prompt": "c10s11.c10s11-u3-quiz-3.q4.prompt",
+            "answer": "c10s11.c10s11-u3-quiz-3.q4.answer",
+            "why": "c10s11.c10s11-u3-quiz-3.q4.why",
+            "group": "c10s11.part.recall"
+          }
+        ],
+        "shuffleOptions": true,
+        "shuffleQuestions": true,
+        "pick": null
+      },
+      "breaks": [
+        "cell-symbol-long-line-negative",
+        "crossing-wires-are-joined",
+        "diagram-is-a-picture",
+        "first-bulb-gets-more"
+      ]
+    },
+    {
+      "id": "c10s11-u4-read-1",
+      "type": "explainer",
+      "section": "s.u4",
+      "title": "c10s11.a.c10s11-u4-read-1.title",
+      "minutes": 4,
+      "sourceRef": {
+        "page": 175,
+        "section": "11.4",
+        "label": "Activity 11.1"
+      },
+      "config": {
+        "text": "c10s11.c10s11-u4-read-1.text"
+      },
+      "breaks": [
+        "resistance-changes-with-voltage"
+      ]
+    },
+    {
+      "id": "c10s11-u4-do-2",
+      "type": "experiment",
+      "section": "s.u4",
+      "title": "c10s11.a.c10s11-u4-do-2.title",
+      "blurb": "c10s11.a.c10s11-u4-do-2.blurb",
+      "minutes": 15,
+      "sourceRef": {
+        "page": 175,
+        "section": "11.4",
+        "label": "Activity 11.1"
+      },
+      "config": {
+        "equipment": [
+          "a nichrome wire about 0.5 m long (from an old heater coil, straightened)",
+          "four 1.5 V cells in holders",
+          "an ammeter (0 to 1 A) and a voltmeter (0 to 10 V)",
+          "a plug key or switch",
+          "connecting wires",
+          "graph paper"
+        ],
+        "steps": "c10s11.c10s11-u4-do-2.steps",
+        "watchFor": "c10s11.c10s11-u4-do-2.watch",
+        "supervision": true,
+        "printable": true
+      },
+      "followUps": [
+        {
+          "question": "c10s11.ask.c10s11-u4-do-2.scatter.q",
+          "answer": "c10s11.ask.c10s11-u4-do-2.scatter.a"
+        }
+      ]
+    },
+    {
+      "id": "c10s11-u4-circuit-3",
+      "type": "circuitLab",
+      "section": "s.u4",
+      "title": "c10s11.a.c10s11-u4-circuit-3.title",
+      "blurb": "c10s11.a.c10s11-u4-circuit-3.blurb",
+      "minutes": 12,
+      "sourceRef": {
+        "page": 175,
+        "section": "11.4",
+        "label": "Activity 11.1"
+      },
+      "breaks": [
+        "resistance-changes-with-voltage",
+        "steeper-line-smaller-resistance"
+      ],
+      "wrap": {
+        "predict": {
+          "prompt": "c10s11.c10s11-u4-circuit-3.predict.prompt",
+          "options": [
+            "c10s11.c10s11-u4-circuit-3.predict.o0",
+            "c10s11.c10s11-u4-circuit-3.predict.o1",
+            "c10s11.c10s11-u4-circuit-3.predict.o2",
+            "c10s11.c10s11-u4-circuit-3.predict.o3"
+          ],
+          "correct": 1
+        },
+        "observe": "c10s11.c10s11-u4-circuit-3.observe",
+        "explain": "c10s11.c10s11-u4-circuit-3.explain"
+      },
+      "config": {
+        "mode": "ohm",
+        "ohms": [
+          5.0,
+          10.0
+        ],
+        "cells": 1,
+        "maxCells": 4,
+        "tasks": [
+          {
+            "id": "four",
+            "label": "c10s11.c10s11-u4-circuit-3.task.four.label",
+            "asks": "c10s11.c10s11-u4-circuit-3.task.four.asks",
+            "readings": 4
+          },
+          {
+            "id": "second",
+            "label": "c10s11.c10s11-u4-circuit-3.task.second.label",
+            "asks": "c10s11.c10s11-u4-circuit-3.task.second.asks",
+            "resistanceOhm": 10.0,
+            "readings": 4
+          },
+          {
+            "id": "small",
+            "label": "c10s11.c10s11-u4-circuit-3.task.small.label",
+            "asks": "c10s11.c10s11-u4-circuit-3.task.small.asks",
+            "resistanceOhm": 5.0,
+            "currentA": 0.6
+          },
+          {
+            "id": "big",
+            "label": "c10s11.c10s11-u4-circuit-3.task.big.label",
+            "asks": "c10s11.c10s11-u4-circuit-3.task.big.asks",
+            "resistanceOhm": 10.0,
+            "currentA": 0.6
+          }
+        ],
+        "closing": "c10s11.c10s11-u4-circuit-3.closing"
+      },
+      "followUps": [
+        {
+          "question": "c10s11.ask.c10s11-u4-circuit-3.bulb.q",
+          "answer": "c10s11.ask.c10s11-u4-circuit-3.bulb.a"
+        }
+      ]
+    },
+    {
+      "id": "c10s11-u4-read-4",
+      "type": "explainer",
+      "section": "s.u4",
+      "title": "c10s11.a.c10s11-u4-read-4.title",
+      "minutes": 4,
+      "sourceRef": {
+        "page": 176,
+        "section": "11.4",
+        "label": "Activity 11.2"
+      },
+      "config": {
+        "text": "c10s11.c10s11-u4-read-4.text"
+      },
+      "breaks": [
+        "more-resistance-more-current"
+      ],
+      "followUps": [
+        {
+          "question": "c10s11.ask.c10s11-u4-read-4.fan.q",
+          "answer": "c10s11.ask.c10s11-u4-read-4.fan.a"
+        }
+      ]
+    },
+    {
+      "id": "c10s11-u4-do-5",
+      "type": "experiment",
+      "section": "s.u4",
+      "title": "c10s11.a.c10s11-u4-do-5.title",
+      "blurb": "c10s11.a.c10s11-u4-do-5.blurb",
+      "minutes": 12,
+      "sourceRef": {
+        "page": 176,
+        "section": "11.4",
+        "label": "Activity 11.2"
+      },
+      "config": {
+        "equipment": [
+          "four 1.5 V cells in holders",
+          "an ammeter (0 to 5 A)",
+          "a plug key",
+          "connecting wires with two crocodile clips (X and Y)",
+          "a nichrome wire, a torch bulb, a 10 W bulb",
+          "other things to test: a pencil lead, an iron nail, a rubber band, a coin"
+        ],
+        "steps": "c10s11.c10s11-u4-do-5.steps",
+        "watchFor": "c10s11.c10s11-u4-do-5.watch",
+        "supervision": true,
+        "printable": true
+      },
+      "followUps": [
+        {
+          "question": "c10s11.ask.c10s11-u4-do-5.rubber.q",
+          "answer": "c10s11.ask.c10s11-u4-do-5.rubber.a"
+        }
+      ]
+    },
+    {
+      "id": "c10s11-u4-sort-6",
+      "type": "sortBins",
+      "section": "s.u4",
+      "title": "c10s11.a.c10s11-u4-sort-6.title",
+      "blurb": "c10s11.a.c10s11-u4-sort-6.blurb",
+      "minutes": 8,
+      "sourceRef": {
+        "page": 176,
+        "section": "11.4"
+      },
+      "config": {
+        "bins": [
+          "c10s11.c10s11-u4-sort-6.bin.i",
+          "c10s11.c10s11-u4-sort-6.bin.v",
+          "c10s11.c10s11-u4-sort-6.bin.r"
+        ],
+        "items": [
+          {
+            "label": "c10s11.c10s11-u4-sort-6.item.amp",
+            "bin": "c10s11.c10s11-u4-sort-6.bin.i",
+            "why": "c10s11.c10s11-u4-sort-6.item.amp.why"
+          },
+          {
+            "label": "c10s11.c10s11-u4-sort-6.item.volt",
+            "bin": "c10s11.c10s11-u4-sort-6.bin.v",
+            "why": "c10s11.c10s11-u4-sort-6.item.volt.why"
+          },
+          {
+            "label": "c10s11.c10s11-u4-sort-6.item.ohm",
+            "bin": "c10s11.c10s11-u4-sort-6.bin.r",
+            "why": "c10s11.c10s11-u4-sort-6.item.ohm.why"
+          },
+          {
+            "label": "c10s11.c10s11-u4-sort-6.item.vi",
+            "bin": "c10s11.c10s11-u4-sort-6.bin.r",
+            "why": "c10s11.c10s11-u4-sort-6.item.vi.why"
+          },
+          {
+            "label": "c10s11.c10s11-u4-sort-6.item.cs",
+            "bin": "c10s11.c10s11-u4-sort-6.bin.i",
+            "why": "c10s11.c10s11-u4-sort-6.item.cs.why"
+          },
+          {
+            "label": "c10s11.c10s11-u4-sort-6.item.jc",
+            "bin": "c10s11.c10s11-u4-sort-6.bin.v",
+            "why": "c10s11.c10s11-u4-sort-6.item.jc.why"
+          },
+          {
+            "label": "c10s11.c10s11-u4-sort-6.item.ammeter",
+            "bin": "c10s11.c10s11-u4-sort-6.bin.i",
+            "why": "c10s11.c10s11-u4-sort-6.item.ammeter.why"
+          },
+          {
+            "label": "c10s11.c10s11-u4-sort-6.item.voltmeter",
+            "bin": "c10s11.c10s11-u4-sort-6.bin.v",
+            "why": "c10s11.c10s11-u4-sort-6.item.voltmeter.why"
+          },
+          {
+            "label": "c10s11.c10s11-u4-sort-6.item.rheostat",
+            "bin": "c10s11.c10s11-u4-sort-6.bin.r",
+            "why": "c10s11.c10s11-u4-sort-6.item.rheostat.why",
+            "tricky": true
+          },
+          {
+            "label": "c10s11.c10s11-u4-sort-6.item.oppose",
+            "bin": "c10s11.c10s11-u4-sort-6.bin.r",
+            "why": "c10s11.c10s11-u4-sort-6.item.oppose.why"
+          },
+          {
+            "label": "c10s11.c10s11-u4-sort-6.item.addcells",
+            "bin": "c10s11.c10s11-u4-sort-6.bin.r",
+            "why": "c10s11.c10s11-u4-sort-6.item.addcells.why",
+            "tricky": true
+          },
+          {
+            "label": "c10s11.c10s11-u4-sort-6.item.loop",
+            "bin": "c10s11.c10s11-u4-sort-6.bin.i",
+            "why": "c10s11.c10s11-u4-sort-6.item.loop.why",
+            "tricky": true
+          },
+          {
+            "label": "c10s11.c10s11-u4-sort-6.item.drawer",
+            "bin": "c10s11.c10s11-u4-sort-6.bin.v",
+            "why": "c10s11.c10s11-u4-sort-6.item.drawer.why",
+            "tricky": true
+          }
+        ]
+      },
+      "followUps": [
+        {
+          "question": "c10s11.ask.c10s11-u4-sort-6.which.q",
+          "answer": "c10s11.ask.c10s11-u4-sort-6.which.a"
+        }
+      ]
+    },
+    {
+      "id": "c10s11-u4-calc-7",
+      "type": "calculate",
+      "section": "s.u4",
+      "title": "c10s11.a.c10s11-u4-calc-7.title",
+      "minutes": 15,
+      "sourceRef": {
+        "page": 179,
+        "section": "11.5",
+        "label": "Examples 11.3 and 11.4"
+      },
+      "config": {
+        "items": [
+          {
+            "prompt": "c10s11.c10s11-u4-calc-7.c0.prompt",
+            "given": [
+              "c10s11.c10s11-u4-calc-7.c0.g0",
+              "c10s11.c10s11-u4-calc-7.c0.g1"
+            ],
+            "steps": [
+              "c10s11.c10s11-u4-calc-7.c0.s0",
+              "c10s11.c10s11-u4-calc-7.c0.s1"
+            ],
+            "answer": 0.2,
+            "unit": "A",
+            "tolerance": 0.01,
+            "trap": "c10s11.c10s11-u4-calc-7.c0.trap",
+            "sourceRef": "Example 11.3"
+          },
+          {
+            "prompt": "c10s11.c10s11-u4-calc-7.c1.prompt",
+            "given": [
+              "c10s11.c10s11-u4-calc-7.c1.g0",
+              "c10s11.c10s11-u4-calc-7.c1.g1"
+            ],
+            "steps": [
+              "c10s11.c10s11-u4-calc-7.c1.s0"
+            ],
+            "answer": 5,
+            "unit": "A",
+            "tolerance": 0.01,
+            "trap": "c10s11.c10s11-u4-calc-7.c1.trap",
+            "sourceRef": "Example 11.3"
+          },
+          {
+            "prompt": "c10s11.c10s11-u4-calc-7.c2.prompt",
+            "given": [
+              "c10s11.c10s11-u4-calc-7.c2.g0",
+              "c10s11.c10s11-u4-calc-7.c2.g1"
+            ],
+            "steps": [
+              "c10s11.c10s11-u4-calc-7.c2.s0"
+            ],
+            "answer": 6,
+            "unit": "V",
+            "tolerance": 0.01,
+            "trap": "c10s11.c10s11-u4-calc-7.c2.trap"
+          },
+          {
+            "prompt": "c10s11.c10s11-u4-calc-7.c3.prompt",
+            "given": [
+              "c10s11.c10s11-u4-calc-7.c3.g0",
+              "c10s11.c10s11-u4-calc-7.c3.g1"
+            ],
+            "steps": [
+              "c10s11.c10s11-u4-calc-7.c3.s0",
+              "c10s11.c10s11-u4-calc-7.c3.s1"
+            ],
+            "answer": 3000,
+            "unit": "Ω",
+            "tolerance": 1,
+            "trap": "c10s11.c10s11-u4-calc-7.c3.trap",
+            "sourceRef": "Exercise 8"
+          },
+          {
+            "prompt": "c10s11.c10s11-u4-calc-7.c4.prompt",
+            "given": [
+              "c10s11.c10s11-u4-calc-7.c4.g0",
+              "c10s11.c10s11-u4-calc-7.c4.g1"
+            ],
+            "steps": [
+              "c10s11.c10s11-u4-calc-7.c4.s0",
+              "c10s11.c10s11-u4-calc-7.c4.s1"
+            ],
+            "answer": 10,
+            "unit": "A",
+            "tolerance": 0.01,
+            "trap": "c10s11.c10s11-u4-calc-7.c4.trap",
+            "sourceRef": "Example 11.4"
+          },
+          {
+            "prompt": "c10s11.c10s11-u4-calc-7.c5.prompt",
+            "given": [
+              "c10s11.c10s11-u4-calc-7.c5.g0",
+              "c10s11.c10s11-u4-calc-7.c5.g1"
+            ],
+            "steps": [
+              "c10s11.c10s11-u4-calc-7.c5.s0",
+              "c10s11.c10s11-u4-calc-7.c5.s1"
+            ],
+            "answer": 0.4,
+            "unit": "A",
+            "tolerance": 0.01,
+            "trap": "c10s11.c10s11-u4-calc-7.c5.trap",
+            "sourceRef": "Questions, page 181"
+          },
+          {
+            "prompt": "c10s11.c10s11-u4-calc-7.c6.prompt",
+            "given": [
+              "c10s11.c10s11-u4-calc-7.c6.g0",
+              "c10s11.c10s11-u4-calc-7.c6.g1"
+            ],
+            "steps": [
+              "c10s11.c10s11-u4-calc-7.c6.s0",
+              "c10s11.c10s11-u4-calc-7.c6.s1",
+              "c10s11.c10s11-u4-calc-7.c6.s2"
+            ],
+            "answer": 5,
+            "unit": "Ω",
+            "tolerance": 0.3,
+            "trap": "c10s11.c10s11-u4-calc-7.c6.trap",
+            "sourceRef": "Exercise 7"
+          },
+          {
+            "prompt": "c10s11.c10s11-u4-calc-7.c7.prompt",
+            "given": [
+              "c10s11.c10s11-u4-calc-7.c7.g0",
+              "c10s11.c10s11-u4-calc-7.c7.g1"
+            ],
+            "steps": [
+              "c10s11.c10s11-u4-calc-7.c7.s0",
+              "c10s11.c10s11-u4-calc-7.c7.s1"
+            ],
+            "answer": 0.25,
+            "unit": "A",
+            "tolerance": 0.01,
+            "trap": "c10s11.c10s11-u4-calc-7.c7.trap"
+          }
+        ]
+      },
+      "followUps": [
+        {
+          "question": "c10s11.ask.c10s11-u4-calc-7.mains.q",
+          "answer": "c10s11.ask.c10s11-u4-calc-7.mains.a"
+        }
+      ]
+    },
+    {
+      "id": "c10s11-u4-quiz-8",
+      "type": "quiz",
+      "section": "s.u4",
+      "title": "c10s11.a.c10s11-u4-quiz-8.title",
+      "minutes": 8,
+      "sourceRef": {
+        "page": 176,
+        "section": "11.4"
+      },
+      "config": {
+        "questions": [
+          {
+            "prompt": "c10s11.c10s11-u4-quiz-8.q0.prompt",
+            "options": [
+              {
+                "text": "c10s11.c10s11-u4-quiz-8.q0.o0",
+                "correct": true,
+                "feedback": "c10s11.c10s11-u4-quiz-8.q0.f0"
+              },
+              {
+                "text": "c10s11.c10s11-u4-quiz-8.q0.o1",
+                "correct": false,
+                "feedback": "c10s11.c10s11-u4-quiz-8.q0.f1",
+                "misconception": "resistance-changes-with-voltage"
+              },
+              {
+                "text": "c10s11.c10s11-u4-quiz-8.q0.o2",
+                "correct": false,
+                "feedback": "c10s11.c10s11-u4-quiz-8.q0.f2",
+                "misconception": "resistance-changes-with-voltage"
+              }
+            ],
+            "askWhy": true,
+            "why": "c10s11.c10s11-u4-quiz-8.q0.why",
+            "group": "c10s11.part.choose"
+          },
+          {
+            "prompt": "c10s11.c10s11-u4-quiz-8.q1.prompt",
+            "options": [
+              {
+                "text": "c10s11.c10s11-u4-quiz-8.q1.o0",
+                "correct": true,
+                "feedback": "c10s11.c10s11-u4-quiz-8.q1.f0"
+              },
+              {
+                "text": "c10s11.c10s11-u4-quiz-8.q1.o1",
+                "correct": false,
+                "feedback": "c10s11.c10s11-u4-quiz-8.q1.f1",
+                "misconception": "steeper-line-smaller-resistance"
+              },
+              {
+                "text": "c10s11.c10s11-u4-quiz-8.q1.o2",
+                "correct": false,
+                "feedback": "c10s11.c10s11-u4-quiz-8.q1.f2",
+                "misconception": "steeper-line-smaller-resistance"
+              }
+            ],
+            "askWhy": true,
+            "why": "c10s11.c10s11-u4-quiz-8.q1.why",
+            "group": "c10s11.part.choose"
+          },
+          {
+            "prompt": "c10s11.c10s11-u4-quiz-8.q2.prompt",
+            "options": [
+              {
+                "text": "c10s11.c10s11-u4-quiz-8.q2.o0",
+                "correct": true,
+                "feedback": "c10s11.c10s11-u4-quiz-8.q2.f0"
+              },
+              {
+                "text": "c10s11.c10s11-u4-quiz-8.q2.o1",
+                "correct": false,
+                "feedback": "c10s11.c10s11-u4-quiz-8.q2.f1",
+                "misconception": "more-resistance-more-current"
+              },
+              {
+                "text": "c10s11.c10s11-u4-quiz-8.q2.o2",
+                "correct": false,
+                "feedback": "c10s11.c10s11-u4-quiz-8.q2.f2",
+                "misconception": "pd-is-current"
+              }
+            ],
+            "askWhy": true,
+            "why": "c10s11.c10s11-u4-quiz-8.q2.why",
+            "group": "c10s11.part.choose"
+          },
+          {
+            "prompt": "c10s11.c10s11-u4-quiz-8.q3.prompt",
+            "options": [
+              {
+                "text": "c10s11.c10s11-u4-quiz-8.q3.o0",
+                "correct": true,
+                "feedback": "c10s11.c10s11-u4-quiz-8.q3.f0"
+              },
+              {
+                "text": "c10s11.c10s11-u4-quiz-8.q3.o1",
+                "correct": false,
+                "feedback": "c10s11.c10s11-u4-quiz-8.q3.f1",
+                "misconception": "current-used-up"
+              },
+              {
+                "text": "c10s11.c10s11-u4-quiz-8.q3.o2",
+                "correct": false,
+                "feedback": "c10s11.c10s11-u4-quiz-8.q3.f2",
+                "misconception": "pd-is-current"
+              }
+            ],
+            "askWhy": true,
+            "why": "c10s11.c10s11-u4-quiz-8.q3.why",
+            "group": "c10s11.part.choose"
+          },
+          {
+            "prompt": "c10s11.c10s11-u4-quiz-8.q4.prompt",
+            "options": [
+              {
+                "text": "c10s11.c10s11-u4-quiz-8.q4.o0",
+                "correct": true,
+                "feedback": "c10s11.c10s11-u4-quiz-8.q4.f0"
+              },
+              {
+                "text": "c10s11.c10s11-u4-quiz-8.q4.o1",
+                "correct": false,
+                "feedback": "c10s11.c10s11-u4-quiz-8.q4.f1",
+                "misconception": "cell-is-a-box-of-charge"
+              },
+              {
+                "text": "c10s11.c10s11-u4-quiz-8.q4.o2",
+                "correct": false,
+                "feedback": "c10s11.c10s11-u4-quiz-8.q4.f2",
+                "misconception": "pd-is-current"
+              }
+            ],
+            "askWhy": true,
+            "why": "c10s11.c10s11-u4-quiz-8.q4.why",
+            "group": "c10s11.part.choose"
+          },
+          {
+            "prompt": "c10s11.c10s11-u4-quiz-8.q5.prompt",
+            "answer": "c10s11.c10s11-u4-quiz-8.q5.answer",
+            "why": "c10s11.c10s11-u4-quiz-8.q5.why",
+            "group": "c10s11.part.recall"
+          },
+          {
+            "prompt": "c10s11.c10s11-u4-quiz-8.q6.prompt",
+            "answer": "c10s11.c10s11-u4-quiz-8.q6.answer",
+            "why": "c10s11.c10s11-u4-quiz-8.q6.why",
+            "group": "c10s11.part.recall"
+          }
+        ],
+        "shuffleOptions": true,
+        "shuffleQuestions": true,
+        "pick": null
+      },
+      "breaks": [
+        "resistance-changes-with-voltage",
+        "steeper-line-smaller-resistance",
+        "more-resistance-more-current",
+        "pd-is-current",
+        "current-used-up",
+        "cell-is-a-box-of-charge"
+      ]
+    },
+    {
+      "id": "c10s11-u5-read-1",
+      "type": "explainer",
+      "section": "s.u5",
+      "title": "c10s11.a.c10s11-u5-read-1.title",
+      "minutes": 4,
+      "sourceRef": {
+        "page": 178,
+        "section": "11.5",
+        "label": "Activity 11.3"
+      },
+      "config": {
+        "text": "c10s11.c10s11-u5-read-1.text"
+      },
+      "breaks": [
+        "thick-wire-more-resistance",
+        "resistance-is-the-material"
+      ]
+    },
+    {
+      "id": "c10s11-u5-do-2",
+      "type": "experiment",
+      "section": "s.u5",
+      "title": "c10s11.a.c10s11-u5-do-2.title",
+      "blurb": "c10s11.a.c10s11-u5-do-2.blurb",
+      "minutes": 15,
+      "sourceRef": {
+        "page": 177,
+        "section": "11.5",
+        "label": "Activity 11.3"
+      },
+      "config": {
+        "equipment": [
+          "a 1.5 V cell, an ammeter (0 to 1 A) and a plug key",
+          "connecting wires with two crocodile clips",
+          "wire 1: thin nichrome, about 50 cm",
+          "wire 2: the same thin nichrome, about 100 cm",
+          "wire 3: thicker nichrome, about 50 cm",
+          "wire 4: copper as thin as wire 1, about 50 cm",
+          "a ruler"
+        ],
+        "steps": "c10s11.c10s11-u5-do-2.steps",
+        "watchFor": "c10s11.c10s11-u5-do-2.watch",
+        "supervision": true,
+        "printable": true
+      }
+    },
+    {
+      "id": "c10s11-u5-circuit-3",
+      "type": "circuitLab",
+      "section": "s.u5",
+      "title": "c10s11.a.c10s11-u5-circuit-3.title",
+      "blurb": "c10s11.a.c10s11-u5-circuit-3.blurb",
+      "minutes": 12,
+      "sourceRef": {
+        "page": 178,
+        "section": "11.5",
+        "label": "Activity 11.3"
+      },
+      "breaks": [
+        "thick-wire-more-resistance",
+        "resistance-is-the-material"
+      ],
+      "wrap": {
+        "predict": {
+          "prompt": "c10s11.c10s11-u5-circuit-3.predict.prompt",
+          "options": [
+            "c10s11.c10s11-u5-circuit-3.predict.o0",
+            "c10s11.c10s11-u5-circuit-3.predict.o1",
+            "c10s11.c10s11-u5-circuit-3.predict.o2",
+            "c10s11.c10s11-u5-circuit-3.predict.o3"
+          ],
+          "correct": 2
+        },
+        "observe": "c10s11.c10s11-u5-circuit-3.observe",
+        "explain": "c10s11.c10s11-u5-circuit-3.explain"
+      },
+      "config": {
+        "mode": "wire",
+        "materials": [
+          "nichrome",
+          "constantan",
+          "manganin",
+          "iron",
+          "copper"
+        ],
+        "lengthM": 1.0,
+        "areasMm2": [
+          0.25,
+          0.5,
+          1.0
+        ],
+        "cells": 2,
+        "tasks": [
+          {
+            "id": "longer",
+            "label": "c10s11.c10s11-u5-circuit-3.task.longer.label",
+            "asks": "c10s11.c10s11-u5-circuit-3.task.longer.asks",
+            "material": "nichrome",
+            "resistanceOhm": 400.0
+          },
+          {
+            "id": "thicker",
+            "label": "c10s11.c10s11-u5-circuit-3.task.thicker.label",
+            "asks": "c10s11.c10s11-u5-circuit-3.task.thicker.asks",
+            "material": "nichrome",
+            "resistanceOhm": 100.0
+          },
+          {
+            "id": "both",
+            "label": "c10s11.c10s11-u5-circuit-3.task.both.label",
+            "asks": "c10s11.c10s11-u5-circuit-3.task.both.asks",
+            "material": "nichrome",
+            "resistanceOhm": 50.0
+          },
+          {
+            "id": "constantan",
+            "label": "c10s11.c10s11-u5-circuit-3.task.constantan.label",
+            "asks": "c10s11.c10s11-u5-circuit-3.task.constantan.asks",
+            "material": "constantan"
+          },
+          {
+            "id": "copper",
+            "label": "c10s11.c10s11-u5-circuit-3.task.copper.label",
+            "asks": "c10s11.c10s11-u5-circuit-3.task.copper.asks",
+            "material": "copper"
+          }
+        ],
+        "closing": "c10s11.c10s11-u5-circuit-3.closing"
+      },
+      "followUps": [
+        {
+          "question": "c10s11.ask.c10s11-u5-circuit-3.ext.q",
+          "answer": "c10s11.ask.c10s11-u5-circuit-3.ext.a"
+        }
+      ]
+    },
+    {
+      "id": "c10s11-u5-read-4",
+      "type": "explainer",
+      "section": "s.u5",
+      "title": "c10s11.a.c10s11-u5-read-4.title",
+      "minutes": 4,
+      "sourceRef": {
+        "page": 179,
+        "section": "11.5",
+        "label": "Table 11.2"
+      },
+      "config": {
+        "text": "c10s11.c10s11-u5-read-4.text"
+      },
+      "breaks": [
+        "alloy-conducts-better",
+        "resistivity-depends-on-shape"
+      ],
+      "followUps": [
+        {
+          "question": "c10s11.ask.c10s11-u5-read-4.silver.q",
+          "answer": "c10s11.ask.c10s11-u5-read-4.silver.a"
+        }
+      ]
+    },
+    {
+      "id": "c10s11-u5-sort-5",
+      "type": "sortBins",
+      "section": "s.u5",
+      "title": "c10s11.a.c10s11-u5-sort-5.title",
+      "blurb": "c10s11.a.c10s11-u5-sort-5.blurb",
+      "minutes": 8,
+      "sourceRef": {
+        "page": 179,
+        "section": "11.5",
+        "label": "Table 11.2"
+      },
+      "config": {
+        "bins": [
+          "c10s11.c10s11-u5-sort-5.bin.metal",
+          "c10s11.c10s11-u5-sort-5.bin.alloy",
+          "c10s11.c10s11-u5-sort-5.bin.ins"
+        ],
+        "items": [
+          {
+            "label": "c10s11.c10s11-u5-sort-5.item.silver",
+            "bin": "c10s11.c10s11-u5-sort-5.bin.metal",
+            "why": "c10s11.c10s11-u5-sort-5.item.silver.why"
+          },
+          {
+            "label": "c10s11.c10s11-u5-sort-5.item.copper",
+            "bin": "c10s11.c10s11-u5-sort-5.bin.metal",
+            "why": "c10s11.c10s11-u5-sort-5.item.copper.why"
+          },
+          {
+            "label": "c10s11.c10s11-u5-sort-5.item.aluminium",
+            "bin": "c10s11.c10s11-u5-sort-5.bin.metal",
+            "why": "c10s11.c10s11-u5-sort-5.item.aluminium.why"
+          },
+          {
+            "label": "c10s11.c10s11-u5-sort-5.item.tungsten",
+            "bin": "c10s11.c10s11-u5-sort-5.bin.metal",
+            "why": "c10s11.c10s11-u5-sort-5.item.tungsten.why"
+          },
+          {
+            "label": "c10s11.c10s11-u5-sort-5.item.iron",
+            "bin": "c10s11.c10s11-u5-sort-5.bin.metal",
+            "why": "c10s11.c10s11-u5-sort-5.item.iron.why"
+          },
+          {
+            "label": "c10s11.c10s11-u5-sort-5.item.mercury",
+            "bin": "c10s11.c10s11-u5-sort-5.bin.metal",
+            "why": "c10s11.c10s11-u5-sort-5.item.mercury.why",
+            "tricky": true
+          },
+          {
+            "label": "c10s11.c10s11-u5-sort-5.item.manganese",
+            "bin": "c10s11.c10s11-u5-sort-5.bin.metal",
+            "why": "c10s11.c10s11-u5-sort-5.item.manganese.why",
+            "tricky": true
+          },
+          {
+            "label": "c10s11.c10s11-u5-sort-5.item.constantan",
+            "bin": "c10s11.c10s11-u5-sort-5.bin.alloy",
+            "why": "c10s11.c10s11-u5-sort-5.item.constantan.why"
+          },
+          {
+            "label": "c10s11.c10s11-u5-sort-5.item.manganin",
+            "bin": "c10s11.c10s11-u5-sort-5.bin.alloy",
+            "why": "c10s11.c10s11-u5-sort-5.item.manganin.why"
+          },
+          {
+            "label": "c10s11.c10s11-u5-sort-5.item.nichrome",
+            "bin": "c10s11.c10s11-u5-sort-5.bin.alloy",
+            "why": "c10s11.c10s11-u5-sort-5.item.nichrome.why"
+          },
+          {
+            "label": "c10s11.c10s11-u5-sort-5.item.glass",
+            "bin": "c10s11.c10s11-u5-sort-5.bin.ins",
+            "why": "c10s11.c10s11-u5-sort-5.item.glass.why"
+          },
+          {
+            "label": "c10s11.c10s11-u5-sort-5.item.rubber",
+            "bin": "c10s11.c10s11-u5-sort-5.bin.ins",
+            "why": "c10s11.c10s11-u5-sort-5.item.rubber.why"
+          },
+          {
+            "label": "c10s11.c10s11-u5-sort-5.item.ebonite",
+            "bin": "c10s11.c10s11-u5-sort-5.bin.ins",
+            "why": "c10s11.c10s11-u5-sort-5.item.ebonite.why"
+          },
+          {
+            "label": "c10s11.c10s11-u5-sort-5.item.diamond",
+            "bin": "c10s11.c10s11-u5-sort-5.bin.ins",
+            "why": "c10s11.c10s11-u5-sort-5.item.diamond.why",
+            "tricky": true
+          },
+          {
+            "label": "c10s11.c10s11-u5-sort-5.item.paper",
+            "bin": "c10s11.c10s11-u5-sort-5.bin.ins",
+            "why": "c10s11.c10s11-u5-sort-5.item.paper.why"
+          }
+        ]
+      },
+      "followUps": [
+        {
+          "question": "c10s11.ask.c10s11-u5-sort-5.alloyless.q",
+          "answer": "c10s11.ask.c10s11-u5-sort-5.alloyless.a"
+        }
+      ]
+    },
+    {
+      "id": "c10s11-u5-sort-6",
+      "type": "sortBins",
+      "section": "s.u5",
+      "title": "c10s11.a.c10s11-u5-sort-6.title",
+      "blurb": "c10s11.a.c10s11-u5-sort-6.blurb",
+      "minutes": 8,
+      "sourceRef": {
+        "page": 178,
+        "section": "11.5"
+      },
+      "config": {
+        "bins": [
+          "c10s11.c10s11-u5-sort-6.bin.up",
+          "c10s11.c10s11-u5-sort-6.bin.down",
+          "c10s11.c10s11-u5-sort-6.bin.same"
+        ],
+        "items": [
+          {
+            "label": "c10s11.c10s11-u5-sort-6.item.longer",
+            "bin": "c10s11.c10s11-u5-sort-6.bin.up",
+            "why": "c10s11.c10s11-u5-sort-6.item.longer.why"
+          },
+          {
+            "label": "c10s11.c10s11-u5-sort-6.item.cut",
+            "bin": "c10s11.c10s11-u5-sort-6.bin.down",
+            "why": "c10s11.c10s11-u5-sort-6.item.cut.why"
+          },
+          {
+            "label": "c10s11.c10s11-u5-sort-6.item.thicker",
+            "bin": "c10s11.c10s11-u5-sort-6.bin.down",
+            "why": "c10s11.c10s11-u5-sort-6.item.thicker.why"
+          },
+          {
+            "label": "c10s11.c10s11-u5-sort-6.item.diameter",
+            "bin": "c10s11.c10s11-u5-sort-6.bin.down",
+            "why": "c10s11.c10s11-u5-sort-6.item.diameter.why",
+            "tricky": true
+          },
+          {
+            "label": "c10s11.c10s11-u5-sort-6.item.thinner",
+            "bin": "c10s11.c10s11-u5-sort-6.bin.up",
+            "why": "c10s11.c10s11-u5-sort-6.item.thinner.why"
+          },
+          {
+            "label": "c10s11.c10s11-u5-sort-6.item.stretch",
+            "bin": "c10s11.c10s11-u5-sort-6.bin.up",
+            "why": "c10s11.c10s11-u5-sort-6.item.stretch.why",
+            "tricky": true
+          },
+          {
+            "label": "c10s11.c10s11-u5-sort-6.item.nichrome",
+            "bin": "c10s11.c10s11-u5-sort-6.bin.up",
+            "why": "c10s11.c10s11-u5-sort-6.item.nichrome.why"
+          },
+          {
+            "label": "c10s11.c10s11-u5-sort-6.item.silver",
+            "bin": "c10s11.c10s11-u5-sort-6.bin.down",
+            "why": "c10s11.c10s11-u5-sort-6.item.silver.why",
+            "tricky": true
+          },
+          {
+            "label": "c10s11.c10s11-u5-sort-6.item.volts",
+            "bin": "c10s11.c10s11-u5-sort-6.bin.same",
+            "why": "c10s11.c10s11-u5-sort-6.item.volts.why",
+            "tricky": true
+          },
+          {
+            "label": "c10s11.c10s11-u5-sort-6.item.coiled",
+            "bin": "c10s11.c10s11-u5-sort-6.bin.same",
+            "why": "c10s11.c10s11-u5-sort-6.item.coiled.why",
+            "tricky": true
+          },
+          {
+            "label": "c10s11.c10s11-u5-sort-6.item.hot",
+            "bin": "c10s11.c10s11-u5-sort-6.bin.up",
+            "why": "c10s11.c10s11-u5-sort-6.item.hot.why"
+          },
+          {
+            "label": "c10s11.c10s11-u5-sort-6.item.halfboth",
+            "bin": "c10s11.c10s11-u5-sort-6.bin.down",
+            "why": "c10s11.c10s11-u5-sort-6.item.halfboth.why"
+          },
+          {
+            "label": "c10s11.c10s11-u5-sort-6.item.doubleboth",
+            "bin": "c10s11.c10s11-u5-sort-6.bin.same",
+            "why": "c10s11.c10s11-u5-sort-6.item.doubleboth.why",
+            "tricky": true
+          }
+        ]
+      },
+      "followUps": [
+        {
+          "question": "c10s11.ask.c10s11-u5-sort-6.square.q",
+          "answer": "c10s11.ask.c10s11-u5-sort-6.square.a"
+        }
+      ]
+    },
+    {
+      "id": "c10s11-u5-calc-7",
+      "type": "calculate",
+      "section": "s.u5",
+      "title": "c10s11.a.c10s11-u5-calc-7.title",
+      "minutes": 18,
+      "sourceRef": {
+        "page": 180,
+        "section": "11.5",
+        "label": "Examples 11.5 and 11.6"
+      },
+      "config": {
+        "items": [
+          {
+            "prompt": "c10s11.c10s11-u5-calc-7.c0.prompt",
+            "given": [
+              "c10s11.c10s11-u5-calc-7.c0.g0",
+              "c10s11.c10s11-u5-calc-7.c0.g1",
+              "c10s11.c10s11-u5-calc-7.c0.g2"
+            ],
+            "steps": [
+              "c10s11.c10s11-u5-calc-7.c0.s0",
+              "c10s11.c10s11-u5-calc-7.c0.s1",
+              "c10s11.c10s11-u5-calc-7.c0.s2"
+            ],
+            "answer": 220,
+            "unit": "Ω",
+            "tolerance": 0.01,
+            "trap": "c10s11.c10s11-u5-calc-7.c0.trap"
+          },
+          {
+            "prompt": "c10s11.c10s11-u5-calc-7.c1.prompt",
+            "given": [
+              "c10s11.c10s11-u5-calc-7.c1.g0",
+              "c10s11.c10s11-u5-calc-7.c1.g1"
+            ],
+            "steps": [
+              "c10s11.c10s11-u5-calc-7.c1.s0",
+              "c10s11.c10s11-u5-calc-7.c1.s1"
+            ],
+            "answer": 36,
+            "unit": "Ω",
+            "tolerance": 0.01,
+            "trap": "c10s11.c10s11-u5-calc-7.c1.trap",
+            "sourceRef": "Example 11.6"
+          },
+          {
+            "prompt": "c10s11.c10s11-u5-calc-7.c2.prompt",
+            "given": [
+              "c10s11.c10s11-u5-calc-7.c2.g0",
+              "c10s11.c10s11-u5-calc-7.c2.g1",
+              "c10s11.c10s11-u5-calc-7.c2.g2"
+            ],
+            "steps": [
+              "c10s11.c10s11-u5-calc-7.c2.s0",
+              "c10s11.c10s11-u5-calc-7.c2.s1",
+              "c10s11.c10s11-u5-calc-7.c2.s2"
+            ],
+            "answer": 2.62,
+            "unit": "× 10⁻⁸ Ω m",
+            "tolerance": 0.05,
+            "trap": "c10s11.c10s11-u5-calc-7.c2.trap",
+            "sourceRef": "Example 11.5"
+          },
+          {
+            "prompt": "c10s11.c10s11-u5-calc-7.c3.prompt",
+            "given": [
+              "c10s11.c10s11-u5-calc-7.c3.g0",
+              "c10s11.c10s11-u5-calc-7.c3.g1",
+              "c10s11.c10s11-u5-calc-7.c3.g2"
+            ],
+            "steps": [
+              "c10s11.c10s11-u5-calc-7.c3.s0",
+              "c10s11.c10s11-u5-calc-7.c3.s1",
+              "c10s11.c10s11-u5-calc-7.c3.s2"
+            ],
+            "answer": 39.3,
+            "unit": "m",
+            "tolerance": 0.4,
+            "trap": "c10s11.c10s11-u5-calc-7.c3.trap",
+            "sourceRef": "Exercise 6"
+          },
+          {
+            "prompt": "c10s11.c10s11-u5-calc-7.c4.prompt",
+            "given": [
+              "c10s11.c10s11-u5-calc-7.c4.g0",
+              "c10s11.c10s11-u5-calc-7.c4.g1"
+            ],
+            "steps": [
+              "c10s11.c10s11-u5-calc-7.c4.s0",
+              "c10s11.c10s11-u5-calc-7.c4.s1"
+            ],
+            "answer": 5,
+            "unit": "Ω",
+            "tolerance": 0.01,
+            "trap": "c10s11.c10s11-u5-calc-7.c4.trap",
+            "sourceRef": "Exercise 6"
+          },
+          {
+            "prompt": "c10s11.c10s11-u5-calc-7.c5.prompt",
+            "given": [
+              "c10s11.c10s11-u5-calc-7.c5.g0",
+              "c10s11.c10s11-u5-calc-7.c5.g1"
+            ],
+            "steps": [
+              "c10s11.c10s11-u5-calc-7.c5.s0",
+              "c10s11.c10s11-u5-calc-7.c5.s1",
+              "c10s11.c10s11-u5-calc-7.c5.s2"
+            ],
+            "answer": 40,
+            "unit": "Ω",
+            "tolerance": 0.01,
+            "trap": "c10s11.c10s11-u5-calc-7.c5.trap"
+          },
+          {
+            "prompt": "c10s11.c10s11-u5-calc-7.c6.prompt",
+            "given": [
+              "c10s11.c10s11-u5-calc-7.c6.g0",
+              "c10s11.c10s11-u5-calc-7.c6.g1"
+            ],
+            "steps": [
+              "c10s11.c10s11-u5-calc-7.c6.s0"
+            ],
+            "answer": 4,
+            "unit": "Ω",
+            "tolerance": 0.01,
+            "trap": "c10s11.c10s11-u5-calc-7.c6.trap",
+            "sourceRef": "Exercise 1"
+          },
+          {
+            "prompt": "c10s11.c10s11-u5-calc-7.c7.prompt",
+            "given": [
+              "c10s11.c10s11-u5-calc-7.c7.g0",
+              "c10s11.c10s11-u5-calc-7.c7.g1",
+              "c10s11.c10s11-u5-calc-7.c7.g2"
+            ],
+            "steps": [
+              "c10s11.c10s11-u5-calc-7.c7.s0",
+              "c10s11.c10s11-u5-calc-7.c7.s1"
+            ],
+            "answer": 0.0162,
+            "unit": "Ω",
+            "tolerance": 0.0005,
+            "trap": "c10s11.c10s11-u5-calc-7.c7.trap"
+          }
+        ]
+      },
+      "followUps": [
+        {
+          "question": "c10s11.ask.c10s11-u5-calc-7.unit.q",
+          "answer": "c10s11.ask.c10s11-u5-calc-7.unit.a"
+        }
+      ]
+    },
+    {
+      "id": "c10s11-u5-quiz-8",
+      "type": "quiz",
+      "section": "s.u5",
+      "title": "c10s11.a.c10s11-u5-quiz-8.title",
+      "minutes": 7,
+      "sourceRef": {
+        "page": 181,
+        "section": "11.5",
+        "label": "Questions, page 181"
+      },
+      "config": {
+        "questions": [
+          {
+            "prompt": "c10s11.c10s11-u5-quiz-8.q0.prompt",
+            "options": [
+              {
+                "text": "c10s11.c10s11-u5-quiz-8.q0.o0",
+                "correct": true,
+                "feedback": "c10s11.c10s11-u5-quiz-8.q0.f0"
+              },
+              {
+                "text": "c10s11.c10s11-u5-quiz-8.q0.o1",
+                "correct": false,
+                "feedback": "c10s11.c10s11-u5-quiz-8.q0.f1",
+                "misconception": "thick-wire-more-resistance"
+              },
+              {
+                "text": "c10s11.c10s11-u5-quiz-8.q0.o2",
+                "correct": false,
+                "feedback": "c10s11.c10s11-u5-quiz-8.q0.f2",
+                "misconception": "resistance-is-the-material"
+              }
+            ],
+            "askWhy": true,
+            "why": "c10s11.c10s11-u5-quiz-8.q0.why",
+            "group": "c10s11.part.choose"
+          },
+          {
+            "prompt": "c10s11.c10s11-u5-quiz-8.q1.prompt",
+            "options": [
+              {
+                "text": "c10s11.c10s11-u5-quiz-8.q1.o0",
+                "correct": true,
+                "feedback": "c10s11.c10s11-u5-quiz-8.q1.f0"
+              },
+              {
+                "text": "c10s11.c10s11-u5-quiz-8.q1.o1",
+                "correct": false,
+                "feedback": "c10s11.c10s11-u5-quiz-8.q1.f1",
+                "misconception": "resistivity-depends-on-shape"
+              },
+              {
+                "text": "c10s11.c10s11-u5-quiz-8.q1.o2",
+                "correct": false,
+                "feedback": "c10s11.c10s11-u5-quiz-8.q1.f2",
+                "misconception": "resistivity-depends-on-shape"
+              }
+            ],
+            "askWhy": true,
+            "why": "c10s11.c10s11-u5-quiz-8.q1.why",
+            "group": "c10s11.part.choose"
+          },
+          {
+            "prompt": "c10s11.c10s11-u5-quiz-8.q2.prompt",
+            "options": [
+              {
+                "text": "c10s11.c10s11-u5-quiz-8.q2.o0",
+                "correct": true,
+                "feedback": "c10s11.c10s11-u5-quiz-8.q2.f0"
+              },
+              {
+                "text": "c10s11.c10s11-u5-quiz-8.q2.o1",
+                "correct": false,
+                "feedback": "c10s11.c10s11-u5-quiz-8.q2.f1",
+                "misconception": "alloy-conducts-better"
+              },
+              {
+                "text": "c10s11.c10s11-u5-quiz-8.q2.o2",
+                "correct": false,
+                "feedback": "c10s11.c10s11-u5-quiz-8.q2.f2",
+                "misconception": "alloy-conducts-better"
+              }
+            ],
+            "askWhy": true,
+            "why": "c10s11.c10s11-u5-quiz-8.q2.why",
+            "group": "c10s11.part.choose"
+          },
+          {
+            "prompt": "c10s11.c10s11-u5-quiz-8.q3.prompt",
+            "options": [
+              {
+                "text": "c10s11.c10s11-u5-quiz-8.q3.o0",
+                "correct": true,
+                "feedback": "c10s11.c10s11-u5-quiz-8.q3.f0"
+              },
+              {
+                "text": "c10s11.c10s11-u5-quiz-8.q3.o1",
+                "correct": false,
+                "feedback": "c10s11.c10s11-u5-quiz-8.q3.f1",
+                "misconception": "alloy-conducts-better"
+              },
+              {
+                "text": "c10s11.c10s11-u5-quiz-8.q3.o2",
+                "correct": false,
+                "feedback": "c10s11.c10s11-u5-quiz-8.q3.f2",
+                "misconception": "resistance-is-the-material"
+              }
+            ],
+            "askWhy": true,
+            "why": "c10s11.c10s11-u5-quiz-8.q3.why",
+            "group": "c10s11.part.choose"
+          },
+          {
+            "prompt": "c10s11.c10s11-u5-quiz-8.q4.prompt",
+            "answer": "c10s11.c10s11-u5-quiz-8.q4.answer",
+            "why": "c10s11.c10s11-u5-quiz-8.q4.why",
+            "group": "c10s11.part.recall"
+          },
+          {
+            "prompt": "c10s11.c10s11-u5-quiz-8.q5.prompt",
+            "answer": "c10s11.c10s11-u5-quiz-8.q5.answer",
+            "why": "c10s11.c10s11-u5-quiz-8.q5.why",
+            "group": "c10s11.part.recall"
+          }
+        ],
+        "shuffleOptions": true,
+        "shuffleQuestions": true,
+        "pick": null
+      },
+      "breaks": [
+        "thick-wire-more-resistance",
+        "resistance-is-the-material",
+        "resistivity-depends-on-shape",
+        "alloy-conducts-better"
+      ]
+    },
+    {
+      "id": "c10s11-u6-read-1",
+      "type": "explainer",
+      "section": "s.u6",
+      "title": "c10s11.a.c10s11-u6-read-1.title",
+      "minutes": 4,
+      "sourceRef": {
+        "page": 182,
+        "section": "11.6.1",
+        "label": "Activity 11.4"
+      },
+      "config": {
+        "text": "c10s11.c10s11-u6-read-1.text"
+      },
+      "breaks": [
+        "first-bulb-gets-more",
+        "current-used-up"
+      ]
+    },
+    {
+      "id": "c10s11-u6-do-2",
+      "type": "experiment",
+      "section": "s.u6",
+      "title": "c10s11.a.c10s11-u6-do-2.title",
+      "blurb": "c10s11.a.c10s11-u6-do-2.blurb",
+      "minutes": 15,
+      "sourceRef": {
+        "page": 183,
+        "section": "11.6.1",
+        "label": "Activities 11.4 and 11.5"
+      },
+      "config": {
+        "equipment": [
+          "three resistors, such as 1 Ω, 2 Ω and 3 Ω",
+          "four 1.5 V cells (6 V)",
+          "an ammeter and a voltmeter",
+          "a plug key",
+          "connecting wires"
+        ],
+        "steps": "c10s11.c10s11-u6-do-2.steps",
+        "watchFor": "c10s11.c10s11-u6-do-2.watch",
+        "supervision": true,
+        "printable": true
+      }
+    },
+    {
+      "id": "c10s11-u6-circuit-3",
+      "type": "circuitLab",
+      "section": "s.u6",
+      "title": "c10s11.a.c10s11-u6-circuit-3.title",
+      "blurb": "c10s11.a.c10s11-u6-circuit-3.blurb",
+      "minutes": 10,
+      "sourceRef": {
+        "page": 182,
+        "section": "11.6.1",
+        "label": "Activity 11.4"
+      },
+      "breaks": [
+        "first-bulb-gets-more",
+        "series-bulb-independent"
+      ],
+      "wrap": {
+        "predict": {
+          "prompt": "c10s11.c10s11-u6-circuit-3.predict.prompt",
+          "options": [
+            "c10s11.c10s11-u6-circuit-3.predict.o0",
+            "c10s11.c10s11-u6-circuit-3.predict.o1",
+            "c10s11.c10s11-u6-circuit-3.predict.o2",
+            "c10s11.c10s11-u6-circuit-3.predict.o3"
+          ],
+          "correct": 2
+        },
+        "observe": "c10s11.c10s11-u6-circuit-3.observe",
+        "explain": "c10s11.c10s11-u6-circuit-3.explain"
+      },
+      "config": {
+        "mode": "network",
+        "ohms": [
+          1.0,
+          2.0,
+          3.0
+        ],
+        "cells": 2,
+        "maxCells": 4,
+        "arrangement": "series",
+        "switches": true,
+        "tasks": [
+          {
+            "id": "one",
+            "label": "c10s11.c10s11-u6-circuit-3.task.one.label",
+            "asks": "c10s11.c10s11-u6-circuit-3.task.one.asks",
+            "currentA": 1.0
+          },
+          {
+            "id": "quarter",
+            "label": "c10s11.c10s11-u6-circuit-3.task.quarter.label",
+            "asks": "c10s11.c10s11-u6-circuit-3.task.quarter.asks",
+            "currentA": 0.25
+          },
+          {
+            "id": "share",
+            "label": "c10s11.c10s11-u6-circuit-3.task.share.label",
+            "asks": "c10s11.c10s11-u6-circuit-3.task.share.asks",
+            "setCells": 3
+          },
+          {
+            "id": "off",
+            "label": "c10s11.c10s11-u6-circuit-3.task.off.label",
+            "asks": "c10s11.c10s11-u6-circuit-3.task.off.asks",
+            "lit": 0
+          }
+        ],
+        "closing": "c10s11.c10s11-u6-circuit-3.closing"
+      },
+      "followUps": [
+        {
+          "question": "c10s11.ask.c10s11-u6-circuit-3.why.q",
+          "answer": "c10s11.ask.c10s11-u6-circuit-3.why.a"
+        }
+      ]
+    },
+    {
+      "id": "c10s11-u6-read-4",
+      "type": "explainer",
+      "section": "s.u6",
+      "title": "c10s11.a.c10s11-u6-read-4.title",
+      "minutes": 4,
+      "sourceRef": {
+        "page": 183,
+        "section": "11.6.1",
+        "label": "Activity 11.5"
+      },
+      "config": {
+        "text": "c10s11.c10s11-u6-read-4.text"
+      },
+      "breaks": [
+        "series-each-gets-full-voltage"
+      ],
+      "followUps": [
+        {
+          "question": "c10s11.ask.c10s11-u6-read-4.same.q",
+          "answer": "c10s11.ask.c10s11-u6-read-4.same.a"
+        }
+      ]
+    },
+    {
+      "id": "c10s11-u6-calc-5",
+      "type": "calculate",
+      "section": "s.u6",
+      "title": "c10s11.a.c10s11-u6-calc-5.title",
+      "minutes": 14,
+      "sourceRef": {
+        "page": 184,
+        "section": "11.6.1",
+        "label": "Example 11.7"
+      },
+      "config": {
+        "items": [
+          {
+            "prompt": "c10s11.c10s11-u6-calc-5.c0.prompt",
+            "given": [
+              "c10s11.c10s11-u6-calc-5.c0.g0",
+              "c10s11.c10s11-u6-calc-5.c0.g1"
+            ],
+            "steps": [
+              "c10s11.c10s11-u6-calc-5.c0.s0",
+              "c10s11.c10s11-u6-calc-5.c0.s1"
+            ],
+            "answer": 0.5,
+            "unit": "A",
+            "tolerance": 0.01,
+            "trap": "c10s11.c10s11-u6-calc-5.c0.trap",
+            "sourceRef": "Example 11.7"
+          },
+          {
+            "prompt": "c10s11.c10s11-u6-calc-5.c1.prompt",
+            "given": [
+              "c10s11.c10s11-u6-calc-5.c1.g0",
+              "c10s11.c10s11-u6-calc-5.c1.g1"
+            ],
+            "steps": [
+              "c10s11.c10s11-u6-calc-5.c1.s0",
+              "c10s11.c10s11-u6-calc-5.c1.s1"
+            ],
+            "answer": 8,
+            "unit": "V",
+            "tolerance": 0.01,
+            "trap": "c10s11.c10s11-u6-calc-5.c1.trap",
+            "sourceRef": "Example 11.7"
+          },
+          {
+            "prompt": "c10s11.c10s11-u6-calc-5.c2.prompt",
+            "given": [
+              "c10s11.c10s11-u6-calc-5.c2.g0",
+              "c10s11.c10s11-u6-calc-5.c2.g1"
+            ],
+            "steps": [
+              "c10s11.c10s11-u6-calc-5.c2.s0",
+              "c10s11.c10s11-u6-calc-5.c2.s1",
+              "c10s11.c10s11-u6-calc-5.c2.s2"
+            ],
+            "answer": 3,
+            "unit": "V",
+            "tolerance": 0.01,
+            "trap": "c10s11.c10s11-u6-calc-5.c2.trap",
+            "sourceRef": "Questions, page 185"
+          },
+          {
+            "prompt": "c10s11.c10s11-u6-calc-5.c3.prompt",
+            "given": [
+              "c10s11.c10s11-u6-calc-5.c3.g0",
+              "c10s11.c10s11-u6-calc-5.c3.g1"
+            ],
+            "steps": [
+              "c10s11.c10s11-u6-calc-5.c3.s0",
+              "c10s11.c10s11-u6-calc-5.c3.s1"
+            ],
+            "answer": 0.5,
+            "unit": "A",
+            "tolerance": 0.01,
+            "trap": "c10s11.c10s11-u6-calc-5.c3.trap",
+            "sourceRef": "Exercise 9"
+          },
+          {
+            "prompt": "c10s11.c10s11-u6-calc-5.c4.prompt",
+            "given": [
+              "c10s11.c10s11-u6-calc-5.c4.g0",
+              "c10s11.c10s11-u6-calc-5.c4.g1"
+            ],
+            "steps": [
+              "c10s11.c10s11-u6-calc-5.c4.s0",
+              "c10s11.c10s11-u6-calc-5.c4.s1"
+            ],
+            "answer": 20,
+            "unit": "Ω",
+            "tolerance": 0.01,
+            "trap": "c10s11.c10s11-u6-calc-5.c4.trap"
+          },
+          {
+            "prompt": "c10s11.c10s11-u6-calc-5.c5.prompt",
+            "given": [
+              "c10s11.c10s11-u6-calc-5.c5.g0",
+              "c10s11.c10s11-u6-calc-5.c5.g1"
+            ],
+            "steps": [
+              "c10s11.c10s11-u6-calc-5.c5.s0",
+              "c10s11.c10s11-u6-calc-5.c5.s1"
+            ],
+            "answer": 1.5,
+            "unit": "V",
+            "tolerance": 0.01,
+            "trap": "c10s11.c10s11-u6-calc-5.c5.trap"
+          }
+        ]
+      },
+      "followUps": [
+        {
+          "question": "c10s11.ask.c10s11-u6-calc-5.dim.q",
+          "answer": "c10s11.ask.c10s11-u6-calc-5.dim.a"
+        }
+      ]
+    },
+    {
+      "id": "c10s11-u6-quiz-6",
+      "type": "quiz",
+      "section": "s.u6",
+      "title": "c10s11.a.c10s11-u6-quiz-6.title",
+      "minutes": 7,
+      "sourceRef": {
+        "page": 185,
+        "section": "11.6.1",
+        "label": "Questions, page 185"
+      },
+      "config": {
+        "questions": [
+          {
+            "prompt": "c10s11.c10s11-u6-quiz-6.q0.prompt",
+            "options": [
+              {
+                "text": "c10s11.c10s11-u6-quiz-6.q0.o0",
+                "correct": true,
+                "feedback": "c10s11.c10s11-u6-quiz-6.q0.f0"
+              },
+              {
+                "text": "c10s11.c10s11-u6-quiz-6.q0.o1",
+                "correct": false,
+                "feedback": "c10s11.c10s11-u6-quiz-6.q0.f1",
+                "misconception": "first-bulb-gets-more"
+              },
+              {
+                "text": "c10s11.c10s11-u6-quiz-6.q0.o2",
+                "correct": false,
+                "feedback": "c10s11.c10s11-u6-quiz-6.q0.f2",
+                "misconception": "current-used-up"
+              }
+            ],
+            "askWhy": true,
+            "why": "c10s11.c10s11-u6-quiz-6.q0.why",
+            "group": "c10s11.part.choose"
+          },
+          {
+            "prompt": "c10s11.c10s11-u6-quiz-6.q1.prompt",
+            "options": [
+              {
+                "text": "c10s11.c10s11-u6-quiz-6.q1.o0",
+                "correct": true,
+                "feedback": "c10s11.c10s11-u6-quiz-6.q1.f0"
+              },
+              {
+                "text": "c10s11.c10s11-u6-quiz-6.q1.o1",
+                "correct": false,
+                "feedback": "c10s11.c10s11-u6-quiz-6.q1.f1",
+                "misconception": "series-each-gets-full-voltage"
+              },
+              {
+                "text": "c10s11.c10s11-u6-quiz-6.q1.o2",
+                "correct": false,
+                "feedback": "c10s11.c10s11-u6-quiz-6.q1.f2",
+                "misconception": "more-resistance-more-current"
+              }
+            ],
+            "askWhy": true,
+            "why": "c10s11.c10s11-u6-quiz-6.q1.why",
+            "group": "c10s11.part.choose"
+          },
+          {
+            "prompt": "c10s11.c10s11-u6-quiz-6.q2.prompt",
+            "options": [
+              {
+                "text": "c10s11.c10s11-u6-quiz-6.q2.o0",
+                "correct": true,
+                "feedback": "c10s11.c10s11-u6-quiz-6.q2.f0"
+              },
+              {
+                "text": "c10s11.c10s11-u6-quiz-6.q2.o1",
+                "correct": false,
+                "feedback": "c10s11.c10s11-u6-quiz-6.q2.f1",
+                "misconception": "series-bulb-independent"
+              },
+              {
+                "text": "c10s11.c10s11-u6-quiz-6.q2.o2",
+                "correct": false,
+                "feedback": "c10s11.c10s11-u6-quiz-6.q2.f2",
+                "misconception": "series-bulb-independent"
+              }
+            ],
+            "askWhy": true,
+            "why": "c10s11.c10s11-u6-quiz-6.q2.why",
+            "group": "c10s11.part.choose"
+          },
+          {
+            "prompt": "c10s11.c10s11-u6-quiz-6.q3.prompt",
+            "options": [
+              {
+                "text": "c10s11.c10s11-u6-quiz-6.q3.o0",
+                "correct": true,
+                "feedback": "c10s11.c10s11-u6-quiz-6.q3.f0"
+              },
+              {
+                "text": "c10s11.c10s11-u6-quiz-6.q3.o1",
+                "correct": false,
+                "feedback": "c10s11.c10s11-u6-quiz-6.q3.f1",
+                "misconception": "current-used-up"
+              },
+              {
+                "text": "c10s11.c10s11-u6-quiz-6.q3.o2",
+                "correct": false,
+                "feedback": "c10s11.c10s11-u6-quiz-6.q3.f2",
+                "misconception": "first-bulb-gets-more"
+              }
+            ],
+            "askWhy": true,
+            "why": "c10s11.c10s11-u6-quiz-6.q3.why",
+            "group": "c10s11.part.choose"
+          },
+          {
+            "prompt": "c10s11.c10s11-u6-quiz-6.q4.prompt",
+            "answer": "c10s11.c10s11-u6-quiz-6.q4.answer",
+            "why": "c10s11.c10s11-u6-quiz-6.q4.why",
+            "group": "c10s11.part.recall"
+          },
+          {
+            "prompt": "c10s11.c10s11-u6-quiz-6.q5.prompt",
+            "answer": "c10s11.c10s11-u6-quiz-6.q5.answer",
+            "why": "c10s11.c10s11-u6-quiz-6.q5.why",
+            "group": "c10s11.part.recall"
+          }
+        ],
+        "shuffleOptions": true,
+        "shuffleQuestions": true,
+        "pick": null
+      },
+      "breaks": [
+        "first-bulb-gets-more",
+        "current-used-up",
+        "series-each-gets-full-voltage",
+        "more-resistance-more-current",
+        "series-bulb-independent"
+      ]
+    },
+    {
+      "id": "c10s11-u7-read-1",
+      "type": "explainer",
+      "section": "s.u7",
+      "title": "c10s11.a.c10s11-u7-read-1.title",
+      "minutes": 5,
+      "sourceRef": {
+        "page": 186,
+        "section": "11.6.2",
+        "label": "Activity 11.6"
+      },
+      "config": {
+        "text": "c10s11.c10s11-u7-read-1.text"
+      },
+      "breaks": [
+        "more-resistors-more-resistance"
+      ]
+    },
+    {
+      "id": "c10s11-u7-do-2",
+      "type": "experiment",
+      "section": "s.u7",
+      "title": "c10s11.a.c10s11-u7-do-2.title",
+      "blurb": "c10s11.a.c10s11-u7-do-2.blurb",
+      "minutes": 15,
+      "sourceRef": {
+        "page": 185,
+        "section": "11.6.2",
+        "label": "Activity 11.6"
+      },
+      "config": {
+        "equipment": [
+          "three resistors, such as 5 Ω, 10 Ω and 30 Ω",
+          "a battery of two or four 1.5 V cells",
+          "an ammeter and a voltmeter",
+          "a plug key",
+          "connecting wires"
+        ],
+        "steps": "c10s11.c10s11-u7-do-2.steps",
+        "watchFor": "c10s11.c10s11-u7-do-2.watch",
+        "supervision": true,
+        "printable": true
+      }
+    },
+    {
+      "id": "c10s11-u7-circuit-3",
+      "type": "circuitLab",
+      "section": "s.u7",
+      "title": "c10s11.a.c10s11-u7-circuit-3.title",
+      "blurb": "c10s11.a.c10s11-u7-circuit-3.blurb",
+      "minutes": 12,
+      "sourceRef": {
+        "page": 187,
+        "section": "11.6.2"
+      },
+      "breaks": [
+        "parallel-bulbs-dimmer",
+        "series-bulb-independent"
+      ],
+      "wrap": {
+        "predict": {
+          "prompt": "c10s11.c10s11-u7-circuit-3.predict.prompt",
+          "options": [
+            "c10s11.c10s11-u7-circuit-3.predict.o0",
+            "c10s11.c10s11-u7-circuit-3.predict.o1",
+            "c10s11.c10s11-u7-circuit-3.predict.o2",
+            "c10s11.c10s11-u7-circuit-3.predict.o3"
+          ],
+          "correct": 1
+        },
+        "observe": "c10s11.c10s11-u7-circuit-3.observe",
+        "explain": "c10s11.c10s11-u7-circuit-3.explain"
+      },
+      "config": {
+        "mode": "network",
+        "ohms": [
+          6.0,
+          6.0,
+          6.0
+        ],
+        "bulbs": true,
+        "cells": 2,
+        "maxCells": 4,
+        "arrangement": "series",
+        "switchable": true,
+        "switches": true,
+        "showPower": true,
+        "tasks": [
+          {
+            "id": "parallel",
+            "label": "c10s11.c10s11-u7-circuit-3.task.parallel.label",
+            "asks": "c10s11.c10s11-u7-circuit-3.task.parallel.asks",
+            "arrangement": "parallel",
+            "lit": 3
+          },
+          {
+            "id": "paroff",
+            "label": "c10s11.c10s11-u7-circuit-3.task.paroff.label",
+            "asks": "c10s11.c10s11-u7-circuit-3.task.paroff.asks",
+            "arrangement": "parallel",
+            "lit": 2
+          },
+          {
+            "id": "seroff",
+            "label": "c10s11.c10s11-u7-circuit-3.task.seroff.label",
+            "asks": "c10s11.c10s11-u7-circuit-3.task.seroff.asks",
+            "arrangement": "series",
+            "lit": 0
+          },
+          {
+            "id": "three",
+            "label": "c10s11.c10s11-u7-circuit-3.task.three.label",
+            "asks": "c10s11.c10s11-u7-circuit-3.task.three.asks",
+            "arrangement": "parallel",
+            "currentA": 3.0
+          }
+        ],
+        "closing": "c10s11.c10s11-u7-circuit-3.closing"
+      },
+      "followUps": [
+        {
+          "question": "c10s11.ask.c10s11-u7-circuit-3.flat.q",
+          "answer": "c10s11.ask.c10s11-u7-circuit-3.flat.a"
+        }
+      ]
+    },
+    {
+      "id": "c10s11-u7-circuit-4",
+      "type": "circuitLab",
+      "section": "s.u7",
+      "title": "c10s11.a.c10s11-u7-circuit-4.title",
+      "blurb": "c10s11.a.c10s11-u7-circuit-4.blurb",
+      "minutes": 10,
+      "sourceRef": {
+        "page": 187,
+        "section": "11.6.2"
+      },
+      "breaks": [
+        "parallel-bulbs-dimmer"
+      ],
+      "wrap": {
+        "predict": {
+          "prompt": "c10s11.c10s11-u7-circuit-4.predict.prompt",
+          "options": [
+            "c10s11.c10s11-u7-circuit-4.predict.o0",
+            "c10s11.c10s11-u7-circuit-4.predict.o1",
+            "c10s11.c10s11-u7-circuit-4.predict.o2",
+            "c10s11.c10s11-u7-circuit-4.predict.o3"
+          ],
+          "correct": 2
+        },
+        "observe": "c10s11.c10s11-u7-circuit-4.observe",
+        "explain": "c10s11.c10s11-u7-circuit-4.explain"
+      },
+      "config": {
+        "mode": "network",
+        "ohms": [
+          30.0,
+          15.0,
+          5.0
+        ],
+        "cells": 4,
+        "maxCells": 4,
+        "arrangement": "parallel",
+        "switches": true,
+        "showPower": true,
+        "labels": [
+          "c10s11.c10s11-u7-circuit-4.label.0",
+          "c10s11.c10s11-u7-circuit-4.label.1",
+          "c10s11.c10s11-u7-circuit-4.label.2"
+        ],
+        "tasks": [
+          {
+            "id": "add",
+            "label": "c10s11.c10s11-u7-circuit-4.task.add.label",
+            "asks": "c10s11.c10s11-u7-circuit-4.task.add.asks",
+            "setCells": 4
+          },
+          {
+            "id": "heater",
+            "label": "c10s11.c10s11-u7-circuit-4.task.heater.label",
+            "asks": "c10s11.c10s11-u7-circuit-4.task.heater.asks",
+            "lit": 2,
+            "resistanceOhm": 10.0
+          },
+          {
+            "id": "lamp",
+            "label": "c10s11.c10s11-u7-circuit-4.task.lamp.label",
+            "asks": "c10s11.c10s11-u7-circuit-4.task.lamp.asks",
+            "lit": 1,
+            "currentA": 0.2
+          }
+        ],
+        "closing": "c10s11.c10s11-u7-circuit-4.closing"
+      },
+      "followUps": [
+        {
+          "question": "c10s11.ask.c10s11-u7-circuit-4.wall.q",
+          "answer": "c10s11.ask.c10s11-u7-circuit-4.wall.a"
+        }
+      ]
+    },
+    {
+      "id": "c10s11-u7-sort-5",
+      "type": "sortBins",
+      "section": "s.u7",
+      "title": "c10s11.a.c10s11-u7-sort-5.title",
+      "blurb": "c10s11.a.c10s11-u7-sort-5.blurb",
+      "minutes": 8,
+      "sourceRef": {
+        "page": 187,
+        "section": "11.6"
+      },
+      "config": {
+        "bins": [
+          "c10s11.c10s11-u7-sort-5.bin.s",
+          "c10s11.c10s11-u7-sort-5.bin.p"
+        ],
+        "items": [
+          {
+            "label": "c10s11.c10s11-u7-sort-5.item.samei",
+            "bin": "c10s11.c10s11-u7-sort-5.bin.s",
+            "why": "c10s11.c10s11-u7-sort-5.item.samei.why"
+          },
+          {
+            "label": "c10s11.c10s11-u7-sort-5.item.samev",
+            "bin": "c10s11.c10s11-u7-sort-5.bin.p",
+            "why": "c10s11.c10s11-u7-sort-5.item.samev.why"
+          },
+          {
+            "label": "c10s11.c10s11-u7-sort-5.item.vadd",
+            "bin": "c10s11.c10s11-u7-sort-5.bin.s",
+            "why": "c10s11.c10s11-u7-sort-5.item.vadd.why"
+          },
+          {
+            "label": "c10s11.c10s11-u7-sort-5.item.iadd",
+            "bin": "c10s11.c10s11-u7-sort-5.bin.p",
+            "why": "c10s11.c10s11-u7-sort-5.item.iadd.why"
+          },
+          {
+            "label": "c10s11.c10s11-u7-sort-5.item.biggest",
+            "bin": "c10s11.c10s11-u7-sort-5.bin.s",
+            "why": "c10s11.c10s11-u7-sort-5.item.biggest.why"
+          },
+          {
+            "label": "c10s11.c10s11-u7-sort-5.item.smallest",
+            "bin": "c10s11.c10s11-u7-sort-5.bin.p",
+            "why": "c10s11.c10s11-u7-sort-5.item.smallest.why"
+          },
+          {
+            "label": "c10s11.c10s11-u7-sort-5.item.oneoff",
+            "bin": "c10s11.c10s11-u7-sort-5.bin.s",
+            "why": "c10s11.c10s11-u7-sort-5.item.oneoff.why"
+          },
+          {
+            "label": "c10s11.c10s11-u7-sort-5.item.house",
+            "bin": "c10s11.c10s11-u7-sort-5.bin.p",
+            "why": "c10s11.c10s11-u7-sort-5.item.house.why"
+          },
+          {
+            "label": "c10s11.c10s11-u7-sort-5.item.fairy",
+            "bin": "c10s11.c10s11-u7-sort-5.bin.s",
+            "why": "c10s11.c10s11-u7-sort-5.item.fairy.why"
+          },
+          {
+            "label": "c10s11.c10s11-u7-sort-5.item.ammeter",
+            "bin": "c10s11.c10s11-u7-sort-5.bin.s",
+            "why": "c10s11.c10s11-u7-sort-5.item.ammeter.why",
+            "tricky": true
+          },
+          {
+            "label": "c10s11.c10s11-u7-sort-5.item.voltmeter",
+            "bin": "c10s11.c10s11-u7-sort-5.bin.p",
+            "why": "c10s11.c10s11-u7-sort-5.item.voltmeter.why",
+            "tricky": true
+          },
+          {
+            "label": "c10s11.c10s11-u7-sort-5.item.fuse",
+            "bin": "c10s11.c10s11-u7-sort-5.bin.s",
+            "why": "c10s11.c10s11-u7-sort-5.item.fuse.why",
+            "tricky": true
+          },
+          {
+            "label": "c10s11.c10s11-u7-sort-5.item.adddim",
+            "bin": "c10s11.c10s11-u7-sort-5.bin.s",
+            "why": "c10s11.c10s11-u7-sort-5.item.adddim.why",
+            "tricky": true
+          },
+          {
+            "label": "c10s11.c10s11-u7-sort-5.item.addsame",
+            "bin": "c10s11.c10s11-u7-sort-5.bin.p",
+            "why": "c10s11.c10s11-u7-sort-5.item.addsame.why",
+            "tricky": true
+          }
+        ]
+      },
+      "followUps": [
+        {
+          "question": "c10s11.ask.c10s11-u7-sort-5.both.q",
+          "answer": "c10s11.ask.c10s11-u7-sort-5.both.a"
+        }
+      ]
+    },
+    {
+      "id": "c10s11-u7-calc-6",
+      "type": "calculate",
+      "section": "s.u7",
+      "title": "c10s11.a.c10s11-u7-calc-6.title",
+      "minutes": 20,
+      "sourceRef": {
+        "page": 186,
+        "section": "11.6.2",
+        "label": "Examples 11.8 and 11.9"
+      },
+      "config": {
+        "items": [
+          {
+            "prompt": "c10s11.c10s11-u7-calc-6.c0.prompt",
+            "given": [
+              "c10s11.c10s11-u7-calc-6.c0.g0",
+              "c10s11.c10s11-u7-calc-6.c0.g1"
+            ],
+            "steps": [
+              "c10s11.c10s11-u7-calc-6.c0.s0",
+              "c10s11.c10s11-u7-calc-6.c0.s1"
+            ],
+            "answer": 6,
+            "unit": "A",
+            "tolerance": 0.01,
+            "trap": "c10s11.c10s11-u7-calc-6.c0.trap",
+            "sourceRef": "Example 11.8"
+          },
+          {
+            "prompt": "c10s11.c10s11-u7-calc-6.c1.prompt",
+            "given": [
+              "c10s11.c10s11-u7-calc-6.c1.g0"
+            ],
+            "steps": [
+              "c10s11.c10s11-u7-calc-6.c1.s0",
+              "c10s11.c10s11-u7-calc-6.c1.s1",
+              "c10s11.c10s11-u7-calc-6.c1.s2"
+            ],
+            "answer": 2,
+            "unit": "Ω",
+            "tolerance": 0.01,
+            "trap": "c10s11.c10s11-u7-calc-6.c1.trap",
+            "sourceRef": "Example 11.8"
+          },
+          {
+            "prompt": "c10s11.c10s11-u7-calc-6.c2.prompt",
+            "given": [
+              "c10s11.c10s11-u7-calc-6.c2.g0"
+            ],
+            "steps": [
+              "c10s11.c10s11-u7-calc-6.c2.s0",
+              "c10s11.c10s11-u7-calc-6.c2.s1"
+            ],
+            "answer": 2,
+            "unit": "Ω",
+            "tolerance": 0.01,
+            "trap": "c10s11.c10s11-u7-calc-6.c2.trap"
+          },
+          {
+            "prompt": "c10s11.c10s11-u7-calc-6.c3.prompt",
+            "given": [
+              "c10s11.c10s11-u7-calc-6.c3.g0",
+              "c10s11.c10s11-u7-calc-6.c3.g1"
+            ],
+            "steps": [
+              "c10s11.c10s11-u7-calc-6.c3.s0",
+              "c10s11.c10s11-u7-calc-6.c3.s1",
+              "c10s11.c10s11-u7-calc-6.c3.s2"
+            ],
+            "answer": 16,
+            "tolerance": 0.01,
+            "trap": "c10s11.c10s11-u7-calc-6.c3.trap",
+            "sourceRef": "Exercise 1"
+          },
+          {
+            "prompt": "c10s11.c10s11-u7-calc-6.c4.prompt",
+            "given": [
+              "c10s11.c10s11-u7-calc-6.c4.g0",
+              "c10s11.c10s11-u7-calc-6.c4.g1",
+              "c10s11.c10s11-u7-calc-6.c4.g2"
+            ],
+            "steps": [
+              "c10s11.c10s11-u7-calc-6.c4.s0",
+              "c10s11.c10s11-u7-calc-6.c4.s1",
+              "c10s11.c10s11-u7-calc-6.c4.s2",
+              "c10s11.c10s11-u7-calc-6.c4.s3"
+            ],
+            "answer": 1,
+            "unit": "A",
+            "tolerance": 0.01,
+            "trap": "c10s11.c10s11-u7-calc-6.c4.trap",
+            "sourceRef": "Example 11.9"
+          },
+          {
+            "prompt": "c10s11.c10s11-u7-calc-6.c5.prompt",
+            "given": [
+              "c10s11.c10s11-u7-calc-6.c5.g0",
+              "c10s11.c10s11-u7-calc-6.c5.g1"
+            ],
+            "steps": [
+              "c10s11.c10s11-u7-calc-6.c5.s0",
+              "c10s11.c10s11-u7-calc-6.c5.s1"
+            ],
+            "answer": 10,
+            "tolerance": 0.01,
+            "trap": "c10s11.c10s11-u7-calc-6.c5.trap",
+            "sourceRef": "Exercise 10"
+          },
+          {
+            "prompt": "c10s11.c10s11-u7-calc-6.c6.prompt",
+            "given": [
+              "c10s11.c10s11-u7-calc-6.c6.g0",
+              "c10s11.c10s11-u7-calc-6.c6.g1"
+            ],
+            "steps": [
+              "c10s11.c10s11-u7-calc-6.c6.s0",
+              "c10s11.c10s11-u7-calc-6.c6.s1",
+              "c10s11.c10s11-u7-calc-6.c6.s2"
+            ],
+            "answer": 22,
+            "unit": "A",
+            "tolerance": 0.01,
+            "trap": "c10s11.c10s11-u7-calc-6.c6.trap",
+            "sourceRef": "Exercise 13"
+          },
+          {
+            "prompt": "c10s11.c10s11-u7-calc-6.c7.prompt",
+            "given": [
+              "c10s11.c10s11-u7-calc-6.c7.g0",
+              "c10s11.c10s11-u7-calc-6.c7.g1"
+            ],
+            "steps": [
+              "c10s11.c10s11-u7-calc-6.c7.s0",
+              "c10s11.c10s11-u7-calc-6.c7.s1"
+            ],
+            "answer": 40,
+            "unit": "Ω",
+            "tolerance": 0.01,
+            "trap": "c10s11.c10s11-u7-calc-6.c7.trap",
+            "sourceRef": "Questions, page 188"
+          },
+          {
+            "prompt": "c10s11.c10s11-u7-calc-6.c8.prompt",
+            "given": [
+              "c10s11.c10s11-u7-calc-6.c8.g0"
+            ],
+            "steps": [
+              "c10s11.c10s11-u7-calc-6.c8.s0",
+              "c10s11.c10s11-u7-calc-6.c8.s1",
+              "c10s11.c10s11-u7-calc-6.c8.s2"
+            ],
+            "answer": 1.5,
+            "unit": "Ω",
+            "tolerance": 0.01,
+            "trap": "c10s11.c10s11-u7-calc-6.c8.trap",
+            "sourceRef": "Questions, page 188"
+          },
+          {
+            "prompt": "c10s11.c10s11-u7-calc-6.c9.prompt",
+            "given": [
+              "c10s11.c10s11-u7-calc-6.c9.g0"
+            ],
+            "steps": [
+              "c10s11.c10s11-u7-calc-6.c9.s0",
+              "c10s11.c10s11-u7-calc-6.c9.s1"
+            ],
+            "answer": 18,
+            "unit": "Ω",
+            "tolerance": 0.01,
+            "trap": "c10s11.c10s11-u7-calc-6.c9.trap",
+            "sourceRef": "Exercise 11"
+          }
+        ]
+      },
+      "followUps": [
+        {
+          "question": "c10s11.ask.c10s11-u7-calc-6.shortcut.q",
+          "answer": "c10s11.ask.c10s11-u7-calc-6.shortcut.a"
+        }
+      ]
+    },
+    {
+      "id": "c10s11-u7-quiz-7",
+      "type": "quiz",
+      "section": "s.u7",
+      "title": "c10s11.a.c10s11-u7-quiz-7.title",
+      "minutes": 7,
+      "sourceRef": {
+        "page": 188,
+        "section": "11.6.2",
+        "label": "Questions, page 188"
+      },
+      "config": {
+        "questions": [
+          {
+            "prompt": "c10s11.c10s11-u7-quiz-7.q0.prompt",
+            "options": [
+              {
+                "text": "c10s11.c10s11-u7-quiz-7.q0.o0",
+                "correct": true,
+                "feedback": "c10s11.c10s11-u7-quiz-7.q0.f0"
+              },
+              {
+                "text": "c10s11.c10s11-u7-quiz-7.q0.o1",
+                "correct": false,
+                "feedback": "c10s11.c10s11-u7-quiz-7.q0.f1",
+                "misconception": "more-resistors-more-resistance"
+              },
+              {
+                "text": "c10s11.c10s11-u7-quiz-7.q0.o2",
+                "correct": false,
+                "feedback": "c10s11.c10s11-u7-quiz-7.q0.f2",
+                "misconception": "more-resistors-more-resistance"
+              }
+            ],
+            "askWhy": true,
+            "why": "c10s11.c10s11-u7-quiz-7.q0.why",
+            "group": "c10s11.part.choose"
+          },
+          {
+            "prompt": "c10s11.c10s11-u7-quiz-7.q1.prompt",
+            "options": [
+              {
+                "text": "c10s11.c10s11-u7-quiz-7.q1.o0",
+                "correct": true,
+                "feedback": "c10s11.c10s11-u7-quiz-7.q1.f0"
+              },
+              {
+                "text": "c10s11.c10s11-u7-quiz-7.q1.o1",
+                "correct": false,
+                "feedback": "c10s11.c10s11-u7-quiz-7.q1.f1",
+                "misconception": "more-resistors-more-resistance"
+              },
+              {
+                "text": "c10s11.c10s11-u7-quiz-7.q1.o2",
+                "correct": false,
+                "feedback": "c10s11.c10s11-u7-quiz-7.q1.f2",
+                "misconception": "more-resistors-more-resistance"
+              }
+            ],
+            "askWhy": true,
+            "why": "c10s11.c10s11-u7-quiz-7.q1.why",
+            "group": "c10s11.part.choose"
+          },
+          {
+            "prompt": "c10s11.c10s11-u7-quiz-7.q2.prompt",
+            "options": [
+              {
+                "text": "c10s11.c10s11-u7-quiz-7.q2.o0",
+                "correct": true,
+                "feedback": "c10s11.c10s11-u7-quiz-7.q2.f0"
+              },
+              {
+                "text": "c10s11.c10s11-u7-quiz-7.q2.o1",
+                "correct": false,
+                "feedback": "c10s11.c10s11-u7-quiz-7.q2.f1",
+                "misconception": "more-resistors-more-resistance"
+              },
+              {
+                "text": "c10s11.c10s11-u7-quiz-7.q2.o2",
+                "correct": false,
+                "feedback": "c10s11.c10s11-u7-quiz-7.q2.f2",
+                "misconception": "series-each-gets-full-voltage"
+              }
+            ],
+            "askWhy": true,
+            "why": "c10s11.c10s11-u7-quiz-7.q2.why",
+            "group": "c10s11.part.choose"
+          },
+          {
+            "prompt": "c10s11.c10s11-u7-quiz-7.q3.prompt",
+            "options": [
+              {
+                "text": "c10s11.c10s11-u7-quiz-7.q3.o0",
+                "correct": true,
+                "feedback": "c10s11.c10s11-u7-quiz-7.q3.f0"
+              },
+              {
+                "text": "c10s11.c10s11-u7-quiz-7.q3.o1",
+                "correct": false,
+                "feedback": "c10s11.c10s11-u7-quiz-7.q3.f1",
+                "misconception": "parallel-bulbs-dimmer"
+              },
+              {
+                "text": "c10s11.c10s11-u7-quiz-7.q3.o2",
+                "correct": false,
+                "feedback": "c10s11.c10s11-u7-quiz-7.q3.f2",
+                "misconception": "series-each-gets-full-voltage"
+              }
+            ],
+            "askWhy": true,
+            "why": "c10s11.c10s11-u7-quiz-7.q3.why",
+            "group": "c10s11.part.choose"
+          },
+          {
+            "prompt": "c10s11.c10s11-u7-quiz-7.q4.prompt",
+            "answer": "c10s11.c10s11-u7-quiz-7.q4.answer",
+            "why": "c10s11.c10s11-u7-quiz-7.q4.why",
+            "group": "c10s11.part.recall"
+          },
+          {
+            "prompt": "c10s11.c10s11-u7-quiz-7.q5.prompt",
+            "answer": "c10s11.c10s11-u7-quiz-7.q5.answer",
+            "why": "c10s11.c10s11-u7-quiz-7.q5.why",
+            "group": "c10s11.part.recall"
+          }
+        ],
+        "shuffleOptions": true,
+        "shuffleQuestions": true,
+        "pick": null
+      },
+      "breaks": [
+        "more-resistors-more-resistance",
+        "series-each-gets-full-voltage",
+        "parallel-bulbs-dimmer"
+      ]
+    },
+    {
+      "id": "c10s11-u8-read-1",
+      "type": "explainer",
+      "section": "s.u8",
+      "title": "c10s11.a.c10s11-u8-read-1.title",
+      "minutes": 5,
+      "sourceRef": {
+        "page": 188,
+        "section": "11.7",
+        "label": "Fig. 11.13"
+      },
+      "config": {
+        "text": "c10s11.c10s11-u8-read-1.text"
+      },
+      "breaks": [
+        "heat-doubles-with-current"
+      ]
+    },
+    {
+      "id": "c10s11-u8-circuit-2",
+      "type": "circuitLab",
+      "section": "s.u8",
+      "title": "c10s11.a.c10s11-u8-circuit-2.title",
+      "blurb": "c10s11.a.c10s11-u8-circuit-2.blurb",
+      "minutes": 10,
+      "sourceRef": {
+        "page": 189,
+        "section": "11.7",
+        "label": "Exercise 4"
+      },
+      "breaks": [
+        "heat-doubles-with-current",
+        "higher-watt-higher-resistance"
+      ],
+      "wrap": {
+        "predict": {
+          "prompt": "c10s11.c10s11-u8-circuit-2.predict.prompt",
+          "options": [
+            "c10s11.c10s11-u8-circuit-2.predict.o0",
+            "c10s11.c10s11-u8-circuit-2.predict.o1",
+            "c10s11.c10s11-u8-circuit-2.predict.o2",
+            "c10s11.c10s11-u8-circuit-2.predict.o3"
+          ],
+          "correct": 3
+        },
+        "observe": "c10s11.c10s11-u8-circuit-2.observe",
+        "explain": "c10s11.c10s11-u8-circuit-2.explain"
+      },
+      "config": {
+        "mode": "network",
+        "ohms": [
+          4.0,
+          4.0
+        ],
+        "bulbs": true,
+        "cells": 1,
+        "maxCells": 4,
+        "arrangement": "series",
+        "switchable": true,
+        "showPower": true,
+        "tasks": [
+          {
+            "id": "series",
+            "label": "c10s11.c10s11-u8-circuit-2.task.series.label",
+            "asks": "c10s11.c10s11-u8-circuit-2.task.series.asks",
+            "arrangement": "series",
+            "cells": 2
+          },
+          {
+            "id": "parallel",
+            "label": "c10s11.c10s11-u8-circuit-2.task.parallel.label",
+            "asks": "c10s11.c10s11-u8-circuit-2.task.parallel.asks",
+            "arrangement": "parallel",
+            "cells": 2
+          },
+          {
+            "id": "double",
+            "label": "c10s11.c10s11-u8-circuit-2.task.double.label",
+            "asks": "c10s11.c10s11-u8-circuit-2.task.double.asks",
+            "arrangement": "series",
+            "cells": 4
+          }
+        ],
+        "closing": "c10s11.c10s11-u8-circuit-2.closing"
+      },
+      "followUps": [
+        {
+          "question": "c10s11.ask.c10s11-u8-circuit-2.which.q",
+          "answer": "c10s11.ask.c10s11-u8-circuit-2.which.a"
+        }
+      ]
+    },
+    {
+      "id": "c10s11-u8-read-3",
+      "type": "explainer",
+      "section": "s.u8",
+      "title": "c10s11.a.c10s11-u8-read-3.title",
+      "minutes": 5,
+      "sourceRef": {
+        "page": 190,
+        "section": "11.7.1"
+      },
+      "config": {
+        "text": "c10s11.c10s11-u8-read-3.text"
+      },
+      "breaks": [
+        "fuse-goes-anywhere",
+        "bigger-fuse-safer"
+      ],
+      "followUps": [
+        {
+          "question": "c10s11.ask.c10s11-u8-read-3.bypass.q",
+          "answer": "c10s11.ask.c10s11-u8-read-3.bypass.a"
+        }
+      ]
+    },
+    {
+      "id": "c10s11-u8-sort-4",
+      "type": "sortBins",
+      "section": "s.u8",
+      "title": "c10s11.a.c10s11-u8-sort-4.title",
+      "blurb": "c10s11.a.c10s11-u8-sort-4.blurb",
+      "minutes": 8,
+      "sourceRef": {
+        "page": 190,
+        "section": "11.7.1"
+      },
+      "config": {
+        "bins": [
+          "c10s11.c10s11-u8-sort-4.bin.want",
+          "c10s11.c10s11-u8-sort-4.bin.waste"
+        ],
+        "items": [
+          {
+            "label": "c10s11.c10s11-u8-sort-4.item.iron",
+            "bin": "c10s11.c10s11-u8-sort-4.bin.want",
+            "why": "c10s11.c10s11-u8-sort-4.item.iron.why"
+          },
+          {
+            "label": "c10s11.c10s11-u8-sort-4.item.toaster",
+            "bin": "c10s11.c10s11-u8-sort-4.bin.want",
+            "why": "c10s11.c10s11-u8-sort-4.item.toaster.why"
+          },
+          {
+            "label": "c10s11.c10s11-u8-sort-4.item.kettle",
+            "bin": "c10s11.c10s11-u8-sort-4.bin.want",
+            "why": "c10s11.c10s11-u8-sort-4.item.kettle.why"
+          },
+          {
+            "label": "c10s11.c10s11-u8-sort-4.item.filament",
+            "bin": "c10s11.c10s11-u8-sort-4.bin.want",
+            "why": "c10s11.c10s11-u8-sort-4.item.filament.why",
+            "tricky": true
+          },
+          {
+            "label": "c10s11.c10s11-u8-sort-4.item.fuse",
+            "bin": "c10s11.c10s11-u8-sort-4.bin.want",
+            "why": "c10s11.c10s11-u8-sort-4.item.fuse.why",
+            "tricky": true
+          },
+          {
+            "label": "c10s11.c10s11-u8-sort-4.item.geyser",
+            "bin": "c10s11.c10s11-u8-sort-4.bin.want",
+            "why": "c10s11.c10s11-u8-sort-4.item.geyser.why"
+          },
+          {
+            "label": "c10s11.c10s11-u8-sort-4.item.fan",
+            "bin": "c10s11.c10s11-u8-sort-4.bin.waste",
+            "why": "c10s11.c10s11-u8-sort-4.item.fan.why"
+          },
+          {
+            "label": "c10s11.c10s11-u8-sort-4.item.cord",
+            "bin": "c10s11.c10s11-u8-sort-4.bin.waste",
+            "why": "c10s11.c10s11-u8-sort-4.item.cord.why"
+          },
+          {
+            "label": "c10s11.c10s11-u8-sort-4.item.lines",
+            "bin": "c10s11.c10s11-u8-sort-4.bin.waste",
+            "why": "c10s11.c10s11-u8-sort-4.item.lines.why"
+          },
+          {
+            "label": "c10s11.c10s11-u8-sort-4.item.charger",
+            "bin": "c10s11.c10s11-u8-sort-4.bin.waste",
+            "why": "c10s11.c10s11-u8-sort-4.item.charger.why"
+          },
+          {
+            "label": "c10s11.c10s11-u8-sort-4.item.computer",
+            "bin": "c10s11.c10s11-u8-sort-4.bin.waste",
+            "why": "c10s11.c10s11-u8-sort-4.item.computer.why",
+            "tricky": true
+          },
+          {
+            "label": "c10s11.c10s11-u8-sort-4.item.bulbglass",
+            "bin": "c10s11.c10s11-u8-sort-4.bin.waste",
+            "why": "c10s11.c10s11-u8-sort-4.item.bulbglass.why",
+            "tricky": true
+          }
+        ]
+      },
+      "followUps": [
+        {
+          "question": "c10s11.ask.c10s11-u8-sort-4.led.q",
+          "answer": "c10s11.ask.c10s11-u8-sort-4.led.a"
+        }
+      ]
+    },
+    {
+      "id": "c10s11-u8-calc-5",
+      "type": "calculate",
+      "section": "s.u8",
+      "title": "c10s11.a.c10s11-u8-calc-5.title",
+      "minutes": 15,
+      "sourceRef": {
+        "page": 189,
+        "section": "11.7",
+        "label": "Examples 11.10 and 11.11"
+      },
+      "config": {
+        "items": [
+          {
+            "prompt": "c10s11.c10s11-u8-calc-5.c0.prompt",
+            "given": [
+              "c10s11.c10s11-u8-calc-5.c0.g0",
+              "c10s11.c10s11-u8-calc-5.c0.g1",
+              "c10s11.c10s11-u8-calc-5.c0.g2"
+            ],
+            "steps": [
+              "c10s11.c10s11-u8-calc-5.c0.s0",
+              "c10s11.c10s11-u8-calc-5.c0.s1"
+            ],
+            "answer": 12000,
+            "unit": "J",
+            "tolerance": 1,
+            "trap": "c10s11.c10s11-u8-calc-5.c0.trap",
+            "sourceRef": "Questions, page 190"
+          },
+          {
+            "prompt": "c10s11.c10s11-u8-calc-5.c1.prompt",
+            "given": [
+              "c10s11.c10s11-u8-calc-5.c1.g0",
+              "c10s11.c10s11-u8-calc-5.c1.g1",
+              "c10s11.c10s11-u8-calc-5.c1.g2"
+            ],
+            "steps": [
+              "c10s11.c10s11-u8-calc-5.c1.s0",
+              "c10s11.c10s11-u8-calc-5.c1.s1"
+            ],
+            "answer": 720000,
+            "unit": "J",
+            "tolerance": 1,
+            "trap": "c10s11.c10s11-u8-calc-5.c1.trap",
+            "sourceRef": "Questions, page 190"
+          },
+          {
+            "prompt": "c10s11.c10s11-u8-calc-5.c2.prompt",
+            "given": [
+              "c10s11.c10s11-u8-calc-5.c2.g0",
+              "c10s11.c10s11-u8-calc-5.c2.g1"
+            ],
+            "steps": [
+              "c10s11.c10s11-u8-calc-5.c2.s0",
+              "c10s11.c10s11-u8-calc-5.c2.s1",
+              "c10s11.c10s11-u8-calc-5.c2.s2"
+            ],
+            "answer": 40,
+            "unit": "V",
+            "tolerance": 0.01,
+            "trap": "c10s11.c10s11-u8-calc-5.c2.trap",
+            "sourceRef": "Example 11.11"
+          },
+          {
+            "prompt": "c10s11.c10s11-u8-calc-5.c3.prompt",
+            "given": [
+              "c10s11.c10s11-u8-calc-5.c3.g0",
+              "c10s11.c10s11-u8-calc-5.c3.g1"
+            ],
+            "steps": [
+              "c10s11.c10s11-u8-calc-5.c3.s0",
+              "c10s11.c10s11-u8-calc-5.c3.s1"
+            ],
+            "answer": 44,
+            "unit": "Ω",
+            "tolerance": 0.01,
+            "trap": "c10s11.c10s11-u8-calc-5.c3.trap",
+            "sourceRef": "Example 11.10"
+          },
+          {
+            "prompt": "c10s11.c10s11-u8-calc-5.c4.prompt",
+            "given": [
+              "c10s11.c10s11-u8-calc-5.c4.g0",
+              "c10s11.c10s11-u8-calc-5.c4.g1"
+            ],
+            "steps": [
+              "c10s11.c10s11-u8-calc-5.c4.s0",
+              "c10s11.c10s11-u8-calc-5.c4.s1"
+            ],
+            "answer": 2000,
+            "unit": "J",
+            "tolerance": 0.01,
+            "trap": "c10s11.c10s11-u8-calc-5.c4.trap"
+          },
+          {
+            "prompt": "c10s11.c10s11-u8-calc-5.c5.prompt",
+            "given": [
+              "c10s11.c10s11-u8-calc-5.c5.g0",
+              "c10s11.c10s11-u8-calc-5.c5.g1",
+              "c10s11.c10s11-u8-calc-5.c5.g2"
+            ],
+            "steps": [
+              "c10s11.c10s11-u8-calc-5.c5.s0",
+              "c10s11.c10s11-u8-calc-5.c5.s1"
+            ],
+            "answer": 240000,
+            "unit": "J",
+            "tolerance": 1,
+            "trap": "c10s11.c10s11-u8-calc-5.c5.trap"
+          },
+          {
+            "prompt": "c10s11.c10s11-u8-calc-5.c6.prompt",
+            "given": [
+              "c10s11.c10s11-u8-calc-5.c6.g0",
+              "c10s11.c10s11-u8-calc-5.c6.g1",
+              "c10s11.c10s11-u8-calc-5.c6.g2"
+            ],
+            "steps": [
+              "c10s11.c10s11-u8-calc-5.c6.s0",
+              "c10s11.c10s11-u8-calc-5.c6.s1"
+            ],
+            "answer": 1000,
+            "unit": "W",
+            "tolerance": 0.01,
+            "trap": "c10s11.c10s11-u8-calc-5.c6.trap",
+            "sourceRef": "Exercise 17"
+          },
+          {
+            "prompt": "c10s11.c10s11-u8-calc-5.c7.prompt",
+            "given": [
+              "c10s11.c10s11-u8-calc-5.c7.g0",
+              "c10s11.c10s11-u8-calc-5.c7.g1"
+            ],
+            "steps": [
+              "c10s11.c10s11-u8-calc-5.c7.s0",
+              "c10s11.c10s11-u8-calc-5.c7.s1"
+            ],
+            "answer": 10,
+            "unit": "A",
+            "tolerance": 0.01,
+            "trap": "c10s11.c10s11-u8-calc-5.c7.trap"
+          }
+        ]
+      },
+      "followUps": [
+        {
+          "question": "c10s11.ask.c10s11-u8-calc-5.square.q",
+          "answer": "c10s11.ask.c10s11-u8-calc-5.square.a"
+        }
+      ]
+    },
+    {
+      "id": "c10s11-u8-quiz-6",
+      "type": "quiz",
+      "section": "s.u8",
+      "title": "c10s11.a.c10s11-u8-quiz-6.title",
+      "minutes": 7,
+      "sourceRef": {
+        "page": 190,
+        "section": "11.7.1",
+        "label": "Questions, page 190"
+      },
+      "config": {
+        "questions": [
+          {
+            "prompt": "c10s11.c10s11-u8-quiz-6.q0.prompt",
+            "options": [
+              {
+                "text": "c10s11.c10s11-u8-quiz-6.q0.o0",
+                "correct": true,
+                "feedback": "c10s11.c10s11-u8-quiz-6.q0.f0"
+              },
+              {
+                "text": "c10s11.c10s11-u8-quiz-6.q0.o1",
+                "correct": false,
+                "feedback": "c10s11.c10s11-u8-quiz-6.q0.f1",
+                "misconception": "current-used-up"
+              },
+              {
+                "text": "c10s11.c10s11-u8-quiz-6.q0.o2",
+                "correct": false,
+                "feedback": "c10s11.c10s11-u8-quiz-6.q0.f2",
+                "misconception": "cord-heats-like-element"
+              }
+            ],
+            "askWhy": true,
+            "why": "c10s11.c10s11-u8-quiz-6.q0.why",
+            "group": "c10s11.part.choose"
+          },
+          {
+            "prompt": "c10s11.c10s11-u8-quiz-6.q1.prompt",
+            "options": [
+              {
+                "text": "c10s11.c10s11-u8-quiz-6.q1.o0",
+                "correct": true,
+                "feedback": "c10s11.c10s11-u8-quiz-6.q1.f0"
+              },
+              {
+                "text": "c10s11.c10s11-u8-quiz-6.q1.o1",
+                "correct": false,
+                "feedback": "c10s11.c10s11-u8-quiz-6.q1.f1",
+                "misconception": "heat-doubles-with-current"
+              },
+              {
+                "text": "c10s11.c10s11-u8-quiz-6.q1.o2",
+                "correct": false,
+                "feedback": "c10s11.c10s11-u8-quiz-6.q1.f2",
+                "misconception": "heat-doubles-with-current"
+              }
+            ],
+            "askWhy": true,
+            "why": "c10s11.c10s11-u8-quiz-6.q1.why",
+            "group": "c10s11.part.choose"
+          },
+          {
+            "prompt": "c10s11.c10s11-u8-quiz-6.q2.prompt",
+            "options": [
+              {
+                "text": "c10s11.c10s11-u8-quiz-6.q2.o0",
+                "correct": true,
+                "feedback": "c10s11.c10s11-u8-quiz-6.q2.f0"
+              },
+              {
+                "text": "c10s11.c10s11-u8-quiz-6.q2.o1",
+                "correct": false,
+                "feedback": "c10s11.c10s11-u8-quiz-6.q2.f1",
+                "misconception": "fuse-goes-anywhere"
+              },
+              {
+                "text": "c10s11.c10s11-u8-quiz-6.q2.o2",
+                "correct": false,
+                "feedback": "c10s11.c10s11-u8-quiz-6.q2.f2",
+                "misconception": "fuse-goes-anywhere"
+              }
+            ],
+            "askWhy": true,
+            "why": "c10s11.c10s11-u8-quiz-6.q2.why",
+            "group": "c10s11.part.choose"
+          },
+          {
+            "prompt": "c10s11.c10s11-u8-quiz-6.q3.prompt",
+            "options": [
+              {
+                "text": "c10s11.c10s11-u8-quiz-6.q3.o0",
+                "correct": true,
+                "feedback": "c10s11.c10s11-u8-quiz-6.q3.f0"
+              },
+              {
+                "text": "c10s11.c10s11-u8-quiz-6.q3.o1",
+                "correct": false,
+                "feedback": "c10s11.c10s11-u8-quiz-6.q3.f1",
+                "misconception": "bigger-fuse-safer"
+              },
+              {
+                "text": "c10s11.c10s11-u8-quiz-6.q3.o2",
+                "correct": false,
+                "feedback": "c10s11.c10s11-u8-quiz-6.q3.f2",
+                "misconception": "bigger-fuse-safer"
+              }
+            ],
+            "askWhy": true,
+            "why": "c10s11.c10s11-u8-quiz-6.q3.why",
+            "group": "c10s11.part.choose"
+          },
+          {
+            "prompt": "c10s11.c10s11-u8-quiz-6.q4.prompt",
+            "answer": "c10s11.c10s11-u8-quiz-6.q4.answer",
+            "why": "c10s11.c10s11-u8-quiz-6.q4.why",
+            "group": "c10s11.part.recall"
+          },
+          {
+            "prompt": "c10s11.c10s11-u8-quiz-6.q5.prompt",
+            "answer": "c10s11.c10s11-u8-quiz-6.q5.answer",
+            "why": "c10s11.c10s11-u8-quiz-6.q5.why",
+            "group": "c10s11.part.recall"
+          }
+        ],
+        "shuffleOptions": true,
+        "shuffleQuestions": true,
+        "pick": null
+      },
+      "breaks": [
+        "current-used-up",
+        "cord-heats-like-element",
+        "heat-doubles-with-current",
+        "fuse-goes-anywhere",
+        "bigger-fuse-safer"
+      ]
+    },
+    {
+      "id": "c10s11-u9-read-1",
+      "type": "explainer",
+      "section": "s.u9",
+      "title": "c10s11.a.c10s11-u9-read-1.title",
+      "minutes": 4,
+      "sourceRef": {
+        "page": 191,
+        "section": "11.8"
+      },
+      "config": {
+        "text": "c10s11.c10s11-u9-read-1.text"
+      },
+      "breaks": [
+        "electrons-are-consumed",
+        "kwh-is-power"
+      ],
+      "followUps": [
+        {
+          "question": "c10s11.ask.c10s11-u9-read-1.meter.q",
+          "answer": "c10s11.ask.c10s11-u9-read-1.meter.a"
+        }
+      ]
+    },
+    {
+      "id": "c10s11-u9-calc-2",
+      "type": "calculate",
+      "section": "s.u9",
+      "title": "c10s11.a.c10s11-u9-calc-2.title",
+      "minutes": 18,
+      "sourceRef": {
+        "page": 191,
+        "section": "11.8",
+        "label": "Examples 11.12 and 11.13"
+      },
+      "config": {
+        "items": [
+          {
+            "prompt": "c10s11.c10s11-u9-calc-2.c0.prompt",
+            "given": [
+              "c10s11.c10s11-u9-calc-2.c0.g0",
+              "c10s11.c10s11-u9-calc-2.c0.g1"
+            ],
+            "steps": [
+              "c10s11.c10s11-u9-calc-2.c0.s0"
+            ],
+            "answer": 55,
+            "unit": "W",
+            "tolerance": 0.01,
+            "trap": "c10s11.c10s11-u9-calc-2.c0.trap",
+            "sourceRef": "Example 11.12"
+          },
+          {
+            "prompt": "c10s11.c10s11-u9-calc-2.c1.prompt",
+            "given": [
+              "c10s11.c10s11-u9-calc-2.c1.g0",
+              "c10s11.c10s11-u9-calc-2.c1.g1"
+            ],
+            "steps": [
+              "c10s11.c10s11-u9-calc-2.c1.s0",
+              "c10s11.c10s11-u9-calc-2.c1.s1"
+            ],
+            "answer": 2.64,
+            "unit": "kW h",
+            "tolerance": 0.01,
+            "trap": "c10s11.c10s11-u9-calc-2.c1.trap",
+            "sourceRef": "Questions, page 192"
+          },
+          {
+            "prompt": "c10s11.c10s11-u9-calc-2.c2.prompt",
+            "given": [
+              "c10s11.c10s11-u9-calc-2.c2.g0",
+              "c10s11.c10s11-u9-calc-2.c2.g1",
+              "c10s11.c10s11-u9-calc-2.c2.g2"
+            ],
+            "steps": [
+              "c10s11.c10s11-u9-calc-2.c2.s0",
+              "c10s11.c10s11-u9-calc-2.c2.s1",
+              "c10s11.c10s11-u9-calc-2.c2.s2"
+            ],
+            "answer": 450,
+            "unit": "Rs",
+            "tolerance": 0.01,
+            "trap": "c10s11.c10s11-u9-calc-2.c2.trap",
+            "sourceRef": "Example 11.13"
+          },
+          {
+            "prompt": "c10s11.c10s11-u9-calc-2.c3.prompt",
+            "given": [
+              "c10s11.c10s11-u9-calc-2.c3.g0",
+              "c10s11.c10s11-u9-calc-2.c3.g1"
+            ],
+            "steps": [
+              "c10s11.c10s11-u9-calc-2.c3.s0",
+              "c10s11.c10s11-u9-calc-2.c3.s1",
+              "c10s11.c10s11-u9-calc-2.c3.s2"
+            ],
+            "answer": 15,
+            "unit": "W",
+            "tolerance": 0.01,
+            "trap": "c10s11.c10s11-u9-calc-2.c3.trap",
+            "sourceRef": "Exercise 3"
+          },
+          {
+            "prompt": "c10s11.c10s11-u9-calc-2.c4.prompt",
+            "given": [
+              "c10s11.c10s11-u9-calc-2.c4.g0",
+              "c10s11.c10s11-u9-calc-2.c4.g1"
+            ],
+            "steps": [
+              "c10s11.c10s11-u9-calc-2.c4.s0"
+            ],
+            "answer": 9,
+            "unit": "× 10⁶ J",
+            "tolerance": 0.01,
+            "trap": "c10s11.c10s11-u9-calc-2.c4.trap"
+          },
+          {
+            "prompt": "c10s11.c10s11-u9-calc-2.c5.prompt",
+            "given": [
+              "c10s11.c10s11-u9-calc-2.c5.g0",
+              "c10s11.c10s11-u9-calc-2.c5.g1"
+            ],
+            "steps": [
+              "c10s11.c10s11-u9-calc-2.c5.s0",
+              "c10s11.c10s11-u9-calc-2.c5.s1",
+              "c10s11.c10s11-u9-calc-2.c5.s2"
+            ],
+            "answer": 1.5,
+            "tolerance": 0.01,
+            "trap": "c10s11.c10s11-u9-calc-2.c5.trap",
+            "sourceRef": "Exercise 16"
+          },
+          {
+            "prompt": "c10s11.c10s11-u9-calc-2.c6.prompt",
+            "given": [
+              "c10s11.c10s11-u9-calc-2.c6.g0",
+              "c10s11.c10s11-u9-calc-2.c6.g1"
+            ],
+            "steps": [
+              "c10s11.c10s11-u9-calc-2.c6.s0",
+              "c10s11.c10s11-u9-calc-2.c6.s1"
+            ],
+            "answer": 0.5,
+            "unit": "A",
+            "tolerance": 0.01,
+            "trap": "c10s11.c10s11-u9-calc-2.c6.trap",
+            "sourceRef": "Exercise 15"
+          },
+          {
+            "prompt": "c10s11.c10s11-u9-calc-2.c7.prompt",
+            "given": [
+              "c10s11.c10s11-u9-calc-2.c7.g0",
+              "c10s11.c10s11-u9-calc-2.c7.g1"
+            ],
+            "steps": [
+              "c10s11.c10s11-u9-calc-2.c7.s0",
+              "c10s11.c10s11-u9-calc-2.c7.s1"
+            ],
+            "answer": 22,
+            "tolerance": 0.01,
+            "trap": "c10s11.c10s11-u9-calc-2.c7.trap",
+            "sourceRef": "Exercise 12"
+          },
+          {
+            "prompt": "c10s11.c10s11-u9-calc-2.c8.prompt",
+            "given": [
+              "c10s11.c10s11-u9-calc-2.c8.g0",
+              "c10s11.c10s11-u9-calc-2.c8.g1"
+            ],
+            "steps": [
+              "c10s11.c10s11-u9-calc-2.c8.s0",
+              "c10s11.c10s11-u9-calc-2.c8.s1"
+            ],
+            "answer": 48.4,
+            "unit": "Ω",
+            "tolerance": 0.1,
+            "trap": "c10s11.c10s11-u9-calc-2.c8.trap"
+          },
+          {
+            "prompt": "c10s11.c10s11-u9-calc-2.c9.prompt",
+            "given": [
+              "c10s11.c10s11-u9-calc-2.c9.g0",
+              "c10s11.c10s11-u9-calc-2.c9.g1"
+            ],
+            "steps": [
+              "c10s11.c10s11-u9-calc-2.c9.s0",
+              "c10s11.c10s11-u9-calc-2.c9.s1"
+            ],
+            "answer": 9,
+            "unit": "W",
+            "tolerance": 0.01,
+            "trap": "c10s11.c10s11-u9-calc-2.c9.trap",
+            "sourceRef": "Exercise 14"
+          }
+        ]
+      },
+      "followUps": [
+        {
+          "question": "c10s11.ask.c10s11-u9-calc-2.unit.q",
+          "answer": "c10s11.ask.c10s11-u9-calc-2.unit.a"
+        }
+      ]
+    },
+    {
+      "id": "c10s11-u9-quiz-3",
+      "type": "quiz",
+      "section": "s.u9",
+      "title": "c10s11.a.c10s11-u9-quiz-3.title",
+      "minutes": 6,
+      "sourceRef": {
+        "page": 192,
+        "section": "11.8",
+        "label": "Questions, page 192"
+      },
+      "config": {
+        "questions": [
+          {
+            "prompt": "c10s11.c10s11-u9-quiz-3.q0.prompt",
+            "options": [
+              {
+                "text": "c10s11.c10s11-u9-quiz-3.q0.o0",
+                "correct": true,
+                "feedback": "c10s11.c10s11-u9-quiz-3.q0.f0"
+              },
+              {
+                "text": "c10s11.c10s11-u9-quiz-3.q0.o1",
+                "correct": false,
+                "feedback": "c10s11.c10s11-u9-quiz-3.q0.f1",
+                "misconception": "electrons-are-consumed"
+              },
+              {
+                "text": "c10s11.c10s11-u9-quiz-3.q0.o2",
+                "correct": false,
+                "feedback": "c10s11.c10s11-u9-quiz-3.q0.f2",
+                "misconception": "current-used-up"
+              }
+            ],
+            "askWhy": true,
+            "why": "c10s11.c10s11-u9-quiz-3.q0.why",
+            "group": "c10s11.part.choose"
+          },
+          {
+            "prompt": "c10s11.c10s11-u9-quiz-3.q1.prompt",
+            "options": [
+              {
+                "text": "c10s11.c10s11-u9-quiz-3.q1.o0",
+                "correct": true,
+                "feedback": "c10s11.c10s11-u9-quiz-3.q1.f0"
+              },
+              {
+                "text": "c10s11.c10s11-u9-quiz-3.q1.o1",
+                "correct": false,
+                "feedback": "c10s11.c10s11-u9-quiz-3.q1.f1",
+                "misconception": "kwh-is-power"
+              },
+              {
+                "text": "c10s11.c10s11-u9-quiz-3.q1.o2",
+                "correct": false,
+                "feedback": "c10s11.c10s11-u9-quiz-3.q1.f2",
+                "misconception": "kwh-is-power"
+              }
+            ],
+            "askWhy": true,
+            "why": "c10s11.c10s11-u9-quiz-3.q1.why",
+            "group": "c10s11.part.choose"
+          },
+          {
+            "prompt": "c10s11.c10s11-u9-quiz-3.q2.prompt",
+            "options": [
+              {
+                "text": "c10s11.c10s11-u9-quiz-3.q2.o0",
+                "correct": true,
+                "feedback": "c10s11.c10s11-u9-quiz-3.q2.f0"
+              },
+              {
+                "text": "c10s11.c10s11-u9-quiz-3.q2.o1",
+                "correct": false,
+                "feedback": "c10s11.c10s11-u9-quiz-3.q2.f1",
+                "misconception": "higher-watt-higher-resistance"
+              },
+              {
+                "text": "c10s11.c10s11-u9-quiz-3.q2.o2",
+                "correct": false,
+                "feedback": "c10s11.c10s11-u9-quiz-3.q2.f2",
+                "misconception": "higher-watt-higher-resistance"
+              }
+            ],
+            "askWhy": true,
+            "why": "c10s11.c10s11-u9-quiz-3.q2.why",
+            "group": "c10s11.part.choose"
+          },
+          {
+            "prompt": "c10s11.c10s11-u9-quiz-3.q3.prompt",
+            "options": [
+              {
+                "text": "c10s11.c10s11-u9-quiz-3.q3.o0",
+                "correct": true,
+                "feedback": "c10s11.c10s11-u9-quiz-3.q3.f0"
+              },
+              {
+                "text": "c10s11.c10s11-u9-quiz-3.q3.o1",
+                "correct": false,
+                "feedback": "c10s11.c10s11-u9-quiz-3.q3.f1",
+                "misconception": "rated-power-is-fixed"
+              },
+              {
+                "text": "c10s11.c10s11-u9-quiz-3.q3.o2",
+                "correct": false,
+                "feedback": "c10s11.c10s11-u9-quiz-3.q3.f2",
+                "misconception": "rated-power-is-fixed"
+              }
+            ],
+            "askWhy": true,
+            "why": "c10s11.c10s11-u9-quiz-3.q3.why",
+            "group": "c10s11.part.choose"
+          },
+          {
+            "prompt": "c10s11.c10s11-u9-quiz-3.q4.prompt",
+            "answer": "c10s11.c10s11-u9-quiz-3.q4.answer",
+            "why": "c10s11.c10s11-u9-quiz-3.q4.why",
+            "group": "c10s11.part.recall"
+          },
+          {
+            "prompt": "c10s11.c10s11-u9-quiz-3.q5.prompt",
+            "answer": "c10s11.c10s11-u9-quiz-3.q5.answer",
+            "why": "c10s11.c10s11-u9-quiz-3.q5.why",
+            "group": "c10s11.part.recall"
+          }
+        ],
+        "shuffleOptions": true,
+        "shuffleQuestions": true,
+        "pick": null
+      },
+      "breaks": [
+        "electrons-are-consumed",
+        "current-used-up",
+        "kwh-is-power",
+        "higher-watt-higher-resistance",
+        "rated-power-is-fixed"
+      ]
+    },
+    {
+      "id": "c10s11-u9-challenge-4",
+      "type": "challenge",
+      "section": "s.u9",
+      "title": "c10s11.a.c10s11-u9-challenge-4.title",
+      "blurb": "c10s11.a.c10s11-u9-challenge-4.blurb",
+      "minutes": 10,
+      "sourceRef": {
+        "page": 192,
+        "section": "11.8",
+        "label": "Example 11.13"
+      },
+      "config": {
+        "mode": "race",
+        "goal": "c10s11.chal.c10s11-u9-challenge-4.goal",
+        "target": 110,
+        "unitLabel": "c10s11.chal.c10s11-u9-challenge-4.unit",
+        "lowerIsBetter": true,
+        "start": 150,
+        "justify": true,
+        "options": [
+          {
+            "id": "geyser",
+            "label": "c10s11.chal.c10s11-u9-challenge-4.geyser.label",
+            "effect": -30,
+            "because": "c10s11.chal.c10s11-u9-challenge-4.geyser.because",
+            "wrongBecause": "c10s11.chal.c10s11-u9-challenge-4.geyser.wrong"
+          },
+          {
+            "id": "bulbs",
+            "label": "c10s11.chal.c10s11-u9-challenge-4.bulbs.label",
+            "effect": -14,
+            "because": "c10s11.chal.c10s11-u9-challenge-4.bulbs.because",
+            "wrongBecause": "c10s11.chal.c10s11-u9-challenge-4.bulbs.wrong"
+          },
+          {
+            "id": "fan",
+            "label": "c10s11.chal.c10s11-u9-challenge-4.fan.label",
+            "effect": -9,
+            "because": "c10s11.chal.c10s11-u9-challenge-4.fan.because",
+            "wrongBecause": "c10s11.chal.c10s11-u9-challenge-4.fan.wrong"
+          },
+          {
+            "id": "iron",
+            "label": "c10s11.chal.c10s11-u9-challenge-4.iron.label",
+            "effect": -8,
+            "because": "c10s11.chal.c10s11-u9-challenge-4.iron.because",
+            "wrongBecause": "c10s11.chal.c10s11-u9-challenge-4.iron.wrong"
+          },
+          {
+            "id": "fuse",
+            "label": "c10s11.chal.c10s11-u9-challenge-4.fuse.label",
+            "effect": 0,
+            "because": "c10s11.chal.c10s11-u9-challenge-4.fuse.because",
+            "wrongBecause": "c10s11.chal.c10s11-u9-challenge-4.fuse.wrong"
+          },
+          {
+            "id": "series",
+            "label": "c10s11.chal.c10s11-u9-challenge-4.series.label",
+            "effect": 0,
+            "because": "c10s11.chal.c10s11-u9-challenge-4.series.because",
+            "wrongBecause": "c10s11.chal.c10s11-u9-challenge-4.series.wrong"
+          }
+        ],
+        "debrief": "c10s11.chal.c10s11-u9-challenge-4.debrief"
+      },
+      "followUps": [
+        {
+          "question": "c10s11.ask.c10s11-u9-challenge-4.standby.q",
+          "answer": "c10s11.ask.c10s11-u9-challenge-4.standby.a"
+        }
+      ]
+    },
+    {
+      "id": "c10s11-riddles",
+      "type": "riddle",
+      "section": "s.u9",
+      "title": "c10s11.a.c10s11-riddles.title",
+      "minutes": 7,
+      "sourceRef": {
+        "page": 192,
+        "section": "11.8",
+        "label": "What you have learnt"
+      },
+      "config": {
+        "riddles": [
+          {
+            "clues": [
+              "c10s11.riddle.r0.c0",
+              "c10s11.riddle.r0.c1",
+              "c10s11.riddle.r0.c2"
+            ],
+            "answer": "c10s11.riddle.r0.answer",
+            "why": "c10s11.riddle.r0.why"
+          },
+          {
+            "clues": [
+              "c10s11.riddle.r1.c0",
+              "c10s11.riddle.r1.c1",
+              "c10s11.riddle.r1.c2"
+            ],
+            "answer": "c10s11.riddle.r1.answer",
+            "why": "c10s11.riddle.r1.why"
+          },
+          {
+            "clues": [
+              "c10s11.riddle.r2.c0",
+              "c10s11.riddle.r2.c1",
+              "c10s11.riddle.r2.c2"
+            ],
+            "answer": "c10s11.riddle.r2.answer",
+            "why": "c10s11.riddle.r2.why"
+          },
+          {
+            "clues": [
+              "c10s11.riddle.r3.c0",
+              "c10s11.riddle.r3.c1",
+              "c10s11.riddle.r3.c2"
+            ],
+            "answer": "c10s11.riddle.r3.answer",
+            "why": "c10s11.riddle.r3.why"
+          },
+          {
+            "clues": [
+              "c10s11.riddle.r4.c0",
+              "c10s11.riddle.r4.c1",
+              "c10s11.riddle.r4.c2"
+            ],
+            "answer": "c10s11.riddle.r4.answer",
+            "why": "c10s11.riddle.r4.why"
+          },
+          {
+            "clues": [
+              "c10s11.riddle.r5.c0",
+              "c10s11.riddle.r5.c1",
+              "c10s11.riddle.r5.c2"
+            ],
+            "answer": "c10s11.riddle.r5.answer",
+            "why": "c10s11.riddle.r5.why"
+          },
+          {
+            "clues": [
+              "c10s11.riddle.r6.c0",
+              "c10s11.riddle.r6.c1",
+              "c10s11.riddle.r6.c2"
+            ],
+            "answer": "c10s11.riddle.r6.answer",
+            "why": "c10s11.riddle.r6.why"
+          },
+          {
+            "clues": [
+              "c10s11.riddle.r7.c0",
+              "c10s11.riddle.r7.c1",
+              "c10s11.riddle.r7.c2"
+            ],
+            "answer": "c10s11.riddle.r7.answer",
+            "why": "c10s11.riddle.r7.why"
+          }
+        ],
+        "pick": 4
+      }
+    },
+    {
+      "id": "c10s11-make",
+      "type": "makeYourOwn",
+      "section": "s.u9",
+      "title": "c10s11.a.c10s11-make.title",
+      "blurb": "c10s11.a.c10s11-make.blurb",
+      "minutes": 10,
+      "sourceRef": {
+        "page": 192,
+        "section": "11.8",
+        "label": "What you have learnt"
+      },
+      "config": {
+        "tasks": [
+          {
+            "kind": "riddle",
+            "prompt": "c10s11.make.t0.prompt",
+            "example": "c10s11.make.t0.example",
+            "checklist": [
+              "c10s11.make.t0.c0",
+              "c10s11.make.t0.c1",
+              "c10s11.make.t0.c2"
+            ]
+          },
+          {
+            "kind": "question",
+            "prompt": "c10s11.make.t1.prompt",
+            "example": "c10s11.make.t1.example",
+            "checklist": [
+              "c10s11.make.t1.c0",
+              "c10s11.make.t1.c1",
+              "c10s11.make.t1.c2"
+            ]
+          },
+          {
+            "kind": "explain",
+            "prompt": "c10s11.make.t2.prompt",
+            "checklist": [
+              "c10s11.make.t2.c0",
+              "c10s11.make.t2.c1",
+              "c10s11.make.t2.c2"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "paths": [
+    {
+      "id": "guided",
+      "title": "c10s11.path.guided.title",
+      "blurb": "c10s11.path.guided.blurb",
+      "artifacts": [
+        "c10s11-u1-read-1",
+        "c10s11-u1-do-2",
+        "c10s11-u1-sort-3",
+        "c10s11-u1-read-4",
+        "c10s11-u1-calc-5",
+        "c10s11-u1-quiz-6",
+        "c10s11-u2-read-1",
+        "c10s11-u2-read-2",
+        "c10s11-u2-sort-3",
+        "c10s11-u2-calc-4",
+        "c10s11-u2-quiz-5",
+        "c10s11-u3-read-1",
+        "c10s11-u3-draw-2",
+        "c10s11-u3-quiz-3",
+        "c10s11-u4-read-1",
+        "c10s11-u4-do-2",
+        "c10s11-u4-circuit-3",
+        "c10s11-u4-read-4",
+        "c10s11-u4-do-5",
+        "c10s11-u4-sort-6",
+        "c10s11-u4-calc-7",
+        "c10s11-u4-quiz-8",
+        "c10s11-u5-read-1",
+        "c10s11-u5-do-2",
+        "c10s11-u5-circuit-3",
+        "c10s11-u5-read-4",
+        "c10s11-u5-sort-5",
+        "c10s11-u5-sort-6",
+        "c10s11-u5-calc-7",
+        "c10s11-u5-quiz-8",
+        "c10s11-u6-read-1",
+        "c10s11-u6-do-2",
+        "c10s11-u6-circuit-3",
+        "c10s11-u6-read-4",
+        "c10s11-u6-calc-5",
+        "c10s11-u6-quiz-6",
+        "c10s11-u7-read-1",
+        "c10s11-u7-do-2",
+        "c10s11-u7-circuit-3",
+        "c10s11-u7-circuit-4",
+        "c10s11-u7-sort-5",
+        "c10s11-u7-calc-6",
+        "c10s11-u7-quiz-7",
+        "c10s11-u8-read-1",
+        "c10s11-u8-circuit-2",
+        "c10s11-u8-read-3",
+        "c10s11-u8-sort-4",
+        "c10s11-u8-calc-5",
+        "c10s11-u8-quiz-6",
+        "c10s11-u9-read-1",
+        "c10s11-u9-calc-2",
+        "c10s11-u9-quiz-3",
+        "c10s11-u9-challenge-4",
+        "c10s11-riddles",
+        "c10s11-make"
+      ]
+    },
+    {
+      "id": "revise",
+      "title": "c10s11.path.revise.title",
+      "blurb": "c10s11.path.revise.blurb",
+      "artifacts": [
+        "c10s11-u1-sort-3",
+        "c10s11-u1-calc-5",
+        "c10s11-u1-quiz-6",
+        "c10s11-u2-sort-3",
+        "c10s11-u2-calc-4",
+        "c10s11-u2-quiz-5",
+        "c10s11-u3-quiz-3",
+        "c10s11-u4-sort-6",
+        "c10s11-u4-calc-7",
+        "c10s11-u4-quiz-8",
+        "c10s11-u5-sort-5",
+        "c10s11-u5-sort-6",
+        "c10s11-u5-calc-7",
+        "c10s11-u5-quiz-8",
+        "c10s11-u6-calc-5",
+        "c10s11-u6-quiz-6",
+        "c10s11-u7-sort-5",
+        "c10s11-u7-calc-6",
+        "c10s11-u7-quiz-7",
+        "c10s11-u8-sort-4",
+        "c10s11-u8-calc-5",
+        "c10s11-u8-quiz-6",
+        "c10s11-u9-calc-2",
+        "c10s11-u9-quiz-3",
+        "c10s11-riddles"
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "id": "electric-current",
+      "definition": "gloss.electric-current",
+      "seeAlso": [
+        "ampere",
+        "ammeter"
+      ],
+      "hard": true
+    },
+    {
+      "id": "electric-circuit",
+      "definition": "gloss.electric-circuit",
+      "hard": false
+    },
+    {
+      "id": "coulomb",
+      "definition": "gloss.coulomb",
+      "hard": true
+    },
+    {
+      "id": "ampere",
+      "definition": "gloss.ampere",
+      "hard": false
+    },
+    {
+      "id": "ammeter",
+      "definition": "gloss.ammeter",
+      "seeAlso": [
+        "voltmeter"
+      ],
+      "hard": true
+    },
+    {
+      "id": "potential-difference",
+      "definition": "gloss.potential-difference",
+      "seeAlso": [
+        "volt",
+        "voltmeter"
+      ],
+      "hard": true
+    },
+    {
+      "id": "volt",
+      "definition": "gloss.volt",
+      "hard": false
+    },
+    {
+      "id": "voltmeter",
+      "definition": "gloss.voltmeter",
+      "seeAlso": [
+        "ammeter"
+      ],
+      "hard": true
+    },
+    {
+      "id": "resistance",
+      "definition": "gloss.resistance",
+      "seeAlso": [
+        "ohm",
+        "resistivity"
+      ],
+      "hard": true
+    },
+    {
+      "id": "resistor",
+      "definition": "gloss.resistor",
+      "seeAlso": [
+        "resistance"
+      ],
+      "hard": false
+    },
+    {
+      "id": "ohm",
+      "definition": "gloss.ohm",
+      "hard": false
+    },
+    {
+      "id": "resistivity",
+      "definition": "gloss.resistivity",
+      "seeAlso": [
+        "resistance"
+      ],
+      "hard": true
+    },
+    {
+      "id": "rheostat",
+      "definition": "gloss.rheostat",
+      "hard": true
+    },
+    {
+      "id": "series",
+      "definition": "gloss.series",
+      "seeAlso": [
+        "parallel"
+      ],
+      "hard": true
+    },
+    {
+      "id": "parallel",
+      "definition": "gloss.parallel",
+      "seeAlso": [
+        "series"
+      ],
+      "hard": true
+    },
+    {
+      "id": "equivalent-resistance",
+      "definition": "gloss.equivalent-resistance",
+      "seeAlso": [
+        "series",
+        "parallel"
+      ],
+      "hard": true
+    },
+    {
+      "id": "joules-law",
+      "definition": "gloss.joules-law",
+      "hard": true
+    },
+    {
+      "id": "fuse",
+      "definition": "gloss.fuse",
+      "hard": true
+    },
+    {
+      "id": "electric-power",
+      "definition": "gloss.electric-power",
+      "seeAlso": [
+        "kilowatt-hour"
+      ],
+      "hard": true
+    },
+    {
+      "id": "kilowatt-hour",
+      "definition": "gloss.kilowatt-hour",
+      "seeAlso": [
+        "electric-power"
+      ],
+      "hard": true
+    },
+    {
+      "id": "alloy",
+      "definition": "gloss.alloy",
+      "seeAlso": [
+        "resistivity"
+      ],
+      "hard": false
+    },
+    {
+      "id": "filament",
+      "definition": "gloss.filament",
+      "hard": false
+    }
+  ]
+}

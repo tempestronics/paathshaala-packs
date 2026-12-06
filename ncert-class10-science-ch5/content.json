@@ -1,0 +1,4392 @@
+{
+  "sections": [
+    {
+      "id": "s.u1",
+      "title": "c10s5.s.u1.title",
+      "blurb": "c10s5.s.u1.blurb",
+      "memoryAid": {
+        "technique": "acronym",
+        "word": "RENT",
+        "meaning": "c10s5.aid.s.u1.meaning",
+        "letters": [
+          {
+            "letter": "R",
+            "property": "c10s5.aid.s.u1.R.property",
+            "note": "c10s5.aid.s.u1.R.note"
+          },
+          {
+            "letter": "E",
+            "property": "c10s5.aid.s.u1.E.property",
+            "note": "c10s5.aid.s.u1.E.note"
+          },
+          {
+            "letter": "N",
+            "property": "c10s5.aid.s.u1.N.property",
+            "note": "c10s5.aid.s.u1.N.note"
+          },
+          {
+            "letter": "T",
+            "property": "c10s5.aid.s.u1.T.property",
+            "note": "c10s5.aid.s.u1.T.note"
+          }
+        ]
+      },
+      "recap": [
+        {
+          "ask": "c10s5.recap.s.u1.q1.ask",
+          "answer": "c10s5.recap.s.u1.q1.answer",
+          "listenFor": "c10s5.recap.s.u1.q1.listenFor",
+          "sourceRef": {
+            "page": 79,
+            "label": "In-text question 2"
+          }
+        },
+        {
+          "ask": "c10s5.recap.s.u1.q2.ask",
+          "answer": "c10s5.recap.s.u1.q2.answer",
+          "listenFor": "c10s5.recap.s.u1.q2.listenFor",
+          "sourceRef": {
+            "page": 81,
+            "section": "5.1",
+            "label": "In-text question 1"
+          }
+        },
+        {
+          "ask": "c10s5.recap.s.u1.q3.ask",
+          "answer": "c10s5.recap.s.u1.q3.answer",
+          "sourceRef": {
+            "page": 81,
+            "section": "5.1",
+            "label": "In-text question 4"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s.u2",
+      "title": "c10s5.s.u2.title",
+      "blurb": "c10s5.s.u2.blurb",
+      "recap": [
+        {
+          "ask": "c10s5.recap.s.u2.q1.ask",
+          "answer": "c10s5.recap.s.u2.q1.answer",
+          "listenFor": "c10s5.recap.s.u2.q1.listenFor",
+          "sourceRef": {
+            "page": 87,
+            "label": "In-text question 2"
+          }
+        },
+        {
+          "ask": "c10s5.recap.s.u2.q2.ask",
+          "answer": "c10s5.recap.s.u2.q2.answer",
+          "listenFor": "c10s5.recap.s.u2.q2.listenFor",
+          "sourceRef": {
+            "page": 82,
+            "section": "5.2.1",
+            "label": "Activity 5.1"
+          }
+        },
+        {
+          "ask": "c10s5.recap.s.u2.q3.ask",
+          "answer": "c10s5.recap.s.u2.q3.answer",
+          "sourceRef": {
+            "page": 99,
+            "label": "Exercises 3 and 7"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s.u3",
+      "title": "c10s5.s.u3.title",
+      "blurb": "c10s5.s.u3.blurb",
+      "recap": [
+        {
+          "ask": "c10s5.recap.s.u3.q1.ask",
+          "answer": "c10s5.recap.s.u3.q1.answer",
+          "listenFor": "c10s5.recap.s.u3.q1.listenFor",
+          "sourceRef": {
+            "page": 84,
+            "section": "5.2.2"
+          }
+        },
+        {
+          "ask": "c10s5.recap.s.u3.q2.ask",
+          "answer": "c10s5.recap.s.u3.q2.answer",
+          "sourceRef": {
+            "page": 84,
+            "section": "5.2.3",
+            "label": "Fig. 5.5"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s.u4",
+      "title": "c10s5.s.u4.title",
+      "blurb": "c10s5.s.u4.blurb",
+      "recap": [
+        {
+          "ask": "c10s5.recap.s.u4.q1.ask",
+          "answer": "c10s5.recap.s.u4.q1.answer",
+          "listenFor": "c10s5.recap.s.u4.q1.listenFor",
+          "sourceRef": {
+            "page": 99,
+            "label": "Exercise 5"
+          }
+        },
+        {
+          "ask": "c10s5.recap.s.u4.q2.ask",
+          "answer": "c10s5.recap.s.u4.q2.answer",
+          "listenFor": "c10s5.recap.s.u4.q2.listenFor",
+          "sourceRef": {
+            "page": 99,
+            "label": "Exercise 6"
+          }
+        },
+        {
+          "ask": "c10s5.recap.s.u4.q3.ask",
+          "answer": "c10s5.recap.s.u4.q3.answer",
+          "sourceRef": {
+            "page": 87,
+            "label": "In-text question 5"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s.u5",
+      "title": "c10s5.s.u5.title",
+      "blurb": "c10s5.s.u5.blurb",
+      "recap": [
+        {
+          "ask": "c10s5.recap.s.u5.q1.ask",
+          "answer": "c10s5.recap.s.u5.q1.answer",
+          "listenFor": "c10s5.recap.s.u5.q1.listenFor",
+          "sourceRef": {
+            "page": 99,
+            "label": "Exercise 8"
+          }
+        },
+        {
+          "ask": "c10s5.recap.s.u5.q2.ask",
+          "answer": "c10s5.recap.s.u5.q2.answer",
+          "sourceRef": {
+            "page": 91,
+            "label": "In-text question 2"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s.u6",
+      "title": "c10s5.s.u6.title",
+      "blurb": "c10s5.s.u6.blurb",
+      "recap": [
+        {
+          "ask": "c10s5.recap.s.u6.q1.ask",
+          "answer": "c10s5.recap.s.u6.q1.answer",
+          "listenFor": "c10s5.recap.s.u6.q1.listenFor",
+          "sourceRef": {
+            "page": 99,
+            "label": "Exercise 9"
+          }
+        },
+        {
+          "ask": "c10s5.recap.s.u6.q2.ask",
+          "answer": "c10s5.recap.s.u6.q2.answer",
+          "listenFor": "c10s5.recap.s.u6.q2.listenFor",
+          "sourceRef": {
+            "page": 99,
+            "label": "Exercise 10"
+          }
+        },
+        {
+          "ask": "c10s5.recap.s.u6.q3.ask",
+          "answer": "c10s5.recap.s.u6.q3.answer",
+          "sourceRef": {
+            "page": 91,
+            "label": "In-text question 1"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s.u7",
+      "title": "c10s5.s.u7.title",
+      "blurb": "c10s5.s.u7.blurb",
+      "recap": [
+        {
+          "ask": "c10s5.recap.s.u7.q1.ask",
+          "answer": "c10s5.recap.s.u7.q1.answer",
+          "listenFor": "c10s5.recap.s.u7.q1.listenFor",
+          "sourceRef": {
+            "page": 99,
+            "label": "Exercise 11"
+          }
+        },
+        {
+          "ask": "c10s5.recap.s.u7.q2.ask",
+          "answer": "c10s5.recap.s.u7.q2.answer",
+          "sourceRef": {
+            "page": 96,
+            "label": "In-text question 1"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s.u8",
+      "title": "c10s5.s.u8.title",
+      "blurb": "c10s5.s.u8.blurb",
+      "recap": [
+        {
+          "ask": "c10s5.recap.s.u8.q1.ask",
+          "answer": "c10s5.recap.s.u8.q1.answer",
+          "listenFor": "c10s5.recap.s.u8.q1.listenFor",
+          "sourceRef": {
+            "page": 99,
+            "label": "Exercise 12"
+          }
+        },
+        {
+          "ask": "c10s5.recap.s.u8.q2.ask",
+          "answer": "c10s5.recap.s.u8.q2.answer",
+          "sourceRef": {
+            "page": 96,
+            "label": "In-text question 4"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s.u9",
+      "title": "c10s5.s.u9.title",
+      "blurb": "c10s5.s.u9.blurb",
+      "memoryAid": {
+        "technique": "acronym",
+        "word": "KUBU",
+        "meaning": "c10s5.aid.s.u9.meaning",
+        "letters": [
+          {
+            "letter": "K",
+            "property": "c10s5.aid.s.u9.K.property",
+            "note": "c10s5.aid.s.u9.K.note"
+          },
+          {
+            "letter": "U",
+            "property": "c10s5.aid.s.u9.U1.property",
+            "note": "c10s5.aid.s.u9.U1.note"
+          },
+          {
+            "letter": "B",
+            "property": "c10s5.aid.s.u9.B.property",
+            "note": "c10s5.aid.s.u9.B.note"
+          },
+          {
+            "letter": "U",
+            "property": "c10s5.aid.s.u9.U2.property",
+            "note": "c10s5.aid.s.u9.U2.note"
+          }
+        ]
+      },
+      "recap": [
+        {
+          "ask": "c10s5.recap.s.u9.q1.ask",
+          "answer": "c10s5.recap.s.u9.q1.answer",
+          "listenFor": "c10s5.recap.s.u9.q1.listenFor",
+          "sourceRef": {
+            "page": 98,
+            "label": "In-text question 1"
+          }
+        },
+        {
+          "ask": "c10s5.recap.s.u9.q2.ask",
+          "answer": "c10s5.recap.s.u9.q2.answer",
+          "sourceRef": {
+            "page": 98,
+            "label": "In-text question 3"
+          }
+        },
+        {
+          "ask": "c10s5.recap.s.u9.q3.ask",
+          "answer": "c10s5.recap.s.u9.q3.answer",
+          "listenFor": "c10s5.recap.s.u9.q3.listenFor",
+          "sourceRef": {
+            "page": 99,
+            "label": "Exercise 13"
+          }
+        }
+      ]
+    }
+  ],
+  "misconceptions": [
+    {
+      "id": "alive-means-visible-movement",
+      "statement": "c10s5.mis.alive-means-visible-movement.statement",
+      "correction": "c10s5.mis.alive-means-visible-movement.correction"
+    },
+    {
+      "id": "rest-needs-no-energy",
+      "statement": "c10s5.mis.rest-needs-no-energy.statement",
+      "correction": "c10s5.mis.rest-needs-no-energy.correction"
+    },
+    {
+      "id": "diffusion-is-enough",
+      "statement": "c10s5.mis.diffusion-is-enough.statement",
+      "correction": "c10s5.mis.diffusion-is-enough.correction"
+    },
+    {
+      "id": "plants-eat-soil",
+      "statement": "c10s5.mis.plants-eat-soil.statement",
+      "correction": "c10s5.mis.plants-eat-soil.correction"
+    },
+    {
+      "id": "whole-leaf-makes-food",
+      "statement": "c10s5.mis.whole-leaf-makes-food.statement",
+      "correction": "c10s5.mis.whole-leaf-makes-food.correction"
+    },
+    {
+      "id": "stomata-always-open",
+      "statement": "c10s5.mis.stomata-always-open.statement",
+      "correction": "c10s5.mis.stomata-always-open.correction"
+    },
+    {
+      "id": "plants-do-not-respire",
+      "statement": "c10s5.mis.plants-do-not-respire.statement",
+      "correction": "c10s5.mis.plants-do-not-respire.correction"
+    },
+    {
+      "id": "parasites-kill",
+      "statement": "c10s5.mis.parasites-kill.statement",
+      "correction": "c10s5.mis.parasites-kill.correction"
+    },
+    {
+      "id": "digestion-only-in-stomach",
+      "statement": "c10s5.mis.digestion-only-in-stomach.statement",
+      "correction": "c10s5.mis.digestion-only-in-stomach.correction"
+    },
+    {
+      "id": "bile-is-an-enzyme",
+      "statement": "c10s5.mis.bile-is-an-enzyme.statement",
+      "correction": "c10s5.mis.bile-is-an-enzyme.correction"
+    },
+    {
+      "id": "stomach-acid-is-only-harmful",
+      "statement": "c10s5.mis.stomach-acid-is-only-harmful.statement",
+      "correction": "c10s5.mis.stomach-acid-is-only-harmful.correction"
+    },
+    {
+      "id": "respiration-is-breathing",
+      "statement": "c10s5.mis.respiration-is-breathing.statement",
+      "correction": "c10s5.mis.respiration-is-breathing.correction"
+    },
+    {
+      "id": "no-oxygen-no-energy",
+      "statement": "c10s5.mis.no-oxygen-no-energy.statement",
+      "correction": "c10s5.mis.no-oxygen-no-energy.correction"
+    },
+    {
+      "id": "fish-split-water",
+      "statement": "c10s5.mis.fish-split-water.statement",
+      "correction": "c10s5.mis.fish-split-water.correction"
+    },
+    {
+      "id": "heart-mixes-blood",
+      "statement": "c10s5.mis.heart-mixes-blood.statement",
+      "correction": "c10s5.mis.heart-mixes-blood.correction"
+    },
+    {
+      "id": "blood-through-heart-once",
+      "statement": "c10s5.mis.blood-through-heart-once.statement",
+      "correction": "c10s5.mis.blood-through-heart-once.correction"
+    },
+    {
+      "id": "arteries-mean-oxygen-rich",
+      "statement": "c10s5.mis.arteries-mean-oxygen-rich.statement",
+      "correction": "c10s5.mis.arteries-mean-oxygen-rich.correction"
+    },
+    {
+      "id": "plants-have-a-pump",
+      "statement": "c10s5.mis.plants-have-a-pump.statement",
+      "correction": "c10s5.mis.plants-have-a-pump.correction"
+    },
+    {
+      "id": "food-moves-only-down",
+      "statement": "c10s5.mis.food-moves-only-down.statement",
+      "correction": "c10s5.mis.food-moves-only-down.correction"
+    },
+    {
+      "id": "excretion-is-egestion",
+      "statement": "c10s5.mis.excretion-is-egestion.statement",
+      "correction": "c10s5.mis.excretion-is-egestion.correction"
+    },
+    {
+      "id": "kidney-filters-only-waste",
+      "statement": "c10s5.mis.kidney-filters-only-waste.statement",
+      "correction": "c10s5.mis.kidney-filters-only-waste.correction"
+    },
+    {
+      "id": "plants-make-no-waste",
+      "statement": "c10s5.mis.plants-make-no-waste.statement",
+      "correction": "c10s5.mis.plants-make-no-waste.correction"
+    }
+  ],
+  "artifacts": [
+    {
+      "id": "c10s5-u1-read-1",
+      "type": "explainer",
+      "section": "s.u1",
+      "title": "c10s5.a.c10s5-u1-read-1.title",
+      "minutes": 4,
+      "sourceRef": {
+        "page": 79
+      },
+      "config": {
+        "text": "c10s5.c10s5-u1-read-1.text"
+      },
+      "followUps": [
+        {
+          "question": "c10s5.ask.c10s5-u1-read-1.virus.q",
+          "answer": "c10s5.ask.c10s5-u1-read-1.virus.a"
+        }
+      ]
+    },
+    {
+      "id": "c10s5-u1-read-2",
+      "type": "explainer",
+      "section": "s.u1",
+      "title": "c10s5.a.c10s5-u1-read-2.title",
+      "minutes": 4,
+      "sourceRef": {
+        "page": 80,
+        "section": "5.1"
+      },
+      "config": {
+        "text": "c10s5.c10s5-u1-read-2.text"
+      },
+      "followUps": [
+        {
+          "question": "c10s5.ask.c10s5-u1-read-2.plant-transport.q",
+          "answer": "c10s5.ask.c10s5-u1-read-2.plant-transport.a"
+        }
+      ]
+    },
+    {
+      "id": "c10s5-u1-sort-3",
+      "type": "sortBins",
+      "section": "s.u1",
+      "title": "c10s5.a.c10s5-u1-sort-3.title",
+      "blurb": "c10s5.a.c10s5-u1-sort-3.blurb",
+      "minutes": 8,
+      "sourceRef": {
+        "page": 80,
+        "section": "5.1"
+      },
+      "config": {
+        "bins": [
+          "c10s5.c10s5-u1-sort-3.bin.0",
+          "c10s5.c10s5-u1-sort-3.bin.1",
+          "c10s5.c10s5-u1-sort-3.bin.2",
+          "c10s5.c10s5-u1-sort-3.bin.3"
+        ],
+        "items": [
+          {
+            "label": "c10s5.c10s5-u1-sort-3.i0.label",
+            "bin": "c10s5.c10s5-u1-sort-3.bin.0",
+            "why": "c10s5.c10s5-u1-sort-3.i0.why"
+          },
+          {
+            "label": "c10s5.c10s5-u1-sort-3.i1.label",
+            "bin": "c10s5.c10s5-u1-sort-3.bin.0",
+            "why": "c10s5.c10s5-u1-sort-3.i1.why"
+          },
+          {
+            "label": "c10s5.c10s5-u1-sort-3.i2.label",
+            "bin": "c10s5.c10s5-u1-sort-3.bin.0",
+            "why": "c10s5.c10s5-u1-sort-3.i2.why"
+          },
+          {
+            "label": "c10s5.c10s5-u1-sort-3.i3.label",
+            "bin": "c10s5.c10s5-u1-sort-3.bin.1",
+            "why": "c10s5.c10s5-u1-sort-3.i3.why",
+            "tricky": true
+          },
+          {
+            "label": "c10s5.c10s5-u1-sort-3.i4.label",
+            "bin": "c10s5.c10s5-u1-sort-3.bin.1",
+            "why": "c10s5.c10s5-u1-sort-3.i4.why"
+          },
+          {
+            "label": "c10s5.c10s5-u1-sort-3.i5.label",
+            "bin": "c10s5.c10s5-u1-sort-3.bin.1",
+            "why": "c10s5.c10s5-u1-sort-3.i5.why"
+          },
+          {
+            "label": "c10s5.c10s5-u1-sort-3.i6.label",
+            "bin": "c10s5.c10s5-u1-sort-3.bin.2",
+            "why": "c10s5.c10s5-u1-sort-3.i6.why"
+          },
+          {
+            "label": "c10s5.c10s5-u1-sort-3.i7.label",
+            "bin": "c10s5.c10s5-u1-sort-3.bin.2",
+            "why": "c10s5.c10s5-u1-sort-3.i7.why"
+          },
+          {
+            "label": "c10s5.c10s5-u1-sort-3.i8.label",
+            "bin": "c10s5.c10s5-u1-sort-3.bin.2",
+            "why": "c10s5.c10s5-u1-sort-3.i8.why"
+          },
+          {
+            "label": "c10s5.c10s5-u1-sort-3.i9.label",
+            "bin": "c10s5.c10s5-u1-sort-3.bin.3",
+            "why": "c10s5.c10s5-u1-sort-3.i9.why"
+          },
+          {
+            "label": "c10s5.c10s5-u1-sort-3.i10.label",
+            "bin": "c10s5.c10s5-u1-sort-3.bin.3",
+            "why": "c10s5.c10s5-u1-sort-3.i10.why",
+            "tricky": true
+          },
+          {
+            "label": "c10s5.c10s5-u1-sort-3.i11.label",
+            "bin": "c10s5.c10s5-u1-sort-3.bin.3",
+            "why": "c10s5.c10s5-u1-sort-3.i11.why",
+            "tricky": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "c10s5-u1-quiz-4",
+      "type": "quiz",
+      "section": "s.u1",
+      "title": "c10s5.a.c10s5-u1-quiz-4.title",
+      "minutes": 6,
+      "sourceRef": {
+        "page": 81,
+        "section": "5.1",
+        "label": "In-text questions 1 to 4"
+      },
+      "breaks": [
+        "rest-needs-no-energy",
+        "alive-means-visible-movement",
+        "diffusion-is-enough"
+      ],
+      "config": {
+        "questions": [
+          {
+            "prompt": "c10s5.c10s5-u1-quiz-4.q0.prompt",
+            "options": [
+              {
+                "text": "c10s5.c10s5-u1-quiz-4.q0.o0",
+                "correct": true,
+                "feedback": "c10s5.c10s5-u1-quiz-4.q0.f0"
+              },
+              {
+                "text": "c10s5.c10s5-u1-quiz-4.q0.o1",
+                "correct": false,
+                "feedback": "c10s5.c10s5-u1-quiz-4.q0.f1",
+                "misconception": "rest-needs-no-energy"
+              },
+              {
+                "text": "c10s5.c10s5-u1-quiz-4.q0.o2",
+                "correct": false,
+                "feedback": "c10s5.c10s5-u1-quiz-4.q0.f2",
+                "misconception": "alive-means-visible-movement"
+              }
+            ],
+            "askWhy": true,
+            "why": "c10s5.c10s5-u1-quiz-4.q0.why",
+            "group": "c10s5.part.choose"
+          },
+          {
+            "prompt": "c10s5.c10s5-u1-quiz-4.q1.prompt",
+            "options": [
+              {
+                "text": "c10s5.c10s5-u1-quiz-4.q1.o0",
+                "correct": true,
+                "feedback": "c10s5.c10s5-u1-quiz-4.q1.f0"
+              },
+              {
+                "text": "c10s5.c10s5-u1-quiz-4.q1.o1",
+                "correct": false,
+                "feedback": "c10s5.c10s5-u1-quiz-4.q1.f1",
+                "misconception": "diffusion-is-enough"
+              },
+              {
+                "text": "c10s5.c10s5-u1-quiz-4.q1.o2",
+                "correct": false,
+                "feedback": "c10s5.c10s5-u1-quiz-4.q1.f2",
+                "misconception": "rest-needs-no-energy"
+              }
+            ],
+            "askWhy": true,
+            "why": "c10s5.c10s5-u1-quiz-4.q1.why",
+            "group": "c10s5.part.choose"
+          },
+          {
+            "prompt": "c10s5.c10s5-u1-quiz-4.q2.prompt",
+            "answer": "c10s5.c10s5-u1-quiz-4.q2.answer",
+            "why": "c10s5.c10s5-u1-quiz-4.q2.why",
+            "group": "c10s5.part.recall"
+          },
+          {
+            "prompt": "c10s5.c10s5-u1-quiz-4.q3.prompt",
+            "answer": "c10s5.c10s5-u1-quiz-4.q3.answer",
+            "why": "c10s5.c10s5-u1-quiz-4.q3.why",
+            "group": "c10s5.part.recall"
+          }
+        ],
+        "shuffleOptions": true,
+        "shuffleQuestions": true,
+        "pick": null
+      }
+    },
+    {
+      "id": "c10s5-u2-read-1",
+      "type": "explainer",
+      "section": "s.u2",
+      "title": "c10s5.a.c10s5-u2-read-1.title",
+      "minutes": 3,
+      "sourceRef": {
+        "page": 81,
+        "section": "5.2"
+      },
+      "config": {
+        "text": "c10s5.c10s5-u2-read-1.text"
+      },
+      "followUps": [
+        {
+          "question": "c10s5.ask.c10s5-u2-read-1.lion.q",
+          "answer": "c10s5.ask.c10s5-u2-read-1.lion.a"
+        }
+      ]
+    },
+    {
+      "id": "c10s5-u2-read-2",
+      "type": "explainer",
+      "section": "s.u2",
+      "title": "c10s5.a.c10s5-u2-read-2.title",
+      "minutes": 4,
+      "sourceRef": {
+        "page": 82,
+        "section": "5.2.1"
+      },
+      "config": {
+        "text": "c10s5.c10s5-u2-read-2.text"
+      },
+      "followUps": [
+        {
+          "question": "c10s5.ask.c10s5-u2-read-2.night.q",
+          "answer": "c10s5.ask.c10s5-u2-read-2.night.a"
+        }
+      ]
+    },
+    {
+      "id": "c10s5-u2-draw-3",
+      "type": "drawAlong",
+      "section": "s.u2",
+      "title": "c10s5.a.c10s5-u2-draw-3.title",
+      "blurb": "c10s5.a.c10s5-u2-draw-3.blurb",
+      "minutes": 8,
+      "sourceRef": {
+        "page": 83,
+        "section": "5.2.1",
+        "label": "Fig. 5.3"
+      },
+      "config": {
+        "caption": "c10s5.c10s5-u2-draw-3.caption",
+        "ratio": 1.2,
+        "viewBox": "0 0 600 500",
+        "steps": [
+          {
+            "id": "epidermis",
+            "label": "c10s5.c10s5-u2-draw-3.epidermis.label",
+            "instruction": "c10s5.c10s5-u2-draw-3.epidermis.do",
+            "does": "c10s5.c10s5-u2-draw-3.epidermis.does",
+            "shapes": [
+              {
+                "kind": "rect",
+                "x": 20,
+                "y": 20,
+                "w": 170,
+                "h": 200,
+                "tone": "outline"
+              },
+              {
+                "kind": "rect",
+                "x": 20,
+                "y": 240,
+                "w": 170,
+                "h": 240,
+                "tone": "outline"
+              },
+              {
+                "kind": "rect",
+                "x": 410,
+                "y": 20,
+                "w": 170,
+                "h": 240,
+                "tone": "outline"
+              },
+              {
+                "kind": "rect",
+                "x": 410,
+                "y": 280,
+                "w": 170,
+                "h": 200,
+                "tone": "outline"
+              },
+              {
+                "kind": "rect",
+                "x": 210,
+                "y": 20,
+                "w": 180,
+                "h": 50,
+                "tone": "outline"
+              },
+              {
+                "kind": "rect",
+                "x": 210,
+                "y": 430,
+                "w": 180,
+                "h": 50,
+                "tone": "outline"
+              }
+            ]
+          },
+          {
+            "id": "guard",
+            "label": "c10s5.c10s5-u2-draw-3.guard.label",
+            "instruction": "c10s5.c10s5-u2-draw-3.guard.do",
+            "does": "c10s5.c10s5-u2-draw-3.guard.does",
+            "detail": {
+              "points": [
+                "c10s5.c10s5-u2-draw-3.guard.p0",
+                "c10s5.c10s5-u2-draw-3.guard.p1"
+              ]
+            },
+            "shapes": [
+              {
+                "kind": "path",
+                "d": "M300,90 C200,90 170,250 200,330 C220,390 290,410 300,410 C280,370 268,320 268,250 C268,180 280,130 300,90 Z",
+                "tone": "accent2",
+                "filled": true
+              },
+              {
+                "kind": "path",
+                "d": "M300,90 C400,90 430,250 400,330 C380,390 310,410 300,410 C320,370 332,320 332,250 C332,180 320,130 300,90 Z",
+                "tone": "accent2",
+                "filled": true
+              }
+            ]
+          },
+          {
+            "id": "pore",
+            "label": "c10s5.c10s5-u2-draw-3.pore.label",
+            "instruction": "c10s5.c10s5-u2-draw-3.pore.do",
+            "does": "c10s5.c10s5-u2-draw-3.pore.does",
+            "shapes": [
+              {
+                "kind": "path",
+                "d": "M300,125 C285,170 278,210 278,250 C278,295 285,335 300,375 C315,335 322,295 322,250 C322,210 315,170 300,125 Z",
+                "fill": "#37474f"
+              }
+            ]
+          },
+          {
+            "id": "chloro",
+            "label": "c10s5.c10s5-u2-draw-3.chloro.label",
+            "instruction": "c10s5.c10s5-u2-draw-3.chloro.do",
+            "does": "c10s5.c10s5-u2-draw-3.chloro.does",
+            "shapes": [
+              {
+                "kind": "ellipse",
+                "x": 215,
+                "y": 170,
+                "w": 30,
+                "h": 20,
+                "fill": "#1b5e20"
+              },
+              {
+                "kind": "ellipse",
+                "x": 210,
+                "y": 240,
+                "w": 30,
+                "h": 20,
+                "fill": "#1b5e20"
+              },
+              {
+                "kind": "ellipse",
+                "x": 222,
+                "y": 310,
+                "w": 30,
+                "h": 20,
+                "fill": "#1b5e20"
+              },
+              {
+                "kind": "ellipse",
+                "x": 355,
+                "y": 170,
+                "w": 30,
+                "h": 20,
+                "fill": "#1b5e20"
+              },
+              {
+                "kind": "ellipse",
+                "x": 360,
+                "y": 240,
+                "w": 30,
+                "h": 20,
+                "fill": "#1b5e20"
+              },
+              {
+                "kind": "ellipse",
+                "x": 348,
+                "y": 310,
+                "w": 30,
+                "h": 20,
+                "fill": "#1b5e20"
+              }
+            ]
+          }
+        ]
+      },
+      "followUps": [
+        {
+          "question": "c10s5.ask.c10s5-u2-draw-3.closed.q",
+          "answer": "c10s5.ask.c10s5-u2-draw-3.closed.a"
+        }
+      ]
+    },
+    {
+      "id": "c10s5-u2-do-4",
+      "type": "experiment",
+      "section": "s.u2",
+      "title": "c10s5.a.c10s5-u2-do-4.title",
+      "blurb": "c10s5.a.c10s5-u2-do-4.blurb",
+      "minutes": 15,
+      "sourceRef": {
+        "page": 82,
+        "section": "5.2.1",
+        "label": "Activity 5.1"
+      },
+      "wrap": {
+        "predict": {
+          "prompt": "c10s5.c10s5-u2-do-4.predict.prompt",
+          "options": [
+            "c10s5.c10s5-u2-do-4.predict.o0",
+            "c10s5.c10s5-u2-do-4.predict.o1",
+            "c10s5.c10s5-u2-do-4.predict.o2",
+            "c10s5.c10s5-u2-do-4.predict.o3"
+          ],
+          "correct": 0
+        },
+        "observe": "c10s5.c10s5-u2-do-4.observe",
+        "explain": "c10s5.c10s5-u2-do-4.explain"
+      },
+      "config": {
+        "equipment": [
+          "a potted plant with green-and-white leaves (money plant or croton)",
+          "a dark cupboard or room",
+          "a sheet of paper and a pencil",
+          "a steel bowl of boiling water",
+          "alcohol (spirit) in a small beaker",
+          "a larger pan of hot water to stand the beaker in (water bath)",
+          "dilute iodine solution in a saucer",
+          "forceps or tongs"
+        ],
+        "steps": "c10s5.c10s5-u2-do-4.steps",
+        "watchFor": "c10s5.c10s5-u2-do-4.watch",
+        "supervision": true,
+        "printable": true
+      },
+      "followUps": [
+        {
+          "question": "c10s5.ask.c10s5-u2-do-4.boil.q",
+          "answer": "c10s5.ask.c10s5-u2-do-4.boil.a"
+        }
+      ]
+    },
+    {
+      "id": "c10s5-u2-do-5",
+      "type": "experiment",
+      "section": "s.u2",
+      "title": "c10s5.a.c10s5-u2-do-5.title",
+      "blurb": "c10s5.a.c10s5-u2-do-5.blurb",
+      "minutes": 15,
+      "sourceRef": {
+        "page": 83,
+        "section": "5.2.1",
+        "label": "Activity 5.2"
+      },
+      "wrap": {
+        "predict": {
+          "prompt": "c10s5.c10s5-u2-do-5.predict.prompt",
+          "options": [
+            "c10s5.c10s5-u2-do-5.predict.o0",
+            "c10s5.c10s5-u2-do-5.predict.o1",
+            "c10s5.c10s5-u2-do-5.predict.o2"
+          ],
+          "correct": 0
+        },
+        "observe": "c10s5.c10s5-u2-do-5.observe",
+        "explain": "c10s5.c10s5-u2-do-5.explain"
+      },
+      "config": {
+        "equipment": [
+          "two healthy potted plants of about the same size",
+          "two glass plates",
+          "two bell jars or large clear jars",
+          "a watch-glass of potassium hydroxide (from the school lab)",
+          "vaseline",
+          "materials for the starch test, as in Activity 5.1"
+        ],
+        "steps": "c10s5.c10s5-u2-do-5.steps",
+        "watchFor": "c10s5.c10s5-u2-do-5.watch",
+        "supervision": true,
+        "printable": true
+      },
+      "followUps": [
+        {
+          "question": "c10s5.ask.c10s5-u2-do-5.sunlight.q",
+          "answer": "c10s5.ask.c10s5-u2-do-5.sunlight.a"
+        }
+      ]
+    },
+    {
+      "id": "c10s5-u2-lab-6",
+      "type": "lab",
+      "section": "s.u2",
+      "title": "c10s5.a.c10s5-u2-lab-6.title",
+      "blurb": "c10s5.a.c10s5-u2-lab-6.blurb",
+      "minutes": 10,
+      "sourceRef": {
+        "page": 82,
+        "section": "5.2.1",
+        "label": "Activities 5.1 and 5.2"
+      },
+      "wrap": {
+        "predict": {
+          "prompt": "c10s5.c10s5-u2-lab-6.predict.prompt",
+          "options": [
+            "c10s5.c10s5-u2-lab-6.predict.o0",
+            "c10s5.c10s5-u2-lab-6.predict.o1",
+            "c10s5.c10s5-u2-lab-6.predict.o2"
+          ],
+          "correct": 0
+        },
+        "observe": "c10s5.c10s5-u2-lab-6.observe",
+        "explain": "c10s5.c10s5-u2-lab-6.explain"
+      },
+      "config": {
+        "bench": "matrix",
+        "subjects": [
+          {
+            "id": "green",
+            "label": "c10s5.c10s5-u2-lab-6.s.green"
+          },
+          {
+            "id": "white",
+            "label": "c10s5.c10s5-u2-lab-6.s.white"
+          },
+          {
+            "id": "dark",
+            "label": "c10s5.c10s5-u2-lab-6.s.dark"
+          },
+          {
+            "id": "koh",
+            "label": "c10s5.c10s5-u2-lab-6.s.koh"
+          },
+          {
+            "id": "nokoh",
+            "label": "c10s5.c10s5-u2-lab-6.s.nokoh"
+          },
+          {
+            "id": "covered",
+            "label": "c10s5.c10s5-u2-lab-6.s.covered"
+          }
+        ],
+        "tests": [
+          {
+            "id": "look",
+            "label": "c10s5.c10s5-u2-lab-6.t.look"
+          },
+          {
+            "id": "iodine",
+            "label": "c10s5.c10s5-u2-lab-6.t.iodine"
+          }
+        ],
+        "results": [
+          {
+            "subject": "green",
+            "test": "look",
+            "outcome": "c10s5.c10s5-u2-lab-6.r.green.look"
+          },
+          {
+            "subject": "green",
+            "test": "iodine",
+            "outcome": "c10s5.c10s5-u2-lab-6.r.green.iodine",
+            "tells": "c10s5.c10s5-u2-lab-6.tells.green"
+          },
+          {
+            "subject": "white",
+            "test": "look",
+            "outcome": "c10s5.c10s5-u2-lab-6.r.white.look"
+          },
+          {
+            "subject": "white",
+            "test": "iodine",
+            "outcome": "c10s5.c10s5-u2-lab-6.r.white.iodine",
+            "tells": "c10s5.c10s5-u2-lab-6.tells.white"
+          },
+          {
+            "subject": "dark",
+            "test": "look",
+            "outcome": "c10s5.c10s5-u2-lab-6.r.dark.look"
+          },
+          {
+            "subject": "dark",
+            "test": "iodine",
+            "outcome": "c10s5.c10s5-u2-lab-6.r.dark.iodine",
+            "tells": "c10s5.c10s5-u2-lab-6.tells.dark"
+          },
+          {
+            "subject": "koh",
+            "test": "look",
+            "outcome": "c10s5.c10s5-u2-lab-6.r.koh.look"
+          },
+          {
+            "subject": "koh",
+            "test": "iodine",
+            "outcome": "c10s5.c10s5-u2-lab-6.r.koh.iodine",
+            "tells": "c10s5.c10s5-u2-lab-6.tells.koh"
+          },
+          {
+            "subject": "nokoh",
+            "test": "look",
+            "outcome": "c10s5.c10s5-u2-lab-6.r.nokoh.look"
+          },
+          {
+            "subject": "nokoh",
+            "test": "iodine",
+            "outcome": "c10s5.c10s5-u2-lab-6.r.nokoh.iodine",
+            "tells": "c10s5.c10s5-u2-lab-6.tells.nokoh"
+          },
+          {
+            "subject": "covered",
+            "test": "look",
+            "outcome": "c10s5.c10s5-u2-lab-6.r.covered.look"
+          },
+          {
+            "subject": "covered",
+            "test": "iodine",
+            "outcome": "c10s5.c10s5-u2-lab-6.r.covered.iodine",
+            "tells": "c10s5.c10s5-u2-lab-6.tells.covered"
+          }
+        ],
+        "bins": [
+          {
+            "id": "yes",
+            "label": "c10s5.c10s5-u2-lab-6.b.yes"
+          },
+          {
+            "id": "no",
+            "label": "c10s5.c10s5-u2-lab-6.b.no"
+          }
+        ],
+        "answers": [
+          {
+            "subject": "green",
+            "bin": "yes"
+          },
+          {
+            "subject": "white",
+            "bin": "no"
+          },
+          {
+            "subject": "dark",
+            "bin": "no"
+          },
+          {
+            "subject": "koh",
+            "bin": "no"
+          },
+          {
+            "subject": "nokoh",
+            "bin": "yes"
+          },
+          {
+            "subject": "covered",
+            "bin": "no"
+          }
+        ],
+        "closing": "c10s5.c10s5-u2-lab-6.closing"
+      },
+      "breaks": [
+        "whole-leaf-makes-food",
+        "plants-eat-soil"
+      ]
+    },
+    {
+      "id": "c10s5-u2-read-7",
+      "type": "explainer",
+      "section": "s.u2",
+      "title": "c10s5.a.c10s5-u2-read-7.title",
+      "minutes": 3,
+      "sourceRef": {
+        "page": 83,
+        "section": "5.2.1"
+      },
+      "config": {
+        "text": "c10s5.c10s5-u2-read-7.text"
+      },
+      "followUps": [
+        {
+          "question": "c10s5.ask.c10s5-u2-read-7.fertiliser.q",
+          "answer": "c10s5.ask.c10s5-u2-read-7.fertiliser.a"
+        }
+      ]
+    },
+    {
+      "id": "c10s5-u2-sort-8",
+      "type": "sortBins",
+      "section": "s.u2",
+      "title": "c10s5.a.c10s5-u2-sort-8.title",
+      "blurb": "c10s5.a.c10s5-u2-sort-8.blurb",
+      "minutes": 8,
+      "sourceRef": {
+        "page": 81,
+        "section": "5.2"
+      },
+      "config": {
+        "bins": [
+          "c10s5.c10s5-u2-sort-8.bin.0",
+          "c10s5.c10s5-u2-sort-8.bin.1"
+        ],
+        "items": [
+          {
+            "label": "c10s5.c10s5-u2-sort-8.i0.label",
+            "bin": "c10s5.c10s5-u2-sort-8.bin.0",
+            "why": "c10s5.c10s5-u2-sort-8.i0.why"
+          },
+          {
+            "label": "c10s5.c10s5-u2-sort-8.i1.label",
+            "bin": "c10s5.c10s5-u2-sort-8.bin.0",
+            "why": "c10s5.c10s5-u2-sort-8.i1.why"
+          },
+          {
+            "label": "c10s5.c10s5-u2-sort-8.i2.label",
+            "bin": "c10s5.c10s5-u2-sort-8.bin.0",
+            "why": "c10s5.c10s5-u2-sort-8.i2.why"
+          },
+          {
+            "label": "c10s5.c10s5-u2-sort-8.i3.label",
+            "bin": "c10s5.c10s5-u2-sort-8.bin.0",
+            "why": "c10s5.c10s5-u2-sort-8.i3.why",
+            "tricky": true
+          },
+          {
+            "label": "c10s5.c10s5-u2-sort-8.i4.label",
+            "bin": "c10s5.c10s5-u2-sort-8.bin.0",
+            "why": "c10s5.c10s5-u2-sort-8.i4.why",
+            "tricky": true
+          },
+          {
+            "label": "c10s5.c10s5-u2-sort-8.i5.label",
+            "bin": "c10s5.c10s5-u2-sort-8.bin.1",
+            "why": "c10s5.c10s5-u2-sort-8.i5.why",
+            "tricky": true
+          },
+          {
+            "label": "c10s5.c10s5-u2-sort-8.i6.label",
+            "bin": "c10s5.c10s5-u2-sort-8.bin.1",
+            "why": "c10s5.c10s5-u2-sort-8.i6.why"
+          },
+          {
+            "label": "c10s5.c10s5-u2-sort-8.i7.label",
+            "bin": "c10s5.c10s5-u2-sort-8.bin.1",
+            "why": "c10s5.c10s5-u2-sort-8.i7.why"
+          },
+          {
+            "label": "c10s5.c10s5-u2-sort-8.i8.label",
+            "bin": "c10s5.c10s5-u2-sort-8.bin.1",
+            "why": "c10s5.c10s5-u2-sort-8.i8.why"
+          },
+          {
+            "label": "c10s5.c10s5-u2-sort-8.i9.label",
+            "bin": "c10s5.c10s5-u2-sort-8.bin.1",
+            "why": "c10s5.c10s5-u2-sort-8.i9.why"
+          },
+          {
+            "label": "c10s5.c10s5-u2-sort-8.i10.label",
+            "bin": "c10s5.c10s5-u2-sort-8.bin.1",
+            "why": "c10s5.c10s5-u2-sort-8.i10.why",
+            "tricky": true
+          },
+          {
+            "label": "c10s5.c10s5-u2-sort-8.i11.label",
+            "bin": "c10s5.c10s5-u2-sort-8.bin.1",
+            "why": "c10s5.c10s5-u2-sort-8.i11.why"
+          }
+        ]
+      }
+    },
+    {
+      "id": "c10s5-u2-quiz-9",
+      "type": "quiz",
+      "section": "s.u2",
+      "title": "c10s5.a.c10s5-u2-quiz-9.title",
+      "minutes": 6,
+      "sourceRef": {
+        "page": 87,
+        "label": "In-text questions 1 and 2, page 87"
+      },
+      "breaks": [
+        "plants-eat-soil",
+        "whole-leaf-makes-food",
+        "stomata-always-open"
+      ],
+      "config": {
+        "questions": [
+          {
+            "prompt": "c10s5.c10s5-u2-quiz-9.q0.prompt",
+            "options": [
+              {
+                "text": "c10s5.c10s5-u2-quiz-9.q0.o0",
+                "correct": true,
+                "feedback": "c10s5.c10s5-u2-quiz-9.q0.f0"
+              },
+              {
+                "text": "c10s5.c10s5-u2-quiz-9.q0.o1",
+                "correct": false,
+                "feedback": "c10s5.c10s5-u2-quiz-9.q0.f1",
+                "misconception": "plants-eat-soil"
+              },
+              {
+                "text": "c10s5.c10s5-u2-quiz-9.q0.o2",
+                "correct": false,
+                "feedback": "c10s5.c10s5-u2-quiz-9.q0.f2",
+                "misconception": "plants-eat-soil"
+              }
+            ],
+            "askWhy": true,
+            "why": "c10s5.c10s5-u2-quiz-9.q0.why",
+            "group": "c10s5.part.choose"
+          },
+          {
+            "prompt": "c10s5.c10s5-u2-quiz-9.q1.prompt",
+            "options": [
+              {
+                "text": "c10s5.c10s5-u2-quiz-9.q1.o0",
+                "correct": true,
+                "feedback": "c10s5.c10s5-u2-quiz-9.q1.f0"
+              },
+              {
+                "text": "c10s5.c10s5-u2-quiz-9.q1.o1",
+                "correct": false,
+                "feedback": "c10s5.c10s5-u2-quiz-9.q1.f1",
+                "misconception": "whole-leaf-makes-food"
+              },
+              {
+                "text": "c10s5.c10s5-u2-quiz-9.q1.o2",
+                "correct": false,
+                "feedback": "c10s5.c10s5-u2-quiz-9.q1.f2",
+                "misconception": "plants-eat-soil"
+              }
+            ],
+            "group": "c10s5.part.choose"
+          },
+          {
+            "prompt": "c10s5.c10s5-u2-quiz-9.q2.prompt",
+            "options": [
+              {
+                "text": "c10s5.c10s5-u2-quiz-9.q2.o0",
+                "correct": true,
+                "feedback": "c10s5.c10s5-u2-quiz-9.q2.f0"
+              },
+              {
+                "text": "c10s5.c10s5-u2-quiz-9.q2.o1",
+                "correct": false,
+                "feedback": "c10s5.c10s5-u2-quiz-9.q2.f1",
+                "misconception": "stomata-always-open"
+              },
+              {
+                "text": "c10s5.c10s5-u2-quiz-9.q2.o2",
+                "correct": false,
+                "feedback": "c10s5.c10s5-u2-quiz-9.q2.f2",
+                "misconception": "plants-have-a-pump"
+              }
+            ],
+            "group": "c10s5.part.choose"
+          },
+          {
+            "prompt": "c10s5.c10s5-u2-quiz-9.q3.prompt",
+            "answer": "c10s5.c10s5-u2-quiz-9.q3.answer",
+            "why": "c10s5.c10s5-u2-quiz-9.q3.why",
+            "group": "c10s5.part.recall"
+          },
+          {
+            "prompt": "c10s5.c10s5-u2-quiz-9.q4.prompt",
+            "answer": "c10s5.c10s5-u2-quiz-9.q4.answer",
+            "why": "c10s5.c10s5-u2-quiz-9.q4.why",
+            "group": "c10s5.part.recall"
+          }
+        ],
+        "shuffleOptions": true,
+        "shuffleQuestions": true,
+        "pick": null
+      }
+    },
+    {
+      "id": "c10s5-u3-read-1",
+      "type": "explainer",
+      "section": "s.u3",
+      "title": "c10s5.a.c10s5-u3-read-1.title",
+      "minutes": 3,
+      "sourceRef": {
+        "page": 84,
+        "section": "5.2.2"
+      },
+      "config": {
+        "text": "c10s5.c10s5-u3-read-1.text"
+      },
+      "followUps": [
+        {
+          "question": "c10s5.ask.c10s5-u3-read-1.mosquito.q",
+          "answer": "c10s5.ask.c10s5-u3-read-1.mosquito.a"
+        }
+      ]
+    },
+    {
+      "id": "c10s5-u3-read-2",
+      "type": "explainer",
+      "section": "s.u3",
+      "title": "c10s5.a.c10s5-u3-read-2.title",
+      "minutes": 3,
+      "sourceRef": {
+        "page": 84,
+        "section": "5.2.3"
+      },
+      "config": {
+        "text": "c10s5.c10s5-u3-read-2.text"
+      },
+      "followUps": [
+        {
+          "question": "c10s5.ask.c10s5-u3-read-2.vacuole.q",
+          "answer": "c10s5.ask.c10s5-u3-read-2.vacuole.a"
+        }
+      ]
+    },
+    {
+      "id": "c10s5-u3-tree-3",
+      "type": "classifyTree",
+      "section": "s.u3",
+      "title": "c10s5.a.c10s5-u3-tree-3.title",
+      "blurb": "c10s5.a.c10s5-u3-tree-3.blurb",
+      "minutes": 8,
+      "sourceRef": {
+        "page": 84,
+        "section": "5.2.2"
+      },
+      "breaks": [
+        "parasites-kill"
+      ],
+      "config": {
+        "tree": "feeding",
+        "mode": "forward",
+        "items": [
+          {
+            "id": "neem",
+            "label": "c10s5.c10s5-u3-tree-3.item.neem",
+            "leaf": "auto"
+          },
+          {
+            "id": "cyano",
+            "label": "c10s5.c10s5-u3-tree-3.item.cyano",
+            "leaf": "auto"
+          },
+          {
+            "id": "cuscuta",
+            "label": "c10s5.c10s5-u3-tree-3.item.cuscuta",
+            "leaf": "parasite"
+          },
+          {
+            "id": "tick",
+            "label": "c10s5.c10s5-u3-tree-3.item.tick",
+            "leaf": "parasite"
+          },
+          {
+            "id": "tapeworm",
+            "label": "c10s5.c10s5-u3-tree-3.item.tapeworm",
+            "leaf": "parasite"
+          },
+          {
+            "id": "louse",
+            "label": "c10s5.c10s5-u3-tree-3.item.louse",
+            "leaf": "parasite"
+          },
+          {
+            "id": "mould",
+            "label": "c10s5.c10s5-u3-tree-3.item.mould",
+            "leaf": "outside"
+          },
+          {
+            "id": "mushroom",
+            "label": "c10s5.c10s5-u3-tree-3.item.mushroom",
+            "leaf": "outside"
+          },
+          {
+            "id": "yeast",
+            "label": "c10s5.c10s5-u3-tree-3.item.yeast",
+            "leaf": "outside"
+          },
+          {
+            "id": "amoeba",
+            "label": "c10s5.c10s5-u3-tree-3.item.amoeba",
+            "leaf": "inside"
+          },
+          {
+            "id": "cow",
+            "label": "c10s5.c10s5-u3-tree-3.item.cow",
+            "leaf": "inside"
+          },
+          {
+            "id": "lion",
+            "label": "c10s5.c10s5-u3-tree-3.item.lion",
+            "leaf": "inside"
+          }
+        ]
+      },
+      "followUps": [
+        {
+          "question": "c10s5.ask.c10s5-u3-tree-3.kill.q",
+          "answer": "c10s5.ask.c10s5-u3-tree-3.kill.a"
+        }
+      ]
+    },
+    {
+      "id": "c10s5-u3-quiz-4",
+      "type": "quiz",
+      "section": "s.u3",
+      "title": "c10s5.a.c10s5-u3-quiz-4.title",
+      "minutes": 6,
+      "sourceRef": {
+        "page": 84,
+        "section": "5.2.3"
+      },
+      "breaks": [
+        "parasites-kill"
+      ],
+      "config": {
+        "questions": [
+          {
+            "prompt": "c10s5.c10s5-u3-quiz-4.q0.prompt",
+            "options": [
+              {
+                "text": "c10s5.c10s5-u3-quiz-4.q0.o0",
+                "correct": true,
+                "feedback": "c10s5.c10s5-u3-quiz-4.q0.f0"
+              },
+              {
+                "text": "c10s5.c10s5-u3-quiz-4.q0.o1",
+                "correct": false,
+                "feedback": "c10s5.c10s5-u3-quiz-4.q0.f1",
+                "misconception": "parasites-kill"
+              },
+              {
+                "text": "c10s5.c10s5-u3-quiz-4.q0.o2",
+                "correct": false,
+                "feedback": "c10s5.c10s5-u3-quiz-4.q0.f2",
+                "misconception": "plants-eat-soil"
+              }
+            ],
+            "askWhy": true,
+            "why": "c10s5.c10s5-u3-quiz-4.q0.why",
+            "group": "c10s5.part.choose"
+          },
+          {
+            "prompt": "c10s5.c10s5-u3-quiz-4.q1.prompt",
+            "options": [
+              {
+                "text": "c10s5.c10s5-u3-quiz-4.q1.o0",
+                "correct": true,
+                "feedback": "c10s5.c10s5-u3-quiz-4.q1.f0"
+              },
+              {
+                "text": "c10s5.c10s5-u3-quiz-4.q1.o1",
+                "correct": false,
+                "feedback": "c10s5.c10s5-u3-quiz-4.q1.f1",
+                "misconception": "digestion-only-in-stomach"
+              },
+              {
+                "text": "c10s5.c10s5-u3-quiz-4.q1.o2",
+                "correct": false,
+                "feedback": "c10s5.c10s5-u3-quiz-4.q1.f2",
+                "misconception": "diffusion-is-enough"
+              }
+            ],
+            "group": "c10s5.part.choose"
+          },
+          {
+            "prompt": "c10s5.c10s5-u3-quiz-4.q2.prompt",
+            "answer": "c10s5.c10s5-u3-quiz-4.q2.answer",
+            "why": "c10s5.c10s5-u3-quiz-4.q2.why",
+            "group": "c10s5.part.recall"
+          },
+          {
+            "prompt": "c10s5.c10s5-u3-quiz-4.q3.prompt",
+            "answer": "c10s5.c10s5-u3-quiz-4.q3.answer",
+            "why": "c10s5.c10s5-u3-quiz-4.q3.why",
+            "group": "c10s5.part.recall"
+          }
+        ],
+        "shuffleOptions": true,
+        "shuffleQuestions": true,
+        "pick": null
+      }
+    },
+    {
+      "id": "c10s5-u4-read-1",
+      "type": "explainer",
+      "section": "s.u4",
+      "title": "c10s5.a.c10s5-u4-read-1.title",
+      "minutes": 4,
+      "sourceRef": {
+        "page": 85,
+        "section": "5.2.4"
+      },
+      "config": {
+        "text": "c10s5.c10s5-u4-read-1.text"
+      },
+      "followUps": [
+        {
+          "question": "c10s5.ask.c10s5-u4-read-1.caries.q",
+          "answer": "c10s5.ask.c10s5-u4-read-1.caries.a"
+        }
+      ]
+    },
+    {
+      "id": "c10s5-u4-do-2",
+      "type": "experiment",
+      "section": "s.u4",
+      "title": "c10s5.a.c10s5-u4-do-2.title",
+      "blurb": "c10s5.a.c10s5-u4-do-2.blurb",
+      "minutes": 15,
+      "sourceRef": {
+        "page": 85,
+        "section": "5.2.4",
+        "label": "Activity 5.3"
+      },
+      "wrap": {
+        "predict": {
+          "prompt": "c10s5.c10s5-u4-do-2.predict.prompt",
+          "options": [
+            "c10s5.c10s5-u4-do-2.predict.o0",
+            "c10s5.c10s5-u4-do-2.predict.o1",
+            "c10s5.c10s5-u4-do-2.predict.o2"
+          ],
+          "correct": 0
+        },
+        "observe": "c10s5.c10s5-u4-do-2.observe",
+        "explain": "c10s5.c10s5-u4-do-2.explain"
+      },
+      "config": {
+        "equipment": [
+          "two test tubes, marked A and B",
+          "2 mL of thin starch solution (a pinch of cornflour boiled in water and cooled)",
+          "a clean spoon or dropper to collect 1 mL of your own saliva",
+          "dilute iodine solution and a dropper",
+          "a clock"
+        ],
+        "steps": "c10s5.c10s5-u4-do-2.steps",
+        "watchFor": "c10s5.c10s5-u4-do-2.watch",
+        "supervision": false,
+        "printable": true
+      },
+      "followUps": [
+        {
+          "question": "c10s5.ask.c10s5-u4-do-2.chew.q",
+          "answer": "c10s5.ask.c10s5-u4-do-2.chew.a"
+        }
+      ]
+    },
+    {
+      "id": "c10s5-u4-read-3",
+      "type": "explainer",
+      "section": "s.u4",
+      "title": "c10s5.a.c10s5-u4-read-3.title",
+      "minutes": 3,
+      "sourceRef": {
+        "page": 85,
+        "section": "5.2.4"
+      },
+      "config": {
+        "text": "c10s5.c10s5-u4-read-3.text"
+      },
+      "followUps": [
+        {
+          "question": "c10s5.ask.c10s5-u4-read-3.acid.q",
+          "answer": "c10s5.ask.c10s5-u4-read-3.acid.a"
+        }
+      ]
+    },
+    {
+      "id": "c10s5-u4-read-4",
+      "type": "explainer",
+      "section": "s.u4",
+      "title": "c10s5.a.c10s5-u4-read-4.title",
+      "minutes": 5,
+      "sourceRef": {
+        "page": 86,
+        "section": "5.2.4"
+      },
+      "config": {
+        "text": "c10s5.c10s5-u4-read-4.text"
+      },
+      "followUps": [
+        {
+          "question": "c10s5.ask.c10s5-u4-read-4.length.q",
+          "answer": "c10s5.ask.c10s5-u4-read-4.length.a"
+        }
+      ]
+    },
+    {
+      "id": "c10s5-u4-draw-5",
+      "type": "drawAlong",
+      "section": "s.u4",
+      "title": "c10s5.a.c10s5-u4-draw-5.title",
+      "blurb": "c10s5.a.c10s5-u4-draw-5.blurb",
+      "minutes": 10,
+      "sourceRef": {
+        "page": 85,
+        "section": "5.2.4",
+        "label": "Fig. 5.6"
+      },
+      "config": {
+        "caption": "c10s5.c10s5-u4-draw-5.caption",
+        "ratio": 0.667,
+        "viewBox": "0 0 600 900",
+        "steps": [
+          {
+            "id": "mouth",
+            "label": "c10s5.c10s5-u4-draw-5.mouth.label",
+            "instruction": "c10s5.c10s5-u4-draw-5.mouth.do",
+            "does": "c10s5.c10s5-u4-draw-5.mouth.does",
+            "shapes": [
+              {
+                "kind": "ellipse",
+                "x": 245,
+                "y": 30,
+                "w": 110,
+                "h": 55,
+                "fill": "#ffab91"
+              },
+              {
+                "kind": "rect",
+                "x": 285,
+                "y": 80,
+                "w": 30,
+                "h": 230,
+                "fill": "#ffccbc"
+              }
+            ]
+          },
+          {
+            "id": "stomach",
+            "label": "c10s5.c10s5-u4-draw-5.stomach.label",
+            "instruction": "c10s5.c10s5-u4-draw-5.stomach.do",
+            "does": "c10s5.c10s5-u4-draw-5.stomach.does",
+            "detail": {
+              "points": [
+                "c10s5.c10s5-u4-draw-5.stomach.p0",
+                "c10s5.c10s5-u4-draw-5.stomach.p1"
+              ]
+            },
+            "shapes": [
+              {
+                "kind": "path",
+                "d": "M285,300 C285,270 340,262 385,285 C470,325 475,445 390,470 C340,485 300,468 285,445 C320,442 360,430 380,405 C405,370 365,330 315,330 L315,300 Z",
+                "fill": "#ef9a9a"
+              }
+            ]
+          },
+          {
+            "id": "liver",
+            "label": "c10s5.c10s5-u4-draw-5.liver.label",
+            "instruction": "c10s5.c10s5-u4-draw-5.liver.do",
+            "does": "c10s5.c10s5-u4-draw-5.liver.does",
+            "shapes": [
+              {
+                "kind": "path",
+                "d": "M110,300 C190,268 280,285 285,330 C270,385 195,410 115,400 C85,370 85,322 110,300 Z",
+                "fill": "#a1887f"
+              },
+              {
+                "kind": "ellipse",
+                "x": 300,
+                "y": 478,
+                "w": 150,
+                "h": 32,
+                "fill": "#ffe082"
+              }
+            ]
+          },
+          {
+            "id": "small",
+            "label": "c10s5.c10s5-u4-draw-5.small.label",
+            "instruction": "c10s5.c10s5-u4-draw-5.small.do",
+            "does": "c10s5.c10s5-u4-draw-5.small.does",
+            "detail": {
+              "points": [
+                "c10s5.c10s5-u4-draw-5.small.p0",
+                "c10s5.c10s5-u4-draw-5.small.p1"
+              ]
+            },
+            "shapes": [
+              {
+                "kind": "path",
+                "d": "M290,455 C250,480 235,520 265,540 C330,575 385,540 400,575 C415,615 300,620 255,612 C195,602 195,662 260,662 C340,662 400,655 400,700 C400,745 300,728 262,740",
+                "stroke": "#f06292",
+                "strokeWidth": 16
+              }
+            ]
+          },
+          {
+            "id": "large",
+            "label": "c10s5.c10s5-u4-draw-5.large.label",
+            "instruction": "c10s5.c10s5-u4-draw-5.large.do",
+            "does": "c10s5.c10s5-u4-draw-5.large.does",
+            "shapes": [
+              {
+                "kind": "path",
+                "d": "M262,760 C175,760 160,740 160,700 L160,555 C160,532 172,522 195,522 L435,522 C458,522 465,532 465,555 L465,770 C465,800 420,808 330,808 L330,855",
+                "stroke": "#bcaaa4",
+                "strokeWidth": 26
+              }
+            ]
+          },
+          {
+            "id": "anus",
+            "label": "c10s5.c10s5-u4-draw-5.anus.label",
+            "instruction": "c10s5.c10s5-u4-draw-5.anus.do",
+            "does": "c10s5.c10s5-u4-draw-5.anus.does",
+            "shapes": [
+              {
+                "kind": "ellipse",
+                "x": 314,
+                "y": 852,
+                "w": 32,
+                "h": 18,
+                "tone": "outline",
+                "filled": true
+              }
+            ]
+          }
+        ]
+      },
+      "followUps": [
+        {
+          "question": "c10s5.ask.c10s5-u4-draw-5.order.q",
+          "answer": "c10s5.ask.c10s5-u4-draw-5.order.a"
+        }
+      ]
+    },
+    {
+      "id": "c10s5-u4-sort-6",
+      "type": "sortBins",
+      "section": "s.u4",
+      "title": "c10s5.a.c10s5-u4-sort-6.title",
+      "blurb": "c10s5.a.c10s5-u4-sort-6.blurb",
+      "minutes": 8,
+      "sourceRef": {
+        "page": 86,
+        "section": "5.2.4"
+      },
+      "config": {
+        "bins": [
+          "c10s5.c10s5-u4-sort-6.bin.0",
+          "c10s5.c10s5-u4-sort-6.bin.1",
+          "c10s5.c10s5-u4-sort-6.bin.2",
+          "c10s5.c10s5-u4-sort-6.bin.3"
+        ],
+        "items": [
+          {
+            "label": "c10s5.c10s5-u4-sort-6.i0.label",
+            "bin": "c10s5.c10s5-u4-sort-6.bin.0",
+            "why": "c10s5.c10s5-u4-sort-6.i0.why"
+          },
+          {
+            "label": "c10s5.c10s5-u4-sort-6.i1.label",
+            "bin": "c10s5.c10s5-u4-sort-6.bin.0",
+            "why": "c10s5.c10s5-u4-sort-6.i1.why"
+          },
+          {
+            "label": "c10s5.c10s5-u4-sort-6.i2.label",
+            "bin": "c10s5.c10s5-u4-sort-6.bin.0",
+            "why": "c10s5.c10s5-u4-sort-6.i2.why"
+          },
+          {
+            "label": "c10s5.c10s5-u4-sort-6.i3.label",
+            "bin": "c10s5.c10s5-u4-sort-6.bin.1",
+            "why": "c10s5.c10s5-u4-sort-6.i3.why"
+          },
+          {
+            "label": "c10s5.c10s5-u4-sort-6.i4.label",
+            "bin": "c10s5.c10s5-u4-sort-6.bin.1",
+            "why": "c10s5.c10s5-u4-sort-6.i4.why"
+          },
+          {
+            "label": "c10s5.c10s5-u4-sort-6.i5.label",
+            "bin": "c10s5.c10s5-u4-sort-6.bin.1",
+            "why": "c10s5.c10s5-u4-sort-6.i5.why",
+            "tricky": true
+          },
+          {
+            "label": "c10s5.c10s5-u4-sort-6.i6.label",
+            "bin": "c10s5.c10s5-u4-sort-6.bin.2",
+            "why": "c10s5.c10s5-u4-sort-6.i6.why",
+            "tricky": true
+          },
+          {
+            "label": "c10s5.c10s5-u4-sort-6.i7.label",
+            "bin": "c10s5.c10s5-u4-sort-6.bin.2",
+            "why": "c10s5.c10s5-u4-sort-6.i7.why"
+          },
+          {
+            "label": "c10s5.c10s5-u4-sort-6.i8.label",
+            "bin": "c10s5.c10s5-u4-sort-6.bin.2",
+            "why": "c10s5.c10s5-u4-sort-6.i8.why"
+          },
+          {
+            "label": "c10s5.c10s5-u4-sort-6.i9.label",
+            "bin": "c10s5.c10s5-u4-sort-6.bin.2",
+            "why": "c10s5.c10s5-u4-sort-6.i9.why"
+          },
+          {
+            "label": "c10s5.c10s5-u4-sort-6.i10.label",
+            "bin": "c10s5.c10s5-u4-sort-6.bin.2",
+            "why": "c10s5.c10s5-u4-sort-6.i10.why"
+          },
+          {
+            "label": "c10s5.c10s5-u4-sort-6.i11.label",
+            "bin": "c10s5.c10s5-u4-sort-6.bin.3",
+            "why": "c10s5.c10s5-u4-sort-6.i11.why"
+          }
+        ]
+      }
+    },
+    {
+      "id": "c10s5-u4-quiz-7",
+      "type": "quiz",
+      "section": "s.u4",
+      "title": "c10s5.a.c10s5-u4-quiz-7.title",
+      "minutes": 6,
+      "sourceRef": {
+        "page": 99,
+        "label": "Exercises 5 and 6"
+      },
+      "breaks": [
+        "digestion-only-in-stomach",
+        "bile-is-an-enzyme",
+        "stomach-acid-is-only-harmful"
+      ],
+      "config": {
+        "questions": [
+          {
+            "prompt": "c10s5.c10s5-u4-quiz-7.q0.prompt",
+            "options": [
+              {
+                "text": "c10s5.c10s5-u4-quiz-7.q0.o0",
+                "correct": true,
+                "feedback": "c10s5.c10s5-u4-quiz-7.q0.f0"
+              },
+              {
+                "text": "c10s5.c10s5-u4-quiz-7.q0.o1",
+                "correct": false,
+                "feedback": "c10s5.c10s5-u4-quiz-7.q0.f1",
+                "misconception": "digestion-only-in-stomach"
+              },
+              {
+                "text": "c10s5.c10s5-u4-quiz-7.q0.o2",
+                "correct": false,
+                "feedback": "c10s5.c10s5-u4-quiz-7.q0.f2",
+                "misconception": "digestion-only-in-stomach"
+              }
+            ],
+            "askWhy": true,
+            "why": "c10s5.c10s5-u4-quiz-7.q0.why",
+            "group": "c10s5.part.choose"
+          },
+          {
+            "prompt": "c10s5.c10s5-u4-quiz-7.q1.prompt",
+            "options": [
+              {
+                "text": "c10s5.c10s5-u4-quiz-7.q1.o0",
+                "correct": true,
+                "feedback": "c10s5.c10s5-u4-quiz-7.q1.f0"
+              },
+              {
+                "text": "c10s5.c10s5-u4-quiz-7.q1.o1",
+                "correct": false,
+                "feedback": "c10s5.c10s5-u4-quiz-7.q1.f1",
+                "misconception": "bile-is-an-enzyme"
+              },
+              {
+                "text": "c10s5.c10s5-u4-quiz-7.q1.o2",
+                "correct": false,
+                "feedback": "c10s5.c10s5-u4-quiz-7.q1.f2",
+                "misconception": "stomach-acid-is-only-harmful"
+              }
+            ],
+            "askWhy": true,
+            "why": "c10s5.c10s5-u4-quiz-7.q1.why",
+            "group": "c10s5.part.choose"
+          },
+          {
+            "prompt": "c10s5.c10s5-u4-quiz-7.q2.prompt",
+            "options": [
+              {
+                "text": "c10s5.c10s5-u4-quiz-7.q2.o0",
+                "correct": true,
+                "feedback": "c10s5.c10s5-u4-quiz-7.q2.f0"
+              },
+              {
+                "text": "c10s5.c10s5-u4-quiz-7.q2.o1",
+                "correct": false,
+                "feedback": "c10s5.c10s5-u4-quiz-7.q2.f1",
+                "misconception": "stomach-acid-is-only-harmful"
+              },
+              {
+                "text": "c10s5.c10s5-u4-quiz-7.q2.o2",
+                "correct": false,
+                "feedback": "c10s5.c10s5-u4-quiz-7.q2.f2",
+                "misconception": "bile-is-an-enzyme"
+              }
+            ],
+            "group": "c10s5.part.choose"
+          },
+          {
+            "prompt": "c10s5.c10s5-u4-quiz-7.q3.prompt",
+            "answer": "c10s5.c10s5-u4-quiz-7.q3.answer",
+            "why": "c10s5.c10s5-u4-quiz-7.q3.why",
+            "group": "c10s5.part.recall"
+          },
+          {
+            "prompt": "c10s5.c10s5-u4-quiz-7.q4.prompt",
+            "answer": "c10s5.c10s5-u4-quiz-7.q4.answer",
+            "why": "c10s5.c10s5-u4-quiz-7.q4.why",
+            "group": "c10s5.part.recall"
+          }
+        ],
+        "shuffleOptions": true,
+        "shuffleQuestions": true,
+        "pick": null
+      }
+    },
+    {
+      "id": "c10s5-u5-do-1",
+      "type": "experiment",
+      "section": "s.u5",
+      "title": "c10s5.a.c10s5-u5-do-1.title",
+      "blurb": "c10s5.a.c10s5-u5-do-1.blurb",
+      "minutes": 15,
+      "sourceRef": {
+        "page": 87,
+        "section": "5.3",
+        "label": "Activity 5.4"
+      },
+      "wrap": {
+        "predict": {
+          "prompt": "c10s5.c10s5-u5-do-1.predict.prompt",
+          "options": [
+            "c10s5.c10s5-u5-do-1.predict.o0",
+            "c10s5.c10s5-u5-do-1.predict.o1",
+            "c10s5.c10s5-u5-do-1.predict.o2"
+          ],
+          "correct": 0
+        },
+        "observe": "c10s5.c10s5-u5-do-1.observe",
+        "explain": "c10s5.c10s5-u5-do-1.explain"
+      },
+      "config": {
+        "equipment": [
+          "two test tubes or small glasses of freshly made clear lime water",
+          "a drinking straw or rubber tube",
+          "a syringe or pichkari",
+          "a watch or clock with seconds"
+        ],
+        "steps": "c10s5.c10s5-u5-do-1.steps",
+        "watchFor": "c10s5.c10s5-u5-do-1.watch",
+        "supervision": false,
+        "printable": true
+      },
+      "followUps": [
+        {
+          "question": "c10s5.ask.c10s5-u5-do-1.room.q",
+          "answer": "c10s5.ask.c10s5-u5-do-1.room.a"
+        }
+      ]
+    },
+    {
+      "id": "c10s5-u5-do-2",
+      "type": "experiment",
+      "section": "s.u5",
+      "title": "c10s5.a.c10s5-u5-do-2.title",
+      "blurb": "c10s5.a.c10s5-u5-do-2.blurb",
+      "minutes": 15,
+      "sourceRef": {
+        "page": 87,
+        "section": "5.3",
+        "label": "Activity 5.5"
+      },
+      "wrap": {
+        "predict": {
+          "prompt": "c10s5.c10s5-u5-do-2.predict.prompt",
+          "options": [
+            "c10s5.c10s5-u5-do-2.predict.o0",
+            "c10s5.c10s5-u5-do-2.predict.o1",
+            "c10s5.c10s5-u5-do-2.predict.o2"
+          ],
+          "correct": 0
+        },
+        "observe": "c10s5.c10s5-u5-do-2.observe",
+        "explain": "c10s5.c10s5-u5-do-2.explain"
+      },
+      "config": {
+        "equipment": [
+          "fruit juice or sugar dissolved in water",
+          "a spoon of yeast (from a bakery or grocery shop)",
+          "a test tube with a one-holed cork",
+          "a bent glass tube or a plastic straw that fits the cork",
+          "a second test tube of fresh lime water"
+        ],
+        "steps": "c10s5.c10s5-u5-do-2.steps",
+        "watchFor": "c10s5.c10s5-u5-do-2.watch",
+        "supervision": false,
+        "printable": true
+      },
+      "followUps": [
+        {
+          "question": "c10s5.ask.c10s5-u5-do-2.dosa.q",
+          "answer": "c10s5.ask.c10s5-u5-do-2.dosa.a"
+        }
+      ]
+    },
+    {
+      "id": "c10s5-u5-read-3",
+      "type": "explainer",
+      "section": "s.u5",
+      "title": "c10s5.a.c10s5-u5-read-3.title",
+      "minutes": 4,
+      "sourceRef": {
+        "page": 87,
+        "section": "5.3"
+      },
+      "config": {
+        "text": "c10s5.c10s5-u5-read-3.text"
+      },
+      "followUps": [
+        {
+          "question": "c10s5.ask.c10s5-u5-read-3.why-both.q",
+          "answer": "c10s5.ask.c10s5-u5-read-3.why-both.a"
+        }
+      ]
+    },
+    {
+      "id": "c10s5-u5-read-4",
+      "type": "explainer",
+      "section": "s.u5",
+      "title": "c10s5.a.c10s5-u5-read-4.title",
+      "minutes": 3,
+      "sourceRef": {
+        "page": 88,
+        "section": "5.3",
+        "label": "More to Know: ATP"
+      },
+      "config": {
+        "text": "c10s5.c10s5-u5-read-4.text"
+      },
+      "followUps": [
+        {
+          "question": "c10s5.ask.c10s5-u5-read-4.why-atp.q",
+          "answer": "c10s5.ask.c10s5-u5-read-4.why-atp.a"
+        }
+      ]
+    },
+    {
+      "id": "c10s5-u5-sort-5",
+      "type": "sortBins",
+      "section": "s.u5",
+      "title": "c10s5.a.c10s5-u5-sort-5.title",
+      "blurb": "c10s5.a.c10s5-u5-sort-5.blurb",
+      "minutes": 8,
+      "sourceRef": {
+        "page": 88,
+        "section": "5.3",
+        "label": "Fig. 5.8"
+      },
+      "config": {
+        "bins": [
+          "c10s5.c10s5-u5-sort-5.bin.0",
+          "c10s5.c10s5-u5-sort-5.bin.1",
+          "c10s5.c10s5-u5-sort-5.bin.2"
+        ],
+        "items": [
+          {
+            "label": "c10s5.c10s5-u5-sort-5.i0.label",
+            "bin": "c10s5.c10s5-u5-sort-5.bin.0",
+            "why": "c10s5.c10s5-u5-sort-5.i0.why"
+          },
+          {
+            "label": "c10s5.c10s5-u5-sort-5.i1.label",
+            "bin": "c10s5.c10s5-u5-sort-5.bin.0",
+            "why": "c10s5.c10s5-u5-sort-5.i1.why"
+          },
+          {
+            "label": "c10s5.c10s5-u5-sort-5.i2.label",
+            "bin": "c10s5.c10s5-u5-sort-5.bin.0",
+            "why": "c10s5.c10s5-u5-sort-5.i2.why",
+            "tricky": true
+          },
+          {
+            "label": "c10s5.c10s5-u5-sort-5.i3.label",
+            "bin": "c10s5.c10s5-u5-sort-5.bin.0",
+            "why": "c10s5.c10s5-u5-sort-5.i3.why",
+            "tricky": true
+          },
+          {
+            "label": "c10s5.c10s5-u5-sort-5.i4.label",
+            "bin": "c10s5.c10s5-u5-sort-5.bin.1",
+            "why": "c10s5.c10s5-u5-sort-5.i4.why"
+          },
+          {
+            "label": "c10s5.c10s5-u5-sort-5.i5.label",
+            "bin": "c10s5.c10s5-u5-sort-5.bin.1",
+            "why": "c10s5.c10s5-u5-sort-5.i5.why"
+          },
+          {
+            "label": "c10s5.c10s5-u5-sort-5.i6.label",
+            "bin": "c10s5.c10s5-u5-sort-5.bin.1",
+            "why": "c10s5.c10s5-u5-sort-5.i6.why"
+          },
+          {
+            "label": "c10s5.c10s5-u5-sort-5.i7.label",
+            "bin": "c10s5.c10s5-u5-sort-5.bin.1",
+            "why": "c10s5.c10s5-u5-sort-5.i7.why",
+            "tricky": true
+          },
+          {
+            "label": "c10s5.c10s5-u5-sort-5.i8.label",
+            "bin": "c10s5.c10s5-u5-sort-5.bin.2",
+            "why": "c10s5.c10s5-u5-sort-5.i8.why"
+          },
+          {
+            "label": "c10s5.c10s5-u5-sort-5.i9.label",
+            "bin": "c10s5.c10s5-u5-sort-5.bin.2",
+            "why": "c10s5.c10s5-u5-sort-5.i9.why",
+            "tricky": true
+          },
+          {
+            "label": "c10s5.c10s5-u5-sort-5.i10.label",
+            "bin": "c10s5.c10s5-u5-sort-5.bin.2",
+            "why": "c10s5.c10s5-u5-sort-5.i10.why"
+          }
+        ]
+      }
+    },
+    {
+      "id": "c10s5-u5-quiz-6",
+      "type": "quiz",
+      "section": "s.u5",
+      "title": "c10s5.a.c10s5-u5-quiz-6.title",
+      "minutes": 6,
+      "sourceRef": {
+        "page": 99,
+        "label": "Exercises 4 and 8"
+      },
+      "breaks": [
+        "no-oxygen-no-energy",
+        "respiration-is-breathing"
+      ],
+      "config": {
+        "questions": [
+          {
+            "prompt": "c10s5.c10s5-u5-quiz-6.q0.prompt",
+            "options": [
+              {
+                "text": "c10s5.c10s5-u5-quiz-6.q0.o0",
+                "correct": true,
+                "feedback": "c10s5.c10s5-u5-quiz-6.q0.f0"
+              },
+              {
+                "text": "c10s5.c10s5-u5-quiz-6.q0.o1",
+                "correct": false,
+                "feedback": "c10s5.c10s5-u5-quiz-6.q0.f1",
+                "misconception": "no-oxygen-no-energy"
+              },
+              {
+                "text": "c10s5.c10s5-u5-quiz-6.q0.o2",
+                "correct": false,
+                "feedback": "c10s5.c10s5-u5-quiz-6.q0.f2",
+                "misconception": "respiration-is-breathing"
+              }
+            ],
+            "askWhy": true,
+            "why": "c10s5.c10s5-u5-quiz-6.q0.why",
+            "group": "c10s5.part.choose"
+          },
+          {
+            "prompt": "c10s5.c10s5-u5-quiz-6.q1.prompt",
+            "options": [
+              {
+                "text": "c10s5.c10s5-u5-quiz-6.q1.o0",
+                "correct": true,
+                "feedback": "c10s5.c10s5-u5-quiz-6.q1.f0"
+              },
+              {
+                "text": "c10s5.c10s5-u5-quiz-6.q1.o1",
+                "correct": false,
+                "feedback": "c10s5.c10s5-u5-quiz-6.q1.f1",
+                "misconception": "no-oxygen-no-energy"
+              },
+              {
+                "text": "c10s5.c10s5-u5-quiz-6.q1.o2",
+                "correct": false,
+                "feedback": "c10s5.c10s5-u5-quiz-6.q1.f2",
+                "misconception": "plants-do-not-respire"
+              }
+            ],
+            "group": "c10s5.part.choose"
+          },
+          {
+            "prompt": "c10s5.c10s5-u5-quiz-6.q2.prompt",
+            "options": [
+              {
+                "text": "c10s5.c10s5-u5-quiz-6.q2.o0",
+                "correct": true,
+                "feedback": "c10s5.c10s5-u5-quiz-6.q2.f0"
+              },
+              {
+                "text": "c10s5.c10s5-u5-quiz-6.q2.o1",
+                "correct": false,
+                "feedback": "c10s5.c10s5-u5-quiz-6.q2.f1",
+                "misconception": "respiration-is-breathing"
+              },
+              {
+                "text": "c10s5.c10s5-u5-quiz-6.q2.o2",
+                "correct": false,
+                "feedback": "c10s5.c10s5-u5-quiz-6.q2.f2",
+                "misconception": "no-oxygen-no-energy"
+              }
+            ],
+            "askWhy": true,
+            "why": "c10s5.c10s5-u5-quiz-6.q2.why",
+            "group": "c10s5.part.choose"
+          },
+          {
+            "prompt": "c10s5.c10s5-u5-quiz-6.q3.prompt",
+            "answer": "c10s5.c10s5-u5-quiz-6.q3.answer",
+            "why": "c10s5.c10s5-u5-quiz-6.q3.why",
+            "group": "c10s5.part.recall"
+          },
+          {
+            "prompt": "c10s5.c10s5-u5-quiz-6.q4.prompt",
+            "answer": "c10s5.c10s5-u5-quiz-6.q4.answer",
+            "why": "c10s5.c10s5-u5-quiz-6.q4.why",
+            "group": "c10s5.part.recall"
+          }
+        ],
+        "shuffleOptions": true,
+        "shuffleQuestions": true,
+        "pick": null
+      }
+    },
+    {
+      "id": "c10s5-u6-read-1",
+      "type": "explainer",
+      "section": "s.u6",
+      "title": "c10s5.a.c10s5-u6-read-1.title",
+      "minutes": 3,
+      "sourceRef": {
+        "page": 88,
+        "section": "5.3"
+      },
+      "config": {
+        "text": "c10s5.c10s5-u6-read-1.text"
+      },
+      "followUps": [
+        {
+          "question": "c10s5.ask.c10s5-u6-read-1.bedroom.q",
+          "answer": "c10s5.ask.c10s5-u6-read-1.bedroom.a"
+        }
+      ]
+    },
+    {
+      "id": "c10s5-u6-do-2",
+      "type": "experiment",
+      "section": "s.u6",
+      "title": "c10s5.a.c10s5-u6-do-2.title",
+      "blurb": "c10s5.a.c10s5-u6-do-2.blurb",
+      "minutes": 15,
+      "sourceRef": {
+        "page": 89,
+        "section": "5.3",
+        "label": "Activity 5.6"
+      },
+      "wrap": {
+        "predict": {
+          "prompt": "c10s5.c10s5-u6-do-2.predict.prompt",
+          "options": [
+            "c10s5.c10s5-u6-do-2.predict.o0",
+            "c10s5.c10s5-u6-do-2.predict.o1",
+            "c10s5.c10s5-u6-do-2.predict.o2"
+          ],
+          "correct": 0
+        },
+        "observe": "c10s5.c10s5-u6-do-2.observe",
+        "explain": "c10s5.c10s5-u6-do-2.explain"
+      },
+      "config": {
+        "equipment": [
+          "a fish in an aquarium or a bowl (at school, a shop or a neighbour's house)",
+          "a watch with a seconds hand",
+          "a notebook"
+        ],
+        "steps": "c10s5.c10s5-u6-do-2.steps",
+        "watchFor": "c10s5.c10s5-u6-do-2.watch",
+        "supervision": false,
+        "printable": true
+      }
+    },
+    {
+      "id": "c10s5-u6-read-3",
+      "type": "explainer",
+      "section": "s.u6",
+      "title": "c10s5.a.c10s5-u6-read-3.title",
+      "minutes": 3,
+      "sourceRef": {
+        "page": 89,
+        "section": "5.3"
+      },
+      "config": {
+        "text": "c10s5.c10s5-u6-read-3.text"
+      },
+      "followUps": [
+        {
+          "question": "c10s5.ask.c10s5-u6-read-3.whale.q",
+          "answer": "c10s5.ask.c10s5-u6-read-3.whale.a"
+        }
+      ]
+    },
+    {
+      "id": "c10s5-u6-read-4",
+      "type": "explainer",
+      "section": "s.u6",
+      "title": "c10s5.a.c10s5-u6-read-4.title",
+      "minutes": 5,
+      "sourceRef": {
+        "page": 89,
+        "section": "5.3"
+      },
+      "config": {
+        "text": "c10s5.c10s5-u6-read-4.text"
+      },
+      "followUps": [
+        {
+          "question": "c10s5.ask.c10s5-u6-read-4.smoking.q",
+          "answer": "c10s5.ask.c10s5-u6-read-4.smoking.a"
+        }
+      ]
+    },
+    {
+      "id": "c10s5-u6-challenge-5",
+      "type": "challenge",
+      "section": "s.u6",
+      "title": "c10s5.a.c10s5-u6-challenge-5.title",
+      "blurb": "c10s5.a.c10s5-u6-challenge-5.blurb",
+      "minutes": 10,
+      "sourceRef": {
+        "page": 90,
+        "section": "5.3"
+      },
+      "breaks": [
+        "diffusion-is-enough",
+        "heart-mixes-blood"
+      ],
+      "config": {
+        "mode": "race",
+        "goal": "c10s5.chal.c10s5-u6-challenge-5.goal",
+        "target": 90,
+        "unitLabel": "c10s5.chal.c10s5-u6-challenge-5.unit",
+        "lowerIsBetter": false,
+        "start": 5,
+        "justify": true,
+        "options": [
+          {
+            "id": "alveoli",
+            "label": "c10s5.chal.c10s5-u6-challenge-5.alveoli.label",
+            "effect": 30,
+            "because": "c10s5.chal.c10s5-u6-challenge-5.alveoli.because",
+            "wrongBecause": "c10s5.chal.c10s5-u6-challenge-5.alveoli.wrong"
+          },
+          {
+            "id": "haemoglobin",
+            "label": "c10s5.chal.c10s5-u6-challenge-5.haemoglobin.label",
+            "effect": 35,
+            "because": "c10s5.chal.c10s5-u6-challenge-5.haemoglobin.because",
+            "wrongBecause": "c10s5.chal.c10s5-u6-challenge-5.haemoglobin.wrong"
+          },
+          {
+            "id": "pump",
+            "label": "c10s5.chal.c10s5-u6-challenge-5.pump.label",
+            "effect": 25,
+            "because": "c10s5.chal.c10s5-u6-challenge-5.pump.because",
+            "wrongBecause": "c10s5.chal.c10s5-u6-challenge-5.pump.wrong"
+          },
+          {
+            "id": "thin",
+            "label": "c10s5.chal.c10s5-u6-challenge-5.thin.label",
+            "effect": 15,
+            "because": "c10s5.chal.c10s5-u6-challenge-5.thin.because",
+            "wrongBecause": "c10s5.chal.c10s5-u6-challenge-5.thin.wrong"
+          },
+          {
+            "id": "skin",
+            "label": "c10s5.chal.c10s5-u6-challenge-5.skin.label",
+            "effect": -5,
+            "because": "c10s5.chal.c10s5-u6-challenge-5.skin.because",
+            "wrongBecause": "c10s5.chal.c10s5-u6-challenge-5.skin.wrong"
+          },
+          {
+            "id": "mix",
+            "label": "c10s5.chal.c10s5-u6-challenge-5.mix.label",
+            "effect": -15,
+            "because": "c10s5.chal.c10s5-u6-challenge-5.mix.because",
+            "wrongBecause": "c10s5.chal.c10s5-u6-challenge-5.mix.wrong"
+          }
+        ],
+        "debrief": "c10s5.chal.c10s5-u6-challenge-5.debrief"
+      },
+      "followUps": [
+        {
+          "question": "c10s5.ask.c10s5-u6-challenge-5.anaemia.q",
+          "answer": "c10s5.ask.c10s5-u6-challenge-5.anaemia.a"
+        }
+      ]
+    },
+    {
+      "id": "c10s5-u6-quiz-6",
+      "type": "quiz",
+      "section": "s.u6",
+      "title": "c10s5.a.c10s5-u6-quiz-6.title",
+      "minutes": 6,
+      "sourceRef": {
+        "page": 91,
+        "label": "In-text questions 1, 3 and 4"
+      },
+      "breaks": [
+        "fish-split-water",
+        "plants-do-not-respire",
+        "diffusion-is-enough"
+      ],
+      "config": {
+        "questions": [
+          {
+            "prompt": "c10s5.c10s5-u6-quiz-6.q0.prompt",
+            "options": [
+              {
+                "text": "c10s5.c10s5-u6-quiz-6.q0.o0",
+                "correct": true,
+                "feedback": "c10s5.c10s5-u6-quiz-6.q0.f0"
+              },
+              {
+                "text": "c10s5.c10s5-u6-quiz-6.q0.o1",
+                "correct": false,
+                "feedback": "c10s5.c10s5-u6-quiz-6.q0.f1",
+                "misconception": "fish-split-water"
+              },
+              {
+                "text": "c10s5.c10s5-u6-quiz-6.q0.o2",
+                "correct": false,
+                "feedback": "c10s5.c10s5-u6-quiz-6.q0.f2",
+                "misconception": "rest-needs-no-energy"
+              }
+            ],
+            "askWhy": true,
+            "why": "c10s5.c10s5-u6-quiz-6.q0.why",
+            "group": "c10s5.part.choose"
+          },
+          {
+            "prompt": "c10s5.c10s5-u6-quiz-6.q1.prompt",
+            "options": [
+              {
+                "text": "c10s5.c10s5-u6-quiz-6.q1.o0",
+                "correct": true,
+                "feedback": "c10s5.c10s5-u6-quiz-6.q1.f0"
+              },
+              {
+                "text": "c10s5.c10s5-u6-quiz-6.q1.o1",
+                "correct": false,
+                "feedback": "c10s5.c10s5-u6-quiz-6.q1.f1",
+                "misconception": "plants-do-not-respire"
+              },
+              {
+                "text": "c10s5.c10s5-u6-quiz-6.q1.o2",
+                "correct": false,
+                "feedback": "c10s5.c10s5-u6-quiz-6.q1.f2",
+                "misconception": "plants-do-not-respire"
+              }
+            ],
+            "askWhy": true,
+            "why": "c10s5.c10s5-u6-quiz-6.q1.why",
+            "group": "c10s5.part.choose"
+          },
+          {
+            "prompt": "c10s5.c10s5-u6-quiz-6.q2.prompt",
+            "options": [
+              {
+                "text": "c10s5.c10s5-u6-quiz-6.q2.o0",
+                "correct": true,
+                "feedback": "c10s5.c10s5-u6-quiz-6.q2.f0"
+              },
+              {
+                "text": "c10s5.c10s5-u6-quiz-6.q2.o1",
+                "correct": false,
+                "feedback": "c10s5.c10s5-u6-quiz-6.q2.f1",
+                "misconception": "diffusion-is-enough"
+              },
+              {
+                "text": "c10s5.c10s5-u6-quiz-6.q2.o2",
+                "correct": false,
+                "feedback": "c10s5.c10s5-u6-quiz-6.q2.f2",
+                "misconception": "respiration-is-breathing"
+              }
+            ],
+            "group": "c10s5.part.choose"
+          },
+          {
+            "prompt": "c10s5.c10s5-u6-quiz-6.q3.prompt",
+            "answer": "c10s5.c10s5-u6-quiz-6.q3.answer",
+            "why": "c10s5.c10s5-u6-quiz-6.q3.why",
+            "group": "c10s5.part.recall"
+          },
+          {
+            "prompt": "c10s5.c10s5-u6-quiz-6.q4.prompt",
+            "answer": "c10s5.c10s5-u6-quiz-6.q4.answer",
+            "why": "c10s5.c10s5-u6-quiz-6.q4.why",
+            "group": "c10s5.part.recall"
+          }
+        ],
+        "shuffleOptions": true,
+        "shuffleQuestions": true,
+        "pick": null
+      }
+    },
+    {
+      "id": "c10s5-u7-read-1",
+      "type": "explainer",
+      "section": "s.u7",
+      "title": "c10s5.a.c10s5-u7-read-1.title",
+      "minutes": 3,
+      "sourceRef": {
+        "page": 91,
+        "section": "5.4.1"
+      },
+      "config": {
+        "text": "c10s5.c10s5-u7-read-1.text"
+      },
+      "followUps": [
+        {
+          "question": "c10s5.ask.c10s5-u7-read-1.colour.q",
+          "answer": "c10s5.ask.c10s5-u7-read-1.colour.a"
+        }
+      ]
+    },
+    {
+      "id": "c10s5-u7-do-2",
+      "type": "experiment",
+      "section": "s.u7",
+      "title": "c10s5.a.c10s5-u7-do-2.title",
+      "blurb": "c10s5.a.c10s5-u7-do-2.blurb",
+      "minutes": 15,
+      "sourceRef": {
+        "page": 91,
+        "section": "5.4.1",
+        "label": "Activity 5.7"
+      },
+      "config": {
+        "equipment": [
+          "a notebook and pen",
+          "a table drawn with rows for children, men and women, and for calves, bulls and cows"
+        ],
+        "steps": "c10s5.c10s5-u7-do-2.steps",
+        "watchFor": "c10s5.c10s5-u7-do-2.watch",
+        "supervision": false,
+        "printable": true
+      },
+      "followUps": [
+        {
+          "question": "c10s5.ask.c10s5-u7-do-2.differ.q",
+          "answer": "c10s5.ask.c10s5-u7-do-2.differ.a"
+        }
+      ]
+    },
+    {
+      "id": "c10s5-u7-read-3",
+      "type": "explainer",
+      "section": "s.u7",
+      "title": "c10s5.a.c10s5-u7-read-3.title",
+      "minutes": 4,
+      "sourceRef": {
+        "page": 92,
+        "section": "5.4.1"
+      },
+      "config": {
+        "text": "c10s5.c10s5-u7-read-3.text"
+      },
+      "followUps": [
+        {
+          "question": "c10s5.ask.c10s5-u7-read-3.left-thick.q",
+          "answer": "c10s5.ask.c10s5-u7-read-3.left-thick.a"
+        }
+      ]
+    },
+    {
+      "id": "c10s5-u7-draw-4",
+      "type": "drawAlong",
+      "section": "s.u7",
+      "title": "c10s5.a.c10s5-u7-draw-4.title",
+      "blurb": "c10s5.a.c10s5-u7-draw-4.blurb",
+      "minutes": 12,
+      "sourceRef": {
+        "page": 92,
+        "section": "5.4.1",
+        "label": "Fig. 5.10"
+      },
+      "config": {
+        "caption": "c10s5.c10s5-u7-draw-4.caption",
+        "ratio": 0.9375,
+        "viewBox": "0 0 600 640",
+        "steps": [
+          {
+            "id": "septum",
+            "label": "c10s5.c10s5-u7-draw-4.septum.label",
+            "instruction": "c10s5.c10s5-u7-draw-4.septum.do",
+            "does": "c10s5.c10s5-u7-draw-4.septum.does",
+            "shapes": [
+              {
+                "kind": "rect",
+                "x": 292,
+                "y": 150,
+                "w": 16,
+                "h": 440,
+                "tone": "outline",
+                "filled": true
+              }
+            ]
+          },
+          {
+            "id": "ra",
+            "label": "c10s5.c10s5-u7-draw-4.ra.label",
+            "instruction": "c10s5.c10s5-u7-draw-4.ra.do",
+            "does": "c10s5.c10s5-u7-draw-4.ra.does",
+            "shapes": [
+              {
+                "kind": "rect",
+                "x": 120,
+                "y": 160,
+                "w": 168,
+                "h": 140,
+                "fill": "#90caf9"
+              },
+              {
+                "kind": "rect",
+                "x": 120,
+                "y": 160,
+                "w": 168,
+                "h": 140,
+                "tone": "outline"
+              }
+            ]
+          },
+          {
+            "id": "rv",
+            "label": "c10s5.c10s5-u7-draw-4.rv.label",
+            "instruction": "c10s5.c10s5-u7-draw-4.rv.do",
+            "does": "c10s5.c10s5-u7-draw-4.rv.does",
+            "shapes": [
+              {
+                "kind": "path",
+                "d": "M112,306 L292,306 L292,592 Q190,575 112,430 Z",
+                "fill": "#1565c0"
+              },
+              {
+                "kind": "path",
+                "d": "M132,324 L276,324 L276,560 Q196,545 132,428 Z",
+                "fill": "#90caf9"
+              }
+            ]
+          },
+          {
+            "id": "la",
+            "label": "c10s5.c10s5-u7-draw-4.la.label",
+            "instruction": "c10s5.c10s5-u7-draw-4.la.do",
+            "does": "c10s5.c10s5-u7-draw-4.la.does",
+            "shapes": [
+              {
+                "kind": "rect",
+                "x": 312,
+                "y": 160,
+                "w": 168,
+                "h": 140,
+                "fill": "#ef9a9a"
+              },
+              {
+                "kind": "rect",
+                "x": 312,
+                "y": 160,
+                "w": 168,
+                "h": 140,
+                "tone": "outline"
+              }
+            ]
+          },
+          {
+            "id": "lv",
+            "label": "c10s5.c10s5-u7-draw-4.lv.label",
+            "instruction": "c10s5.c10s5-u7-draw-4.lv.do",
+            "does": "c10s5.c10s5-u7-draw-4.lv.does",
+            "detail": {
+              "points": [
+                "c10s5.c10s5-u7-draw-4.lv.p0",
+                "c10s5.c10s5-u7-draw-4.lv.p1"
+              ]
+            },
+            "shapes": [
+              {
+                "kind": "path",
+                "d": "M308,306 L490,306 L490,430 Q445,560 308,604 Z",
+                "fill": "#c62828"
+              },
+              {
+                "kind": "path",
+                "d": "M332,330 L466,330 L466,428 Q428,530 332,566 Z",
+                "fill": "#ef9a9a"
+              }
+            ]
+          },
+          {
+            "id": "veins",
+            "label": "c10s5.c10s5-u7-draw-4.veins.label",
+            "instruction": "c10s5.c10s5-u7-draw-4.veins.do",
+            "does": "c10s5.c10s5-u7-draw-4.veins.does",
+            "shapes": [
+              {
+                "kind": "rect",
+                "x": 138,
+                "y": 72,
+                "w": 48,
+                "h": 93,
+                "fill": "#1565c0"
+              },
+              {
+                "kind": "rect",
+                "x": 30,
+                "y": 236,
+                "w": 95,
+                "h": 44,
+                "fill": "#1565c0"
+              },
+              {
+                "kind": "rect",
+                "x": 476,
+                "y": 190,
+                "w": 100,
+                "h": 34,
+                "fill": "#c62828"
+              },
+              {
+                "kind": "rect",
+                "x": 476,
+                "y": 244,
+                "w": 100,
+                "h": 34,
+                "fill": "#c62828"
+              }
+            ]
+          },
+          {
+            "id": "arteries",
+            "label": "c10s5.c10s5-u7-draw-4.arteries.label",
+            "instruction": "c10s5.c10s5-u7-draw-4.arteries.do",
+            "does": "c10s5.c10s5-u7-draw-4.arteries.does",
+            "detail": {
+              "points": [
+                "c10s5.c10s5-u7-draw-4.arteries.p0"
+              ]
+            },
+            "shapes": [
+              {
+                "kind": "path",
+                "d": "M228,320 L228,60 Q228,22 196,22 L60,22 L60,58 L188,58 Q192,58 192,66 L192,320 Z",
+                "fill": "#1e88e5"
+              },
+              {
+                "kind": "path",
+                "d": "M318,320 L318,70 Q318,14 372,14 L560,14 L560,56 L380,56 Q362,56 362,78 L362,320 Z",
+                "fill": "#c62828"
+              }
+            ]
+          },
+          {
+            "id": "valves",
+            "label": "c10s5.c10s5-u7-draw-4.valves.label",
+            "instruction": "c10s5.c10s5-u7-draw-4.valves.do",
+            "does": "c10s5.c10s5-u7-draw-4.valves.does",
+            "shapes": [
+              {
+                "kind": "path",
+                "d": "M160,302 L204,340 L248,302",
+                "stroke": "#424242",
+                "strokeWidth": 8
+              },
+              {
+                "kind": "path",
+                "d": "M352,302 L396,340 L440,302",
+                "stroke": "#424242",
+                "strokeWidth": 8
+              }
+            ]
+          }
+        ]
+      },
+      "followUps": [
+        {
+          "question": "c10s5.ask.c10s5-u7-draw-4.mirror.q",
+          "answer": "c10s5.ask.c10s5-u7-draw-4.mirror.a"
+        }
+      ]
+    },
+    {
+      "id": "c10s5-u7-read-5",
+      "type": "explainer",
+      "section": "s.u7",
+      "title": "c10s5.a.c10s5-u7-read-5.title",
+      "minutes": 4,
+      "sourceRef": {
+        "page": 92,
+        "section": "5.4.1"
+      },
+      "config": {
+        "text": "c10s5.c10s5-u7-read-5.text"
+      },
+      "followUps": [
+        {
+          "question": "c10s5.ask.c10s5-u7-read-5.frog.q",
+          "answer": "c10s5.ask.c10s5-u7-read-5.frog.a"
+        }
+      ]
+    },
+    {
+      "id": "c10s5-u7-read-6",
+      "type": "explainer",
+      "section": "s.u7",
+      "title": "c10s5.a.c10s5-u7-read-6.title",
+      "minutes": 4,
+      "sourceRef": {
+        "page": 93,
+        "section": "5.4.1"
+      },
+      "config": {
+        "text": "c10s5.c10s5-u7-read-6.text"
+      },
+      "followUps": [
+        {
+          "question": "c10s5.ask.c10s5-u7-read-6.pulse.q",
+          "answer": "c10s5.ask.c10s5-u7-read-6.pulse.a"
+        }
+      ]
+    },
+    {
+      "id": "c10s5-u7-read-7",
+      "type": "explainer",
+      "section": "s.u7",
+      "title": "c10s5.a.c10s5-u7-read-7.title",
+      "minutes": 3,
+      "sourceRef": {
+        "page": 93,
+        "section": "5.4.1"
+      },
+      "config": {
+        "text": "c10s5.c10s5-u7-read-7.text"
+      },
+      "followUps": [
+        {
+          "question": "c10s5.ask.c10s5-u7-read-7.scab.q",
+          "answer": "c10s5.ask.c10s5-u7-read-7.scab.a"
+        }
+      ]
+    },
+    {
+      "id": "c10s5-u7-sort-8",
+      "type": "sortBins",
+      "section": "s.u7",
+      "title": "c10s5.a.c10s5-u7-sort-8.title",
+      "blurb": "c10s5.a.c10s5-u7-sort-8.blurb",
+      "minutes": 8,
+      "sourceRef": {
+        "page": 93,
+        "section": "5.4.1"
+      },
+      "config": {
+        "bins": [
+          "c10s5.c10s5-u7-sort-8.bin.0",
+          "c10s5.c10s5-u7-sort-8.bin.1",
+          "c10s5.c10s5-u7-sort-8.bin.2"
+        ],
+        "items": [
+          {
+            "label": "c10s5.c10s5-u7-sort-8.i0.label",
+            "bin": "c10s5.c10s5-u7-sort-8.bin.0",
+            "why": "c10s5.c10s5-u7-sort-8.i0.why"
+          },
+          {
+            "label": "c10s5.c10s5-u7-sort-8.i1.label",
+            "bin": "c10s5.c10s5-u7-sort-8.bin.0",
+            "why": "c10s5.c10s5-u7-sort-8.i1.why"
+          },
+          {
+            "label": "c10s5.c10s5-u7-sort-8.i2.label",
+            "bin": "c10s5.c10s5-u7-sort-8.bin.0",
+            "why": "c10s5.c10s5-u7-sort-8.i2.why"
+          },
+          {
+            "label": "c10s5.c10s5-u7-sort-8.i3.label",
+            "bin": "c10s5.c10s5-u7-sort-8.bin.0",
+            "why": "c10s5.c10s5-u7-sort-8.i3.why",
+            "tricky": true
+          },
+          {
+            "label": "c10s5.c10s5-u7-sort-8.i4.label",
+            "bin": "c10s5.c10s5-u7-sort-8.bin.1",
+            "why": "c10s5.c10s5-u7-sort-8.i4.why"
+          },
+          {
+            "label": "c10s5.c10s5-u7-sort-8.i5.label",
+            "bin": "c10s5.c10s5-u7-sort-8.bin.1",
+            "why": "c10s5.c10s5-u7-sort-8.i5.why"
+          },
+          {
+            "label": "c10s5.c10s5-u7-sort-8.i6.label",
+            "bin": "c10s5.c10s5-u7-sort-8.bin.1",
+            "why": "c10s5.c10s5-u7-sort-8.i6.why"
+          },
+          {
+            "label": "c10s5.c10s5-u7-sort-8.i7.label",
+            "bin": "c10s5.c10s5-u7-sort-8.bin.1",
+            "why": "c10s5.c10s5-u7-sort-8.i7.why",
+            "tricky": true
+          },
+          {
+            "label": "c10s5.c10s5-u7-sort-8.i8.label",
+            "bin": "c10s5.c10s5-u7-sort-8.bin.2",
+            "why": "c10s5.c10s5-u7-sort-8.i8.why"
+          },
+          {
+            "label": "c10s5.c10s5-u7-sort-8.i9.label",
+            "bin": "c10s5.c10s5-u7-sort-8.bin.2",
+            "why": "c10s5.c10s5-u7-sort-8.i9.why"
+          },
+          {
+            "label": "c10s5.c10s5-u7-sort-8.i10.label",
+            "bin": "c10s5.c10s5-u7-sort-8.bin.2",
+            "why": "c10s5.c10s5-u7-sort-8.i10.why"
+          },
+          {
+            "label": "c10s5.c10s5-u7-sort-8.i11.label",
+            "bin": "c10s5.c10s5-u7-sort-8.bin.2",
+            "why": "c10s5.c10s5-u7-sort-8.i11.why",
+            "tricky": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "c10s5-u7-quiz-9",
+      "type": "quiz",
+      "section": "s.u7",
+      "title": "c10s5.a.c10s5-u7-quiz-9.title",
+      "minutes": 6,
+      "sourceRef": {
+        "page": 96,
+        "label": "In-text questions 1 and 2"
+      },
+      "breaks": [
+        "heart-mixes-blood",
+        "blood-through-heart-once",
+        "arteries-mean-oxygen-rich"
+      ],
+      "config": {
+        "questions": [
+          {
+            "prompt": "c10s5.c10s5-u7-quiz-9.q0.prompt",
+            "options": [
+              {
+                "text": "c10s5.c10s5-u7-quiz-9.q0.o0",
+                "correct": true,
+                "feedback": "c10s5.c10s5-u7-quiz-9.q0.f0"
+              },
+              {
+                "text": "c10s5.c10s5-u7-quiz-9.q0.o1",
+                "correct": false,
+                "feedback": "c10s5.c10s5-u7-quiz-9.q0.f1",
+                "misconception": "heart-mixes-blood"
+              },
+              {
+                "text": "c10s5.c10s5-u7-quiz-9.q0.o2",
+                "correct": false,
+                "feedback": "c10s5.c10s5-u7-quiz-9.q0.f2",
+                "misconception": "blood-through-heart-once"
+              }
+            ],
+            "askWhy": true,
+            "why": "c10s5.c10s5-u7-quiz-9.q0.why",
+            "group": "c10s5.part.choose"
+          },
+          {
+            "prompt": "c10s5.c10s5-u7-quiz-9.q1.prompt",
+            "options": [
+              {
+                "text": "c10s5.c10s5-u7-quiz-9.q1.o0",
+                "correct": true,
+                "feedback": "c10s5.c10s5-u7-quiz-9.q1.f0"
+              },
+              {
+                "text": "c10s5.c10s5-u7-quiz-9.q1.o1",
+                "correct": false,
+                "feedback": "c10s5.c10s5-u7-quiz-9.q1.f1",
+                "misconception": "arteries-mean-oxygen-rich"
+              },
+              {
+                "text": "c10s5.c10s5-u7-quiz-9.q1.o2",
+                "correct": false,
+                "feedback": "c10s5.c10s5-u7-quiz-9.q1.f2",
+                "misconception": "arteries-mean-oxygen-rich"
+              }
+            ],
+            "group": "c10s5.part.choose"
+          },
+          {
+            "prompt": "c10s5.c10s5-u7-quiz-9.q2.prompt",
+            "options": [
+              {
+                "text": "c10s5.c10s5-u7-quiz-9.q2.o0",
+                "correct": true,
+                "feedback": "c10s5.c10s5-u7-quiz-9.q2.f0"
+              },
+              {
+                "text": "c10s5.c10s5-u7-quiz-9.q2.o1",
+                "correct": false,
+                "feedback": "c10s5.c10s5-u7-quiz-9.q2.f1",
+                "misconception": "heart-mixes-blood"
+              },
+              {
+                "text": "c10s5.c10s5-u7-quiz-9.q2.o2",
+                "correct": false,
+                "feedback": "c10s5.c10s5-u7-quiz-9.q2.f2",
+                "misconception": "diffusion-is-enough"
+              }
+            ],
+            "group": "c10s5.part.choose"
+          },
+          {
+            "prompt": "c10s5.c10s5-u7-quiz-9.q3.prompt",
+            "answer": "c10s5.c10s5-u7-quiz-9.q3.answer",
+            "why": "c10s5.c10s5-u7-quiz-9.q3.why",
+            "group": "c10s5.part.recall"
+          },
+          {
+            "prompt": "c10s5.c10s5-u7-quiz-9.q4.prompt",
+            "answer": "c10s5.c10s5-u7-quiz-9.q4.answer",
+            "why": "c10s5.c10s5-u7-quiz-9.q4.why",
+            "group": "c10s5.part.recall"
+          }
+        ],
+        "shuffleOptions": true,
+        "shuffleQuestions": true,
+        "pick": null
+      }
+    },
+    {
+      "id": "c10s5-u8-read-1",
+      "type": "explainer",
+      "section": "s.u8",
+      "title": "c10s5.a.c10s5-u8-read-1.title",
+      "minutes": 3,
+      "sourceRef": {
+        "page": 94,
+        "section": "5.4.2"
+      },
+      "config": {
+        "text": "c10s5.c10s5-u8-read-1.text"
+      },
+      "followUps": [
+        {
+          "question": "c10s5.ask.c10s5-u8-read-1.energy.q",
+          "answer": "c10s5.ask.c10s5-u8-read-1.energy.a"
+        }
+      ]
+    },
+    {
+      "id": "c10s5-u8-do-2",
+      "type": "experiment",
+      "section": "s.u8",
+      "title": "c10s5.a.c10s5-u8-do-2.title",
+      "blurb": "c10s5.a.c10s5-u8-do-2.blurb",
+      "minutes": 15,
+      "sourceRef": {
+        "page": 95,
+        "section": "5.4.2",
+        "label": "Activity 5.8"
+      },
+      "wrap": {
+        "predict": {
+          "prompt": "c10s5.c10s5-u8-do-2.predict.prompt",
+          "options": [
+            "c10s5.c10s5-u8-do-2.predict.o0",
+            "c10s5.c10s5-u8-do-2.predict.o1",
+            "c10s5.c10s5-u8-do-2.predict.o2"
+          ],
+          "correct": 0
+        },
+        "observe": "c10s5.c10s5-u8-do-2.observe",
+        "explain": "c10s5.c10s5-u8-do-2.explain"
+      },
+      "config": {
+        "equipment": [
+          "two small pots of the same size with the same amount of moist soil",
+          "a small leafy plant in one pot",
+          "a stick as tall as the plant, pushed into the other pot",
+          "two plastic sheets or bags to cover the soil",
+          "two clear plastic bags big enough to cover each pot",
+          "string or rubber bands"
+        ],
+        "steps": "c10s5.c10s5-u8-do-2.steps",
+        "watchFor": "c10s5.c10s5-u8-do-2.watch",
+        "supervision": false,
+        "printable": true
+      },
+      "followUps": [
+        {
+          "question": "c10s5.ask.c10s5-u8-do-2.why-stick.q",
+          "answer": "c10s5.ask.c10s5-u8-do-2.why-stick.a"
+        }
+      ]
+    },
+    {
+      "id": "c10s5-u8-read-3",
+      "type": "explainer",
+      "section": "s.u8",
+      "title": "c10s5.a.c10s5-u8-read-3.title",
+      "minutes": 4,
+      "sourceRef": {
+        "page": 94,
+        "section": "5.4.2"
+      },
+      "config": {
+        "text": "c10s5.c10s5-u8-read-3.text"
+      },
+      "followUps": [
+        {
+          "question": "c10s5.ask.c10s5-u8-read-3.wilt.q",
+          "answer": "c10s5.ask.c10s5-u8-read-3.wilt.a"
+        }
+      ]
+    },
+    {
+      "id": "c10s5-u8-read-4",
+      "type": "explainer",
+      "section": "s.u8",
+      "title": "c10s5.a.c10s5-u8-read-4.title",
+      "minutes": 4,
+      "sourceRef": {
+        "page": 95,
+        "section": "5.4.2"
+      },
+      "config": {
+        "text": "c10s5.c10s5-u8-read-4.text"
+      },
+      "followUps": [
+        {
+          "question": "c10s5.ask.c10s5-u8-read-4.sugarcane.q",
+          "answer": "c10s5.ask.c10s5-u8-read-4.sugarcane.a"
+        }
+      ]
+    },
+    {
+      "id": "c10s5-u8-sort-5",
+      "type": "sortBins",
+      "section": "s.u8",
+      "title": "c10s5.a.c10s5-u8-sort-5.title",
+      "blurb": "c10s5.a.c10s5-u8-sort-5.blurb",
+      "minutes": 8,
+      "sourceRef": {
+        "page": 95,
+        "section": "5.4.2"
+      },
+      "config": {
+        "bins": [
+          "c10s5.c10s5-u8-sort-5.bin.0",
+          "c10s5.c10s5-u8-sort-5.bin.1"
+        ],
+        "items": [
+          {
+            "label": "c10s5.c10s5-u8-sort-5.i0.label",
+            "bin": "c10s5.c10s5-u8-sort-5.bin.0",
+            "why": "c10s5.c10s5-u8-sort-5.i0.why"
+          },
+          {
+            "label": "c10s5.c10s5-u8-sort-5.i1.label",
+            "bin": "c10s5.c10s5-u8-sort-5.bin.0",
+            "why": "c10s5.c10s5-u8-sort-5.i1.why"
+          },
+          {
+            "label": "c10s5.c10s5-u8-sort-5.i2.label",
+            "bin": "c10s5.c10s5-u8-sort-5.bin.0",
+            "why": "c10s5.c10s5-u8-sort-5.i2.why"
+          },
+          {
+            "label": "c10s5.c10s5-u8-sort-5.i3.label",
+            "bin": "c10s5.c10s5-u8-sort-5.bin.0",
+            "why": "c10s5.c10s5-u8-sort-5.i3.why",
+            "tricky": true
+          },
+          {
+            "label": "c10s5.c10s5-u8-sort-5.i4.label",
+            "bin": "c10s5.c10s5-u8-sort-5.bin.0",
+            "why": "c10s5.c10s5-u8-sort-5.i4.why"
+          },
+          {
+            "label": "c10s5.c10s5-u8-sort-5.i5.label",
+            "bin": "c10s5.c10s5-u8-sort-5.bin.0",
+            "why": "c10s5.c10s5-u8-sort-5.i5.why"
+          },
+          {
+            "label": "c10s5.c10s5-u8-sort-5.i6.label",
+            "bin": "c10s5.c10s5-u8-sort-5.bin.1",
+            "why": "c10s5.c10s5-u8-sort-5.i6.why"
+          },
+          {
+            "label": "c10s5.c10s5-u8-sort-5.i7.label",
+            "bin": "c10s5.c10s5-u8-sort-5.bin.1",
+            "why": "c10s5.c10s5-u8-sort-5.i7.why",
+            "tricky": true
+          },
+          {
+            "label": "c10s5.c10s5-u8-sort-5.i8.label",
+            "bin": "c10s5.c10s5-u8-sort-5.bin.1",
+            "why": "c10s5.c10s5-u8-sort-5.i8.why"
+          },
+          {
+            "label": "c10s5.c10s5-u8-sort-5.i9.label",
+            "bin": "c10s5.c10s5-u8-sort-5.bin.1",
+            "why": "c10s5.c10s5-u8-sort-5.i9.why"
+          },
+          {
+            "label": "c10s5.c10s5-u8-sort-5.i10.label",
+            "bin": "c10s5.c10s5-u8-sort-5.bin.1",
+            "why": "c10s5.c10s5-u8-sort-5.i10.why",
+            "tricky": true
+          },
+          {
+            "label": "c10s5.c10s5-u8-sort-5.i11.label",
+            "bin": "c10s5.c10s5-u8-sort-5.bin.1",
+            "why": "c10s5.c10s5-u8-sort-5.i11.why",
+            "tricky": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "c10s5-u8-quiz-6",
+      "type": "quiz",
+      "section": "s.u8",
+      "title": "c10s5.a.c10s5-u8-quiz-6.title",
+      "minutes": 6,
+      "sourceRef": {
+        "page": 99,
+        "label": "Exercises 2 and 12"
+      },
+      "breaks": [
+        "plants-have-a-pump",
+        "food-moves-only-down"
+      ],
+      "config": {
+        "questions": [
+          {
+            "prompt": "c10s5.c10s5-u8-quiz-6.q0.prompt",
+            "options": [
+              {
+                "text": "c10s5.c10s5-u8-quiz-6.q0.o0",
+                "correct": true,
+                "feedback": "c10s5.c10s5-u8-quiz-6.q0.f0"
+              },
+              {
+                "text": "c10s5.c10s5-u8-quiz-6.q0.o1",
+                "correct": false,
+                "feedback": "c10s5.c10s5-u8-quiz-6.q0.f1",
+                "misconception": "plants-have-a-pump"
+              },
+              {
+                "text": "c10s5.c10s5-u8-quiz-6.q0.o2",
+                "correct": false,
+                "feedback": "c10s5.c10s5-u8-quiz-6.q0.f2",
+                "misconception": "plants-have-a-pump"
+              }
+            ],
+            "askWhy": true,
+            "why": "c10s5.c10s5-u8-quiz-6.q0.why",
+            "group": "c10s5.part.choose"
+          },
+          {
+            "prompt": "c10s5.c10s5-u8-quiz-6.q1.prompt",
+            "options": [
+              {
+                "text": "c10s5.c10s5-u8-quiz-6.q1.o0",
+                "correct": true,
+                "feedback": "c10s5.c10s5-u8-quiz-6.q1.f0"
+              },
+              {
+                "text": "c10s5.c10s5-u8-quiz-6.q1.o1",
+                "correct": false,
+                "feedback": "c10s5.c10s5-u8-quiz-6.q1.f1",
+                "misconception": "food-moves-only-down"
+              },
+              {
+                "text": "c10s5.c10s5-u8-quiz-6.q1.o2",
+                "correct": false,
+                "feedback": "c10s5.c10s5-u8-quiz-6.q1.f2",
+                "misconception": "plants-have-a-pump"
+              }
+            ],
+            "askWhy": true,
+            "why": "c10s5.c10s5-u8-quiz-6.q1.why",
+            "group": "c10s5.part.choose"
+          },
+          {
+            "prompt": "c10s5.c10s5-u8-quiz-6.q2.prompt",
+            "options": [
+              {
+                "text": "c10s5.c10s5-u8-quiz-6.q2.o0",
+                "correct": true,
+                "feedback": "c10s5.c10s5-u8-quiz-6.q2.f0"
+              },
+              {
+                "text": "c10s5.c10s5-u8-quiz-6.q2.o1",
+                "correct": false,
+                "feedback": "c10s5.c10s5-u8-quiz-6.q2.f1",
+                "misconception": "plants-have-a-pump"
+              },
+              {
+                "text": "c10s5.c10s5-u8-quiz-6.q2.o2",
+                "correct": false,
+                "feedback": "c10s5.c10s5-u8-quiz-6.q2.f2",
+                "misconception": "diffusion-is-enough"
+              }
+            ],
+            "group": "c10s5.part.choose"
+          },
+          {
+            "prompt": "c10s5.c10s5-u8-quiz-6.q3.prompt",
+            "answer": "c10s5.c10s5-u8-quiz-6.q3.answer",
+            "why": "c10s5.c10s5-u8-quiz-6.q3.why",
+            "group": "c10s5.part.recall"
+          },
+          {
+            "prompt": "c10s5.c10s5-u8-quiz-6.q4.prompt",
+            "answer": "c10s5.c10s5-u8-quiz-6.q4.answer",
+            "why": "c10s5.c10s5-u8-quiz-6.q4.why",
+            "group": "c10s5.part.recall"
+          }
+        ],
+        "shuffleOptions": true,
+        "shuffleQuestions": true,
+        "pick": null
+      }
+    },
+    {
+      "id": "c10s5-u9-read-1",
+      "type": "explainer",
+      "section": "s.u9",
+      "title": "c10s5.a.c10s5-u9-read-1.title",
+      "minutes": 3,
+      "sourceRef": {
+        "page": 96,
+        "section": "5.5"
+      },
+      "config": {
+        "text": "c10s5.c10s5-u9-read-1.text"
+      },
+      "followUps": [
+        {
+          "question": "c10s5.ask.c10s5-u9-read-1.faeces.q",
+          "answer": "c10s5.ask.c10s5-u9-read-1.faeces.a"
+        }
+      ]
+    },
+    {
+      "id": "c10s5-u9-read-2",
+      "type": "explainer",
+      "section": "s.u9",
+      "title": "c10s5.a.c10s5-u9-read-2.title",
+      "minutes": 5,
+      "sourceRef": {
+        "page": 96,
+        "section": "5.5.1"
+      },
+      "config": {
+        "text": "c10s5.c10s5-u9-read-2.text"
+      },
+      "followUps": [
+        {
+          "question": "c10s5.ask.c10s5-u9-read-2.summer.q",
+          "answer": "c10s5.ask.c10s5-u9-read-2.summer.a"
+        }
+      ]
+    },
+    {
+      "id": "c10s5-u9-draw-3",
+      "type": "drawAlong",
+      "section": "s.u9",
+      "title": "c10s5.a.c10s5-u9-draw-3.title",
+      "blurb": "c10s5.a.c10s5-u9-draw-3.blurb",
+      "minutes": 10,
+      "sourceRef": {
+        "page": 97,
+        "section": "5.5.1",
+        "label": "Fig. 5.14"
+      },
+      "config": {
+        "caption": "c10s5.c10s5-u9-draw-3.caption",
+        "ratio": 0.857,
+        "viewBox": "0 0 600 700",
+        "steps": [
+          {
+            "id": "glomerulus",
+            "label": "c10s5.c10s5-u9-draw-3.glomerulus.label",
+            "instruction": "c10s5.c10s5-u9-draw-3.glomerulus.do",
+            "does": "c10s5.c10s5-u9-draw-3.glomerulus.does",
+            "shapes": [
+              {
+                "kind": "line",
+                "x": 20,
+                "y": 60,
+                "w": 110,
+                "h": 70,
+                "stroke": "#c62828",
+                "strokeWidth": 10
+              },
+              {
+                "kind": "ellipse",
+                "x": 118,
+                "y": 108,
+                "w": 44,
+                "h": 44,
+                "fill": "#e53935"
+              },
+              {
+                "kind": "ellipse",
+                "x": 150,
+                "y": 98,
+                "w": 44,
+                "h": 44,
+                "fill": "#ef5350"
+              },
+              {
+                "kind": "ellipse",
+                "x": 136,
+                "y": 134,
+                "w": 44,
+                "h": 44,
+                "fill": "#e53935"
+              },
+              {
+                "kind": "ellipse",
+                "x": 168,
+                "y": 128,
+                "w": 40,
+                "h": 40,
+                "fill": "#ef5350"
+              }
+            ]
+          },
+          {
+            "id": "capsule",
+            "label": "c10s5.c10s5-u9-draw-3.capsule.label",
+            "instruction": "c10s5.c10s5-u9-draw-3.capsule.do",
+            "does": "c10s5.c10s5-u9-draw-3.capsule.does",
+            "shapes": [
+              {
+                "kind": "path",
+                "d": "M95,95 C70,230 250,230 228,95 L212,95 C230,205 88,205 111,95 Z",
+                "fill": "#ffcc80"
+              }
+            ]
+          },
+          {
+            "id": "tubule",
+            "label": "c10s5.c10s5-u9-draw-3.tubule.label",
+            "instruction": "c10s5.c10s5-u9-draw-3.tubule.do",
+            "does": "c10s5.c10s5-u9-draw-3.tubule.does",
+            "detail": {
+              "points": [
+                "c10s5.c10s5-u9-draw-3.tubule.p0",
+                "c10s5.c10s5-u9-draw-3.tubule.p1"
+              ]
+            },
+            "shapes": [
+              {
+                "kind": "path",
+                "d": "M161,212 C161,250 240,240 240,280 C240,320 160,312 160,350 C160,385 262,378 262,410 L262,600 Q282,645 302,600 L302,340 C302,300 382,310 382,270 C382,232 322,240 330,196 C336,165 390,160 420,172",
+                "stroke": "#f9a825",
+                "strokeWidth": 14
+              }
+            ]
+          },
+          {
+            "id": "capillaries",
+            "label": "c10s5.c10s5-u9-draw-3.capillaries.label",
+            "instruction": "c10s5.c10s5-u9-draw-3.capillaries.do",
+            "does": "c10s5.c10s5-u9-draw-3.capillaries.does",
+            "shapes": [
+              {
+                "kind": "path",
+                "d": "M200,150 C230,170 262,230 260,280 C258,330 182,320 182,350 C182,372 282,372 282,410 L282,590 M282,590 C282,520 282,450 282,410",
+                "stroke": "#e57373",
+                "strokeWidth": 5
+              }
+            ]
+          },
+          {
+            "id": "duct",
+            "label": "c10s5.c10s5-u9-draw-3.duct.label",
+            "instruction": "c10s5.c10s5-u9-draw-3.duct.do",
+            "does": "c10s5.c10s5-u9-draw-3.duct.does",
+            "shapes": [
+              {
+                "kind": "rect",
+                "x": 418,
+                "y": 120,
+                "w": 40,
+                "h": 560,
+                "fill": "#ffe082"
+              }
+            ]
+          }
+        ]
+      },
+      "followUps": [
+        {
+          "question": "c10s5.ask.c10s5-u9-draw-3.lung-like.q",
+          "answer": "c10s5.ask.c10s5-u9-draw-3.lung-like.a"
+        }
+      ]
+    },
+    {
+      "id": "c10s5-u9-read-4",
+      "type": "explainer",
+      "section": "s.u9",
+      "title": "c10s5.a.c10s5-u9-read-4.title",
+      "minutes": 4,
+      "sourceRef": {
+        "page": 97,
+        "section": "5.5.1"
+      },
+      "config": {
+        "text": "c10s5.c10s5-u9-read-4.text"
+      },
+      "followUps": [
+        {
+          "question": "c10s5.ask.c10s5-u9-read-4.donation.q",
+          "answer": "c10s5.ask.c10s5-u9-read-4.donation.a"
+        }
+      ]
+    },
+    {
+      "id": "c10s5-u9-read-5",
+      "type": "explainer",
+      "section": "s.u9",
+      "title": "c10s5.a.c10s5-u9-read-5.title",
+      "minutes": 3,
+      "sourceRef": {
+        "page": 98,
+        "section": "5.5.2"
+      },
+      "config": {
+        "text": "c10s5.c10s5-u9-read-5.text"
+      },
+      "followUps": [
+        {
+          "question": "c10s5.ask.c10s5-u9-read-5.gum.q",
+          "answer": "c10s5.ask.c10s5-u9-read-5.gum.a"
+        }
+      ]
+    },
+    {
+      "id": "c10s5-u9-sort-6",
+      "type": "sortBins",
+      "section": "s.u9",
+      "title": "c10s5.a.c10s5-u9-sort-6.title",
+      "blurb": "c10s5.a.c10s5-u9-sort-6.blurb",
+      "minutes": 8,
+      "sourceRef": {
+        "page": 96,
+        "section": "5.5"
+      },
+      "config": {
+        "bins": [
+          "c10s5.c10s5-u9-sort-6.bin.0",
+          "c10s5.c10s5-u9-sort-6.bin.1"
+        ],
+        "items": [
+          {
+            "label": "c10s5.c10s5-u9-sort-6.i0.label",
+            "bin": "c10s5.c10s5-u9-sort-6.bin.0",
+            "why": "c10s5.c10s5-u9-sort-6.i0.why"
+          },
+          {
+            "label": "c10s5.c10s5-u9-sort-6.i1.label",
+            "bin": "c10s5.c10s5-u9-sort-6.bin.0",
+            "why": "c10s5.c10s5-u9-sort-6.i1.why"
+          },
+          {
+            "label": "c10s5.c10s5-u9-sort-6.i2.label",
+            "bin": "c10s5.c10s5-u9-sort-6.bin.0",
+            "why": "c10s5.c10s5-u9-sort-6.i2.why",
+            "tricky": true
+          },
+          {
+            "label": "c10s5.c10s5-u9-sort-6.i3.label",
+            "bin": "c10s5.c10s5-u9-sort-6.bin.0",
+            "why": "c10s5.c10s5-u9-sort-6.i3.why",
+            "tricky": true
+          },
+          {
+            "label": "c10s5.c10s5-u9-sort-6.i4.label",
+            "bin": "c10s5.c10s5-u9-sort-6.bin.0",
+            "why": "c10s5.c10s5-u9-sort-6.i4.why"
+          },
+          {
+            "label": "c10s5.c10s5-u9-sort-6.i5.label",
+            "bin": "c10s5.c10s5-u9-sort-6.bin.0",
+            "why": "c10s5.c10s5-u9-sort-6.i5.why",
+            "tricky": true
+          },
+          {
+            "label": "c10s5.c10s5-u9-sort-6.i6.label",
+            "bin": "c10s5.c10s5-u9-sort-6.bin.0",
+            "why": "c10s5.c10s5-u9-sort-6.i6.why"
+          },
+          {
+            "label": "c10s5.c10s5-u9-sort-6.i7.label",
+            "bin": "c10s5.c10s5-u9-sort-6.bin.1",
+            "why": "c10s5.c10s5-u9-sort-6.i7.why",
+            "tricky": true
+          },
+          {
+            "label": "c10s5.c10s5-u9-sort-6.i8.label",
+            "bin": "c10s5.c10s5-u9-sort-6.bin.1",
+            "why": "c10s5.c10s5-u9-sort-6.i8.why",
+            "tricky": true
+          },
+          {
+            "label": "c10s5.c10s5-u9-sort-6.i9.label",
+            "bin": "c10s5.c10s5-u9-sort-6.bin.1",
+            "why": "c10s5.c10s5-u9-sort-6.i9.why"
+          },
+          {
+            "label": "c10s5.c10s5-u9-sort-6.i10.label",
+            "bin": "c10s5.c10s5-u9-sort-6.bin.1",
+            "why": "c10s5.c10s5-u9-sort-6.i10.why",
+            "tricky": true
+          },
+          {
+            "label": "c10s5.c10s5-u9-sort-6.i11.label",
+            "bin": "c10s5.c10s5-u9-sort-6.bin.1",
+            "why": "c10s5.c10s5-u9-sort-6.i11.why"
+          }
+        ]
+      }
+    },
+    {
+      "id": "c10s5-u9-quiz-7",
+      "type": "quiz",
+      "section": "s.u9",
+      "title": "c10s5.a.c10s5-u9-quiz-7.title",
+      "minutes": 6,
+      "sourceRef": {
+        "page": 98,
+        "label": "In-text questions 1 to 3"
+      },
+      "breaks": [
+        "kidney-filters-only-waste",
+        "excretion-is-egestion",
+        "plants-make-no-waste"
+      ],
+      "config": {
+        "questions": [
+          {
+            "prompt": "c10s5.c10s5-u9-quiz-7.q0.prompt",
+            "options": [
+              {
+                "text": "c10s5.c10s5-u9-quiz-7.q0.o0",
+                "correct": true,
+                "feedback": "c10s5.c10s5-u9-quiz-7.q0.f0"
+              },
+              {
+                "text": "c10s5.c10s5-u9-quiz-7.q0.o1",
+                "correct": false,
+                "feedback": "c10s5.c10s5-u9-quiz-7.q0.f1",
+                "misconception": "kidney-filters-only-waste"
+              },
+              {
+                "text": "c10s5.c10s5-u9-quiz-7.q0.o2",
+                "correct": false,
+                "feedback": "c10s5.c10s5-u9-quiz-7.q0.f2",
+                "misconception": "excretion-is-egestion"
+              }
+            ],
+            "askWhy": true,
+            "why": "c10s5.c10s5-u9-quiz-7.q0.why",
+            "group": "c10s5.part.choose"
+          },
+          {
+            "prompt": "c10s5.c10s5-u9-quiz-7.q1.prompt",
+            "options": [
+              {
+                "text": "c10s5.c10s5-u9-quiz-7.q1.o0",
+                "correct": true,
+                "feedback": "c10s5.c10s5-u9-quiz-7.q1.f0"
+              },
+              {
+                "text": "c10s5.c10s5-u9-quiz-7.q1.o1",
+                "correct": false,
+                "feedback": "c10s5.c10s5-u9-quiz-7.q1.f1",
+                "misconception": "excretion-is-egestion"
+              },
+              {
+                "text": "c10s5.c10s5-u9-quiz-7.q1.o2",
+                "correct": false,
+                "feedback": "c10s5.c10s5-u9-quiz-7.q1.f2",
+                "misconception": "kidney-filters-only-waste"
+              }
+            ],
+            "group": "c10s5.part.choose"
+          },
+          {
+            "prompt": "c10s5.c10s5-u9-quiz-7.q2.prompt",
+            "options": [
+              {
+                "text": "c10s5.c10s5-u9-quiz-7.q2.o0",
+                "correct": true,
+                "feedback": "c10s5.c10s5-u9-quiz-7.q2.f0"
+              },
+              {
+                "text": "c10s5.c10s5-u9-quiz-7.q2.o1",
+                "correct": false,
+                "feedback": "c10s5.c10s5-u9-quiz-7.q2.f1",
+                "misconception": "plants-make-no-waste"
+              },
+              {
+                "text": "c10s5.c10s5-u9-quiz-7.q2.o2",
+                "correct": false,
+                "feedback": "c10s5.c10s5-u9-quiz-7.q2.f2",
+                "misconception": "plants-have-a-pump"
+              }
+            ],
+            "group": "c10s5.part.choose"
+          },
+          {
+            "prompt": "c10s5.c10s5-u9-quiz-7.q3.prompt",
+            "answer": "c10s5.c10s5-u9-quiz-7.q3.answer",
+            "why": "c10s5.c10s5-u9-quiz-7.q3.why",
+            "group": "c10s5.part.recall"
+          },
+          {
+            "prompt": "c10s5.c10s5-u9-quiz-7.q4.prompt",
+            "answer": "c10s5.c10s5-u9-quiz-7.q4.answer",
+            "why": "c10s5.c10s5-u9-quiz-7.q4.why",
+            "group": "c10s5.part.recall"
+          }
+        ],
+        "shuffleOptions": true,
+        "shuffleQuestions": true,
+        "pick": null
+      }
+    },
+    {
+      "id": "c10s5-riddles",
+      "type": "riddle",
+      "section": "s.u9",
+      "title": "c10s5.a.c10s5-riddles.title",
+      "minutes": 6,
+      "sourceRef": {
+        "page": 98,
+        "label": "What you have learnt"
+      },
+      "config": {
+        "riddles": [
+          {
+            "clues": [
+              "c10s5.riddle.r0.c0",
+              "c10s5.riddle.r0.c1",
+              "c10s5.riddle.r0.c2"
+            ],
+            "answer": "c10s5.riddle.r0.answer",
+            "why": "c10s5.riddle.r0.why"
+          },
+          {
+            "clues": [
+              "c10s5.riddle.r1.c0",
+              "c10s5.riddle.r1.c1",
+              "c10s5.riddle.r1.c2"
+            ],
+            "answer": "c10s5.riddle.r1.answer",
+            "why": "c10s5.riddle.r1.why"
+          },
+          {
+            "clues": [
+              "c10s5.riddle.r2.c0",
+              "c10s5.riddle.r2.c1",
+              "c10s5.riddle.r2.c2"
+            ],
+            "answer": "c10s5.riddle.r2.answer",
+            "why": "c10s5.riddle.r2.why"
+          },
+          {
+            "clues": [
+              "c10s5.riddle.r3.c0",
+              "c10s5.riddle.r3.c1",
+              "c10s5.riddle.r3.c2"
+            ],
+            "answer": "c10s5.riddle.r3.answer",
+            "why": "c10s5.riddle.r3.why"
+          },
+          {
+            "clues": [
+              "c10s5.riddle.r4.c0",
+              "c10s5.riddle.r4.c1",
+              "c10s5.riddle.r4.c2"
+            ],
+            "answer": "c10s5.riddle.r4.answer",
+            "why": "c10s5.riddle.r4.why"
+          },
+          {
+            "clues": [
+              "c10s5.riddle.r5.c0",
+              "c10s5.riddle.r5.c1",
+              "c10s5.riddle.r5.c2"
+            ],
+            "answer": "c10s5.riddle.r5.answer",
+            "why": "c10s5.riddle.r5.why"
+          },
+          {
+            "clues": [
+              "c10s5.riddle.r6.c0",
+              "c10s5.riddle.r6.c1",
+              "c10s5.riddle.r6.c2"
+            ],
+            "answer": "c10s5.riddle.r6.answer",
+            "why": "c10s5.riddle.r6.why"
+          },
+          {
+            "clues": [
+              "c10s5.riddle.r7.c0",
+              "c10s5.riddle.r7.c1",
+              "c10s5.riddle.r7.c2"
+            ],
+            "answer": "c10s5.riddle.r7.answer",
+            "why": "c10s5.riddle.r7.why"
+          }
+        ],
+        "pick": 4
+      }
+    },
+    {
+      "id": "c10s5-make",
+      "type": "makeYourOwn",
+      "section": "s.u9",
+      "title": "c10s5.a.c10s5-make.title",
+      "minutes": 10,
+      "sourceRef": {
+        "page": 99,
+        "label": "Exercises"
+      },
+      "config": {
+        "tasks": [
+          {
+            "kind": "riddle",
+            "prompt": "c10s5.make.t0.prompt",
+            "example": "c10s5.make.t0.example",
+            "checklist": [
+              "c10s5.make.t0.c0",
+              "c10s5.make.t0.c1",
+              "c10s5.make.t0.c2"
+            ]
+          },
+          {
+            "kind": "question",
+            "prompt": "c10s5.make.t1.prompt",
+            "example": "c10s5.make.t1.example",
+            "checklist": [
+              "c10s5.make.t1.c0",
+              "c10s5.make.t1.c1",
+              "c10s5.make.t1.c2"
+            ]
+          },
+          {
+            "kind": "explain",
+            "prompt": "c10s5.make.t2.prompt",
+            "checklist": [
+              "c10s5.make.t2.c0",
+              "c10s5.make.t2.c1",
+              "c10s5.make.t2.c2"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "paths": [
+    {
+      "id": "guided",
+      "title": "c10s5.path.guided.title",
+      "blurb": "c10s5.path.guided.blurb",
+      "artifacts": [
+        "c10s5-u1-read-1",
+        "c10s5-u1-read-2",
+        "c10s5-u1-sort-3",
+        "c10s5-u1-quiz-4",
+        "c10s5-u2-read-1",
+        "c10s5-u2-read-2",
+        "c10s5-u2-draw-3",
+        "c10s5-u2-do-4",
+        "c10s5-u2-do-5",
+        "c10s5-u2-lab-6",
+        "c10s5-u2-read-7",
+        "c10s5-u2-sort-8",
+        "c10s5-u2-quiz-9",
+        "c10s5-u3-read-1",
+        "c10s5-u3-read-2",
+        "c10s5-u3-tree-3",
+        "c10s5-u3-quiz-4",
+        "c10s5-u4-read-1",
+        "c10s5-u4-do-2",
+        "c10s5-u4-read-3",
+        "c10s5-u4-read-4",
+        "c10s5-u4-draw-5",
+        "c10s5-u4-sort-6",
+        "c10s5-u4-quiz-7",
+        "c10s5-u5-do-1",
+        "c10s5-u5-do-2",
+        "c10s5-u5-read-3",
+        "c10s5-u5-read-4",
+        "c10s5-u5-sort-5",
+        "c10s5-u5-quiz-6",
+        "c10s5-u6-read-1",
+        "c10s5-u6-do-2",
+        "c10s5-u6-read-3",
+        "c10s5-u6-read-4",
+        "c10s5-u6-challenge-5",
+        "c10s5-u6-quiz-6",
+        "c10s5-u7-read-1",
+        "c10s5-u7-do-2",
+        "c10s5-u7-read-3",
+        "c10s5-u7-draw-4",
+        "c10s5-u7-read-5",
+        "c10s5-u7-read-6",
+        "c10s5-u7-read-7",
+        "c10s5-u7-sort-8",
+        "c10s5-u7-quiz-9",
+        "c10s5-u8-read-1",
+        "c10s5-u8-do-2",
+        "c10s5-u8-read-3",
+        "c10s5-u8-read-4",
+        "c10s5-u8-sort-5",
+        "c10s5-u8-quiz-6",
+        "c10s5-u9-read-1",
+        "c10s5-u9-read-2",
+        "c10s5-u9-draw-3",
+        "c10s5-u9-read-4",
+        "c10s5-u9-read-5",
+        "c10s5-u9-sort-6",
+        "c10s5-u9-quiz-7",
+        "c10s5-riddles",
+        "c10s5-make"
+      ]
+    },
+    {
+      "id": "revise",
+      "title": "c10s5.path.revise.title",
+      "blurb": "c10s5.path.revise.blurb",
+      "artifacts": [
+        "c10s5-u1-sort-3",
+        "c10s5-u1-quiz-4",
+        "c10s5-u2-draw-3",
+        "c10s5-u2-sort-8",
+        "c10s5-u2-quiz-9",
+        "c10s5-u3-tree-3",
+        "c10s5-u3-quiz-4",
+        "c10s5-u4-draw-5",
+        "c10s5-u4-sort-6",
+        "c10s5-u4-quiz-7",
+        "c10s5-u5-sort-5",
+        "c10s5-u5-quiz-6",
+        "c10s5-u6-quiz-6",
+        "c10s5-u7-draw-4",
+        "c10s5-u7-sort-8",
+        "c10s5-u7-quiz-9",
+        "c10s5-u8-sort-5",
+        "c10s5-u8-quiz-6",
+        "c10s5-u9-draw-3",
+        "c10s5-u9-sort-6",
+        "c10s5-u9-quiz-7",
+        "c10s5-riddles"
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "id": "life-processes",
+      "definition": "gloss.life-processes",
+      "seeAlso": [
+        "nutrition",
+        "respiration",
+        "excretion"
+      ]
+    },
+    {
+      "id": "nutrition",
+      "definition": "gloss.nutrition",
+      "seeAlso": [
+        "autotroph",
+        "heterotroph"
+      ]
+    },
+    {
+      "id": "autotroph",
+      "definition": "gloss.autotroph",
+      "seeAlso": [
+        "heterotroph",
+        "photosynthesis"
+      ]
+    },
+    {
+      "id": "heterotroph",
+      "definition": "gloss.heterotroph",
+      "seeAlso": [
+        "autotroph",
+        "parasite"
+      ]
+    },
+    {
+      "id": "photosynthesis",
+      "definition": "gloss.photosynthesis",
+      "seeAlso": [
+        "chlorophyll",
+        "stomata"
+      ]
+    },
+    {
+      "id": "chlorophyll",
+      "definition": "gloss.chlorophyll",
+      "seeAlso": [
+        "photosynthesis"
+      ]
+    },
+    {
+      "id": "stomata",
+      "definition": "gloss.stomata",
+      "seeAlso": [
+        "guard-cells",
+        "transpiration"
+      ]
+    },
+    {
+      "id": "guard-cells",
+      "definition": "gloss.guard-cells",
+      "seeAlso": [
+        "stomata"
+      ]
+    },
+    {
+      "id": "enzyme",
+      "definition": "gloss.enzyme",
+      "seeAlso": [
+        "digestion"
+      ]
+    },
+    {
+      "id": "digestion",
+      "definition": "gloss.digestion",
+      "seeAlso": [
+        "enzyme",
+        "villi"
+      ]
+    },
+    {
+      "id": "peristalsis",
+      "definition": "gloss.peristalsis"
+    },
+    {
+      "id": "bile",
+      "definition": "gloss.bile",
+      "seeAlso": [
+        "digestion"
+      ]
+    },
+    {
+      "id": "villi",
+      "definition": "gloss.villi",
+      "seeAlso": [
+        "digestion"
+      ]
+    },
+    {
+      "id": "respiration",
+      "definition": "gloss.respiration",
+      "seeAlso": [
+        "aerobic",
+        "anaerobic",
+        "atp"
+      ]
+    },
+    {
+      "id": "aerobic",
+      "definition": "gloss.aerobic",
+      "seeAlso": [
+        "anaerobic"
+      ]
+    },
+    {
+      "id": "anaerobic",
+      "definition": "gloss.anaerobic",
+      "seeAlso": [
+        "aerobic",
+        "fermentation"
+      ]
+    },
+    {
+      "id": "fermentation",
+      "definition": "gloss.fermentation",
+      "seeAlso": [
+        "anaerobic"
+      ]
+    },
+    {
+      "id": "atp",
+      "definition": "gloss.atp",
+      "seeAlso": [
+        "respiration"
+      ]
+    },
+    {
+      "id": "alveoli",
+      "definition": "gloss.alveoli",
+      "seeAlso": [
+        "haemoglobin"
+      ]
+    },
+    {
+      "id": "haemoglobin",
+      "definition": "gloss.haemoglobin",
+      "seeAlso": [
+        "alveoli"
+      ]
+    },
+    {
+      "id": "atrium",
+      "definition": "gloss.atrium",
+      "seeAlso": [
+        "ventricle"
+      ]
+    },
+    {
+      "id": "ventricle",
+      "definition": "gloss.ventricle",
+      "seeAlso": [
+        "atrium"
+      ]
+    },
+    {
+      "id": "artery",
+      "definition": "gloss.artery",
+      "seeAlso": [
+        "vein",
+        "capillary"
+      ]
+    },
+    {
+      "id": "vein",
+      "definition": "gloss.vein",
+      "seeAlso": [
+        "artery",
+        "capillary"
+      ]
+    },
+    {
+      "id": "capillary",
+      "definition": "gloss.capillary",
+      "seeAlso": [
+        "artery",
+        "vein"
+      ]
+    },
+    {
+      "id": "double-circulation",
+      "definition": "gloss.double-circulation",
+      "seeAlso": [
+        "atrium",
+        "ventricle"
+      ]
+    },
+    {
+      "id": "lymph",
+      "definition": "gloss.lymph",
+      "seeAlso": [
+        "capillary"
+      ]
+    },
+    {
+      "id": "xylem",
+      "definition": "gloss.xylem",
+      "seeAlso": [
+        "phloem",
+        "transpiration"
+      ]
+    },
+    {
+      "id": "phloem",
+      "definition": "gloss.phloem",
+      "seeAlso": [
+        "xylem",
+        "translocation"
+      ]
+    },
+    {
+      "id": "transpiration",
+      "definition": "gloss.transpiration",
+      "seeAlso": [
+        "xylem",
+        "stomata"
+      ]
+    },
+    {
+      "id": "translocation",
+      "definition": "gloss.translocation",
+      "seeAlso": [
+        "phloem"
+      ]
+    },
+    {
+      "id": "excretion",
+      "definition": "gloss.excretion",
+      "seeAlso": [
+        "nephron"
+      ]
+    },
+    {
+      "id": "nephron",
+      "definition": "gloss.nephron",
+      "seeAlso": [
+        "excretion",
+        "dialysis"
+      ]
+    },
+    {
+      "id": "dialysis",
+      "definition": "gloss.dialysis",
+      "seeAlso": [
+        "nephron"
+      ]
+    },
+    {
+      "id": "parasite",
+      "definition": "gloss.parasite",
+      "seeAlso": [
+        "heterotroph"
+      ]
+    }
+  ],
+  "trees": [
+    {
+      "id": "feeding",
+      "root": "start",
+      "nodes": [
+        {
+          "id": "start",
+          "label": "c10s5.tree.feeding.start.label",
+          "question": "c10s5.tree.feeding.start.q",
+          "options": [
+            {
+              "label": "c10s5.tree.feeding.start.o0",
+              "goes": "auto"
+            },
+            {
+              "label": "c10s5.tree.feeding.start.o1",
+              "goes": "hetero"
+            }
+          ]
+        },
+        {
+          "id": "hetero",
+          "label": "c10s5.tree.feeding.hetero.label",
+          "question": "c10s5.tree.feeding.hetero.q",
+          "options": [
+            {
+              "label": "c10s5.tree.feeding.hetero.o0",
+              "goes": "parasite"
+            },
+            {
+              "label": "c10s5.tree.feeding.hetero.o1",
+              "goes": "where"
+            }
+          ]
+        },
+        {
+          "id": "where",
+          "label": "c10s5.tree.feeding.where.label",
+          "question": "c10s5.tree.feeding.where.q",
+          "options": [
+            {
+              "label": "c10s5.tree.feeding.where.o0",
+              "goes": "outside"
+            },
+            {
+              "label": "c10s5.tree.feeding.where.o1",
+              "goes": "inside"
+            }
+          ]
+        },
+        {
+          "id": "auto",
+          "label": "c10s5.tree.feeding.auto.label"
+        },
+        {
+          "id": "parasite",
+          "label": "c10s5.tree.feeding.parasite.label"
+        },
+        {
+          "id": "outside",
+          "label": "c10s5.tree.feeding.outside.label"
+        },
+        {
+          "id": "inside",
+          "label": "c10s5.tree.feeding.inside.label"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "format": "paath/1",
+  "id": "ncert.class10.science.ch6",
+  "version": "1.0.0",
+  "title": "Control and Coordination",
+  "blurb": "Your hand jumps off a hot pan before you even feel the pain. Who gave the order?",
+  "subject": "Science",
+  "level": "Class 10",
+  "source": "NCERT, Science: Textbook for Class X, 2024-25 reprint",
+  "textbook": {
+    "title": "Class 10 Science",
+    "chapter": 6,
+    "firstPage": 100,
+    "lastPage": 112,
+    "publisher": "NCERT",
+    "edition": "2024-25 reprint"
+  },
+  "author": {
+    "name": "Paathshaala",
+    "url": "https://paathshaala.org"
+  },
+  "licence": "CC-BY-4.0",
+  "languages": [
+    "en",
+    "kn",
+    "hi"
+  ],
+  "defaultLanguage": "en",
+  "estimatedMinutes": 344,
+  "requires": {
+    "minPlayer": 2,
+    "artifactTypes": [
+      "challenge",
+      "classifyTree",
+      "drawAlong",
+      "experiment",
+      "explainer",
+      "lab",
+      "makeYourOwn",
+      "quiz",
+      "riddle",
+      "sortBins"
+    ]
+  }
+}

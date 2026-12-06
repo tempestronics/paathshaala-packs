@@ -1,0 +1,44 @@
+{
+  "format": "paath/1",
+  "id": "ncert.class10.science.ch9",
+  "version": "1.0.0",
+  "title": "Light: Reflection and Refraction",
+  "blurb": "Why does a spoon turn your face upside down, and why does a coin rise when water is poured over it?",
+  "subject": "Science",
+  "level": "Class 10",
+  "source": "NCERT, Science: Textbook for Class X, 2024-25 reprint",
+  "textbook": {
+    "title": "Class 10 Science",
+    "chapter": 9,
+    "firstPage": 134,
+    "lastPage": 160,
+    "publisher": "NCERT",
+    "edition": "2024-25 reprint"
+  },
+  "author": {
+    "name": "Paathshaala",
+    "url": "https://paathshaala.org"
+  },
+  "licence": "CC-BY-4.0",
+  "languages": [
+    "en",
+    "kn",
+    "hi"
+  ],
+  "defaultLanguage": "en",
+  "estimatedMinutes": 480,
+  "requires": {
+    "minPlayer": 2,
+    "artifactTypes": [
+      "calculate",
+      "drawAlong",
+      "experiment",
+      "explainer",
+      "makeYourOwn",
+      "opticsBench",
+      "quiz",
+      "riddle",
+      "sortBins"
+    ]
+  }
+}

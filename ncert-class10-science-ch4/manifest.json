@@ -1,0 +1,48 @@
+{
+  "format": "paath/1",
+  "id": "ncert.class10.science.ch4",
+  "version": "1.0.0",
+  "title": "Carbon and its Compounds",
+  "blurb": "There is very little carbon on Earth, yet it makes more compounds than every other element put together. How?",
+  "subject": "Science",
+  "level": "Class 10",
+  "source": "NCERT, Science: Textbook for Class X, 2024-25 reprint",
+  "textbook": {
+    "title": "Class 10 Science",
+    "chapter": 4,
+    "firstPage": 58,
+    "lastPage": 78,
+    "publisher": "NCERT",
+    "edition": "2024-25 reprint"
+  },
+  "author": {
+    "name": "Paathshaala",
+    "url": "https://paathshaala.org"
+  },
+  "licence": "CC-BY-4.0",
+  "languages": [
+    "en",
+    "kn",
+    "hi"
+  ],
+  "defaultLanguage": "en",
+  "estimatedMinutes": 509,
+  "requires": {
+    "minPlayer": 2,
+    "artifactTypes": [
+      "calculate",
+      "challenge",
+      "classifyTree",
+      "drawAlong",
+      "experiment",
+      "explainer",
+      "graphBuilder",
+      "lab",
+      "makeYourOwn",
+      "quiz",
+      "riddle",
+      "sortBins",
+      "valencyHands"
+    ]
+  }
+}
