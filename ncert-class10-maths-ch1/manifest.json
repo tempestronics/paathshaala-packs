@@ -1,0 +1,43 @@
+{
+  "format": "paath/1",
+  "id": "ncert.class10.maths.ch1",
+  "version": "1.0.0",
+  "title": "Real Numbers",
+  "blurb": "Every whole number is built from primes in exactly one way. How does that single fact prove that √2 can never be a fraction?",
+  "subject": "Mathematics",
+  "level": "Class 10",
+  "source": "NCERT, Mathematics: Textbook for Class X, 2024-25 reprint",
+  "textbook": {
+    "title": "Class 10 Mathematics",
+    "chapter": 1,
+    "firstPage": 1,
+    "lastPage": 9,
+    "publisher": "NCERT",
+    "edition": "2024-25 reprint"
+  },
+  "author": {
+    "name": "Paathshaala",
+    "url": "https://paathshaala.org"
+  },
+  "licence": "CC-BY-4.0",
+  "languages": [
+    "en",
+    "kn",
+    "hi"
+  ],
+  "defaultLanguage": "en",
+  "estimatedMinutes": 217,
+  "requires": {
+    "minPlayer": 2,
+    "artifactTypes": [
+      "calculate",
+      "drawAlong",
+      "experiment",
+      "explainer",
+      "makeYourOwn",
+      "quiz",
+      "riddle",
+      "sortBins"
+    ]
+  }
+}

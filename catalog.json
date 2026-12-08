@@ -1564,6 +1564,122 @@
       }
     },
     {
+      "id": "ncert.class10.maths.ch1",
+      "dir": "ncert-class10-maths-ch1",
+      "version": "1.0.0",
+      "format": "paath/1",
+      "title": "Real Numbers",
+      "blurb": "Every whole number is built from primes in exactly one way. How does that single fact prove that √2 can never be a fraction?",
+      "subject": "Mathematics",
+      "level": "Class 10",
+      "chapter": 1,
+      "languages": [
+        "en",
+        "kn",
+        "hi"
+      ],
+      "defaultLanguage": "en",
+      "estimatedMinutes": 217,
+      "requires": {
+        "minPlayer": 2,
+        "artifactTypes": [
+          "calculate",
+          "drawAlong",
+          "experiment",
+          "explainer",
+          "makeYourOwn",
+          "quiz",
+          "riddle",
+          "sortBins"
+        ]
+      },
+      "audio": null,
+      "sizeBytes": 421901,
+      "textSizeBytes": 421901,
+      "stringsBytes": {
+        "en": 72374,
+        "kn": 142876,
+        "hi": 132137
+      }
+    },
+    {
+      "id": "ncert.class10.maths.ch13",
+      "dir": "ncert-class10-maths-ch13",
+      "version": "1.0.0",
+      "format": "paath/1",
+      "title": "Statistics",
+      "blurb": "Thirty marks squeezed into a table of classes. Can you still say what a typical student scored, and which middle you should trust?",
+      "subject": "Mathematics",
+      "level": "Class 10",
+      "chapter": 13,
+      "languages": [
+        "en",
+        "kn",
+        "hi"
+      ],
+      "defaultLanguage": "en",
+      "estimatedMinutes": 294,
+      "requires": {
+        "minPlayer": 2,
+        "artifactTypes": [
+          "calculate",
+          "experiment",
+          "explainer",
+          "graphBuilder",
+          "makeYourOwn",
+          "quiz",
+          "riddle",
+          "sortBins"
+        ]
+      },
+      "audio": null,
+      "sizeBytes": 500904,
+      "textSizeBytes": 500904,
+      "stringsBytes": {
+        "en": 91001,
+        "kn": 170725,
+        "hi": 158453
+      }
+    },
+    {
+      "id": "ncert.class10.maths.ch5",
+      "dir": "ncert-class10-maths-ch5",
+      "version": "1.0.0",
+      "format": "paath/1",
+      "title": "Arithmetic Progressions",
+      "blurb": "A money box gets ₹30 more every birthday. How much is in it at 18, and can you find out without adding eighteen numbers?",
+      "subject": "Mathematics",
+      "level": "Class 10",
+      "chapter": 5,
+      "languages": [
+        "en",
+        "kn",
+        "hi"
+      ],
+      "defaultLanguage": "en",
+      "estimatedMinutes": 254,
+      "requires": {
+        "minPlayer": 2,
+        "artifactTypes": [
+          "calculate",
+          "explainer",
+          "graphBuilder",
+          "makeYourOwn",
+          "quiz",
+          "riddle",
+          "sortBins"
+        ]
+      },
+      "audio": null,
+      "sizeBytes": 458274,
+      "textSizeBytes": 458274,
+      "stringsBytes": {
+        "en": 87010,
+        "kn": 145990,
+        "hi": 134164
+      }
+    },
+    {
       "id": "ncert.class10.science.ch1",
       "dir": "ncert-class10-science-ch1",
       "version": "1.1.0",

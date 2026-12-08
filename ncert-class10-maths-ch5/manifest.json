@@ -1,0 +1,42 @@
+{
+  "format": "paath/1",
+  "id": "ncert.class10.maths.ch5",
+  "version": "1.0.0",
+  "title": "Arithmetic Progressions",
+  "blurb": "A money box gets ₹30 more every birthday. How much is in it at 18, and can you find out without adding eighteen numbers?",
+  "subject": "Mathematics",
+  "level": "Class 10",
+  "source": "NCERT, Mathematics: Textbook for Class X, 2024-25 reprint",
+  "textbook": {
+    "title": "Class 10 Mathematics",
+    "chapter": 5,
+    "firstPage": 49,
+    "lastPage": 72,
+    "publisher": "NCERT",
+    "edition": "2024-25 reprint"
+  },
+  "author": {
+    "name": "Paathshaala",
+    "url": "https://paathshaala.org"
+  },
+  "licence": "CC-BY-4.0",
+  "languages": [
+    "en",
+    "kn",
+    "hi"
+  ],
+  "defaultLanguage": "en",
+  "estimatedMinutes": 254,
+  "requires": {
+    "minPlayer": 2,
+    "artifactTypes": [
+      "calculate",
+      "explainer",
+      "graphBuilder",
+      "makeYourOwn",
+      "quiz",
+      "riddle",
+      "sortBins"
+    ]
+  }
+}

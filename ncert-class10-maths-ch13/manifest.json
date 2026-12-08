@@ -1,0 +1,43 @@
+{
+  "format": "paath/1",
+  "id": "ncert.class10.maths.ch13",
+  "version": "1.0.0",
+  "title": "Statistics",
+  "blurb": "Thirty marks squeezed into a table of classes. Can you still say what a typical student scored, and which middle you should trust?",
+  "subject": "Mathematics",
+  "level": "Class 10",
+  "source": "NCERT, Mathematics: Textbook for Class X, 2024-25 reprint",
+  "textbook": {
+    "title": "Class 10 Mathematics",
+    "chapter": 13,
+    "firstPage": 171,
+    "lastPage": 201,
+    "publisher": "NCERT",
+    "edition": "2024-25 reprint"
+  },
+  "author": {
+    "name": "Paathshaala",
+    "url": "https://paathshaala.org"
+  },
+  "licence": "CC-BY-4.0",
+  "languages": [
+    "en",
+    "kn",
+    "hi"
+  ],
+  "defaultLanguage": "en",
+  "estimatedMinutes": 294,
+  "requires": {
+    "minPlayer": 2,
+    "artifactTypes": [
+      "calculate",
+      "experiment",
+      "explainer",
+      "graphBuilder",
+      "makeYourOwn",
+      "quiz",
+      "riddle",
+      "sortBins"
+    ]
+  }
+}
