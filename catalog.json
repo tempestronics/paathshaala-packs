@@ -1642,6 +1642,44 @@
       }
     },
     {
+      "id": "ncert.class10.maths.ch2",
+      "dir": "ncert-class10-maths-ch2",
+      "version": "1.0.0",
+      "format": "paath/1",
+      "title": "Polynomials",
+      "blurb": "Nudge one number in x² − 3x + 2 and the whole curve moves. How can the zeros be hiding in the coefficients all along?",
+      "subject": "Mathematics",
+      "level": "Class 10",
+      "chapter": 2,
+      "languages": [
+        "en",
+        "kn",
+        "hi"
+      ],
+      "defaultLanguage": "en",
+      "estimatedMinutes": 244,
+      "requires": {
+        "minPlayer": 2,
+        "artifactTypes": [
+          "calculate",
+          "explainer",
+          "makeYourOwn",
+          "planeLab",
+          "quiz",
+          "riddle",
+          "sortBins"
+        ]
+      },
+      "audio": null,
+      "sizeBytes": 451569,
+      "textSizeBytes": 451569,
+      "stringsBytes": {
+        "en": 83207,
+        "kn": 149761,
+        "hi": 139168
+      }
+    },
+    {
       "id": "ncert.class10.maths.ch5",
       "dir": "ncert-class10-maths-ch5",
       "version": "1.0.0",
