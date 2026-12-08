@@ -1039,6 +1039,225 @@
       ]
     },
     {
+      "id": "c10s1-u3-balance-3",
+      "type": "equationBalancer",
+      "section": "s.u3",
+      "title": "c10s1.a.c10s1-u3-balance-3.title",
+      "blurb": "c10s1.a.c10s1-u3-balance-3.blurb",
+      "minutes": 15,
+      "sourceRef": {
+        "page": 5,
+        "section": "1.1.2",
+        "label": "Balanced chemical equations"
+      },
+      "breaks": [
+        "change-subscript-to-balance",
+        "equal-molecules-means-balanced"
+      ],
+      "wrap": {
+        "predict": {
+          "prompt": "c10s1.c10s1-u3-balance-3.predict.prompt",
+          "options": [
+            "c10s1.c10s1-u3-balance-3.predict.o0",
+            "c10s1.c10s1-u3-balance-3.predict.o1",
+            "c10s1.c10s1-u3-balance-3.predict.o2",
+            "c10s1.c10s1-u3-balance-3.predict.o3"
+          ],
+          "correct": 1
+        },
+        "observe": "c10s1.c10s1-u3-balance-3.observe",
+        "explain": "c10s1.c10s1-u3-balance-3.explain"
+      },
+      "config": {
+        "equations": [
+          {
+            "id": "water",
+            "label": "c10s1.c10s1-u3-balance-3.eq.water.label",
+            "reactants": [
+              "H₂",
+              "O₂"
+            ],
+            "products": [
+              "H₂O"
+            ],
+            "states": [
+              "(g)",
+              "(g)",
+              "(l)"
+            ],
+            "asks": "c10s1.c10s1-u3-balance-3.eq.water.asks"
+          },
+          {
+            "id": "mg",
+            "label": "c10s1.c10s1-u3-balance-3.eq.mg.label",
+            "reactants": [
+              "Mg",
+              "O₂"
+            ],
+            "products": [
+              "MgO"
+            ],
+            "states": [
+              "(s)",
+              "(g)",
+              "(s)"
+            ]
+          },
+          {
+            "id": "steam",
+            "label": "c10s1.c10s1-u3-balance-3.eq.steam.label",
+            "reactants": [
+              "Fe",
+              "H₂O"
+            ],
+            "products": [
+              "Fe₃O₄",
+              "H₂"
+            ],
+            "states": [
+              "(s)",
+              "(g)",
+              "(s)",
+              "(g)"
+            ],
+            "asks": "c10s1.c10s1-u3-balance-3.eq.steam.asks"
+          },
+          {
+            "id": "split",
+            "label": "c10s1.c10s1-u3-balance-3.eq.split.label",
+            "reactants": [
+              "H₂O"
+            ],
+            "products": [
+              "H₂",
+              "O₂"
+            ],
+            "states": [
+              "(l)",
+              "(g)",
+              "(g)"
+            ],
+            "asks": "c10s1.c10s1-u3-balance-3.eq.split.asks"
+          },
+          {
+            "id": "ferrous",
+            "label": "c10s1.c10s1-u3-balance-3.eq.ferrous.label",
+            "reactants": [
+              "FeSO₄"
+            ],
+            "products": [
+              "Fe₂O₃",
+              "SO₂",
+              "SO₃"
+            ],
+            "states": [
+              "(s)",
+              "(s)",
+              "(g)",
+              "(g)"
+            ]
+          },
+          {
+            "id": "leadheat",
+            "label": "c10s1.c10s1-u3-balance-3.eq.leadheat.label",
+            "reactants": [
+              "Pb(NO₃)₂"
+            ],
+            "products": [
+              "PbO",
+              "NO₂",
+              "O₂"
+            ],
+            "states": [
+              "(s)",
+              "(s)",
+              "(g)",
+              "(g)"
+            ],
+            "asks": "c10s1.c10s1-u3-balance-3.eq.leadheat.asks"
+          },
+          {
+            "id": "silver",
+            "label": "c10s1.c10s1-u3-balance-3.eq.silver.label",
+            "reactants": [
+              "AgCl"
+            ],
+            "products": [
+              "Ag",
+              "Cl₂"
+            ],
+            "states": [
+              "(s)",
+              "(s)",
+              "(g)"
+            ]
+          },
+          {
+            "id": "methane",
+            "label": "c10s1.c10s1-u3-balance-3.eq.methane.label",
+            "reactants": [
+              "CH₄",
+              "O₂"
+            ],
+            "products": [
+              "CO₂",
+              "H₂O"
+            ],
+            "states": [
+              "(g)",
+              "(g)",
+              "(g)",
+              "(l)"
+            ]
+          },
+          {
+            "id": "barium",
+            "label": "c10s1.c10s1-u3-balance-3.eq.barium.label",
+            "reactants": [
+              "Na₂SO₄",
+              "BaCl₂"
+            ],
+            "products": [
+              "BaSO₄",
+              "NaCl"
+            ],
+            "states": [
+              "(aq)",
+              "(aq)",
+              "(s)",
+              "(aq)"
+            ],
+            "asks": "c10s1.c10s1-u3-balance-3.eq.barium.asks"
+          },
+          {
+            "id": "iodide",
+            "label": "c10s1.c10s1-u3-balance-3.eq.iodide.label",
+            "reactants": [
+              "Pb(NO₃)₂",
+              "KI"
+            ],
+            "products": [
+              "PbI₂",
+              "KNO₃"
+            ],
+            "states": [
+              "(aq)",
+              "(aq)",
+              "(s)",
+              "(aq)"
+            ]
+          }
+        ],
+        "closing": "c10s1.c10s1-u3-balance-3.closing"
+      },
+      "followUps": [
+        {
+          "question": "c10s1.ask.c10s1-u3-balance-3.real.q",
+          "answer": "c10s1.ask.c10s1-u3-balance-3.real.a"
+        }
+      ]
+    },
+    {
       "id": "c10s1-u3-calc-3",
       "type": "calculate",
       "section": "s.u3",
@@ -3875,6 +4094,7 @@
         "c10s1-u2-quiz-4",
         "c10s1-u3-read-1",
         "c10s1-u3-read-2",
+        "c10s1-u3-balance-3",
         "c10s1-u3-calc-3",
         "c10s1-u3-calc-4",
         "c10s1-u3-quiz-5",

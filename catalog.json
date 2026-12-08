@@ -1566,7 +1566,7 @@
     {
       "id": "ncert.class10.science.ch1",
       "dir": "ncert-class10-science-ch1",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "format": "paath/1",
       "title": "Chemical Reactions and Equations",
       "blurb": "A shiny magnesium ribbon burns into a pinch of white powder. Where did the metal go, and how do you write down what happened?",
@@ -1587,6 +1587,7 @@
           "challenge",
           "classifyTree",
           "drawAlong",
+          "equationBalancer",
           "experiment",
           "explainer",
           "lab",
@@ -1597,12 +1598,12 @@
         ]
       },
       "audio": null,
-      "sizeBytes": 804741,
-      "textSizeBytes": 804741,
+      "sizeBytes": 828005,
+      "textSizeBytes": 828005,
       "stringsBytes": {
-        "en": 137457,
-        "kn": 282696,
-        "hi": 260744
+        "en": 140996,
+        "kn": 290102,
+        "hi": 267507
       }
     },
     {

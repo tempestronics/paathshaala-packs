@@ -1,7 +1,7 @@
 {
   "format": "paath/1",
   "id": "ncert.class10.science.ch1",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "title": "Chemical Reactions and Equations",
   "blurb": "A shiny magnesium ribbon burns into a pinch of white powder. Where did the metal go, and how do you write down what happened?",
   "subject": "Science",
@@ -34,6 +34,7 @@
       "challenge",
       "classifyTree",
       "drawAlong",
+      "equationBalancer",
       "experiment",
       "explainer",
       "lab",
