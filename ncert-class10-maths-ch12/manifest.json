@@ -1,0 +1,45 @@
+{
+  "format": "paath/1",
+  "id": "ncert.class10.maths.ch12",
+  "version": "1.0.0",
+  "title": "Surface Areas and Volumes",
+  "blurb": "Glue a cone onto half a ball and you have a spinning top. Why does it need less paint than the two pieces did, but hold exactly as much wood?",
+  "subject": "Mathematics",
+  "level": "Class 10",
+  "source": "NCERT, Mathematics: Textbook for Class X, 2024-25 reprint",
+  "textbook": {
+    "title": "Class 10 Mathematics",
+    "chapter": 12,
+    "firstPage": 161,
+    "lastPage": 170,
+    "publisher": "NCERT",
+    "edition": "2024-25 reprint"
+  },
+  "author": {
+    "name": "Paathshaala",
+    "url": "https://paathshaala.org"
+  },
+  "licence": "CC-BY-4.0",
+  "languages": [
+    "en",
+    "kn",
+    "hi"
+  ],
+  "defaultLanguage": "en",
+  "estimatedMinutes": 310,
+  "requires": {
+    "minPlayer": 2,
+    "artifactTypes": [
+      "calculate",
+      "challenge",
+      "drawAlong",
+      "experiment",
+      "explainer",
+      "graphBuilder",
+      "makeYourOwn",
+      "quiz",
+      "riddle",
+      "sortBins"
+    ]
+  }
+}
