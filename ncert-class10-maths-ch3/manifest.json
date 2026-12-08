@@ -1,0 +1,44 @@
+{
+  "format": "paath/1",
+  "id": "ncert.class10.maths.ch3",
+  "version": "1.0.0",
+  "title": "Pair of Linear Equations in Two Variables",
+  "blurb": "Two facts about the same two unknowns: draw each one as a line, and the answer is where the lines meet. What if they never meet?",
+  "subject": "Mathematics",
+  "level": "Class 10",
+  "source": "NCERT, Mathematics: Textbook for Class X, 2024-25 reprint",
+  "textbook": {
+    "title": "Class 10 Mathematics",
+    "chapter": 3,
+    "firstPage": 24,
+    "lastPage": 37,
+    "publisher": "NCERT",
+    "edition": "2024-25 reprint"
+  },
+  "author": {
+    "name": "Paathshaala",
+    "url": "https://paathshaala.org"
+  },
+  "licence": "CC-BY-4.0",
+  "languages": [
+    "en",
+    "kn",
+    "hi"
+  ],
+  "defaultLanguage": "en",
+  "estimatedMinutes": 249,
+  "requires": {
+    "minPlayer": 2,
+    "artifactTypes": [
+      "calculate",
+      "coordinatePlane",
+      "experiment",
+      "explainer",
+      "makeYourOwn",
+      "planeLab",
+      "quiz",
+      "riddle",
+      "sortBins"
+    ]
+  }
+}

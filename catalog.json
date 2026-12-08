@@ -1721,6 +1721,46 @@
       }
     },
     {
+      "id": "ncert.class10.maths.ch3",
+      "dir": "ncert-class10-maths-ch3",
+      "version": "1.0.0",
+      "format": "paath/1",
+      "title": "Pair of Linear Equations in Two Variables",
+      "blurb": "Two facts about the same two unknowns: draw each one as a line, and the answer is where the lines meet. What if they never meet?",
+      "subject": "Mathematics",
+      "level": "Class 10",
+      "chapter": 3,
+      "languages": [
+        "en",
+        "kn",
+        "hi"
+      ],
+      "defaultLanguage": "en",
+      "estimatedMinutes": 249,
+      "requires": {
+        "minPlayer": 2,
+        "artifactTypes": [
+          "calculate",
+          "coordinatePlane",
+          "experiment",
+          "explainer",
+          "makeYourOwn",
+          "planeLab",
+          "quiz",
+          "riddle",
+          "sortBins"
+        ]
+      },
+      "audio": null,
+      "sizeBytes": 512458,
+      "textSizeBytes": 512458,
+      "stringsBytes": {
+        "en": 94920,
+        "kn": 172886,
+        "hi": 162622
+      }
+    },
+    {
       "id": "ncert.class10.maths.ch5",
       "dir": "ncert-class10-maths-ch5",
       "version": "1.0.0",
